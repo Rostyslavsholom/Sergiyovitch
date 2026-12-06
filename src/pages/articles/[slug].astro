@@ -1,0 +1,23 @@
+---
+import { render } from 'astro:content';
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import GlassPanel from '../../components/glass/GlassPanel.astro';
+import GlassButton from '../../components/glass/GlassButton.astro';
+import { getArticles, readingMinutes } from '../../lib/articles';
+import { topicFor } from '../../data/topics';
+import { ChevronLeft, Bookmark, Share2, Heart } from '@lucide/astro';
+export async function getStaticPaths() { return (await getArticles()).map(article => ({ params: { slug: article.data.slug }, props: { article } })); }
+const { article } = Astro.props;
+const { Content } = await render(article);
+const data = article.data;
+---
+<BaseLayout title={data.title} description={data.description}>
+  <article class="reader">
+    <a class="back-link" href="/articles/"><ChevronLeft size={18} />До всіх історій</a>
+    <header class="reader-heading"><p class="eyebrow">{topicFor(data.category).title}</p><h1>{data.title}</h1><div class="reader-meta"><span>Ростислав · Сергійович знає</span><span>{readingMinutes(article)} хв читання макета</span><span>Демо · не опубліковано</span></div><div class="reader-tools"><GlassButton disabled><Bookmark size={17} />Зберегти</GlassButton><GlassButton disabled><Share2 size={17} />Поділитися</GlassButton></div><p class="muted" style="font-size:.8125rem;margin-top:12px">Закладки, поширення та прогрес читання — Sprint 1B.</p></header>
+    <figure class="reader-cover"><img src={data.coverImage} alt={data.coverAlt} width="1000" height="700" fetchpriority="high" /><figcaption>Тимчасова графічна заглушка. Фінальну фотографію додамо після погодження.</figcaption></figure>
+    <div class="reader-content"><div class="prose"><Content /></div><section class="reader-source"><h2>Джерела</h2><p class="muted">Це демонстраційний макет, а не перевірена публікація. Джерела ще не додано. Фактчекінг очікується.</p></section></div>
+    <div style="margin-top:32px"><GlassPanel class="support-panel"><div class="support-copy"><Heart size={28} class="support-icon" /><div><h2>Підтримай цікаві історії</h2><p>Основний контент завжди безкоштовний.</p></div></div><GlassButton disabled>Base не підключено</GlassButton></GlassPanel></div>
+    <GlassPanel class="next-story"><p class="eyebrow">ПРОДОВЖИ ДОСЛІДЖУВАТИ</p><a href="/articles/">Обрати іншу історію</a><p class="muted">Наступна історія й пов’язані матеріали — Sprint 1B.</p></GlassPanel>
+  </article>
+</BaseLayout>

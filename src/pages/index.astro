@@ -1,95 +1,37 @@
 ---
-const projectName = 'Сергійович знає';
+import BaseLayout from '../layouts/BaseLayout.astro';
+import ArticleCard from '../components/ArticleCard.astro';
+import GlassButton from '../components/glass/GlassButton.astro';
+import GlassPanel from '../components/glass/GlassPanel.astro';
+import GlassCategory from '../components/glass/GlassCategory.astro';
+import { topics } from '../data/topics';
+import { getArticles } from '../lib/articles';
+import { Sparkles, Shuffle, Heart, Bookmark, Telescope, Coffee } from '@lucide/astro';
+const articles = await getArticles();
+const featured = articles.find(a => a.data.featured) ?? articles[0];
 ---
-
-<!doctype html>
-<html lang="uk">
-  <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width" />
-    <meta
-      name="description"
-      content="Пізнавальний медіапроєкт «Сергійович знає»"
-    />
-    <title>{projectName}</title>
-  </head>
-  <body>
-    <main>
-      <p class="eyebrow">Пізнавальний медіапроєкт</p>
-      <h1>{projectName}</h1>
-      <p class="intro">
-        Тут складні речі стають зрозумілими, а звичайні — дивовижними.
-      </p>
-      <span class="status">Сайт уже працює локально</span>
-    </main>
-  </body>
-</html>
-
-<style>
-  :global(*) {
-    box-sizing: border-box;
-  }
-
-  :global(html) {
-    font-family:
-      Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI",
-      sans-serif;
-    color: #f8fafc;
-    background: #07111f;
-  }
-
-  :global(body) {
-    margin: 0;
-    min-width: 320px;
-  }
-
-  main {
-    min-height: 100vh;
-    display: grid;
-    place-content: center;
-    justify-items: start;
-    gap: 1.25rem;
-    padding: clamp(2rem, 8vw, 7rem);
-    background:
-      radial-gradient(circle at 80% 15%, rgba(14, 165, 233, 0.24), transparent 32rem),
-      linear-gradient(135deg, #07111f 0%, #10233c 100%);
-  }
-
-  .eyebrow {
-    margin: 0;
-    color: #38bdf8;
-    font-size: 0.9rem;
-    font-weight: 750;
-    letter-spacing: 0.13em;
-    text-transform: uppercase;
-  }
-
-  h1 {
-    max-width: 12ch;
-    margin: 0;
-    font-size: clamp(3rem, 10vw, 7.5rem);
-    line-height: 0.92;
-    letter-spacing: -0.06em;
-  }
-
-  .intro {
-    max-width: 38rem;
-    margin: 0;
-    color: #cbd5e1;
-    font-size: clamp(1.1rem, 2.4vw, 1.5rem);
-    line-height: 1.6;
-  }
-
-  .status {
-    display: inline-flex;
-    align-items: center;
-    min-height: 2.75rem;
-    padding: 0.7rem 1rem;
-    border: 1px solid rgba(125, 211, 252, 0.3);
-    border-radius: 999px;
-    color: #e0f2fe;
-    background: rgba(14, 165, 233, 0.1);
-    font-size: 0.95rem;
-    font-weight: 650;
-  }
-</style>
+<BaseLayout title="Сергійович знає">
+  <section class="hero" aria-label="Відкривай цікаве">
+    <div class="hero-copy">
+      <p class="eyebrow"><span class="desktop-only">ТВОЇ 2 ХВИЛИНИ ЦІКАВОГО</span><span class="mobile-only">ПРИВІТ!</span></p>
+      <h1><span class="desktop-only">Світ цікавіший,<br />ніж <em>здається</em></span><span class="mobile-only">Готовий до нових цікавих історій?</span></h1>
+      <p class="hero-description">Коротко, зрозуміло і по суті — про світ навколо нас</p>
+      <div class="hero-buttons desktop-only"><GlassButton primary disabled><Shuffle size={18} />Здивуй мене</GlassButton><GlassButton href="/articles/">Усі історії</GlassButton></div>
+      <p class="muted desktop-only" style="font-size:.8125rem;margin-top:12px">Випадкові історії — у Sprint 1B</p>
+    </div>
+    <div class="feature-wrap">
+      {featured ? <><span class="feature-kicker"><Sparkles size={15} />Історія дня · макет</span><ArticleCard article={featured} featured eager /></> :
+      <GlassPanel class="empty-state"><h2>Перші історії готуються</h2><p class="muted">Бібліотека з’явиться після редакційної перевірки.</p></GlassPanel>}
+    </div>
+  </section>
+  <section class="topic-section"><div class="section-heading"><h2>Досліджуй теми</h2><span class="muted" style="font-size:.8125rem">Навігація — Sprint 1B</span></div><div class="topic-strip">{topics.map(topic => <GlassCategory slug={topic.slug} />)}</div></section>
+  <GlassPanel class="saved-promo"><Bookmark size={27} /><div><h2>Зберігай цікаве</h2><p>Додавай статті в збережені, щоб повернутися до них пізніше.</p><p>Буде доступно у Sprint 1B.</p></div></GlassPanel>
+  <section class="content-section"><div class="section-heading"><h2>Нові історії</h2><a href="/articles/">Усі історії</a></div><p class="section-note">Демонстраційний порядок. Дат публікації ще немає.</p><div class="article-grid">{articles.slice(1,4).map(article => <ArticleCard article={article} />)}</div></section>
+  <section class="content-section"><div class="section-heading"><h2>Популярні історії</h2><a href="/articles/">До бібліотеки</a></div><p class="section-note">Макет редакційної добірки — без статистики переглядів.</p><div class="article-grid">{articles.slice(4,7).map(article => <ArticleCard article={article} />)}</div></section>
+  <GlassPanel class="support-panel"><div class="support-copy"><Heart size={32} class="support-icon" /><div><h2>Цікавість об’єднує. Підтримка допомагає.</h2><p>Історії залишатимуться безкоштовними. Підтримка автора — добровільна.</p></div></div><div><GlassButton disabled primary>Підтримати проєкт</GlassButton><p class="muted" style="font-size:.8125rem;margin-top:8px">Base ще не підключено</p></div></GlassPanel>
+  <section class="content-section"><div class="section-heading"><h2>Тематичні добірки</h2><span class="muted" style="font-size:.8125rem">Візуальний макет</span></div><div class="collection-grid">
+    <GlassPanel class="collection-panel"><Telescope size={27} class="support-icon" /><h3>Світ, який дивує</h3><p>Від глибин океану до неба над нами.</p><p style="font-size:.8125rem;margin-top:16px">Добірка готується · Sprint 1B</p></GlassPanel>
+    <GlassPanel class="collection-panel"><Coffee size={27} class="support-icon" /><h3>Незвичайне у звичайному</h3><p>Знайомі речі. Запитання, які варто поставити.</p><p style="font-size:.8125rem;margin-top:16px">Добірка готується · Sprint 1B</p></GlassPanel>
+  </div></section>
+  <GlassPanel class="about-panel"><div><p class="eyebrow">ТРОХИ ПРО НАС</p><h2>За кожною історією — цікавість</h2><p>Я Ростислав, автор «Сергійович знає». Створюю місце, де можна на кілька хвилин зупинитися й відкрити для себе щось цікаве.</p></div><p>Тут буде бібліотека коротких ілюстрованих історій — про природу, технології, людину й повсякденні речі. Зрозумілою українською, з увагою до фактів і джерел.<br /><br />Фотографію автора та посилання на соцмережі додамо після погодження.</p></GlassPanel>
+</BaseLayout>

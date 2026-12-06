@@ -1,0 +1,6 @@
+---
+interface Props { href?: string; disabled?: boolean; primary?: boolean; class?: string; }
+const { href, disabled = false, primary = false, class: className = '' } = Astro.props;
+---
+{href ? <a href={href} class:list={['glass-button', { primary }, className]}><slot /></a> :
+<button type="button" disabled={disabled} class:list={['glass-button', { primary }, className]}><slot /></button>}

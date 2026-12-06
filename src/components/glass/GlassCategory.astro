@@ -1,0 +1,7 @@
+---
+import { topicFor } from '../../data/topics';
+interface Props { slug: string; }
+const topic = topicFor(Astro.props.slug);
+const Icon = topic.icon;
+---
+<span class="glass-category" title={topic.title}><Icon size={19} stroke-width={1.6} />{topic.short}</span>

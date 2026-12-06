@@ -1,0 +1,6 @@
+---
+interface Props { label: string; href?: string; disabled?: boolean; id?: string; }
+const { label, href, disabled, id } = Astro.props;
+---
+{href ? <a href={href} class="glass-icon-button" aria-label={label} title={label}><slot /></a> :
+<button id={id} class="glass-icon-button" type="button" disabled={disabled} aria-label={label} title={label}><slot /></button>}

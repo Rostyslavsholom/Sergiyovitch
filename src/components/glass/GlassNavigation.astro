@@ -1,0 +1,5 @@
+---
+interface Props { label: string; class?: string; }
+const { label, class: className = '' } = Astro.props;
+---
+<nav aria-label={label} class:list={['glass-navigation', className]}><slot /></nav>

@@ -1,0 +1,78 @@
+---
+import '@fontsource-variable/inter';
+import '@fontsource-variable/manrope';
+import '../styles/global.css';
+import { Sparkles, Search, Sun, Moon, Menu, House, Shapes, Shuffle, Bookmark, Heart, AudioLines } from '@lucide/astro';
+import GlassIconButton from '../components/glass/GlassIconButton.astro';
+import GlassNavigation from '../components/glass/GlassNavigation.astro';
+import { demoMode } from '../lib/articles';
+interface Props { title: string; description?: string; }
+const { title, description = 'Коротко, зрозуміло і по суті — про світ навколо нас.' } = Astro.props;
+const pathname = Astro.url.pathname;
+---
+<!doctype html>
+<html lang="uk" data-theme="dark">
+  <head>
+    <meta charset="utf-8" /><meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>{title === 'Сергійович знає' ? title : `${title} — Сергійович знає`}</title>
+    <meta name="description" content={description} />
+    <meta name="robots" content={demoMode ? 'noindex, nofollow' : 'index, follow'} />
+    <meta property="og:title" content={title} /><meta property="og:description" content={description} />
+    <meta property="og:type" content="website" /><meta property="og:locale" content="uk_UA" />
+    <meta name="theme-color" content="#151121" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <script is:inline>try { document.documentElement.dataset.theme = localStorage.getItem('sz-theme') === 'light' ? 'light' : 'dark'; } catch {}</script>
+  </head>
+  <body>
+    <a class="skip-link" href="#main">До вмісту</a>
+    <div class="site-shell">
+      <header class="site-header glass-navigation">
+        <a href="/" class="brand" aria-label="Сергійович знає — головна"><span class="brand-mark"><AudioLines size={25} /></span><span>Сергійович <strong>знає</strong></span></a>
+        <nav class="desktop-links" aria-label="Головне меню">
+          <a href="/" aria-current={pathname === '/' ? 'page' : undefined}>Головна</a>
+          <a href="/articles/" aria-current={pathname.startsWith('/articles') ? 'page' : undefined}>Усі історії</a>
+          <button disabled title="Sprint 1B">Теми</button><button disabled title="Sprint 1B">Добірки</button><button disabled title="Sprint 1B">Про проєкт</button>
+        </nav>
+        <div class="header-actions">
+          <GlassIconButton disabled label="Пошук з’явиться у Sprint 1B"><Search size={20} /></GlassIconButton>
+          <GlassIconButton id="theme-toggle" label="Перемкнути світлу або темну тему"><Sun class="sun-icon" size={20} /><Moon class="moon-icon" size={20} /></GlassIconButton>
+          <button disabled class="glass-button support-header" title="Підтримка ще не підключена"><Heart size={17} />Підтримати</button>
+          <button class="glass-icon-button menu-toggle" aria-label="Відкрити меню" aria-expanded="false" aria-controls="mobile-menu"><Menu size={21} /></button>
+        </div>
+        <nav id="mobile-menu" class="mobile-menu glass-panel" aria-label="Мобільне меню" hidden>
+          <a href="/">Головна</a><a href="/articles/">Усі історії</a>
+          <p>Теми, добірки та пошук — наступний спринт.</p>
+        </nav>
+      </header>
+      {demoMode && <div class="demo-notice"><Sparkles size={14} />Локальний дизайн-макет · Sprint 1A · матеріали не перевірені</div>}
+      <main id="main"><slot /></main>
+      <footer class="site-footer">
+        <div><a class="brand footer-brand" href="/">Сергійович <strong>знає</strong></a><p>Світ вартий твоєї цікавості.</p></div>
+        <nav aria-label="Меню внизу"><a href="/">Головна</a><a href="/articles/">Усі історії</a><span>Контакти й соцмережі — згодом</span></nav>
+        <p class="footer-note">Дизайн-макет. Співпраця та конфіденційність — у наступному спринті.</p>
+      </footer>
+    </div>
+    <GlassNavigation label="Швидка мобільна навігація" class="bottom-nav">
+      <a href="/" aria-current={pathname === '/' ? 'page' : undefined}><House size={21} /><span>Головна</span></a>
+      <button disabled title="Sprint 1B"><Shapes size={21} /><span>Теми</span></button>
+      <button disabled title="Sprint 1B"><Shuffle size={21} /><span>Випадково</span></button>
+      <button disabled title="Sprint 1B"><Bookmark size={21} /><span>Збережені</span></button>
+    </GlassNavigation>
+    <script>
+      const themeButton = document.querySelector<HTMLButtonElement>('#theme-toggle');
+      themeButton?.addEventListener('click', () => {
+        const theme = document.documentElement.dataset.theme === 'dark' ? 'light' : 'dark';
+        document.documentElement.dataset.theme = theme;
+        themeButton.setAttribute('aria-pressed', String(theme === 'light'));
+        try { localStorage.setItem('sz-theme', theme); } catch {}
+      });
+      themeButton?.setAttribute('aria-pressed', String(document.documentElement.dataset.theme === 'light'));
+      const menuButton = document.querySelector<HTMLButtonElement>('.menu-toggle');
+      const menu = document.querySelector<HTMLElement>('#mobile-menu');
+      function closeMenu() { if (menu) menu.hidden = true; menuButton?.setAttribute('aria-expanded', 'false'); }
+      menuButton?.addEventListener('click', () => { if (!menu) return; menu.hidden = !menu.hidden; menuButton.setAttribute('aria-expanded', String(!menu.hidden)); });
+      document.addEventListener('keydown', event => { if (event.key === 'Escape' && menu && !menu.hidden) { closeMenu(); menuButton?.focus(); } });
+      document.addEventListener('click', event => { if (event.target instanceof Node && !menu?.contains(event.target) && !menuButton?.contains(event.target)) closeMenu(); });
+    </script>
+  </body>
+</html>

@@ -1,0 +1,26 @@
+---
+import { Bookmark, Clock, MoveUpRight } from '@lucide/astro';
+import GlassCard from './glass/GlassCard.astro';
+import GlassIconButton from './glass/GlassIconButton.astro';
+import { topicFor } from '../data/topics';
+import { readingMinutes, type Article } from '../lib/articles';
+interface Props { article: Article; featured?: boolean; eager?: boolean; }
+const { article, featured = false, eager = false } = Astro.props;
+const data = article.data;
+---
+<GlassCard class={featured ? 'article-card featured-card' : 'article-card'}>
+  <a class="card-hitbox" href={`/articles/${data.slug}/`} aria-label={`Читати: ${data.title}`} tabindex="-1" aria-hidden="true"></a>
+  <div class="cover-wrap">
+    <img src={data.coverImage} alt={data.coverAlt} width="1000" height="700" loading={eager ? 'eager' : 'lazy'} fetchpriority={eager ? 'high' : 'auto'} />
+    <span class="placeholder-label">Ілюстрація-заглушка</span>
+  </div>
+  <div class="card-copy">
+    <div class="card-meta"><span class="category-label">{topicFor(data.category).title}</span>{data.status === 'demo' && <span class="demo-label">ДЕМО</span>}</div>
+    <h2><a href={`/articles/${data.slug}/`} class="card-link">{data.title}</a></h2>
+    {featured && <p>{data.description}</p>}
+    <div class="card-bottom"><span class="reading-time"><Clock size={15} />{readingMinutes(article)} хв читання{data.status === 'demo' ? ' макета' : ''}</span>
+      {featured ? <a class="glass-icon-button card-action" href={`/articles/${data.slug}/`} aria-label={`Читати: ${data.title}`}><MoveUpRight size={21} /></a> :
+      <GlassIconButton disabled label="Закладки з’являться у Sprint 1B"><Bookmark size={18} /></GlassIconButton>}
+    </div>
+  </div>
+</GlassCard>

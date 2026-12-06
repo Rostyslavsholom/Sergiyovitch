@@ -1,0 +1,16 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import ArticleCard from '../../components/ArticleCard.astro';
+import GlassPanel from '../../components/glass/GlassPanel.astro';
+import GlassButton from '../../components/glass/GlassButton.astro';
+import { getArticles } from '../../lib/articles';
+const articles = await getArticles();
+---
+<BaseLayout title="Усі історії" description="Бібліотека коротких ілюстрованих історій про світ навколо нас.">
+  <div class="page-heading"><p class="eyebrow">БІБЛІОТЕКА ЦІКАВОГО</p><h1>З чого почнеться твоє відкриття?</h1><p>Обирай історію за настроєм. На читання макета знадобиться лише хвилина.</p></div>
+  <GlassPanel class="catalog-toolbar"><input type="search" disabled aria-label="Пошук — Sprint 1B" placeholder="Знайти щось цікаве…" /><select disabled aria-label="Фільтр тем — Sprint 1B"><option>Усі теми</option></select><select disabled aria-label="Сортування — Sprint 1B"><option>Редакційна добірка</option></select></GlassPanel>
+  <p class="section-note" style="margin-top:0">{articles.length} демонстраційних макетів · пошук і фільтри ще не підключені</p>
+  <div class="article-grid">{articles.map(article => <ArticleCard article={article} />)}</div>
+  {!articles.length && <GlassPanel class="empty-state"><h2>Історії ще готуються</h2><p>Перевірені матеріали з’являться після редакційного погодження.</p></GlassPanel>}
+  <div style="display:flex;justify-content:center;margin-top:32px"><GlassButton disabled>Показати ще · Sprint 1B</GlassButton></div>
+</BaseLayout>
