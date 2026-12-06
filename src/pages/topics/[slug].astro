@@ -1,0 +1,10 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import ArticleList from '../../components/ArticleList.astro';
+import { topics } from '../../data/topics';
+import { getArticles } from '../../lib/articles';
+export function getStaticPaths() { return topics.map(topic => ({ params: { slug: topic.slug }, props: { topic } })); }
+const { topic } = Astro.props;
+const articles = (await getArticles()).filter(a => a.data.category === topic.slug);
+---
+<BaseLayout title={topic.title}><div class="page-heading"><a class="back-link" href="/topics/">Усі теми</a><h1>{topic.title}</h1><p>Історії, які допомагають придивитися до знайомого світу.</p></div><ArticleList articles={articles} /></BaseLayout>

@@ -1,0 +1,19 @@
+---
+import ArticleCard from './ArticleCard.astro';
+import { topics } from '../data/topics';
+import type { Article } from '../lib/articles';
+interface Props { articles: Article[]; controls?: boolean; saved?: boolean; }
+const { articles, controls = false, saved = false } = Astro.props;
+---
+<section data-article-list data-saved-list={saved || undefined}>
+  {controls && <form class="glass-panel catalog-toolbar" data-filter-form role="search">
+    <input type="search" name="q" aria-label="Пошук історій" placeholder="Знайти щось цікаве…" />
+    <select name="category" aria-label="Фільтр за темою"><option value="">Усі теми</option>{topics.map(t => <option value={t.slug}>{t.title}</option>)}</select>
+    <select name="sort" aria-label="Сортування"><option value="rank">Редакційна популярність</option><option value="new">Спочатку нові</option></select>
+  </form>}
+  <p class="list-count muted" aria-live="polite"></p>
+  <div class="article-grid" hidden={saved}>{articles.map(article => <div data-article-id={article.data.stableId}><ArticleCard article={article} /></div>)}</div>
+  <div class="glass-panel empty-state" data-empty-list hidden><h2>{saved ? 'Збережи свою першу історію' : 'Історій поки не знайдено'}</h2><p class="muted">{saved ? 'Натисни закладку на картці або в статті. Реєстрація не потрібна.' : 'Спробуй інше запитання або обери іншу тему.'}</p><a class="glass-button" href="/articles/">Усі історії</a></div>
+  <div class="load-more-wrap"><button class="glass-button" data-load-more hidden>Показати ще</button></div>
+  <noscript><p class="muted">Для фільтрів і локальних закладок увімкни JavaScript. Історії можна читати без нього.</p></noscript>
+</section>

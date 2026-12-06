@@ -1,0 +1,12 @@
+/** Select only from the server-provided public/demo list, never draft URLs. */
+export function chooseRandom<T extends { id: string }>(articles: T[], recent: string[], current?: string, random = Math.random): T | undefined {
+  if (!articles.length) return undefined;
+  const others = articles.filter(a => a.id !== current);
+  const pool = others.length ? others : articles;
+  const fresh = pool.filter(a => !recent.includes(a.id));
+  const candidates = fresh.length ? fresh : [...pool].sort((a,b) => recent.indexOf(a.id) - recent.indexOf(b.id)).slice(0, Math.max(1, Math.ceil(pool.length / 3)));
+  return candidates[Math.min(candidates.length - 1, Math.floor(random() * candidates.length))];
+}
+export function validIds(value: unknown): string[] {
+  return Array.isArray(value) ? [...new Set(value.filter((id): id is string => typeof id === 'string'))].slice(-1000) : [];
+}

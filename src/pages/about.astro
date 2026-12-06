@@ -1,0 +1,6 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import SupportPanel from '../components/SupportPanel.astro';
+import { socialLinks } from '../data/site';
+---
+<BaseLayout title="Про проєкт та автора"><div class="page-heading"><p class="eyebrow">ПРИВІТ, Я РОСТИСЛАВ</p><h1>Світ вартий твоєї цікавості</h1><p>«Сергійович знає» — пізнавальний медіапроєкт і бібліотека коротких ілюстрованих історій українською.</p></div><div class="reader-content prose"><h2>Кілька хвилин для нового</h2><p>Ми придивляємося до природи, технологій, історії та повсякденних речей. Наша мета — пояснювати зрозуміло, дбайливо ставитися до фактів і показувати джерела.</p><p>Основний контент залишається безкоштовним. Добровільна підтримка допомагає продовжувати роботу над проєктом.</p><h2>Зустрінемося в соцмережах</h2><div class="social-links">{socialLinks.map(social => <a class="glass-button" href={social.url} target="_blank" rel="noopener noreferrer" data-track="social_link_click">{social.title}</a>)}</div></div><section class="content-section"><SupportPanel /></section></BaseLayout>

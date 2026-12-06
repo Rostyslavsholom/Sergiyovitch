@@ -1,0 +1,5 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import { collections } from '../../data/collections';
+---
+<BaseLayout title="Тематичні добірки"><div class="page-heading"><p class="eyebrow">ОДНА ТЕМА — КІЛЬКА ВІДКРИТТІВ</p><h1>Історії, які пасують одна одній</h1><p>Обирай настрій і занурюйся у добірку.</p></div><div class="collection-grid">{collections.map(collection => <a class="glass-panel collection-panel collection-link" href={`/collections/${collection.slug}/`}><img src={collection.cover} alt="Графічна заглушка добірки" width="1000" height="700" loading="lazy" /><div><h2>{collection.title}</h2><p>{collection.description}</p></div></a>)}</div></BaseLayout>

@@ -1,0 +1,7 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import { topics } from '../../data/topics';
+import { getArticles } from '../../lib/articles';
+const articles = await getArticles();
+---
+<BaseLayout title="Усі теми"><div class="page-heading"><p class="eyebrow">ВІДКРИВАЙ СВІТ ПО-СВОЄМУ</p><h1>Що тобі цікаво сьогодні?</h1><p>Сім напрямів для маленьких відкриттів.</p></div><div class="topics-grid">{topics.map(topic => { const Icon = topic.icon; return <a href={`/topics/${topic.slug}/`} class="glass-panel topic-tile" data-track="category_click"><Icon size={30} /><h2>{topic.title}</h2><p>{articles.filter(a => a.data.category === topic.slug).length} історій</p></a>; })}</div></BaseLayout>

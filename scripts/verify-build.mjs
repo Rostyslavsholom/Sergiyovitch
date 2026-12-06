@@ -12,14 +12,15 @@ async function files(dir) {
 }
 const production = await files('dist');
 const demo = await files('dist-demo');
-assert.equal(production.length, 3, 'Production must contain no demo article routes');
-assert.equal(demo.length, 13, 'Demo must contain all ten article routes');
+assert.equal(production.length, 21, 'Production must contain no demo article routes');
+assert.equal(demo.length, 31, 'Demo must contain all ten article routes');
+assert(!production.some(path => /articles[\\/][^\\/]+[\\/]index\.html$/.test(path)), 'Demo article route leaked');
 let checkedLinks = 0;
 for (const [root, paths] of [['dist', production], ['dist-demo', demo]]) {
   for (const path of paths) {
     const html = await readFile(path, 'utf8');
     assert.equal((html.match(/<h1[\s>]/g) ?? []).length, 1, `${path}: exactly one H1`);
-    if (root === 'dist') assert(!html.includes('/articles/octopus-hearts/'), 'Demo article leaked into production');
+    if (root === 'dist') { assert(!html.includes('/articles/octopus-hearts/'), 'Demo article leaked into production'); assert(!html.includes('demo-009'), 'Demo data leaked into production'); }
     else assert(html.includes('noindex, nofollow'), 'Demo must not be indexed');
     for (const match of html.matchAll(/(?:href|src)="(\/[^"#?]*)"/g)) {
       const url = match[1];

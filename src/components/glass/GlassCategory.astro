@@ -4,4 +4,4 @@ interface Props { slug: string; }
 const topic = topicFor(Astro.props.slug);
 const Icon = topic.icon;
 ---
-<span class="glass-category" title={topic.title}><Icon size={19} stroke-width={1.6} />{topic.short}</span>
+<a href={`/topics/${topic.slug}/`} class="glass-category" title={topic.title} data-track="category_click"><Icon size={19} stroke-width={1.6} />{topic.short}</a>

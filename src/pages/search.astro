@@ -1,0 +1,5 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import { Search } from '@lucide/astro';
+---
+<BaseLayout title="Пошук історій"><div class="page-heading"><p class="eyebrow">ІЗ ЧОГО ПОЧНЕТЬСЯ ЦІКАВІСТЬ?</p><h1>Знайди свою історію</h1><p>Шукай українською за назвою або словами з тексту.</p></div><form id="search-form" role="search" class="glass-panel catalog-toolbar"><label class="sr-only" for="story-query">Пошуковий запит</label><input id="story-query" name="q" type="search" placeholder="Наприклад, восьминіг або музика" autocomplete="off" /><button type="submit" class="glass-button primary"><Search size={18} />Знайти</button></form><div id="search-results" aria-live="polite" aria-atomic="false"></div><noscript>Для повнотекстового пошуку потрібно увімкнути JavaScript. Усі історії доступні в каталозі.</noscript></BaseLayout>

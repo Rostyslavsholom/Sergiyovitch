@@ -1,0 +1,11 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import ArticleList from '../../components/ArticleList.astro';
+import { collections } from '../../data/collections';
+import { getArticles } from '../../lib/articles';
+export function getStaticPaths() { return collections.map(collection => ({ params: { slug: collection.slug }, props: { collection } })); }
+const { collection } = Astro.props;
+const all = await getArticles();
+const articles = collection.articles.flatMap(slug => all.filter(a => a.data.slug === slug));
+---
+<BaseLayout title={collection.title} description={collection.description}><div class="page-heading"><a class="back-link" href="/collections/">Усі добірки</a><h1>{collection.title}</h1><p>{collection.description}</p></div><ArticleList articles={articles} /></BaseLayout>

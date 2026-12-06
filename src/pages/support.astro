@@ -1,0 +1,15 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import GlassPanel from '../components/glass/GlassPanel.astro';
+import { Heart, PiggyBank, Repeat2, Wallet, Copy, Check } from '@lucide/astro';
+import { siteLinks } from '../data/site';
+---
+<BaseLayout title="Підтримати проєкт" description="Обери зручний спосіб добровільно підтримати «Сергійович знає»: разово, регулярно або USDT TRC20.">
+  <div class="page-heading"><p class="eyebrow">ТВОЯ ПІДТРИМКА МАЄ ЗНАЧЕННЯ</p><h1>Допоможи цікавим історіям з’являтися</h1><p>Можна підтримати один раз або регулярно. Обирай, як тобі зручно. Читати історії можна безкоштовно.</p></div>
+  <div class="support-options">
+    <GlassPanel class="support-option"><span class="option-icon"><PiggyBank size={30} /></span><p class="eyebrow">ОДИН РАЗ</p><h2>Разова підтримка</h2><p>Один внесок на будь-яку комфортну суму через monobase.</p><a href={siteLinks.oneTime} class="glass-button primary" target="_blank" rel="noopener noreferrer" data-track="support_cta_click">Підтримати разово</a><p class="small-note">Суму обирай на зовнішній сторінці підтримки.</p></GlassPanel>
+    <GlassPanel class="support-option featured-support"><span class="option-icon"><Heart size={30} /></span><p class="eyebrow">ЩОМІСЯЦЯ</p><h2>Підписатись у монобазі</h2><p>Регулярна добровільна підтримка автора через Base від monobank.</p><div class="amounts"><span>50 грн/міс</span><span>100 грн/міс</span><span>200 грн/міс</span><span>Інша сума</span></div><p class="small-note">Суму та умови підписки обирай безпосередньо на сторінці Base.</p><a href={siteLinks.base} class="glass-button primary support-cta" target="_blank" rel="noopener noreferrer" data-track="outbound_base_click"><Repeat2 size={18} />Перейти до монобази</a></GlassPanel>
+    <GlassPanel class="support-option crypto-option"><span class="option-icon"><Wallet size={30} /></span><p class="eyebrow">КРИПТОВАЛЮТОЮ</p><h2>USDT · TRC20</h2><p>Для разового переказу USDT у мережі TRON (TRC20).</p><code class="wallet-address">{siteLinks.usdtTrc20}</code><button class="glass-button" data-copy={siteLinks.usdtTrc20}><Copy size={18} />Скопіювати адресу</button><p class="small-note">Використовуй саме мережу TRON (TRC20). Перевір адресу й мережу у своєму гаманці перед переказом.</p></GlassPanel>
+  </div>
+  <GlassPanel class="support-thanks"><Check size={24} /><div><h2>Дякую, що ти тут</h2><p>Навіть якщо зараз не підтримуєш фінансово — читай і ділися історіями. Це теж допомагає проєкту.</p></div></GlassPanel>
+</BaseLayout>
