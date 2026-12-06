@@ -8,9 +8,11 @@ import GlassIconButton from '../components/glass/GlassIconButton.astro';
 import GlassNavigation from '../components/glass/GlassNavigation.astro';
 import { demoMode, getArticles } from '../lib/articles';
 import { socialLinks } from '../data/site';
+import { mainNavigation } from '../data/navigation';
 interface Props { title: string; description?: string; }
 const { title, description = 'Коротко, зрозуміло і по суті — про світ навколо нас.' } = Astro.props;
 const pathname = Astro.url.pathname;
+const isActive = (href: string) => href === '/' ? pathname === '/' : pathname.startsWith(href);
 const articleIndex = (await getArticles()).map(({data, body}) => ({id: data.stableId, title: data.title, url: `/articles/${data.slug}/`, category: data.category, tags: data.tags, rank: data.editorRank, date: data.publishedAt?.getTime() ?? 0, text: import.meta.env.DEV ? body ?? '' : ''}));
 ---
 <!doctype html>
@@ -32,9 +34,7 @@ const articleIndex = (await getArticles()).map(({data, body}) => ({id: data.stab
       <header class="site-header glass-navigation">
         <a href="/" class="brand" aria-label="Сергійович знає — головна"><span class="brand-mark"><AudioLines size={25} /></span><span>Сергійович <strong>знає</strong></span></a>
         <nav class="desktop-links" aria-label="Головне меню">
-          <a href="/" aria-current={pathname === '/' ? 'page' : undefined}>Головна</a>
-          <a href="/articles/" aria-current={pathname.startsWith('/articles') ? 'page' : undefined}>Усі історії</a>
-          <a href="/topics/">Теми</a><a href="/collections/">Добірки</a><a href="/about/">Про проєкт</a>
+          {mainNavigation.map(item => <a href={item.href} aria-current={isActive(item.href) ? 'page' : undefined}>{item.title}</a>)}
         </nav>
         <div class="header-actions">
           <GlassIconButton href="/search/" label="Пошук історій"><Search size={20} /></GlassIconButton>
@@ -43,8 +43,8 @@ const articleIndex = (await getArticles()).map(({data, body}) => ({id: data.stab
           <button class="glass-icon-button menu-toggle" aria-label="Відкрити меню" aria-expanded="false" aria-controls="mobile-menu"><Menu size={21} /></button>
         </div>
         <nav id="mobile-menu" class="mobile-menu glass-panel" aria-label="Мобільне меню" hidden>
-          <a href="/">Головна</a><a href="/articles/">Усі історії</a>
-          <a href="/topics/">Теми</a><a href="/collections/">Добірки</a><a href="/saved/">Збережені</a><a href="/about/">Про проєкт</a><a href="/support/">Підтримати</a>
+          {mainNavigation.map(item => <a href={item.href} aria-current={isActive(item.href) ? 'page' : undefined}>{item.title}</a>)}
+          <a href="/support/" aria-current={isActive('/support/') ? 'page' : undefined}>Підтримати</a>
         </nav>
       </header>
       {demoMode && <div class="demo-notice"><Sparkles size={14} />Локальний деморежим · матеріали не перевірені</div>}
