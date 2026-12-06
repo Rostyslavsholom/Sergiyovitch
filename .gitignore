@@ -1,0 +1,22 @@
+# dependencies
+node_modules/
+
+# build output
+dist/
+
+# Astro-generated files
+.astro/
+
+# local environment variables
+.env
+.env.*
+!.env.example
+
+# operating system and editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# logs
+*.log
