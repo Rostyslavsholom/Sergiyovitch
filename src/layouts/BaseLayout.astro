@@ -7,7 +7,7 @@ import { Sparkles, Search, Sun, Moon, Menu, House, Shapes, Shuffle, Bookmark, He
 import GlassIconButton from '../components/glass/GlassIconButton.astro';
 import GlassNavigation from '../components/glass/GlassNavigation.astro';
 import { demoMode, getArticles } from '../lib/articles';
-import { socialLinks } from '../data/site';
+import SocialLinks from '../components/SocialLinks.astro';
 import { mainNavigation } from '../data/navigation';
 interface Props { title: string; description?: string; }
 const { title, description = 'Коротко, зрозуміло і по суті — про світ навколо нас.' } = Astro.props;
@@ -50,9 +50,9 @@ const articleIndex = (await getArticles()).map(({data, body}) => ({id: data.stab
       {demoMode && <div class="demo-notice"><Sparkles size={14} />Локальний деморежим · матеріали не перевірені</div>}
       <main id="main"><slot /></main>
       <footer class="site-footer">
-        <div><a class="brand footer-brand" href="/">Сергійович <strong>знає</strong></a><p>Світ вартий твоєї цікавості.</p></div>
+        <div><a class="brand footer-brand" href="/"><span>Сергійович <strong>знає</strong></span></a><p>Світ вартий твоєї цікавості.</p></div>
         <nav aria-label="Меню внизу"><a href="/">Головна</a><a href="/articles/">Усі історії</a><a href="/about/">Про проєкт</a><a href="/support/">Підтримати</a><a href="/advertising/">Співпраця</a><a href="/privacy/">Конфіденційність</a></nav>
-        <div class="social-links">{socialLinks.map(social => <a href={social.url} target="_blank" rel="noopener noreferrer" data-track="social_link_click">{social.title}</a>)}</div><p class="footer-note">Короткі історії. Великий світ. Основний контент — безкоштовний.</p>
+        <SocialLinks /><p class="footer-note">Короткі історії. Великий світ. Основний контент — безкоштовний.</p>
       </footer>
     </div>
     <GlassNavigation label="Швидка мобільна навігація" class="bottom-nav">

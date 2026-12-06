@@ -7,10 +7,12 @@ import GlassCategory from '../components/glass/GlassCategory.astro';
 import { topics } from '../data/topics';
 import SupportPanel from '../components/SupportPanel.astro';
 import { collections } from '../data/collections';
-import { socialLinks } from '../data/site';
-import { getArticles } from '../lib/articles';
-import { Sparkles, Shuffle, Bookmark, Telescope } from '@lucide/astro';
+import SocialLinks from '../components/SocialLinks.astro';
+import CollectionTeaser from '../components/CollectionTeaser.astro';
+import { getArticles, demoMode } from '../lib/articles';
+import { Sparkles, Shuffle, Bookmark } from '@lucide/astro';
 const articles = await getArticles();
+const newest = [...articles].sort((a,b) => (b.data.publishedAt?.getTime() ?? 0) - (a.data.publishedAt?.getTime() ?? 0) || b.data.editorRank - a.data.editorRank);
 const featured = articles.find(a => a.data.featured) ?? articles[0];
 ---
 <BaseLayout title="Сергійович знає">
@@ -18,22 +20,22 @@ const featured = articles.find(a => a.data.featured) ?? articles[0];
     <div class="hero-copy">
       <p class="eyebrow"><span class="desktop-only">ТВОЇ 2 ХВИЛИНИ ЦІКАВОГО</span><span class="mobile-only">ПРИВІТ!</span></p>
       <h1><span class="desktop-only">Світ цікавіший,<br />ніж <em>здається</em></span><span class="mobile-only">Готовий до нових цікавих історій?</span></h1>
-      <p class="hero-description">Коротко, зрозуміло і по суті — про світ навколо нас</p>
+      <p class="hero-description">Коротко, зрозуміло і по суті —<br />про світ навколо нас</p>
       <div class="hero-buttons desktop-only"><button class="glass-button primary" data-random><Shuffle size={18} />Здивуй мене</button><GlassButton href="/articles/">Усі історії</GlassButton></div>
 
     </div>
     <div class="feature-wrap">
-      {featured ? <><span class="feature-kicker"><Sparkles size={15} />Історія дня · макет</span><ArticleCard article={featured} featured eager /></> :
+      {featured ? <><span class="feature-kicker"><Sparkles size={15} />{featured.data.status === 'demo' ? 'Рекомендована історія · макет' : 'Рекомендована історія'}</span><ArticleCard article={featured} featured eager /></> :
       <GlassPanel class="empty-state"><h2>Перші історії готуються</h2><p class="muted">Бібліотека з’явиться після редакційної перевірки.</p></GlassPanel>}
     </div>
   </section>
   <section class="topic-section"><div class="section-heading"><h2>Досліджуй теми</h2><a href="/topics/">Усі теми</a></div><div class="topic-strip">{topics.map(topic => <GlassCategory slug={topic.slug} />)}</div></section>
   <GlassPanel class="saved-promo"><Bookmark size={27} /><div><h2>Зберігай цікаве</h2><p>Додавай статті в збережені, щоб повернутися до них пізніше.</p><a href="/saved/" class="text-link">До збережених історій</a></div></GlassPanel>
-  <section class="content-section"><div class="section-heading"><h2>Нові історії</h2><a href="/articles/">Усі історії</a></div><p class="section-note">Демонстраційний порядок. Дат публікації ще немає.</p><div class="article-grid">{articles.slice(1,4).map(article => <ArticleCard article={article} />)}</div></section>
-  <section class="content-section"><div class="section-heading"><h2>Популярні історії</h2><a href="/articles/">До бібліотеки</a></div><p class="section-note">Макет редакційної добірки — без статистики переглядів.</p><div class="article-grid">{articles.slice(4,7).map(article => <ArticleCard article={article} />)}</div></section>
+  <section class="content-section"><div class="section-heading"><h2>Нові історії</h2><a href="/articles/">Усі історії</a></div>{demoMode && <p class="section-note">Демонстраційні матеріали позначені «ДЕМО».</p>}<div class="article-grid">{newest.slice(0,3).map(article => <ArticleCard article={article} />)}</div></section>
+  <section class="content-section"><div class="section-heading"><h2>Популярні історії</h2><a href="/articles/">До бібліотеки</a></div><p class="section-note">За редакційним вибором.</p><div class="article-grid">{articles.slice(0,3).map(article => <ArticleCard article={article} />)}</div></section>
   <SupportPanel />
   <section class="content-section"><div class="section-heading"><h2>Тематичні добірки</h2><a href="/collections/">Усі добірки</a></div><div class="collection-grid">
-    {collections.slice(0,2).map(collection => <a href={`/collections/${collection.slug}/`} class="glass-panel collection-panel"><Telescope size={27} class="support-icon" /><h3>{collection.title}</h3><p>{collection.description}</p><p style="font-size:.875rem;margin-top:16px">Відкрити добірку</p></a>)}
+    {collections.slice(0,2).map(collection => <CollectionTeaser collection={collection} />)}
   </div></section>
-  <GlassPanel class="about-panel"><div><p class="eyebrow">ТРОХИ ПРО НАС</p><h2>За кожною історією — цікавість</h2><p>Я Ростислав, автор «Сергійович знає». Створюю місце, де можна на кілька хвилин зупинитися й відкрити для себе щось цікаве.</p></div><p>Тут буде бібліотека коротких ілюстрованих історій — про природу, технології, людину й повсякденні речі. Зрозумілою українською, з увагою до фактів і джерел.<br /><br />Знаходь більше історій у моїх соцмережах:<br />{socialLinks.map(social => <a class="social-inline" href={social.url} target="_blank" rel="noopener noreferrer" data-track="social_link_click">{social.title}</a>)}</p></GlassPanel>
+  <GlassPanel class="about-panel"><div><p class="eyebrow">ТРОХИ ПРО ПРОЄКТ</p><h2>За кожною історією — цікавість</h2><p>Я Ростислав, автор «Сергійович знає». Створюю місце, де можна на кілька хвилин зупинитися й відкрити для себе щось цікаве.</p></div><div class="about-description"><p>Це бібліотека коротких ілюстрованих історій — про природу, технології, людину й повсякденні речі. Зрозумілою українською, з увагою до фактів і джерел.</p><p>Знаходь більше історій у моїх соцмережах:</p><SocialLinks /></div></GlassPanel>
 </BaseLayout>

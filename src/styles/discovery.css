@@ -1,4 +1,19 @@
 /* Sprint 1B interactions retain the approved glass tokens. */
+.article-card { display: flex; flex-direction: column; height: 100%; }
+.cover-wrap { flex-shrink: 0; }
+.card-copy { display: flex; flex-direction: column; flex: 1; }
+.card-copy,.featured-card .card-copy { padding-block-start: 24px; }
+.card-copy h2 { min-block-size: 2.7em; }
+.featured-card h2 { min-block-size: auto; }
+.card-bottom { margin-top: auto; padding-top: 20px; }
+.collection-teaser { display: flex; flex-direction: column; align-items: flex-start; gap: 16px; }
+.collection-teaser h3 { margin: 0; min-block-size: 2.5em; }
+.collection-teaser p { margin: 0 0 8px; }
+.collection-teaser .collection-cta { margin-top: auto; color: var(--accent-light); }
+.footer-brand { gap: 0; }
+.footer-brand > span { color: inherit; font: inherit; }
+.about-description { color: var(--muted); display: flex; flex-direction: column; gap: 20px; }
+.social-links .glass-icon-button { padding: 0; color: var(--accent-light); }
 .support-cta { min-height: 52px; padding: 15px 24px; white-space: nowrap; box-shadow: inset 0 1px 1px #fff9, 0 8px 28px #8560c74d !important; }
 .support-cta:hover { filter: brightness(1.08); }
 .next-story { display: flex; align-items: flex-start; gap: 20px; }

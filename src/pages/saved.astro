@@ -4,4 +4,4 @@ import ArticleList from '../components/ArticleList.astro';
 import { getArticles } from '../lib/articles';
 const articles = await getArticles();
 ---
-<BaseLayout title="Збережені історії"><div class="page-heading"><p class="eyebrow">ТВОЯ ОСОБИСТА ДОБІРКА</p><h1>Цікаве завжди під рукою</h1><p>Закладки зберігаються в цьому браузері. Акаунт не потрібен.</p></div><ArticleList articles={articles} saved /></BaseLayout>
+<BaseLayout title="Збережені історії"><div class="page-heading"><p class="eyebrow">ТВОЯ ОСОБИСТА ДОБІРКА</p><h1>Цікаве завжди під рукою</h1><p>Натисни закладку біля історії — вона збережеться в цьому браузері без реєстрації. Закладки не синхронізуються між пристроями й зникнуть після очищення даних сайту.</p></div><ArticleList articles={articles} saved /></BaseLayout>

@@ -6,14 +6,15 @@ import ArticleCard from '../../components/ArticleCard.astro';
 import SupportPanel from '../../components/SupportPanel.astro';
 import { getArticles, readingMinutes } from '../../lib/articles';
 import { topicFor } from '../../data/topics';
-import { ChevronLeft, Bookmark, Share2, Compass } from '@lucide/astro';
+import { ChevronLeft, Bookmark, Share2, ArrowRight } from '@lucide/astro';
 export async function getStaticPaths() { return (await getArticles()).map(article => ({ params: { slug: article.data.slug }, props: { article } })); }
 const { article } = Astro.props;
 const { Content } = await render(article);
 const data = article.data;
 const all = await getArticles();
 const others = all.filter(item => item.data.stableId !== data.stableId);
-const related = [...others].sort((a,b) => Number(b.data.category === data.category) - Number(a.data.category === data.category)).slice(0,3);
+const similarity = (item: typeof article) => Number(item.data.category === data.category) * 3 + item.data.tags.filter(tag => data.tags.includes(tag)).length;
+const related = [...others].sort((a,b) => similarity(b) - similarity(a) || b.data.editorRank - a.data.editorRank).slice(0,3);
 const next = all[(all.findIndex(item => item.data.stableId === data.stableId) + 1) % all.length];
 ---
 <BaseLayout title={data.title} description={data.description}>
@@ -21,10 +22,10 @@ const next = all[(all.findIndex(item => item.data.stableId === data.stableId) + 
   <article class="reader" data-pagefind-body>
     <a class="back-link" href="/articles/"><ChevronLeft size={18} />До всіх історій</a>
     <header class="reader-heading"><a class="eyebrow" href={`/topics/${data.category}/`}>{topicFor(data.category).title}</a><h1 data-pagefind-meta="title">{data.title}</h1><div class="reader-meta"><span>{data.author} · Сергійович знає</span><span>{readingMinutes(article)} хв читання{data.status === 'demo' ? ' макета' : ''}</span>{data.publishedAt ? <time datetime={data.publishedAt.toISOString()}>{data.publishedAt.toLocaleDateString('uk-UA')}</time> : <span>Демо · не опубліковано</span>}</div><div class="reader-tools" data-pagefind-ignore><button class="glass-button" data-save-id={data.stableId} aria-pressed="false"><Bookmark size={17} /><span data-save-label>Зберегти</span></button><button class="glass-button" data-share><Share2 size={17} />Поділитися</button></div></header>
-    <figure class="reader-cover"><img src={data.coverImage} alt={data.coverAlt} width="1000" height="700" fetchpriority="high" /><figcaption>Тимчасова графічна заглушка. Фінальну фотографію додамо після погодження.</figcaption></figure>
-    <div class="reader-content" data-reading-id={data.stableId}><div class="prose"><Content /></div><section class="reader-source"><h2>Джерела</h2>{data.sourceReferences.length ? <ul>{data.sourceReferences.map(source => <li><a href={source.url} target="_blank" rel="noopener noreferrer">{source.title}</a></li>)}</ul> : <p class="muted">Це демонстраційний макет, а не перевірена публікація. Джерела ще не додано. Фактчекінг очікується.</p>}{data.videoLinks.map(url => <p><a href={url} target="_blank" rel="noopener noreferrer">Оригінальне відео</a></p>)}</section></div>
+    <figure class="reader-cover"><img src={data.coverImage} alt={data.coverAlt} width={data.coverWidth ?? 1000} height={data.coverHeight ?? 700} fetchpriority="high" />{data.status === 'demo' ? <figcaption>Тимчасова графічна заглушка. Фінальну фотографію додамо після погодження.</figcaption> : data.coverCaption && <figcaption>{data.coverCaption}</figcaption>}</figure>
+    <div class="reader-content" data-reading-id={data.stableId}><div class="prose"><Content /></div><section class="reader-source"><h2>Джерела</h2>{data.sourceReferences.length ? <ul>{data.sourceReferences.map(source => <li><a href={source.url} target="_blank" rel="noopener noreferrer">{source.title}</a></li>)}</ul> : <p class="muted">Це демонстраційний макет, а не перевірена публікація. Джерела ще не додано. Фактчекінг очікується.</p>}{data.videoLinks.map(url => <p><a href={url} target="_blank" rel="noopener noreferrer">Оригінальне відео</a></p>)}</section>{data.assetCredits.length > 0 && <section class="reader-source"><h2>Ілюстрації та права</h2><ul>{data.assetCredits.map(asset => <li>{asset.file}: {asset.credit}</li>)}</ul></section>}</div>
     <div style="margin-top:32px" data-pagefind-ignore><SupportPanel /></div>
-    <div data-pagefind-ignore><GlassPanel class="next-story"><span class="next-icon"><Compass size={28} /></span><div><p class="eyebrow">ПРОДОВЖИ ДОСЛІДЖУВАТИ</p><a href={next && next.data.stableId !== data.stableId ? `/articles/${next.data.slug}/` : '/articles/'} data-track="related_article_click">{next && next.data.stableId !== data.stableId ? next.data.title : 'Обрати іншу історію'}</a><p class="muted">Ще одне маленьке відкриття вже чекає.</p></div></GlassPanel></div>
+    <div data-pagefind-ignore><GlassPanel class="next-story"><span class="next-icon"><ArrowRight size={28} /></span><div><p class="eyebrow">ПРОДОВЖИ ДОСЛІДЖУВАТИ</p><a href={next && next.data.stableId !== data.stableId ? `/articles/${next.data.slug}/` : '/articles/'} data-track="related_article_click">{next && next.data.stableId !== data.stableId ? next.data.title : 'Обрати іншу історію'}</a><p class="muted">Ще одне маленьке відкриття вже чекає.</p></div></GlassPanel></div>
   </article>
   {related.length > 0 && <section class="content-section"><div class="section-heading"><h2>Тобі також може бути цікаво</h2></div><div class="article-grid" data-track="related_article_click">{related.map(item => <ArticleCard article={item} />)}</div></section>}
 </BaseLayout>

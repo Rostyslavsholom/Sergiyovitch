@@ -127,7 +127,7 @@ document.querySelectorAll<HTMLElement>('[data-article-list]').forEach(list => {
   if (query) query.value = params.get('q') ?? '';
   if (category) category.value = params.get('category') ?? '';
   if (sort) sort.value = params.get('sort') ?? 'rank';
-  form?.addEventListener('submit', event => { event.preventDefault(); limit = 6; void update(); });
+  form?.addEventListener('submit', event => { event.preventDefault(); clearTimeout(timer); limit = 6; void update(); });
   form?.addEventListener('input', () => { clearTimeout(timer); timer = setTimeout(() => { limit = 6; void update(); }, 240); });
   form?.addEventListener('change', () => { clearTimeout(timer); limit = 6; void update(); });
   more.addEventListener('click', () => { limit += 6; void update(); });
@@ -197,5 +197,6 @@ if (reading) {
     }
   };
   window.addEventListener('scroll', () => { if (!scheduled) { scheduled = true; requestAnimationFrame(update); } }, { passive: true });
+  window.addEventListener('resize', () => { if (!scheduled) { scheduled = true; requestAnimationFrame(update); } });
   update();
 }

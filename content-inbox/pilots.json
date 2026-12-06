@@ -1,0 +1,5 @@
+[
+  { "bundle": "001-wd40", "slug": "wd40", "stableId": "article-wd40" },
+  { "bundle": "002-octopus", "slug": "octopus-hearts", "stableId": "article-octopus" },
+  { "bundle": "003-music-memory", "slug": "music-memories", "stableId": "article-music" }
+]

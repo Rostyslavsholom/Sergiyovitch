@@ -23,3 +23,9 @@ Thumbs.db
 
 # logs
 *.log
+
+# Unapproved manuscripts/media remain local in the inbox; templates are tracked.
+content-inbox/**/article.md
+content-inbox/**/article.mdx
+content-inbox/**/images/*
+!content-inbox/**/images/.gitkeep

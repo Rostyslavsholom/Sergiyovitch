@@ -10,8 +10,8 @@ const data = article.data;
 <GlassCard class={featured ? 'article-card featured-card' : 'article-card'}>
   <a class="card-hitbox" href={`/articles/${data.slug}/`} aria-label={`Читати: ${data.title}`} tabindex="-1" aria-hidden="true"></a>
   <div class="cover-wrap">
-    <img src={data.coverImage} alt={data.coverAlt} width="1000" height="700" loading={eager ? 'eager' : 'lazy'} fetchpriority={eager ? 'high' : 'auto'} />
-    <span class="placeholder-label">Ілюстрація-заглушка</span>
+    <img src={data.coverImage} alt={data.coverAlt} width={data.coverWidth ?? 1000} height={data.coverHeight ?? 700} loading={eager ? 'eager' : 'lazy'} fetchpriority={eager ? 'high' : 'auto'} />
+    {data.status === 'demo' && <span class="placeholder-label">Ілюстрація-заглушка</span>}
   </div>
   <div class="card-copy">
     <div class="card-meta"><span class="category-label">{topicFor(data.category).title}</span>{data.status === 'demo' && <span class="demo-label">ДЕМО</span>}</div>
