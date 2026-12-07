@@ -42,6 +42,10 @@ assetCredits:
     rightsApproved: true
     generated: true
     generationTool: built-in image_gen
+  - file: mechanism-01.svg
+    credit: Власна навчальна схема до пояснення статті; не фотографія, не вимірювання.
+    rightsApproved: true
+    generated: false
 publishedAt: 2026-12-07
 ---
 
@@ -53,6 +57,8 @@ publishedAt: 2026-12-07
 
 Проте рециркуляція не робить салон герметичною капсулою та не гарантує захисту від усіх газів. Її робота залежить від моделі, положення заслінок і режиму кліматичної системи.
 
+
+<figure class="article-visual" data-editorial-insert="mechanism"><a href="/media/articles/article-air-recirculation/mechanism-01.svg" target="_blank" rel="noopener noreferrer" aria-label="Відкрити схему у повному розмірі"><img src="/media/articles/article-air-recirculation/mechanism-01.svg" alt="Повітря може рухатися різними шляхами. Умовний салон: зовнішнє повітря надходить ззовні, рециркуляція повертає повітря салону. Це не інструкція до конкретної системи клімату." width="600" height="500" loading="lazy" /></a><figcaption>Умовний салон: зовнішнє повітря надходить ззовні, рециркуляція повертає повітря салону. Це не інструкція до конкретної системи клімату. Натисни на схему, щоб роздивитися її у повному розмірі.</figcaption></figure>
 
 ## Чому скло показує стан повітря
 

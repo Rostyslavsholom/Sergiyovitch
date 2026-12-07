@@ -42,6 +42,10 @@ assetCredits:
     rightsApproved: true
     generated: true
     generationTool: built-in image_gen
+  - file: mechanism-01.svg
+    credit: Власна навчальна схема до пояснення статті; не фотографія, не вимірювання.
+    rightsApproved: true
+    generated: false
 publishedAt: 2026-12-07
 ---
 
@@ -53,6 +57,8 @@ publishedAt: 2026-12-07
 
 Деякі телефони мають оптимізоване заряджання або обмеження рівня. Такі функції можуть скорочувати час, який акумулятор проводить повністю зарядженим. Але вони не працюють однаково на всіх моделях.
 
+
+<figure class="article-visual" data-editorial-insert="mechanism"><a href="/media/articles/article-overnight-phone-charging/mechanism-01.svg" target="_blank" rel="noopener noreferrer" aria-label="Відкрити схему у повному розмірі"><img src="/media/articles/article-overnight-phone-charging/mechanism-01.svg" alt="Заряджання має керування. Телефон контролює заряджання; алгоритми можуть змінювати його темп. Схема без числового графіка — конкретна поведінка залежить від пристрою." width="600" height="500" loading="lazy" /></a><figcaption>Телефон контролює заряджання; алгоритми можуть змінювати його темп. Схема без числового графіка — конкретна поведінка залежить від пристрою. Натисни на схему, щоб роздивитися її у повному розмірі.</figcaption></figure>
 
 ## Для чого заряджання затримують біля 80%
 

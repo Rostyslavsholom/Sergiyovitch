@@ -39,6 +39,10 @@ assetCredits:
     rightsApproved: true
     generated: true
     generationTool: built-in image_gen
+  - file: mechanism-01.svg
+    credit: Власна навчальна схема до пояснення статті; не фотографія, не вимірювання.
+    rightsApproved: true
+    generated: false
 publishedAt: 2026-12-07
 ---
 
@@ -50,6 +54,8 @@ publishedAt: 2026-12-07
 
 Але ім’я помічають не завжди. В експериментах результати залежать від умов і відмінностей між людьми. Частина досліджень також розглядає короткі переключення уваги як важливу складову явища.
 
+
+<figure class="article-visual" data-editorial-insert="mechanism"><a href="/media/articles/article-cocktail-party-effect/mechanism-01.svg" target="_blank" rel="noopener noreferrer" aria-label="Відкрити схему у повному розмірі"><img src="/media/articles/article-cocktail-party-effect/mechanism-01.svg" alt="Звуки змішуються — увага обирає. Умовні голосові хвилі сходяться в одній звуковій сцені. Увага підсилює вибраний потік; значущий сигнал іноді перемикає її." width="600" height="500" loading="lazy" /></a><figcaption>Умовні голосові хвилі сходяться в одній звуковій сцені. Увага підсилює вибраний потік; значущий сигнал іноді перемикає її. Натисни на схему, щоб роздивитися її у повному розмірі.</figcaption></figure>
 
 ## Як один голос відділяється від інших
 

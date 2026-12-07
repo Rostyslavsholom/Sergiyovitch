@@ -22,5 +22,17 @@
       "layout": "flow"
     }
   ],
-  "editorApproved": true
+  "editorApproved": true,
+  "visuals": [
+    {
+      "file": "mechanism-01.svg",
+      "title": "Осідання під двома боками",
+      "alt": "Осідання під двома боками. Умовний переріз: нерівномірне осідання основи нахиляє споруду. Рисунок не відтворює реальні кути, ґрунтові шари або технологію стабілізації Пізанської вежі.",
+      "width": 600,
+      "height": 500,
+      "kind": "native-svg",
+      "editorApproved": true,
+      "rightsApproved": true
+    }
+  ]
 }

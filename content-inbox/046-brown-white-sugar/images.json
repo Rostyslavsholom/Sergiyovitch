@@ -22,5 +22,17 @@
       "layout": "flow"
     }
   ],
-  "editorApproved": true
+  "editorApproved": true,
+  "visuals": [
+    {
+      "file": "mechanism-01.svg",
+      "title": "Меляса змінює властивості цукру",
+      "alt": "Меляса змінює властивості цукру. Умовні кристали без хімічного масштабу. Меляса впливає на колір, аромат і вологість; темніший колір не означає, що цукор перестав бути цукром.",
+      "width": 600,
+      "height": 500,
+      "kind": "native-svg",
+      "editorApproved": true,
+      "rightsApproved": true
+    }
+  ]
 }

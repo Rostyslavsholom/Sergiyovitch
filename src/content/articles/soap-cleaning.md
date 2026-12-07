@@ -41,6 +41,10 @@ assetCredits:
     rightsApproved: true
     generated: true
     generationTool: built-in image_gen
+  - file: mechanism-01.svg
+    credit: Власна навчальна схема до пояснення статті; не фотографія, не вимірювання.
+    rightsApproved: true
+    generated: false
 publishedAt: 2026-12-07
 ---
 
@@ -52,6 +56,8 @@ publishedAt: 2026-12-07
 
 Такі молекули можуть утворювати структури на кшталт міцел: жирні речовини опиняються всередині, а зовні структура взаємодіє з водою. Потік води забирає відділені частинки.
 
+
+<figure class="article-visual" data-editorial-insert="mechanism"><a href="/media/articles/article-soap-cleaning/mechanism-01.svg" target="_blank" rel="noopener noreferrer" aria-label="Відкрити схему у повному розмірі"><img src="/media/articles/article-soap-cleaning/mechanism-01.svg" alt="Як мило оточує жир. Умовна міцела: частини молекул, що взаємодіють із жиром, спрямовані до нього, а водолюбні головки — назовні. Молекулярні розміри не в масштабі." width="600" height="500" loading="lazy" /></a><figcaption>Умовна міцела: частини молекул, що взаємодіють із жиром, спрямовані до нього, а водолюбні головки — назовні. Молекулярні розміри не в масштабі. Натисни на схему, щоб роздивитися її у повному розмірі.</figcaption></figure>
 
 ## Чому піна не є точним лічильником чистоти
 

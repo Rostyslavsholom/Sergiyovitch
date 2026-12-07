@@ -43,6 +43,10 @@ assetCredits:
     rightsApproved: true
     generated: true
     generationTool: built-in image_gen
+  - file: mechanism-01.svg
+    credit: Власна навчальна схема до пояснення статті; не фотографія, не вимірювання.
+    rightsApproved: true
+    generated: false
 publishedAt: 2026-12-07
 ---
 
@@ -54,6 +58,8 @@ QWERTY залишилася на телефонах, хоча всередині
 
 Механічні обмеження були частиною цієї історії. Але популярний висновок «літери навмисно перемішали, щоб люди друкували повільніше» є надто простим. Історики досліджують різні чинники, які впливали на послідовні версії клавіатури.
 
+
+<figure class="article-visual" data-editorial-insert="mechanism"><a href="/media/articles/article-qwerty-keyboard/mechanism-01.svg" target="_blank" rel="noopener noreferrer" aria-label="Відкрити схему у повному розмірі"><img src="/media/articles/article-qwerty-keyboard/mechanism-01.svg" alt="Клавіша рухала важіль. Спрощений принцип ранньої друкарської машинки: клавіша, важіль і літера, що доходить до паперу. Це не схема конкретної моделі або єдине пояснення QWERTY." width="600" height="500" loading="lazy" /></a><figcaption>Спрощений принцип ранньої друкарської машинки: клавіша, важіль і літера, що доходить до паперу. Це не схема конкретної моделі або єдине пояснення QWERTY. Натисни на схему, щоб роздивитися її у повному розмірі.</figcaption></figure>
 
 ## Механічна клавіша мала довгий шлях до паперу
 

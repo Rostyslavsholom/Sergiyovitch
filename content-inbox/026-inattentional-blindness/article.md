@@ -41,6 +41,10 @@ assetCredits:
     rightsApproved: true
     generated: true
     generationTool: built-in image_gen
+  - file: mechanism-01.svg
+    credit: Власна навчальна схема до пояснення статті; не фотографія, не вимірювання.
+    rightsApproved: true
+    generated: false
 publishedAt: 2026-12-07
 ---
 
@@ -52,6 +56,8 @@ publishedAt: 2026-12-07
 
 Явище називають сліпотою неуваги: несподіваний, добре видимий об’єкт може не потрапити до усвідомленого сприйняття, коли увага зайнята іншою задачею. Результат залежить від умов експерименту, тому його не варто перетворювати на особисту «ймовірність не побачити горилу».
 
+
+<figure class="article-visual" data-editorial-insert="mechanism"><a href="/media/articles/article-inattentional-blindness/mechanism-01.svg" target="_blank" rel="noopener noreferrer" aria-label="Відкрити схему у повному розмірі"><img src="/media/articles/article-inattentional-blindness/mechanism-01.svg" alt="Увага виділяє частину сцени. В одній сцені можна виконувати різні завдання. Підсвічування показує вибрані об’єкти, а не буквальну межу людського поля зору." width="600" height="500" loading="lazy" /></a><figcaption>В одній сцені можна виконувати різні завдання. Підсвічування показує вибрані об’єкти, а не буквальну межу людського поля зору. Натисни на схему, щоб роздивитися її у повному розмірі.</figcaption></figure>
 
 ## Чому пояснення псує сам тест
 

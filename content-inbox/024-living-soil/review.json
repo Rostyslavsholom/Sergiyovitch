@@ -37,6 +37,12 @@
     "publishedOn": "2026-12-07",
     "ownerApproved": true,
     "approval": "Власник прямо доручив перенести всі тексти та картинки й зробити публічний сайт придатним до використання.",
-    "bodySha256": "5c7e3a4abb2bce853f32b5e10c7937775c1878dbdbb25df15b68563d88badd36"
+    "bodySha256": "5bb6586b779f300a7df1e8cc8b458e7fba5f5d075182622b66bd1a659b9cc2c1"
+  },
+  "visualReview": {
+    "reviewedOn": "2026-12-07",
+    "added": "mechanism-01.svg",
+    "basis": "Пояснення й джерела наявної статті; без нових чисел або статистики.",
+    "proseUnchanged": true
   }
 }

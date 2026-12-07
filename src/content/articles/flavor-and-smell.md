@@ -40,6 +40,10 @@ assetCredits:
     rightsApproved: true
     generated: true
     generationTool: built-in image_gen
+  - file: mechanism-01.svg
+    credit: Власна навчальна схема до пояснення статті; не фотографія, не вимірювання.
+    rightsApproved: true
+    generated: false
 publishedAt: 2026-12-07
 ---
 
@@ -51,6 +55,8 @@ publishedAt: 2026-12-07
 
 Солодкість, кислість, солоність, гіркота та умамі — лише частина картини. Температура, текстура, подразнювальні відчуття й запах разом допомагають розрізняти продукти.
 
+
+<figure class="article-visual" data-editorial-insert="mechanism"><a href="/media/articles/article-flavor-and-smell/mechanism-01.svg" target="_blank" rel="noopener noreferrer" aria-label="Відкрити схему у повному розмірі"><img src="/media/articles/article-flavor-and-smell/mechanism-01.svg" alt="До аромату є шлях із рота. Анатомія умовна: ароматичні молекули можуть потрапляти до нюхової ділянки і ззовні, і з ротової порожнини. Смакові сигнали язика — окремий внесок." width="600" height="500" loading="lazy" /></a><figcaption>Анатомія умовна: ароматичні молекули можуть потрапляти до нюхової ділянки і ззовні, і з ротової порожнини. Смакові сигнали язика — окремий внесок. Натисни на схему, щоб роздивитися її у повному розмірі.</figcaption></figure>
 
 ## Чому яблуко не зводиться до солодкого
 

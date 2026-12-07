@@ -41,6 +41,10 @@ assetCredits:
     rightsApproved: true
     generated: true
     generationTool: built-in image_gen
+  - file: mechanism-01.svg
+    credit: Власна навчальна схема до пояснення статті; не фотографія, не вимірювання.
+    rightsApproved: true
+    generated: false
 publishedAt: 2026-12-07
 ---
 
@@ -52,6 +56,8 @@ publishedAt: 2026-12-07
 
 Тому той самий запакований товар може мати однаковий код у двох магазинах і різну вартість. Зміна ціни не обов’язково потребує нового друку на кожній заводській упаковці.
 
+
+<figure class="article-visual" data-editorial-insert="mechanism"><a href="/media/articles/article-barcode/mechanism-01.svg" target="_blank" rel="noopener noreferrer" aria-label="Відкрити схему у повному розмірі"><img src="/media/articles/article-barcode/mechanism-01.svg" alt="Штрихи ведуть до запису в базі. Намальовані штрихи не кодують товар і не призначені для сканування. Ідентифікатор зі штрихкоду дає змогу знайти актуальні дані в системі магазину." width="600" height="500" loading="lazy" /></a><figcaption>Намальовані штрихи не кодують товар і не призначені для сканування. Ідентифікатор зі штрихкоду дає змогу знайти актуальні дані в системі магазину. Натисни на схему, щоб роздивитися її у повному розмірі.</figcaption></figure>
 
 ## Чому стандарт важливіший за смужки
 

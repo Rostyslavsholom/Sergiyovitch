@@ -41,6 +41,10 @@ assetCredits:
     rightsApproved: true
     generated: true
     generationTool: built-in image_gen
+  - file: mechanism-01.svg
+    credit: Власна навчальна схема до пояснення статті; не фотографія, не вимірювання.
+    rightsApproved: true
+    generated: false
 publishedAt: 2026-12-07
 ---
 
@@ -52,6 +56,8 @@ publishedAt: 2026-12-07
 
 Шина є частиною системи: на вибір впливають маса автомобіля, навантаження на осі й умови, для яких виробник задав значення.
 
+
+<figure class="article-visual" data-editorial-insert="mechanism"><a href="/media/articles/article-tire-pressure/mechanism-01.svg" target="_blank" rel="noopener noreferrer" aria-label="Відкрити схему у повному розмірі"><img src="/media/articles/article-tire-pressure/mechanism-01.svg" alt="Табличка авто, а не цифра на шині. Рекомендований тиск шукають у документації або табличці автомобіля з урахуванням шин і навантаження. Схема не містить універсального значення тиску." width="600" height="500" loading="lazy" /></a><figcaption>Рекомендований тиск шукають у документації або табличці автомобіля з урахуванням шин і навантаження. Схема не містить універсального значення тиску. Натисни на схему, щоб роздивитися її у повному розмірі.</figcaption></figure>
 
 ## Чому на вигляд колесо може бути нормальним
 

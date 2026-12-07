@@ -42,6 +42,10 @@ assetCredits:
     rightsApproved: true
     generated: true
     generationTool: built-in image_gen
+  - file: mechanism-01.svg
+    credit: Власна навчальна схема до пояснення статті; не фотографія, не вимірювання.
+    rightsApproved: true
+    generated: false
 publishedAt: 2026-12-07
 ---
 
@@ -53,6 +57,8 @@ publishedAt: 2026-12-07
 
 За нагрівання жорсткої води можуть утворюватися відкладення накипу. Це не означає, що кальцій магічно виник у чайнику: частина розчинених сполук перейшла в осад.
 
+
+<figure class="article-visual" data-editorial-insert="mechanism"><a href="/media/articles/article-reboiling-water/mechanism-01.svg" target="_blank" rel="noopener noreferrer" aria-label="Відкрити схему у повному розмірі"><img src="/media/articles/article-reboiling-water/mechanism-01.svg" alt="Пара й нелеткі речовини. Вода переходить у пару, а нелеткі домішки не зникають через саме кипіння. Точки умовні: це не вимірювання концентрації й не гарантія очищення води." width="600" height="500" loading="lazy" /></a><figcaption>Вода переходить у пару, а нелеткі домішки не зникають через саме кипіння. Точки умовні: це не вимірювання концентрації й не гарантія очищення води. Натисни на схему, щоб роздивитися її у повному розмірі.</figcaption></figure>
 
 ## Що відбувається в чайнику фізично
 

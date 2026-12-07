@@ -43,6 +43,10 @@ assetCredits:
     rightsApproved: true
     generated: true
     generationTool: built-in image_gen
+  - file: mechanism-01.svg
+    credit: Власна навчальна схема до пояснення статті; не фотографія, не вимірювання.
+    rightsApproved: true
+    generated: false
 publishedAt: 2026-12-07
 ---
 
@@ -54,6 +58,8 @@ publishedAt: 2026-12-07
 
 Це важливе уточнення до старої розповіді, де всі менші камені без винятку відправляли з одного району Уельсу.
 
+
+<figure class="article-visual" data-editorial-insert="mechanism"><a href="/media/articles/article-stonehenge-stones/mechanism-01.svg" target="_blank" rel="noopener noreferrer" aria-label="Відкрити схему у повному розмірі"><img src="/media/articles/article-stonehenge-stones/mechanism-01.svg" alt="Порода має набір підказок. Умовні мінеральні зерна й порівняльні зразки пояснюють пошук походження каменю. Геологічна подібність сама по собі не відтворює маршрут перевезення." width="600" height="500" loading="lazy" /></a><figcaption>Умовні мінеральні зерна й порівняльні зразки пояснюють пошук походження каменю. Геологічна подібність сама по собі не відтворює маршрут перевезення. Натисни на схему, щоб роздивитися її у повному розмірі.</figcaption></figure>
 
 ## Як камінь може видати свою батьківщину
 

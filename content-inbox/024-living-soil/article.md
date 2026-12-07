@@ -40,6 +40,10 @@ assetCredits:
     rightsApproved: true
     generated: true
     generationTool: built-in image_gen
+  - file: mechanism-01.svg
+    credit: Власна навчальна схема до пояснення статті; не фотографія, не вимірювання.
+    rightsApproved: true
+    generated: false
 publishedAt: 2026-12-07
 ---
 
@@ -51,6 +55,8 @@ publishedAt: 2026-12-07
 
 Дощові черв’яки та інші мешканці також впливають на структуру ґрунту. Ходи й агрегати змінюють рух води та повітря, від якого залежать і корені, і самі організми.
 
+
+<figure class="article-visual" data-editorial-insert="mechanism"><a href="/media/articles/article-living-soil/mechanism-01.svg" target="_blank" rel="noopener noreferrer" aria-label="Відкрити схему у повному розмірі"><img src="/media/articles/article-living-soil/mechanism-01.svg" alt="Обіг під поверхнею ґрунту. Умовний переріз показує рештки, коріння й ґрунтових мешканців як частини спільного обігу. Розміри організмів навмисно збільшені." width="600" height="500" loading="lazy" /></a><figcaption>Умовний переріз показує рештки, коріння й ґрунтових мешканців як частини спільного обігу. Розміри організмів навмисно збільшені. Натисни на схему, щоб роздивитися її у повному розмірі.</figcaption></figure>
 
 ## Куди зникає опале листя
 

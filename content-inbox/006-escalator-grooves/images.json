@@ -22,5 +22,17 @@
       "layout": "flow"
     }
   ],
-  "editorApproved": true
+  "editorApproved": true,
+  "visuals": [
+    {
+      "file": "mechanism-01.svg",
+      "title": "Як сходинка проходить гребінку",
+      "alt": "Як сходинка проходить гребінку. Умовний вид згори: зубці нерухомої гребінки входять між поздовжніми ребрами рухомої сходинки. Це не схема всіх захистів ескалатора.",
+      "width": 600,
+      "height": 500,
+      "kind": "native-svg",
+      "editorApproved": true,
+      "rightsApproved": true
+    }
+  ]
 }

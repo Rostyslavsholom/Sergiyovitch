@@ -40,6 +40,10 @@ assetCredits:
     rightsApproved: true
     generated: true
     generationTool: built-in image_gen
+  - file: mechanism-01.svg
+    credit: Власна навчальна схема до пояснення статті; не фотографія, не вимірювання.
+    rightsApproved: true
+    generated: false
 publishedAt: 2026-12-07
 ---
 
@@ -51,6 +55,8 @@ publishedAt: 2026-12-07
 
 Миття не робить птицю стерильною. І навіть якщо частина мікроорганізмів змивається, вони не зникають безслідно: вода переносить їх далі. Саме тому USDA не рекомендує мити сиру птицю перед готуванням.
 
+
+<figure class="article-visual" data-editorial-insert="mechanism"><a href="/media/articles/article-washing-raw-chicken/mechanism-01.svg" target="_blank" rel="noopener noreferrer" aria-label="Відкрити схему у повному розмірі"><img src="/media/articles/article-washing-raw-chicken/mechanism-01.svg" alt="Бризки переносять забруднення. Умовна схема перехресного забруднення: від сирої птиці через краплі до навколишніх поверхонь. Це не карта реального поширення мікроорганізмів." width="600" height="500" loading="lazy" /></a><figcaption>Умовна схема перехресного забруднення: від сирої птиці через краплі до навколишніх поверхонь. Це не карта реального поширення мікроорганізмів. Натисни на схему, щоб роздивитися її у повному розмірі.</figcaption></figure>
 
 ## Як забруднення потрапляє до готової їжі
 

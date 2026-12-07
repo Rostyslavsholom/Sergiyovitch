@@ -22,5 +22,17 @@
       "layout": "flow"
     }
   ],
-  "editorApproved": true
+  "editorApproved": true,
+  "visuals": [
+    {
+      "file": "mechanism-01.svg",
+      "title": "Бачимо оточення, не саму діру",
+      "alt": "Бачимо оточення, не саму діру. Світле кільце й темна область у центрі — схематичне пояснення зображень EHT. Це не астрономічний знімок, карта яскравості або точна форма конкретного об’єкта.",
+      "width": 600,
+      "height": 500,
+      "kind": "native-svg",
+      "editorApproved": true,
+      "rightsApproved": true
+    }
+  ]
 }

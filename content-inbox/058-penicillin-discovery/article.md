@@ -43,6 +43,10 @@ assetCredits:
     rightsApproved: true
     generated: true
     generationTool: built-in image_gen
+  - file: mechanism-01.svg
+    credit: Власна навчальна схема до пояснення статті; не фотографія, не вимірювання.
+    rightsApproved: true
+    generated: false
 publishedAt: 2026-12-07
 ---
 
@@ -54,6 +58,8 @@ publishedAt: 2026-12-07
 
 Наступні кроки вимагали виділення, очищення, перевірок і отримання достатньої кількості матеріалу. Важливу роль у розвитку препарату відіграли Говард Флорі, Ернст Чейн та їхні колеги. Масове виробництво стало ще окремим науковим і промисловим завданням.
 
+
+<figure class="article-visual" data-editorial-insert="mechanism"><a href="/media/articles/article-penicillin-discovery/mechanism-01.svg" target="_blank" rel="noopener noreferrer" aria-label="Відкрити схему у повному розмірі"><img src="/media/articles/article-penicillin-discovery/mechanism-01.svg" alt="Від спостереження до препарату. Умовна чашка Петрі показує ділянку пригнічення росту біля плісняви. Далі потрібні очищення, перевірки та виробництво; чашка не є готовими ліками." width="600" height="500" loading="lazy" /></a><figcaption>Умовна чашка Петрі показує ділянку пригнічення росту біля плісняви. Далі потрібні очищення, перевірки та виробництво; чашка не є готовими ліками. Натисни на схему, щоб роздивитися її у повному розмірі.</figcaption></figure>
 
 ## Чому чашка Петрі не є фабрикою ліків
 

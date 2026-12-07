@@ -22,5 +22,17 @@
       "layout": "flow"
     }
   ],
-  "editorApproved": true
+  "editorApproved": true,
+  "visuals": [
+    {
+      "file": "mechanism-01.svg",
+      "title": "Вода на поверхні й на пательні",
+      "alt": "Вода на поверхні й на пательні. Схематичні печериці й краплі показують роль обсушування перед смаженням. Виділення вологи під час нагрівання — окремий процес.",
+      "width": 600,
+      "height": 500,
+      "kind": "native-svg",
+      "editorApproved": true,
+      "rightsApproved": true
+    }
+  ]
 }

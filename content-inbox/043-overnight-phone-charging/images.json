@@ -22,5 +22,17 @@
       "layout": "compare"
     }
   ],
-  "editorApproved": true
+  "editorApproved": true,
+  "visuals": [
+    {
+      "file": "mechanism-01.svg",
+      "title": "Заряджання має керування",
+      "alt": "Заряджання має керування. Телефон контролює заряджання; алгоритми можуть змінювати його темп. Схема без числового графіка — конкретна поведінка залежить від пристрою.",
+      "width": 600,
+      "height": 500,
+      "kind": "native-svg",
+      "editorApproved": true,
+      "rightsApproved": true
+    }
+  ]
 }

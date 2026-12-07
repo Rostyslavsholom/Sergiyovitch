@@ -22,5 +22,17 @@
       "layout": "flow"
     }
   ],
-  "editorApproved": true
+  "editorApproved": true,
+  "visuals": [
+    {
+      "file": "mechanism-01.svg",
+      "title": "Звуки змішуються — увага обирає",
+      "alt": "Звуки змішуються — увага обирає. Умовні голосові хвилі сходяться в одній звуковій сцені. Увага підсилює вибраний потік; значущий сигнал іноді перемикає її.",
+      "width": 600,
+      "height": 500,
+      "kind": "native-svg",
+      "editorApproved": true,
+      "rightsApproved": true
+    }
+  ]
 }

@@ -9,6 +9,7 @@ import SupportPanel from '../components/SupportPanel.astro';
 import { collections } from '../data/collections';
 import SocialLinks from '../components/SocialLinks.astro';
 import CollectionTeaser from '../components/CollectionTeaser.astro';
+import AuthorPortrait from '../components/AuthorPortrait.astro';
 import { getArticles, demoMode } from '../lib/articles';
 import { Sparkles, Shuffle, Bookmark } from '@lucide/astro';
 const articles = await getArticles();
@@ -37,5 +38,5 @@ const featured = articles.find(a => a.data.featured) ?? articles[0];
   <section class="content-section"><div class="section-heading"><h2>Тематичні добірки</h2><a href="/collections/">Усі добірки</a></div><div class="collection-grid">
     {collections.slice(0,2).map(collection => <CollectionTeaser collection={collection} />)}
   </div></section>
-  <GlassPanel class="about-panel"><div><p class="eyebrow">ТРОХИ ПРО ПРОЄКТ</p><h2>За кожною історією — цікавість</h2><p>Я Ростислав, автор «Сергійович знає». Створюю місце, де можна на кілька хвилин зупинитися й відкрити для себе щось цікаве.</p></div><div class="about-description"><p>Це бібліотека коротких ілюстрованих історій — про природу, технології, людину й повсякденні речі. Зрозумілою українською, з увагою до фактів і джерел.</p><p>Знаходь більше історій у моїх соцмережах:</p><SocialLinks /></div></GlassPanel>
+  <GlassPanel class="about-panel"><div class="about-intro"><AuthorPortrait /><div><p class="eyebrow">ТРОХИ ПРО ПРОЄКТ</p><h2>За кожною історією — цікавість</h2><p>Я Ростислав, автор «Сергійович знає». Створюю місце, де можна на кілька хвилин зупинитися й відкрити для себе щось цікаве.</p></div></div><div class="about-description"><p>Це бібліотека коротких ілюстрованих історій — про природу, технології, людину й повсякденні речі. Зрозумілою українською, з увагою до фактів і джерел.</p><p>Знаходь більше історій у моїх соцмережах:</p><SocialLinks /></div></GlassPanel>
 </BaseLayout>

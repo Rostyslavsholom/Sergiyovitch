@@ -41,6 +41,10 @@ assetCredits:
     rightsApproved: true
     generated: true
     generationTool: built-in image_gen
+  - file: mechanism-01.svg
+    credit: Власна навчальна схема до пояснення статті; не фотографія, не вимірювання.
+    rightsApproved: true
+    generated: false
 publishedAt: 2026-12-07
 ---
 
@@ -52,6 +56,8 @@ publishedAt: 2026-12-07
 
 Під час одомашнення та селекції люди відбирали рослини з бажаними властивостями. Геномні дослідження дозволяють простежити, які генетичні варіанти пов’язані з накопиченням каротиноїдів у сучасній помаранчевій моркві.
 
+
+<figure class="article-visual" data-editorial-insert="mechanism"><a href="/media/articles/article-orange-carrots/mechanism-01.svg" target="_blank" rel="noopener noreferrer" aria-label="Відкрити схему у повному розмірі"><img src="/media/articles/article-orange-carrots/mechanism-01.svg" alt="Колір моркви буває різним. Умовні коренеплоди різних кольорів. Пігменти та спадкові відмінності разом із селекцією пояснюють різноманіття сортів; це не хронологічна шкала." width="600" height="500" loading="lazy" /></a><figcaption>Умовні коренеплоди різних кольорів. Пігменти та спадкові відмінності разом із селекцією пояснюють різноманіття сортів; це не хронологічна шкала. Натисни на схему, щоб роздивитися її у повному розмірі.</figcaption></figure>
 
 ## Селекція змінює не тільки зовнішність
 

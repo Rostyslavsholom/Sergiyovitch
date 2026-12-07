@@ -22,5 +22,17 @@
       "layout": "compare"
     }
   ],
-  "editorApproved": true
+  "editorApproved": true,
+  "visuals": [
+    {
+      "file": "mechanism-01.svg",
+      "title": "До аромату є шлях із рота",
+      "alt": "До аромату є шлях із рота. Анатомія умовна: ароматичні молекули можуть потрапляти до нюхової ділянки і ззовні, і з ротової порожнини. Смакові сигнали язика — окремий внесок.",
+      "width": 600,
+      "height": 500,
+      "kind": "native-svg",
+      "editorApproved": true,
+      "rightsApproved": true
+    }
+  ]
 }

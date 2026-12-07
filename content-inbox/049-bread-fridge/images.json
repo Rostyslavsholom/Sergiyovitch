@@ -22,5 +22,17 @@
       "layout": "compare"
     }
   ],
-  "editorApproved": true
+  "editorApproved": true,
+  "visuals": [
+    {
+      "file": "mechanism-01.svg",
+      "title": "Черствіння — не лише висихання",
+      "alt": "Черствіння — не лише висихання. Умовні полімерні ланцюги показують перебудову крохмалю під час черствіння. Це не молекулярна модель або шкала швидкості процесу.",
+      "width": 600,
+      "height": 500,
+      "kind": "native-svg",
+      "editorApproved": true,
+      "rightsApproved": true
+    }
+  ]
 }

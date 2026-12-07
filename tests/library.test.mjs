@@ -32,6 +32,7 @@ test('library has 60 different published stories, complete media and reproducibl
   const words=readingTime(article.body).words;assert(words>=100,`${m.slug} needs substance`);totalWords+=words;
   const characters=articleCharacters(article.body);assert(characters>=1800&&characters<=2300,`${m.slug}: ${characters} prose characters`);
   assert(article.body.includes('article-explainer'),`${m.slug}: missing explanatory diagram`);
+  assert(article.body.includes('<img '),`${m.slug}: an internal illustration is required in addition to the cover`);
   assert(!article.body.toLowerCase().includes('згенерован'),`${m.slug}: generated-image label remains visible`);
   assert.equal(article.data.editorApproved,true);
   bodies.add(article.body.trim());titles.add(article.data.title);

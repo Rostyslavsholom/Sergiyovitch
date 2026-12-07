@@ -41,6 +41,10 @@ assetCredits:
     rightsApproved: true
     generated: true
     generationTool: built-in image_gen
+  - file: mechanism-01.svg
+    credit: Власна навчальна схема до пояснення статті; не фотографія, не вимірювання.
+    rightsApproved: true
+    generated: false
 publishedAt: 2026-12-07
 ---
 
@@ -52,6 +56,8 @@ publishedAt: 2026-12-07
 
 Це не означає, що маса спокою корабля раптом стає нескінченною або що він набирає «нескінченну вагу». Зручніше говорити про зростання енергії та імпульсу, а не переносити побутове поняття ваги на релятивістський рух.
 
+
+<figure class="article-visual" data-editorial-insert="mechanism"><a href="/media/articles/article-speed-of-light-limit/mechanism-01.svg" target="_blank" rel="noopener noreferrer" aria-label="Відкрити схему у повному розмірі"><img src="/media/articles/article-speed-of-light-limit/mechanism-01.svg" alt="Межа для тіла з масою. Крива умовно показує зростання потрібної енергії зі швидкістю. Це не числовий графік; лінія c позначає швидкість світла у вакуумі." width="600" height="500" loading="lazy" /></a><figcaption>Крива умовно показує зростання потрібної енергії зі швидкістю. Це не числовий графік; лінія c позначає швидкість світла у вакуумі. Натисни на схему, щоб роздивитися її у повному розмірі.</figcaption></figure>
 
 ## Чому додавання швидкостей підводить
 

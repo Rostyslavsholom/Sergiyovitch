@@ -22,5 +22,17 @@
       "layout": "compare"
     }
   ],
-  "editorApproved": true
+  "editorApproved": true,
+  "visuals": [
+    {
+      "file": "mechanism-01.svg",
+      "title": "Порода має набір підказок",
+      "alt": "Порода має набір підказок. Умовні мінеральні зерна й порівняльні зразки пояснюють пошук походження каменю. Геологічна подібність сама по собі не відтворює маршрут перевезення.",
+      "width": 600,
+      "height": 500,
+      "kind": "native-svg",
+      "editorApproved": true,
+      "rightsApproved": true
+    }
+  ]
 }

@@ -42,6 +42,10 @@ assetCredits:
     rightsApproved: true
     generated: true
     generationTool: built-in image_gen
+  - file: mechanism-01.svg
+    credit: Власна навчальна схема до пояснення статті; не фотографія, не вимірювання.
+    rightsApproved: true
+    generated: false
 publishedAt: 2026-12-07
 ---
 
@@ -53,6 +57,8 @@ publishedAt: 2026-12-07
 
 Це цікавий результат контрольованого дослідження. Але він не означає, що будь-яка їжа в кожного пасажира змінить смак однаково або що томатний сік обов’язково стане улюбленим напоєм.
 
+
+<figure class="article-visual" data-editorial-insert="mechanism"><a href="/media/articles/article-airplane-food/mechanism-01.svg" target="_blank" rel="noopener noreferrer" aria-label="Відкрити схему у повному розмірі"><img src="/media/articles/article-airplane-food/mechanism-01.svg" alt="У польоті змінюється сприйняття. Схема розділяє аромат, смак і умови салону. Вона не задає універсального відсотка зміни відчуттів у всіх пасажирів." width="600" height="500" loading="lazy" /></a><figcaption>Схема розділяє аромат, смак і умови салону. Вона не задає універсального відсотка зміни відчуттів у всіх пасажирів. Натисни на схему, щоб роздивитися її у повному розмірі.</figcaption></figure>
 
 ## Смак — це більше за роботу язика
 

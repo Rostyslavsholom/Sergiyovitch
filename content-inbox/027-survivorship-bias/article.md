@@ -40,6 +40,10 @@ assetCredits:
     rightsApproved: true
     generated: true
     generationTool: built-in image_gen
+  - file: mechanism-01.svg
+    credit: Власна навчальна схема до пояснення статті; не фотографія, не вимірювання.
+    rightsApproved: true
+    generated: false
 publishedAt: 2026-12-07
 ---
 
@@ -51,6 +55,8 @@ publishedAt: 2026-12-07
 
 Наприклад, звичка успішних підприємців сама по собі не доводить причину успіху. Потрібно знати, наскільки часто та сама звичка зустрічалася серед решти та які інші умови відрізняли групи.
 
+
+<figure class="article-visual" data-editorial-insert="mechanism"><a href="/media/articles/article-survivorship-bias/mechanism-01.svg" target="_blank" rel="noopener noreferrer" aria-label="Відкрити схему у повному розмірі"><img src="/media/articles/article-survivorship-bias/mechanism-01.svg" alt="Хто зник із вибірки. Умовні кав’ярні позначають повну початкову групу й лише її видиму частину. Кількість малюнків не є статистикою виживання бізнесів." width="600" height="500" loading="lazy" /></a><figcaption>Умовні кав’ярні позначають повну початкову групу й лише її видиму частину. Кількість малюнків не є статистикою виживання бізнесів. Натисни на схему, щоб роздивитися її у повному розмірі.</figcaption></figure>
 
 ## Як відбір створює переконливу легенду
 

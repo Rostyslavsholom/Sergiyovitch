@@ -43,6 +43,10 @@ assetCredits:
     rightsApproved: true
     generated: true
     generationTool: built-in image_gen
+  - file: mechanism-01.svg
+    credit: Власна навчальна схема до пояснення статті; не фотографія, не вимірювання.
+    rightsApproved: true
+    generated: false
 publishedAt: 2026-12-07
 ---
 
@@ -54,6 +58,8 @@ publishedAt: 2026-12-07
 
 Профіль сходинки та гребінки спроєктований як єдина система. Це пояснює, чому ребра йдуть уздовж руху, а не утворюють довільний декоративний малюнок.
 
+
+<figure class="article-visual" data-editorial-insert="mechanism"><a href="/media/articles/article-escalator-grooves/mechanism-01.svg" target="_blank" rel="noopener noreferrer" aria-label="Відкрити схему у повному розмірі"><img src="/media/articles/article-escalator-grooves/mechanism-01.svg" alt="Як сходинка проходить гребінку. Умовний вид згори: зубці нерухомої гребінки входять між поздовжніми ребрами рухомої сходинки. Це не схема всіх захистів ескалатора." width="600" height="500" loading="lazy" /></a><figcaption>Умовний вид згори: зубці нерухомої гребінки входять між поздовжніми ребрами рухомої сходинки. Це не схема всіх захистів ескалатора. Натисни на схему, щоб роздивитися її у повному розмірі.</figcaption></figure>
 
 ## Що трапляється на самому виході
 

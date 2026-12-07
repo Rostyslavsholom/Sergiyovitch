@@ -43,6 +43,10 @@ assetCredits:
     rightsApproved: true
     generated: true
     generationTool: built-in image_gen
+  - file: mechanism-01.svg
+    credit: Власна навчальна схема до пояснення статті; не фотографія, не вимірювання.
+    rightsApproved: true
+    generated: false
 publishedAt: 2026-12-07
 ---
 
@@ -54,6 +58,8 @@ publishedAt: 2026-12-07
 
 Саме тому символи мали виступати над поверхнею. Плоский надрукований номер такого відбитка не залишив би.
 
+
+<figure class="article-visual" data-editorial-insert="mechanism"><a href="/media/articles/article-embossed-bank-cards/mechanism-01.svg" target="_blank" rel="noopener noreferrer" aria-label="Відкрити схему у повному розмірі"><img src="/media/articles/article-embossed-bank-cards/mechanism-01.svg" alt="Рельєф залишає відбиток. Імпринтер притискає паперовий бланк до рельєфних символів картки. Це механічне копіювання реквізитів, а не електронний платіж." width="600" height="500" loading="lazy" /></a><figcaption>Імпринтер притискає паперовий бланк до рельєфних символів картки. Це механічне копіювання реквізитів, а не електронний платіж. Натисни на схему, щоб роздивитися її у повному розмірі.</figcaption></figure>
 
 ## Як платили до повсюдних терміналів
 

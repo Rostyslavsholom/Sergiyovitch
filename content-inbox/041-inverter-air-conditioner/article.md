@@ -43,6 +43,10 @@ assetCredits:
     rightsApproved: true
     generated: true
     generationTool: built-in image_gen
+  - file: mechanism-01.svg
+    credit: Власна навчальна схема до пояснення статті; не фотографія, не вимірювання.
+    rightsApproved: true
+    generated: false
 publishedAt: 2026-12-07
 ---
 
@@ -54,6 +58,8 @@ publishedAt: 2026-12-07
 
 Після досягнення потрібної температури система може зменшити потужність і точніше підтримувати умови. За відповідних навантажень це допомагає уникати частих повних циклів запуску та зупинки.
 
+
+<figure class="article-visual" data-editorial-insert="mechanism"><a href="/media/articles/article-inverter-air-conditioner/mechanism-01.svg" target="_blank" rel="noopener noreferrer" aria-label="Відкрити схему у повному розмірі"><img src="/media/articles/article-inverter-air-conditioner/mechanism-01.svg" alt="Кондиціонер переносить тепло. Під час охолодження тепло забирається з кімнати й віддається назовні. Інвертор змінює роботу компресора; це не принципова схема трубопроводів." width="600" height="500" loading="lazy" /></a><figcaption>Під час охолодження тепло забирається з кімнати й віддається назовні. Інвертор змінює роботу компресора; це не принципова схема трубопроводів. Натисни на схему, щоб роздивитися її у повному розмірі.</figcaption></figure>
 
 ## Звідки кондиціонер бере холод
 

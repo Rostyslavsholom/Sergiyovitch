@@ -22,5 +22,17 @@
       "layout": "flow"
     }
   ],
-  "editorApproved": true
+  "editorApproved": true,
+  "visuals": [
+    {
+      "file": "mechanism-01.svg",
+      "title": "Каву спочатку заварюють",
+      "alt": "Каву спочатку заварюють. Розчинна кава походить із рідкого екстракту, відділеного від гущі. Сушіння прибирає воду; додана вода знову утворює напій.",
+      "width": 600,
+      "height": 500,
+      "kind": "native-svg",
+      "editorApproved": true,
+      "rightsApproved": true
+    }
+  ]
 }

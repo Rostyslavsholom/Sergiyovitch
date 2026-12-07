@@ -22,5 +22,17 @@
       "layout": "flow"
     }
   ],
-  "editorApproved": true
+  "editorApproved": true,
+  "visuals": [
+    {
+      "file": "mechanism-01.svg",
+      "title": "Рельєф залишає відбиток",
+      "alt": "Рельєф залишає відбиток. Імпринтер притискає паперовий бланк до рельєфних символів картки. Це механічне копіювання реквізитів, а не електронний платіж.",
+      "width": 600,
+      "height": 500,
+      "kind": "native-svg",
+      "editorApproved": true,
+      "rightsApproved": true
+    }
+  ]
 }

@@ -22,5 +22,17 @@
       "layout": "flow"
     }
   ],
-  "editorApproved": true
+  "editorApproved": true,
+  "visuals": [
+    {
+      "file": "mechanism-01.svg",
+      "title": "Повітря може рухатися різними шляхами",
+      "alt": "Повітря може рухатися різними шляхами. Умовний салон: зовнішнє повітря надходить ззовні, рециркуляція повертає повітря салону. Це не інструкція до конкретної системи клімату.",
+      "width": 600,
+      "height": 500,
+      "kind": "native-svg",
+      "editorApproved": true,
+      "rightsApproved": true
+    }
+  ]
 }

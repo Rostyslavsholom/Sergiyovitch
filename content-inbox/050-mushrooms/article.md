@@ -41,6 +41,10 @@ assetCredits:
     rightsApproved: true
     generated: true
     generationTool: built-in image_gen
+  - file: mechanism-01.svg
+    credit: Власна навчальна схема до пояснення статті; не фотографія, не вимірювання.
+    rightsApproved: true
+    generated: false
 publishedAt: 2026-12-07
 ---
 
@@ -52,6 +56,8 @@ Mushroom Council радить зняти частинки вологим руш�
 
 Вирощування на підготовленому субстраті не робить поверхню кожного гриба стерильною. Тому називати всі темні частинки гарантовано безпечним стерильним торфом неправильно.
 
+
+<figure class="article-visual" data-editorial-insert="mechanism"><a href="/media/articles/article-mushrooms/mechanism-01.svg" target="_blank" rel="noopener noreferrer" aria-label="Відкрити схему у повному розмірі"><img src="/media/articles/article-mushrooms/mechanism-01.svg" alt="Вода на поверхні й на пательні. Схематичні печериці й краплі показують роль обсушування перед смаженням. Виділення вологи під час нагрівання — окремий процес." width="600" height="500" loading="lazy" /></a><figcaption>Схематичні печериці й краплі показують роль обсушування перед смаженням. Виділення вологи під час нагрівання — окремий процес. Натисни на схему, щоб роздивитися її у повному розмірі.</figcaption></figure>
 
 ## Сковорідка має впоратися з водою
 

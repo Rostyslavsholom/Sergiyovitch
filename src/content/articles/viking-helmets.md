@@ -43,6 +43,10 @@ assetCredits:
     rightsApproved: true
     generated: true
     generationTool: built-in image_gen
+  - file: mechanism-01.svg
+    credit: Власна навчальна схема до пояснення статті; не фотографія, не вимірювання.
+    rightsApproved: true
+    generated: false
 publishedAt: 2026-12-07
 ---
 
@@ -54,6 +58,8 @@ publishedAt: 2026-12-07
 
 Водночас рогаті головні убори й зображення відомі в інших історичних контекстах. Їх не можна автоматично переносити на бойове спорядження будь-якого скандинава через століття.
 
+
+<figure class="article-visual" data-editorial-insert="mechanism"><a href="/media/articles/article-viking-helmets/mechanism-01.svg" target="_blank" rel="noopener noreferrer" aria-label="Відкрити схему у повному розмірі"><img src="/media/articles/article-viking-helmets/mechanism-01.svg" alt="Знахідка й сценічний образ. Два умовні силуети, не точні реконструкції музейних предметів. Роги в популярному костюмі не доводять їх використання як звичного бойового спорядження вікінгів." width="600" height="500" loading="lazy" /></a><figcaption>Два умовні силуети, не точні реконструкції музейних предметів. Роги в популярному костюмі не доводять їх використання як звичного бойового спорядження вікінгів. Натисни на схему, щоб роздивитися її у повному розмірі.</figcaption></figure>
 
 ## Чому відсутність знахідки формулюють обережно
 

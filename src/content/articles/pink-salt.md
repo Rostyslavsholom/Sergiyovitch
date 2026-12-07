@@ -41,6 +41,10 @@ assetCredits:
     rightsApproved: true
     generated: true
     generationTool: built-in image_gen
+  - file: mechanism-01.svg
+    credit: Власна навчальна схема до пояснення статті; не фотографія, не вимірювання.
+    rightsApproved: true
+    generated: false
 publishedAt: 2026-12-07
 ---
 
@@ -52,6 +56,8 @@ publishedAt: 2026-12-07
 
 Дослідження зразків рожевої солі, доступної в Австралії, виявило значні відмінності між продуктами. Наявність елемента в лабораторному аналізі ще не означає суттєвого внеску в харчування за звичайної порції.
 
+
+<figure class="article-visual" data-editorial-insert="mechanism"><a href="/media/articles/article-pink-salt/mechanism-01.svg" target="_blank" rel="noopener noreferrer" aria-label="Відкрити схему у повному розмірі"><img src="/media/articles/article-pink-salt/mechanism-01.svg" alt="Кристал, домішки й маркування. Кристали та домішки показані умовно й не в масштабі. Рожевий відтінок не визначає поживну цінність; йодування перевіряють окремо на етикетці." width="600" height="500" loading="lazy" /></a><figcaption>Кристали та домішки показані умовно й не в масштабі. Рожевий відтінок не визначає поживну цінність; йодування перевіряють окремо на етикетці. Натисни на схему, щоб роздивитися її у повному розмірі.</figcaption></figure>
 
 ## Кристал розповідає про походження, але не про порцію
 

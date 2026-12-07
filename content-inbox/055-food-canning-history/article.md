@@ -44,6 +44,10 @@ assetCredits:
     rightsApproved: true
     generated: true
     generationTool: built-in image_gen
+  - file: mechanism-01.svg
+    credit: Власна навчальна схема до пояснення статті; не фотографія, не вимірювання.
+    rightsApproved: true
+    generated: false
 publishedAt: 2026-12-07
 ---
 
@@ -55,6 +59,8 @@ publishedAt: 2026-12-07
 
 Надалі скляні й металеві ємності, обладнання та методи обробки змінювалися. Міцна упаковка зробила продукт зручнішим для перевезення, але вимагала надійного виготовлення та контролю процесу.
 
+
+<figure class="article-visual" data-editorial-insert="mechanism"><a href="/media/articles/article-food-canning-history/mechanism-01.svg" target="_blank" rel="noopener noreferrer" aria-label="Відкрити схему у повному розмірі"><img src="/media/articles/article-food-canning-history/mechanism-01.svg" alt="Обробка й герметичність разом. Дві складові консервування: відповідна перевірена обробка продукту та захист від повторного забруднення. Це не рецепт домашнього консервування." width="600" height="500" loading="lazy" /></a><figcaption>Дві складові консервування: відповідна перевірена обробка продукту та захист від повторного забруднення. Це не рецепт домашнього консервування. Натисни на схему, щоб роздивитися її у повному розмірі.</figcaption></figure>
 
 ## Чому вид упаковки не визначає безпеку
 

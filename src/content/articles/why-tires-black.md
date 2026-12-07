@@ -42,6 +42,10 @@ assetCredits:
     rightsApproved: true
     generated: true
     generationTool: built-in image_gen
+  - file: mechanism-01.svg
+    credit: Власна навчальна схема до пояснення статті; не фотографія, не вимірювання.
+    rightsApproved: true
+    generated: false
 publishedAt: 2026-12-07
 ---
 
@@ -53,6 +57,8 @@ publishedAt: 2026-12-07
 
 Разом із цим він забарвлює суміш. Тобто чорний колір часто є видимим наслідком рецептури, а не лише рішенням дизайнера.
 
+
+<figure class="article-visual" data-editorial-insert="mechanism"><a href="/media/articles/article-why-tires-black/mechanism-01.svg" target="_blank" rel="noopener noreferrer" aria-label="Відкрити схему у повному розмірі"><img src="/media/articles/article-why-tires-black/mechanism-01.svg" alt="Наповнювач усередині гуми. Збільшений фрагмент умовний: полімерна основа й частинки підсилювального наповнювача. Рецептура шини містить і багато інших складників." width="600" height="500" loading="lazy" /></a><figcaption>Збільшений фрагмент умовний: полімерна основа й частинки підсилювального наповнювача. Рецептура шини містить і багато інших складників. Натисни на схему, щоб роздивитися її у повному розмірі.</figcaption></figure>
 
 ## Чому суміш складніша за шматок гуми
 

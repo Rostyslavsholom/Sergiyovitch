@@ -22,5 +22,17 @@
       "layout": "flow"
     }
   ],
-  "editorApproved": true
+  "editorApproved": true,
+  "visuals": [
+    {
+      "file": "mechanism-01.svg",
+      "title": "Кондиціонер переносить тепло",
+      "alt": "Кондиціонер переносить тепло. Під час охолодження тепло забирається з кімнати й віддається назовні. Інвертор змінює роботу компресора; це не принципова схема трубопроводів.",
+      "width": 600,
+      "height": 500,
+      "kind": "native-svg",
+      "editorApproved": true,
+      "rightsApproved": true
+    }
+  ]
 }

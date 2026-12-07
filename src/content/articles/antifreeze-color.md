@@ -42,6 +42,10 @@ assetCredits:
     rightsApproved: true
     generated: true
     generationTool: built-in image_gen
+  - file: mechanism-01.svg
+    credit: Власна навчальна схема до пояснення статті; не фотографія, не вимірювання.
+    rightsApproved: true
+    generated: false
 publishedAt: 2026-12-07
 ---
 
@@ -53,6 +57,8 @@ publishedAt: 2026-12-07
 
 Різні виробники можуть використовувати схожі кольори для продуктів із різними властивостями. Тому надійніший орієнтир — допуск, указаний виробником автомобіля, і підтверджена придатність конкретного засобу.
 
+
+<figure class="article-visual" data-editorial-insert="mechanism"><a href="/media/articles/article-antifreeze-color/mechanism-01.svg" target="_blank" rel="noopener noreferrer" aria-label="Відкрити схему у повному розмірі"><img src="/media/articles/article-antifreeze-color/mechanism-01.svg" alt="Колір не замінює допуск. Дві умовні охолоджувальні рідини різного кольору. Сумісність визначають специфікація й вимоги виробника, а не саме забарвлення." width="600" height="500" loading="lazy" /></a><figcaption>Дві умовні охолоджувальні рідини різного кольору. Сумісність визначають специфікація й вимоги виробника, а не саме забарвлення. Натисни на схему, щоб роздивитися її у повному розмірі.</figcaption></figure>
 
 ## Рідина виконує кілька робіт одночасно
 

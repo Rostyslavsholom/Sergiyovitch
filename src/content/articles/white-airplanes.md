@@ -41,6 +41,10 @@ assetCredits:
     rightsApproved: true
     generated: true
     generationTool: built-in image_gen
+  - file: mechanism-01.svg
+    credit: Власна навчальна схема до пояснення статті; не фотографія, не вимірювання.
+    rightsApproved: true
+    generated: false
 publishedAt: 2026-12-07
 ---
 
@@ -52,6 +56,8 @@ publishedAt: 2026-12-07
 
 Для конкретної конструкції мають значення характеристики дозволеної фарби та теплові вимоги виробника, а не лише назва кольору.
 
+
+<figure class="article-visual" data-editorial-insert="mechanism"><a href="/media/articles/article-white-airplanes/mechanism-01.svg" target="_blank" rel="noopener noreferrer" aria-label="Відкрити схему у повному розмірі"><img src="/media/articles/article-white-airplanes/mechanism-01.svg" alt="Світла поверхня відбиває світло. Якісне порівняння сонячного нагрівання світлої й темної поверхні. Стрілки не показують виміряні частки енергії чи температуру літака." width="600" height="500" loading="lazy" /></a><figcaption>Якісне порівняння сонячного нагрівання світлої й темної поверхні. Стрілки не показують виміряні частки енергії чи температуру літака. Натисни на схему, щоб роздивитися її у повному розмірі.</figcaption></figure>
 
 ## Фарба працює не лише як колір
 

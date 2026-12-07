@@ -42,6 +42,10 @@ assetCredits:
     rightsApproved: true
     generated: true
     generationTool: built-in image_gen
+  - file: mechanism-01.svg
+    credit: Власна навчальна схема до пояснення статті; не фотографія, не вимірювання.
+    rightsApproved: true
+    generated: false
 publishedAt: 2026-12-07
 ---
 
@@ -53,6 +57,8 @@ publishedAt: 2026-12-07
 
 На шкірі також є волога, тому пальці легко склеюються. Це небажаний наслідок роботи речовини, а не доказ того, що побутовий клей створений для лікування ран.
 
+
+<figure class="article-visual" data-editorial-insert="mechanism"><a href="/media/articles/article-superglue/mechanism-01.svg" target="_blank" rel="noopener noreferrer" aria-label="Відкрити схему у повному розмірі"><img src="/media/articles/article-superglue/mechanism-01.svg" alt="Від окремих молекул до ланцюга. Якісна модель полімеризації ціаноакрилату: волога допомагає запустити утворення полімерного шару. Це не хімічна структурна формула." width="600" height="500" loading="lazy" /></a><figcaption>Якісна модель полімеризації ціаноакрилату: волога допомагає запустити утворення полімерного шару. Це не хімічна структурна формула. Натисни на схему, щоб роздивитися її у повному розмірі.</figcaption></figure>
 
 ## Чому цілий тюбик залишається рідким
 

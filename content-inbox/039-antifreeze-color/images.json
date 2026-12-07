@@ -22,5 +22,17 @@
       "layout": "compare"
     }
   ],
-  "editorApproved": true
+  "editorApproved": true,
+  "visuals": [
+    {
+      "file": "mechanism-01.svg",
+      "title": "Колір не замінює допуск",
+      "alt": "Колір не замінює допуск. Дві умовні охолоджувальні рідини різного кольору. Сумісність визначають специфікація й вимоги виробника, а не саме забарвлення.",
+      "width": 600,
+      "height": 500,
+      "kind": "native-svg",
+      "editorApproved": true,
+      "rightsApproved": true
+    }
+  ]
 }

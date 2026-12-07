@@ -22,5 +22,17 @@
       "layout": "flow"
     }
   ],
-  "editorApproved": true
+  "editorApproved": true,
+  "visuals": [
+    {
+      "file": "mechanism-01.svg",
+      "title": "Штрихи ведуть до запису в базі",
+      "alt": "Штрихи ведуть до запису в базі. Намальовані штрихи не кодують товар і не призначені для сканування. Ідентифікатор зі штрихкоду дає змогу знайти актуальні дані в системі магазину.",
+      "width": 600,
+      "height": 500,
+      "kind": "native-svg",
+      "editorApproved": true,
+      "rightsApproved": true
+    }
+  ]
 }

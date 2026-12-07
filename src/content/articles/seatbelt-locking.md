@@ -43,6 +43,10 @@ assetCredits:
     rightsApproved: true
     generated: true
     generationTool: built-in image_gen
+  - file: mechanism-01.svg
+    credit: Власна навчальна схема до пояснення статті; не фотографія, не вимірювання.
+    rightsApproved: true
+    generated: false
 publishedAt: 2026-12-07
 ---
 
@@ -54,6 +58,8 @@ publishedAt: 2026-12-07
 
 Конкретні способи спрацьовування залежать від конструкції. У документації автомобілів серед умов блокування можна знайти швидке витягування стрічки, різке гальмування, поворот або значний нахил.
 
+
+<figure class="article-visual" data-editorial-insert="mechanism"><a href="/media/articles/article-seatbelt-locking/mechanism-01.svg" target="_blank" rel="noopener noreferrer" aria-label="Відкрити схему у повному розмірі"><img src="/media/articles/article-seatbelt-locking/mechanism-01.svg" alt="Котушка, зубці й фіксатор. Умовна схема блокування: фіксатор входить у зачеплення із зубцями й зупиняє подальше витягування стрічки. Конкретні датчики залежать від конструкції." width="600" height="500" loading="lazy" /></a><figcaption>Умовна схема блокування: фіксатор входить у зачеплення із зубцями й зупиняє подальше витягування стрічки. Конкретні датчики залежать від конструкції. Натисни на схему, щоб роздивитися її у повному розмірі.</figcaption></figure>
 
 ## Два режими одного механізму
 

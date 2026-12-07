@@ -22,5 +22,17 @@
       "layout": "compare"
     }
   ],
-  "editorApproved": true
+  "editorApproved": true,
+  "visuals": [
+    {
+      "file": "mechanism-01.svg",
+      "title": "Три різні способи розморожування",
+      "alt": "Три різні способи розморожування. Схема нагадує про холодильник, холодну воду в контрольованих умовах і мікрохвильовку. Після води або мікрохвильовки продукт готують одразу; це не таблиця часу чи температур.",
+      "width": 600,
+      "height": 500,
+      "kind": "native-svg",
+      "editorApproved": true,
+      "rightsApproved": true
+    }
+  ]
 }

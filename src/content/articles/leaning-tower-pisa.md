@@ -41,6 +41,10 @@ assetCredits:
     rightsApproved: true
     generated: true
     generationTool: built-in image_gen
+  - file: mechanism-01.svg
+    credit: Власна навчальна схема до пояснення статті; не фотографія, не вимірювання.
+    rightsApproved: true
+    generated: false
 publishedAt: 2026-12-07
 ---
 
@@ -52,6 +56,8 @@ publishedAt: 2026-12-07
 
 Будівництво переривалося й відновлювалося. У наступних ярусах намагалися врахувати вже наявний перекіс, тому форма споруди відображає і проблему, і спроби її компенсувати.
 
+
+<figure class="article-visual" data-editorial-insert="mechanism"><a href="/media/articles/article-leaning-tower-pisa/mechanism-01.svg" target="_blank" rel="noopener noreferrer" aria-label="Відкрити схему у повному розмірі"><img src="/media/articles/article-leaning-tower-pisa/mechanism-01.svg" alt="Осідання під двома боками. Умовний переріз: нерівномірне осідання основи нахиляє споруду. Рисунок не відтворює реальні кути, ґрунтові шари або технологію стабілізації Пізанської вежі." width="600" height="500" loading="lazy" /></a><figcaption>Умовний переріз: нерівномірне осідання основи нахиляє споруду. Рисунок не відтворює реальні кути, ґрунтові шари або технологію стабілізації Пізанської вежі. Натисни на схему, щоб роздивитися її у повному розмірі.</figcaption></figure>
 
 ## Як нахил зменшували знизу
 

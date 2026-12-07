@@ -41,6 +41,10 @@ assetCredits:
     rightsApproved: true
     generated: true
     generationTool: built-in image_gen
+  - file: mechanism-01.svg
+    credit: Власна навчальна схема до пояснення статті; не фотографія, не вимірювання.
+    rightsApproved: true
+    generated: false
 publishedAt: 2026-12-07
 ---
 
@@ -52,6 +56,8 @@ publishedAt: 2026-12-07
 
 Це не означає, що страва завжди готується зсередини назовні. У товстому шматку зовнішні шари можуть поглинати більше мікрохвильової енергії, а середина прогріватися завдяки передаванню тепла.
 
+
+<figure class="article-visual" data-editorial-insert="mechanism"><a href="/media/articles/article-microwave-heating/mechanism-01.svg" target="_blank" rel="noopener noreferrer" aria-label="Відкрити схему у повному розмірі"><img src="/media/articles/article-microwave-heating/mechanism-01.svg" alt="Енергія поля нагріває їжу. Мікрохвилі поглинаються їжею неоднаково. Плями показують умовну нерівномірність нагрівання, а не виміряну карту температур." width="600" height="500" loading="lazy" /></a><figcaption>Мікрохвилі поглинаються їжею неоднаково. Плями показують умовну нерівномірність нагрівання, а не виміряну карту температур. Натисни на схему, щоб роздивитися її у повному розмірі.</figcaption></figure>
 
 ## Від магнетрона до кухонного приладу
 

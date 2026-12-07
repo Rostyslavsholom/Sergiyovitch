@@ -42,6 +42,10 @@ assetCredits:
     rightsApproved: true
     generated: true
     generationTool: built-in image_gen
+  - file: mechanism-01.svg
+    credit: Власна навчальна схема до пояснення статті; не фотографія, не вимірювання.
+    rightsApproved: true
+    generated: false
 publishedAt: 2026-12-07
 ---
 
@@ -53,6 +57,8 @@ publishedAt: 2026-12-07
 
 У дослідженнях Томаса Ґіловіча та колег учасники переоцінювали, наскільки помітними для оточення були їхні дії або вигляд. Це групова закономірність у певних умовах, а не правило для кожної зустрічі.
 
+
+<figure class="article-visual" data-editorial-insert="mechanism"><a href="/media/articles/article-spotlight-effect/mechanism-01.svg" target="_blank" rel="noopener noreferrer" aria-label="Відкрити схему у повному розмірі"><img src="/media/articles/article-spotlight-effect/mechanism-01.svg" alt="Твій фокус не дорівнює чужому. Яскравий круг позначає власне переживання. Інші люди мають свої справи й фокуси уваги; малюнок не стверджує, що ніхто нічого не помічає." width="600" height="500" loading="lazy" /></a><figcaption>Яскравий круг позначає власне переживання. Інші люди мають свої справи й фокуси уваги; малюнок не стверджує, що ніхто нічого не помічає. Натисни на схему, щоб роздивитися її у повному розмірі.</figcaption></figure>
 
 ## Що показала незручна футболка
 

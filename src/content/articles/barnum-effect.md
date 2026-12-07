@@ -42,6 +42,10 @@ assetCredits:
     rightsApproved: true
     generated: true
     generationTool: built-in image_gen
+  - file: mechanism-01.svg
+    credit: Власна навчальна схема до пояснення статті; не фотографія, не вимірювання.
+    rightsApproved: true
+    generated: false
 publishedAt: 2026-12-07
 ---
 
@@ -53,6 +57,8 @@ publishedAt: 2026-12-07
 
 Фраза про прагнення визнання може здатися дуже конкретною, якщо одразу згадати недавню розмову. Інша людина прочитає ті самі слова й знайде зовсім інший приклад.
 
+
+<figure class="article-visual" data-editorial-insert="mechanism"><a href="/media/articles/article-barnum-effect/mechanism-01.svg" target="_blank" rel="noopener noreferrer" aria-label="Відкрити схему у повному розмірі"><img src="/media/articles/article-barnum-effect/mechanism-01.svg" alt="Одна фраза — багато читачів. Однаковий загальний опис може здаватися особистим різним людям. Схема не вимірює точність психологічних тестів." width="600" height="500" loading="lazy" /></a><figcaption>Однаковий загальний опис може здаватися особистим різним людям. Схема не вимірює точність психологічних тестів. Натисни на схему, щоб роздивитися її у повному розмірі.</figcaption></figure>
 
 ## Чому суперечливий опис теж підходить
 

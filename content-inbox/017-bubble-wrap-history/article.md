@@ -42,6 +42,10 @@ assetCredits:
     rightsApproved: true
     generated: true
     generationTool: built-in image_gen
+  - file: mechanism-01.svg
+    credit: Власна навчальна схема до пояснення статті; не фотографія, не вимірювання.
+    rightsApproved: true
+    generated: false
 publishedAt: 2026-12-07
 ---
 
@@ -53,6 +57,8 @@ publishedAt: 2026-12-07
 
 Між стінками пластикової комірки замкнене повітря. Коли на упаковку тиснуть, комірки деформуються. Це допомагає розподіляти навантаження та пом’якшувати короткі удари, а не передавати їх безпосередньо крихкому предмету.
 
+
+<figure class="article-visual" data-editorial-insert="mechanism"><a href="/media/articles/article-bubble-wrap-history/mechanism-01.svg" target="_blank" rel="noopener noreferrer" aria-label="Відкрити схему у повному розмірі"><img src="/media/articles/article-bubble-wrap-history/mechanism-01.svg" alt="Повітряний прошарок у посилці. Комірки плівки відділяють предмет від стінки й деформуються під навантаженням. Схема не обіцяє захисту від будь-якого удару." width="600" height="500" loading="lazy" /></a><figcaption>Комірки плівки відділяють предмет від стінки й деформуються під навантаженням. Схема не обіцяє захисту від будь-якого удару. Натисни на схему, щоб роздивитися її у повному розмірі.</figcaption></figure>
 
 ## Упаковка має зупиняти удар поступово
 

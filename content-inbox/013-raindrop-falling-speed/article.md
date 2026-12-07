@@ -42,6 +42,10 @@ assetCredits:
     rightsApproved: true
     generated: true
     generationTool: built-in image_gen
+  - file: mechanism-01.svg
+    credit: Власна навчальна схема до пояснення статті; не фотографія, не вимірювання.
+    rightsApproved: true
+    generated: false
 publishedAt: 2026-12-07
 ---
 
@@ -53,6 +57,8 @@ publishedAt: 2026-12-07
 
 За даними NASA, у спокійному повітрі найбільші дощові краплі можуть досягати приблизно десяти метрів за секунду. Дрібні падають повільніше. У реальній атмосфері висхідні потоки можуть навіть утримувати краплі вгорі.
 
+
+<figure class="article-visual" data-editorial-insert="mechanism"><a href="/media/articles/article-raindrop-falling-speed/mechanism-01.svg" target="_blank" rel="noopener noreferrer" aria-label="Відкрити схему у повному розмірі"><img src="/media/articles/article-raindrop-falling-speed/mechanism-01.svg" alt="Чому падіння не прискорюється вічно. На усталеній швидкості сила опору повітря врівноважує силу тяжіння. Довжини стрілок тут не вимірювання; форма краплі умовна." width="600" height="500" loading="lazy" /></a><figcaption>На усталеній швидкості сила опору повітря врівноважує силу тяжіння. Довжини стрілок тут не вимірювання; форма краплі умовна. Натисни на схему, щоб роздивитися її у повному розмірі.</figcaption></figure>
 
 ## Поверхневий натяг проти повітря
 

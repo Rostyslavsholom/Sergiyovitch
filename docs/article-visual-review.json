@@ -1,0 +1,595 @@
+{
+  "reviewedOn": "2026-12-07",
+  "articles": 60,
+  "newDiagrams": 48,
+  "report": [
+    {
+      "bundle": "001-wd40",
+      "title": "WD-40: що це насправді і чому він працює?",
+      "added": false,
+      "images": [
+        "/media/articles/article-wd40/illustration-01.webp"
+      ],
+      "proseUnchanged": true
+    },
+    {
+      "bundle": "002-octopus",
+      "title": "Чому у восьминога три серця і синя кров?",
+      "added": false,
+      "images": [
+        "/media/articles/article-octopus/circulation.svg",
+        "/media/articles/article-octopus/illustration-01.webp"
+      ],
+      "proseUnchanged": true
+    },
+    {
+      "bundle": "003-music-memory",
+      "title": "Чому знайома пісня миттєво повертає тебе в минуле?",
+      "added": false,
+      "images": [
+        "/media/articles/article-music/illustration-01.webp"
+      ],
+      "proseUnchanged": true
+    },
+    {
+      "bundle": "004-instant-coffee",
+      "title": "Як роблять розчинну каву?",
+      "added": true,
+      "images": [
+        "/media/articles/article-instant-coffee/mechanism-01.svg"
+      ],
+      "proseUnchanged": true
+    },
+    {
+      "bundle": "005-round-manhole-covers",
+      "title": "Чому кришки люків круглі?",
+      "added": false,
+      "images": [
+        "/media/articles/article-round-manhole-covers/diagram-02.svg"
+      ],
+      "proseUnchanged": true
+    },
+    {
+      "bundle": "006-escalator-grooves",
+      "title": "Навіщо сходинкам ескалатора борозни?",
+      "added": true,
+      "diagram": "Як сходинка проходить гребінку",
+      "images": [
+        "/media/articles/article-escalator-grooves/mechanism-01.svg"
+      ],
+      "proseUnchanged": true
+    },
+    {
+      "bundle": "007-water-freezes-expands",
+      "title": "Чому вода розширюється, коли замерзає?",
+      "added": false,
+      "images": [
+        "/media/articles/article-water-freezes-expands/diagram-02.svg"
+      ],
+      "proseUnchanged": true
+    },
+    {
+      "bundle": "008-fuel-nozzle-shutoff",
+      "title": "Як заправний пістолет розуміє, що бак повний?",
+      "added": false,
+      "images": [
+        "/media/articles/article-fuel-nozzle-shutoff/nozzle-shutoff.svg"
+      ],
+      "proseUnchanged": true
+    },
+    {
+      "bundle": "009-embossed-bank-cards",
+      "title": "Навіщо банківським карткам робили випуклі цифри?",
+      "added": true,
+      "diagram": "Рельєф залишає відбиток",
+      "images": [
+        "/media/articles/article-embossed-bank-cards/mechanism-01.svg"
+      ],
+      "proseUnchanged": true
+    },
+    {
+      "bundle": "010-why-tires-black",
+      "title": "Чому автомобільні шини чорні?",
+      "added": true,
+      "diagram": "Наповнювач усередині гуми",
+      "images": [
+        "/media/articles/article-why-tires-black/mechanism-01.svg"
+      ],
+      "proseUnchanged": true
+    },
+    {
+      "bundle": "011-seatbelt-locking",
+      "title": "Чому ремінь безпеки блокується від різкого руху?",
+      "added": true,
+      "diagram": "Котушка, зубці й фіксатор",
+      "images": [
+        "/media/articles/article-seatbelt-locking/mechanism-01.svg"
+      ],
+      "proseUnchanged": true
+    },
+    {
+      "bundle": "012-ocean-blue",
+      "title": "Чому море синє?",
+      "added": false,
+      "images": [
+        "/media/articles/article-ocean-blue/diagram-02.svg"
+      ],
+      "proseUnchanged": true
+    },
+    {
+      "bundle": "013-raindrop-falling-speed",
+      "title": "Чому краплі дощу не розганяються безкінечно?",
+      "added": true,
+      "diagram": "Чому падіння не прискорюється вічно",
+      "images": [
+        "/media/articles/article-raindrop-falling-speed/mechanism-01.svg"
+      ],
+      "proseUnchanged": true
+    },
+    {
+      "bundle": "014-orange-carrots",
+      "title": "Чому морква помаранчева?",
+      "added": true,
+      "diagram": "Колір моркви буває різним",
+      "images": [
+        "/media/articles/article-orange-carrots/mechanism-01.svg"
+      ],
+      "proseUnchanged": true
+    },
+    {
+      "bundle": "015-leaning-tower-pisa",
+      "title": "Чому нахилилася Пізанська вежа?",
+      "added": true,
+      "diagram": "Осідання під двома боками",
+      "images": [
+        "/media/articles/article-leaning-tower-pisa/mechanism-01.svg"
+      ],
+      "proseUnchanged": true
+    },
+    {
+      "bundle": "016-microwave-heating",
+      "title": "Як мікрохвильовка нагріває їжу?",
+      "added": true,
+      "diagram": "Енергія поля нагріває їжу",
+      "images": [
+        "/media/articles/article-microwave-heating/mechanism-01.svg"
+      ],
+      "proseUnchanged": true
+    },
+    {
+      "bundle": "017-bubble-wrap-history",
+      "title": "Як бульбашкова плівка стала упаковкою?",
+      "added": true,
+      "diagram": "Повітряний прошарок у посилці",
+      "images": [
+        "/media/articles/article-bubble-wrap-history/mechanism-01.svg"
+      ],
+      "proseUnchanged": true
+    },
+    {
+      "bundle": "018-qr-code",
+      "title": "Як QR-код знаходить сам себе на зображенні?",
+      "added": false,
+      "images": [
+        "/media/articles/article-qr-code/diagram-02.svg"
+      ],
+      "proseUnchanged": true
+    },
+    {
+      "bundle": "019-barcode",
+      "title": "Що зчитує каса зі штрихкоду?",
+      "added": true,
+      "diagram": "Штрихи ведуть до запису в базі",
+      "images": [
+        "/media/articles/article-barcode/mechanism-01.svg"
+      ],
+      "proseUnchanged": true
+    },
+    {
+      "bundle": "020-superglue",
+      "title": "Чому суперклей так швидко схоплюється?",
+      "added": true,
+      "diagram": "Від окремих молекул до ланцюга",
+      "images": [
+        "/media/articles/article-superglue/mechanism-01.svg"
+      ],
+      "proseUnchanged": true
+    },
+    {
+      "bundle": "021-hexagonal-honeycomb",
+      "title": "Чому бджолині стільники шестикутні?",
+      "added": false,
+      "images": [
+        "/media/articles/article-hexagonal-honeycomb/diagram-02.svg"
+      ],
+      "proseUnchanged": true
+    },
+    {
+      "bundle": "022-speed-of-light-limit",
+      "title": "Чому швидкість світла є межею?",
+      "added": true,
+      "diagram": "Межа для тіла з масою",
+      "images": [
+        "/media/articles/article-speed-of-light-limit/mechanism-01.svg"
+      ],
+      "proseUnchanged": true
+    },
+    {
+      "bundle": "023-black-hole-observation",
+      "title": "Як можна побачити чорну діру?",
+      "added": true,
+      "diagram": "Бачимо оточення, не саму діру",
+      "images": [
+        "/media/articles/article-black-hole-observation/mechanism-01.svg"
+      ],
+      "proseUnchanged": true
+    },
+    {
+      "bundle": "024-living-soil",
+      "title": "Що означає «ґрунт живий»?",
+      "added": true,
+      "diagram": "Обіг під поверхнею ґрунту",
+      "images": [
+        "/media/articles/article-living-soil/mechanism-01.svg"
+      ],
+      "proseUnchanged": true
+    },
+    {
+      "bundle": "025-pareidolia",
+      "title": "Чому ми бачимо обличчя у випадкових речах?",
+      "added": true,
+      "diagram": "Знайомий образ із двох кіл",
+      "images": [
+        "/media/articles/article-pareidolia/mechanism-01.svg"
+      ],
+      "proseUnchanged": true
+    },
+    {
+      "bundle": "026-inattentional-blindness",
+      "title": "Як можна не помітити очевидного?",
+      "added": true,
+      "diagram": "Увага виділяє частину сцени",
+      "images": [
+        "/media/articles/article-inattentional-blindness/mechanism-01.svg"
+      ],
+      "proseUnchanged": true
+    },
+    {
+      "bundle": "027-survivorship-bias",
+      "title": "Що приховують історії успіху?",
+      "added": true,
+      "diagram": "Хто зник із вибірки",
+      "images": [
+        "/media/articles/article-survivorship-bias/mechanism-01.svg"
+      ],
+      "proseUnchanged": true
+    },
+    {
+      "bundle": "028-barnum-effect",
+      "title": "Чому загальний опис здається написаним саме про тебе?",
+      "added": true,
+      "diagram": "Одна фраза — багато читачів",
+      "images": [
+        "/media/articles/article-barnum-effect/mechanism-01.svg"
+      ],
+      "proseUnchanged": true
+    },
+    {
+      "bundle": "029-spotlight-effect",
+      "title": "Чому здається, що всі помітили твою помилку?",
+      "added": true,
+      "diagram": "Твій фокус не дорівнює чужому",
+      "images": [
+        "/media/articles/article-spotlight-effect/mechanism-01.svg"
+      ],
+      "proseUnchanged": true
+    },
+    {
+      "bundle": "030-recorded-voice",
+      "title": "Чому власний голос на записі звучить незвично?",
+      "added": true,
+      "diagram": "Два шляхи, якими чуєш себе",
+      "images": [
+        "/media/articles/article-recorded-voice/mechanism-01.svg"
+      ],
+      "proseUnchanged": true
+    },
+    {
+      "bundle": "031-cocktail-party-effect",
+      "title": "Як ми чуємо своє ім’я серед шуму?",
+      "added": true,
+      "diagram": "Звуки змішуються — увага обирає",
+      "images": [
+        "/media/articles/article-cocktail-party-effect/mechanism-01.svg"
+      ],
+      "proseUnchanged": true
+    },
+    {
+      "bundle": "032-confirmation-bias",
+      "title": "Чому ми охочіше помічаємо докази своєї правоти?",
+      "added": true,
+      "diagram": "Вибір доказів може бути нерівним",
+      "images": [
+        "/media/articles/article-confirmation-bias/mechanism-01.svg"
+      ],
+      "proseUnchanged": true
+    },
+    {
+      "bundle": "033-qwerty-keyboard",
+      "title": "Звідки взялася розкладка QWERTY?",
+      "added": true,
+      "diagram": "Клавіша рухала важіль",
+      "images": [
+        "/media/articles/article-qwerty-keyboard/mechanism-01.svg"
+      ],
+      "proseUnchanged": true
+    },
+    {
+      "bundle": "034-airplane-windows",
+      "title": "Чому в літаках заокруглені вікна?",
+      "added": false,
+      "images": [
+        "/media/articles/article-airplane-windows/diagram-02.svg"
+      ],
+      "proseUnchanged": true
+    },
+    {
+      "bundle": "035-white-airplanes",
+      "title": "Чому пасажирські літаки часто білі?",
+      "added": true,
+      "diagram": "Світла поверхня відбиває світло",
+      "images": [
+        "/media/articles/article-white-airplanes/mechanism-01.svg"
+      ],
+      "proseUnchanged": true
+    },
+    {
+      "bundle": "036-airplane-food",
+      "title": "Чому їжа в літаку смакує інакше?",
+      "added": true,
+      "diagram": "У польоті змінюється сприйняття",
+      "images": [
+        "/media/articles/article-airplane-food/mechanism-01.svg"
+      ],
+      "proseUnchanged": true
+    },
+    {
+      "bundle": "037-octane-rating",
+      "title": "Що насправді означає октанове число?",
+      "added": true,
+      "diagram": "Іскра й детонація — різне",
+      "images": [
+        "/media/articles/article-octane-rating/mechanism-01.svg"
+      ],
+      "proseUnchanged": true
+    },
+    {
+      "bundle": "038-tire-pressure",
+      "title": "Де шукати правильний тиск у шинах?",
+      "added": true,
+      "diagram": "Табличка авто, а не цифра на шині",
+      "images": [
+        "/media/articles/article-tire-pressure/mechanism-01.svg"
+      ],
+      "proseUnchanged": true
+    },
+    {
+      "bundle": "039-antifreeze-color",
+      "title": "Чи можна обирати антифриз за кольором?",
+      "added": true,
+      "diagram": "Колір не замінює допуск",
+      "images": [
+        "/media/articles/article-antifreeze-color/mechanism-01.svg"
+      ],
+      "proseUnchanged": true
+    },
+    {
+      "bundle": "040-air-recirculation",
+      "title": "Коли потрібна рециркуляція повітря в авто?",
+      "added": true,
+      "diagram": "Повітря може рухатися різними шляхами",
+      "images": [
+        "/media/articles/article-air-recirculation/mechanism-01.svg"
+      ],
+      "proseUnchanged": true
+    },
+    {
+      "bundle": "041-inverter-air-conditioner",
+      "title": "Чим інверторний кондиціонер відрізняється від звичайного?",
+      "added": true,
+      "diagram": "Кондиціонер переносить тепло",
+      "images": [
+        "/media/articles/article-inverter-air-conditioner/mechanism-01.svg"
+      ],
+      "proseUnchanged": true
+    },
+    {
+      "bundle": "042-powerbank-capacity",
+      "title": "Чому ємність павербанка не дорівнює заряду телефона?",
+      "added": false,
+      "images": [
+        "/media/articles/article-powerbank-capacity/diagram-02.svg"
+      ],
+      "proseUnchanged": true
+    },
+    {
+      "bundle": "043-overnight-phone-charging",
+      "title": "Що відбувається, коли телефон заряджається всю ніч?",
+      "added": true,
+      "diagram": "Заряджання має керування",
+      "images": [
+        "/media/articles/article-overnight-phone-charging/mechanism-01.svg"
+      ],
+      "proseUnchanged": true
+    },
+    {
+      "bundle": "044-lifepo4-agm",
+      "title": "LiFePO4 та AGM: чим відрізняються акумулятори?",
+      "added": true,
+      "diagram": "Батарея — частина системи",
+      "images": [
+        "/media/articles/article-lifepo4-agm/mechanism-01.svg"
+      ],
+      "proseUnchanged": true
+    },
+    {
+      "bundle": "045-flight-recorder",
+      "title": "Чому «чорна скринька» літака помаранчева?",
+      "added": true,
+      "diagram": "Два типи запису доповнюються",
+      "images": [
+        "/media/articles/article-flight-recorder/mechanism-01.svg"
+      ],
+      "proseUnchanged": true
+    },
+    {
+      "bundle": "046-brown-white-sugar",
+      "title": "Чим коричневий цукор відрізняється від білого?",
+      "added": true,
+      "diagram": "Меляса змінює властивості цукру",
+      "images": [
+        "/media/articles/article-brown-white-sugar/mechanism-01.svg"
+      ],
+      "proseUnchanged": true
+    },
+    {
+      "bundle": "047-pink-salt",
+      "title": "Чому гімалайська сіль рожева?",
+      "added": true,
+      "diagram": "Кристал, домішки й маркування",
+      "images": [
+        "/media/articles/article-pink-salt/mechanism-01.svg"
+      ],
+      "proseUnchanged": true
+    },
+    {
+      "bundle": "048-soap-cleaning",
+      "title": "Як звичайне мило змиває жир?",
+      "added": true,
+      "diagram": "Як мило оточує жир",
+      "images": [
+        "/media/articles/article-soap-cleaning/mechanism-01.svg"
+      ],
+      "proseUnchanged": true
+    },
+    {
+      "bundle": "049-bread-fridge",
+      "title": "Чому хліб у холодильнику швидше черствіє?",
+      "added": true,
+      "diagram": "Черствіння — не лише висихання",
+      "images": [
+        "/media/articles/article-bread-fridge/mechanism-01.svg"
+      ],
+      "proseUnchanged": true
+    },
+    {
+      "bundle": "050-mushrooms",
+      "title": "Чи можна мити печериці перед смаженням?",
+      "added": true,
+      "diagram": "Вода на поверхні й на пательні",
+      "images": [
+        "/media/articles/article-mushrooms/mechanism-01.svg"
+      ],
+      "proseUnchanged": true
+    },
+    {
+      "bundle": "051-defrost-meat",
+      "title": "Як безпечно розморожувати м’ясо?",
+      "added": true,
+      "diagram": "Три різні способи розморожування",
+      "images": [
+        "/media/articles/article-defrost-meat/mechanism-01.svg"
+      ],
+      "proseUnchanged": true
+    },
+    {
+      "bundle": "052-washing-raw-chicken",
+      "title": "Чому сиру курку не радять мити?",
+      "added": true,
+      "diagram": "Бризки переносять забруднення",
+      "images": [
+        "/media/articles/article-washing-raw-chicken/mechanism-01.svg"
+      ],
+      "proseUnchanged": true
+    },
+    {
+      "bundle": "053-reboiling-water",
+      "title": "Що змінюється, коли воду кип’ятять повторно?",
+      "added": true,
+      "diagram": "Пара й нелеткі речовини",
+      "images": [
+        "/media/articles/article-reboiling-water/mechanism-01.svg"
+      ],
+      "proseUnchanged": true
+    },
+    {
+      "bundle": "054-flavor-and-smell",
+      "title": "Чому запах є частиною смаку?",
+      "added": true,
+      "diagram": "До аромату є шлях із рота",
+      "images": [
+        "/media/articles/article-flavor-and-smell/mechanism-01.svg"
+      ],
+      "proseUnchanged": true
+    },
+    {
+      "bundle": "055-food-canning-history",
+      "title": "Як консервування змінило зберігання їжі?",
+      "added": true,
+      "diagram": "Обробка й герметичність разом",
+      "images": [
+        "/media/articles/article-food-canning-history/mechanism-01.svg"
+      ],
+      "proseUnchanged": true
+    },
+    {
+      "bundle": "056-viking-helmets",
+      "title": "Чи носили вікінги рогаті шоломи?",
+      "added": true,
+      "diagram": "Знахідка й сценічний образ",
+      "images": [
+        "/media/articles/article-viking-helmets/mechanism-01.svg"
+      ],
+      "proseUnchanged": true
+    },
+    {
+      "bundle": "057-cleopatra-pyramids",
+      "title": "Клеопатра й піраміди: наскільки великою є історія Єгипту?",
+      "added": false,
+      "images": [
+        "/media/articles/article-cleopatra-pyramids/diagram-02.svg"
+      ],
+      "proseUnchanged": true
+    },
+    {
+      "bundle": "058-penicillin-discovery",
+      "title": "Як відкрили пеніцилін?",
+      "added": true,
+      "diagram": "Від спостереження до препарату",
+      "images": [
+        "/media/articles/article-penicillin-discovery/mechanism-01.svg"
+      ],
+      "proseUnchanged": true
+    },
+    {
+      "bundle": "059-great-stink-london",
+      "title": "Як Великий сморід змінив Лондон?",
+      "added": true,
+      "diagram": "Колектор об’єднує потоки",
+      "images": [
+        "/media/articles/article-great-stink-london/mechanism-01.svg"
+      ],
+      "proseUnchanged": true
+    },
+    {
+      "bundle": "060-stonehenge-stones",
+      "title": "Як досліджують перевезення каменів Стоунхенджа?",
+      "added": true,
+      "diagram": "Порода має набір підказок",
+      "images": [
+        "/media/articles/article-stonehenge-stones/mechanism-01.svg"
+      ],
+      "proseUnchanged": true
+    }
+  ]
+}

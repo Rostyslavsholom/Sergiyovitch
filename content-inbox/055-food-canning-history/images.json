@@ -22,5 +22,17 @@
       "layout": "compare"
     }
   ],
-  "editorApproved": true
+  "editorApproved": true,
+  "visuals": [
+    {
+      "file": "mechanism-01.svg",
+      "title": "Обробка й герметичність разом",
+      "alt": "Обробка й герметичність разом. Дві складові консервування: відповідна перевірена обробка продукту та захист від повторного забруднення. Це не рецепт домашнього консервування.",
+      "width": 600,
+      "height": 500,
+      "kind": "native-svg",
+      "editorApproved": true,
+      "rightsApproved": true
+    }
+  ]
 }

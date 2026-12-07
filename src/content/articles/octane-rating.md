@@ -42,6 +42,10 @@ assetCredits:
     rightsApproved: true
     generated: true
     generationTool: built-in image_gen
+  - file: mechanism-01.svg
+    credit: Власна навчальна схема до пояснення статті; не фотографія, не вимірювання.
+    rightsApproved: true
+    generated: false
 publishedAt: 2026-12-07
 ---
 
@@ -53,6 +57,8 @@ publishedAt: 2026-12-07
 
 Двигуни з різними конструкціями й налаштуваннями мають різні вимоги до пального. Деякі можуть використовувати вищу детонаційну стійкість для передбаченої виробником роботи.
 
+
+<figure class="article-visual" data-editorial-insert="mechanism"><a href="/media/articles/article-octane-rating/mechanism-01.svg" target="_blank" rel="noopener noreferrer" aria-label="Відкрити схему у повному розмірі"><img src="/media/articles/article-octane-rating/mechanism-01.svg" alt="Іскра й детонація — різне. Зліва — запланований початок згоряння від іскри. Справа — умовна додаткова ділянка самозаймання. Малюнок не є картою тиску в реальному двигуні." width="600" height="500" loading="lazy" /></a><figcaption>Зліва — запланований початок згоряння від іскри. Справа — умовна додаткова ділянка самозаймання. Малюнок не є картою тиску в реальному двигуні. Натисни на схему, щоб роздивитися її у повному розмірі.</figcaption></figure>
 
 ## Детонація не є другим словом для іскри
 

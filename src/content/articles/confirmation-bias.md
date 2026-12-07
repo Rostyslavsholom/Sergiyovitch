@@ -41,6 +41,10 @@ assetCredits:
     rightsApproved: true
     generated: true
     generationTool: built-in image_gen
+  - file: mechanism-01.svg
+    credit: Власна навчальна схема до пояснення статті; не фотографія, не вимірювання.
+    rightsApproved: true
+    generated: false
 publishedAt: 2026-12-07
 ---
 
@@ -52,6 +56,8 @@ publishedAt: 2026-12-07
 
 Це не означає, що кожен позитивний відгук неправдивий. Проблема у способі відбору: чи отримали критичні дані та інші пояснення таку саму можливість вплинути на висновок?
 
+
+<figure class="article-visual" data-editorial-insert="mechanism"><a href="/media/articles/article-confirmation-bias/mechanism-01.svg" target="_blank" rel="noopener noreferrer" aria-label="Відкрити схему у повному розмірі"><img src="/media/articles/article-confirmation-bias/mechanism-01.svg" alt="Вибір доказів може бути нерівним. Умовні повідомлення проходять крізь вибірковий фільтр. Колір показує ставлення до висновку, а не реальну істинність конкретних даних." width="600" height="500" loading="lazy" /></a><figcaption>Умовні повідомлення проходять крізь вибірковий фільтр. Колір показує ставлення до висновку, а не реальну істинність конкретних даних. Натисни на схему, щоб роздивитися її у повному розмірі.</figcaption></figure>
 
 ## Чому одного контрприкладу буває замало
 

@@ -22,5 +22,17 @@
       "layout": "flow"
     }
   ],
-  "editorApproved": true
+  "editorApproved": true,
+  "visuals": [
+    {
+      "file": "mechanism-01.svg",
+      "title": "Знайомий образ із двох кіл",
+      "alt": "Знайомий образ із двох кіл. У предметі не з’явилося обличчя. Знайоме розташування деталей може викликати враження очей і рота; це приклад сприйняття, а не тест.",
+      "width": 600,
+      "height": 500,
+      "kind": "native-svg",
+      "editorApproved": true,
+      "rightsApproved": true
+    }
+  ]
 }

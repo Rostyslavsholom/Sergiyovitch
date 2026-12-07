@@ -40,6 +40,10 @@ assetCredits:
     rightsApproved: true
     generated: true
     generationTool: built-in image_gen
+  - file: mechanism-01.svg
+    credit: Власна навчальна схема до пояснення статті; не фотографія, не вимірювання.
+    rightsApproved: true
+    generated: false
 publishedAt: 2026-12-07
 ---
 
@@ -51,6 +55,8 @@ publishedAt: 2026-12-07
 
 Ця тінь не є фотографією твердої поверхні чи просто чорною кулькою. Її вигляд пов’язаний із геометрією простору-часу та розподілом речовини навколо.
 
+
+<figure class="article-visual" data-editorial-insert="mechanism"><a href="/media/articles/article-black-hole-observation/mechanism-01.svg" target="_blank" rel="noopener noreferrer" aria-label="Відкрити схему у повному розмірі"><img src="/media/articles/article-black-hole-observation/mechanism-01.svg" alt="Бачимо оточення, не саму діру. Світле кільце й темна область у центрі — схематичне пояснення зображень EHT. Це не астрономічний знімок, карта яскравості або точна форма конкретного об’єкта." width="600" height="500" loading="lazy" /></a><figcaption>Світле кільце й темна область у центрі — схематичне пояснення зображень EHT. Це не астрономічний знімок, карта яскравості або точна форма конкретного об’єкта. Натисни на схему, щоб роздивитися її у повному розмірі.</figcaption></figure>
 
 ## Чому потрібні антени на різних континентах
 

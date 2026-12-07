@@ -42,6 +42,10 @@ assetCredits:
     rightsApproved: true
     generated: true
     generationTool: built-in image_gen
+  - file: mechanism-01.svg
+    credit: Власна навчальна схема до пояснення статті; не фотографія, не вимірювання.
+    rightsApproved: true
+    generated: false
 publishedAt: 2026-12-07
 ---
 
@@ -53,6 +57,8 @@ publishedAt: 2026-12-07
 
 Чим більше меляси, тим виразнішими можуть бути колір та аромат. Саме це цінують у рецептах, де потрібна певна текстура або насичений смаковий відтінок.
 
+
+<figure class="article-visual" data-editorial-insert="mechanism"><a href="/media/articles/article-brown-white-sugar/mechanism-01.svg" target="_blank" rel="noopener noreferrer" aria-label="Відкрити схему у повному розмірі"><img src="/media/articles/article-brown-white-sugar/mechanism-01.svg" alt="Меляса змінює властивості цукру. Умовні кристали без хімічного масштабу. Меляса впливає на колір, аромат і вологість; темніший колір не означає, що цукор перестав бути цукром." width="600" height="500" loading="lazy" /></a><figcaption>Умовні кристали без хімічного масштабу. Меляса впливає на колір, аромат і вологість; темніший колір не означає, що цукор перестав бути цукром. Натисни на схему, щоб роздивитися її у повному розмірі.</figcaption></figure>
 
 ## Чому заміна цукру змінює печиво
 

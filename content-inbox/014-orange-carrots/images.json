@@ -22,5 +22,17 @@
       "layout": "flow"
     }
   ],
-  "editorApproved": true
+  "editorApproved": true,
+  "visuals": [
+    {
+      "file": "mechanism-01.svg",
+      "title": "Колір моркви буває різним",
+      "alt": "Колір моркви буває різним. Умовні коренеплоди різних кольорів. Пігменти та спадкові відмінності разом із селекцією пояснюють різноманіття сортів; це не хронологічна шкала.",
+      "width": 600,
+      "height": 500,
+      "kind": "native-svg",
+      "editorApproved": true,
+      "rightsApproved": true
+    }
+  ]
 }

@@ -45,6 +45,10 @@ assetCredits:
     rightsApproved: true
     generated: true
     generationTool: built-in image_gen
+  - file: mechanism-01.svg
+    credit: Власна навчальна схема до пояснення статті; не фотографія, не вимірювання.
+    rightsApproved: true
+    generated: false
 publishedAt: 2026-12-07
 ---
 
@@ -56,6 +60,8 @@ publishedAt: 2026-12-07
 
 Криза прискорила політичні рішення щодо нової каналізації. Інженер Джозеф Базальгетт розробив систему великих перехоплювальних колекторів, які відводили стоки далі від центральної частини міста.
 
+
+<figure class="article-visual" data-editorial-insert="mechanism"><a href="/media/articles/article-great-stink-london/mechanism-01.svg" target="_blank" rel="noopener noreferrer" aria-label="Відкрити схему у повному розмірі"><img src="/media/articles/article-great-stink-london/mechanism-01.svg" alt="Колектор об’єднує потоки. Умовний план міської мережі: дрібні канали сходяться у великий колектор. Відведення стоків не тотожне їх повному очищенню; це не історична карта Лондона." width="600" height="500" loading="lazy" /></a><figcaption>Умовний план міської мережі: дрібні канали сходяться у великий колектор. Відведення стоків не тотожне їх повному очищенню; це не історична карта Лондона. Натисни на схему, щоб роздивитися її у повному розмірі.</figcaption></figure>
 
 ## Що означає «перехопити стоки»
 

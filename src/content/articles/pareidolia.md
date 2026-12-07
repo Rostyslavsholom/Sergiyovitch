@@ -40,6 +40,10 @@ assetCredits:
     rightsApproved: true
     generated: true
     generationTool: built-in image_gen
+  - file: mechanism-01.svg
+    credit: Власна навчальна схема до пояснення статті; не фотографія, не вимірювання.
+    rightsApproved: true
+    generated: false
 publishedAt: 2026-12-07
 ---
 
@@ -51,6 +55,8 @@ publishedAt: 2026-12-07
 
 У дослідженні UNSW обличчя в предметах залучали механізми сприйняття, пов’язані з обробкою справжніх облич. Це допомагає пояснити, чому нам ввижається не тільки форма, а й погляд або емоція.
 
+
+<figure class="article-visual" data-editorial-insert="mechanism"><a href="/media/articles/article-pareidolia/mechanism-01.svg" target="_blank" rel="noopener noreferrer" aria-label="Відкрити схему у повному розмірі"><img src="/media/articles/article-pareidolia/mechanism-01.svg" alt="Знайомий образ із двох кіл. У предметі не з’явилося обличчя. Знайоме розташування деталей може викликати враження очей і рота; це приклад сприйняття, а не тест." width="600" height="500" loading="lazy" /></a><figcaption>У предметі не з’явилося обличчя. Знайоме розташування деталей може викликати враження очей і рота; це приклад сприйняття, а не тест. Натисни на схему, щоб роздивитися її у повному розмірі.</figcaption></figure>
 
 ## Чому обличчя ніби має настрій
 

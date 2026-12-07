@@ -22,5 +22,17 @@
       "layout": "flow"
     }
   ],
-  "editorApproved": true
+  "editorApproved": true,
+  "visuals": [
+    {
+      "file": "mechanism-01.svg",
+      "title": "Одна фраза — багато читачів",
+      "alt": "Одна фраза — багато читачів. Однаковий загальний опис може здаватися особистим різним людям. Схема не вимірює точність психологічних тестів.",
+      "width": 600,
+      "height": 500,
+      "kind": "native-svg",
+      "editorApproved": true,
+      "rightsApproved": true
+    }
+  ]
 }

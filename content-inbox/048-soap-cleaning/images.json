@@ -22,5 +22,17 @@
       "layout": "flow"
     }
   ],
-  "editorApproved": true
+  "editorApproved": true,
+  "visuals": [
+    {
+      "file": "mechanism-01.svg",
+      "title": "Як мило оточує жир",
+      "alt": "Як мило оточує жир. Умовна міцела: частини молекул, що взаємодіють із жиром, спрямовані до нього, а водолюбні головки — назовні. Молекулярні розміри не в масштабі.",
+      "width": 600,
+      "height": 500,
+      "kind": "native-svg",
+      "editorApproved": true,
+      "rightsApproved": true
+    }
+  ]
 }

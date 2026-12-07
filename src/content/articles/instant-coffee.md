@@ -42,6 +42,10 @@ assetCredits:
     rightsApproved: true
     generated: true
     generationTool: built-in image_gen
+  - file: mechanism-01.svg
+    credit: Власна навчальна схема до пояснення статті; не фотографія, не вимірювання.
+    rightsApproved: true
+    generated: false
 ---
 
 У чашці розчинної кави немає загадкового замінника зерен. Це кава, яку вже заварили, а потім висушили. Коли ти додаєш воду, напій знову стає рідким.
@@ -52,6 +56,8 @@ assetCredits:
 
 За сублімаційного сушіння екстракт заморожують. У вакуумі лід переходить безпосередньо в пару, минаючи рідку фазу. Так отримують пористі гранули.
 
+
+<figure class="article-visual" data-editorial-insert="mechanism"><a href="/media/articles/article-instant-coffee/mechanism-01.svg" target="_blank" rel="noopener noreferrer" aria-label="Відкрити схему у повному розмірі"><img src="/media/articles/article-instant-coffee/mechanism-01.svg" alt="Каву спочатку заварюють. Розчинна кава походить із рідкого екстракту, відділеного від гущі. Сушіння прибирає воду; додана вода знову утворює напій." width="600" height="500" loading="lazy" /></a><figcaption>Розчинна кава походить із рідкого екстракту, відділеного від гущі. Сушіння прибирає воду; додана вода знову утворює напій. Натисни на схему, щоб роздивитися її у повному розмірі.</figcaption></figure>
 
 ## Чому гранули зникають без гущі
 

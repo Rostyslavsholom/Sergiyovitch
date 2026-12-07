@@ -42,6 +42,10 @@ assetCredits:
     rightsApproved: true
     generated: true
     generationTool: built-in image_gen
+  - file: mechanism-01.svg
+    credit: Власна навчальна схема до пояснення статті; не фотографія, не вимірювання.
+    rightsApproved: true
+    generated: false
 publishedAt: 2026-12-07
 ---
 
@@ -53,6 +57,8 @@ publishedAt: 2026-12-07
 
 Захищений блок пам’яті розраховують на важкі умови, але жоден пристрій не є невразливим. Знайти корпус, отримати дані й правильно їх витлумачити — різні етапи роботи.
 
+
+<figure class="article-visual" data-editorial-insert="mechanism"><a href="/media/articles/article-flight-recorder/mechanism-01.svg" target="_blank" rel="noopener noreferrer" aria-label="Відкрити схему у повному розмірі"><img src="/media/articles/article-flight-recorder/mechanism-01.svg" alt="Два типи запису доповнюються. Помаранчеві корпуси умовні. Параметри польоту та звук у кабіні допомагають відновлювати спільну послідовність подій; вони можуть бути в різних або комбінованих пристроях." width="600" height="500" loading="lazy" /></a><figcaption>Помаранчеві корпуси умовні. Параметри польоту та звук у кабіні допомагають відновлювати спільну послідовність подій; вони можуть бути в різних або комбінованих пристроях. Натисни на схему, щоб роздивитися її у повному розмірі.</figcaption></figure>
 
 ## Як до даних додали голоси
 
