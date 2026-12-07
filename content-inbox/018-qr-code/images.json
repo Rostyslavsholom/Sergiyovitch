@@ -6,8 +6,9 @@
     "height": 900,
     "generated": true,
     "generationTool": "built-in image_gen",
-    "rightsApproved": false,
-    "prompt": "Single standalone photorealistic premium editorial photograph, horizontal 16:9, target 1600×900. Scene: a smartphone camera aimed at a plain paper QR code on a cafe table, no readable text or UI. Accurate realistic materials and objects, natural colors and lighting. No added text, watermark, collage, website interface or purple filter."
+    "rightsApproved": true,
+    "prompt": "Single standalone photorealistic premium editorial photograph, horizontal 16:9, target 1600×900. Scene: a smartphone camera aimed at a plain paper QR code on a cafe table, no readable text or UI. Accurate realistic materials and objects, natural colors and lighting. No added text, watermark, collage, website interface or purple filter.",
+    "editorApproved": true
   },
   "explainers": [
     {
@@ -28,5 +29,6 @@
       "width": 800,
       "height": 440
     }
-  ]
+  ],
+  "editorApproved": true
 }

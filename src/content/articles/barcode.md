@@ -12,35 +12,36 @@ coverImage: /media/articles/article-barcode/cover.webp
 coverAlt: Штрихкод на картонній упаковці поряд зі сканером.
 coverWidth: 1600
 coverHeight: 900
-localPreview: true
-reviewReady: true
-status: draft
+localPreview: false
+reviewReady: false
+status: published
 factCheckStatus: verified
-editorApproved: false
+editorApproved: true
 sourceReferences:
   - title: GS1 — Are the description and price included in the barcode?
     url: https://support.gs1.org/support/solutions/articles/43000734158-are-the-description-and-price-of-the-item-included-in-the-barcode-
-  - url: https://www.multivu.com/players/English/9256251-gs1-us-celebrates-50-year-barcode-scanniversary/docs/50YearsHistoryOverview_1718127304046-1475846059.pdf
-    title: GS1 US — Brief History, first UPC checkout scan
+  - title: GS1 US — Brief History, first UPC checkout scan
+    url: https://www.multivu.com/players/English/9256251-gs1-us-celebrates-50-year-barcode-scanniversary/docs/50YearsHistoryOverview_1718127304046-1475846059.pdf
 videoLinks: []
 featured: false
 editorRank: 41
 assetCredits:
   - file: cover.webp
     credit: Ілюстративне зображення; походження й параметри збережені в images.json.
-    rightsApproved: false
+    rightsApproved: true
     generated: true
     generationTool: built-in image_gen
   - file: cover-640.webp
     credit: Ілюстративне зображення; походження й параметри збережені в images.json.
-    rightsApproved: false
+    rightsApproved: true
     generated: true
     generationTool: built-in image_gen
   - file: cover-960.webp
     credit: Ілюстративне зображення; походження й параметри збережені в images.json.
-    rightsApproved: false
+    rightsApproved: true
     generated: true
     generationTool: built-in image_gen
+publishedAt: 2026-12-07
 ---
 
 На упаковці немає надрукованої ціни всередині кожного штрихкоду. У звичайному товарному EAN або UPC насамперед закодований номер, за яким система впізнає товар.

@@ -5,7 +5,7 @@
   "originalSha256": "742025b43d874303ece9d2264a3e0406ba2a2dd5e4ce65d577aad6b151f9af54",
   "reviewedOn": "2026-12-07",
   "changeNote": "Суттєва переробка: замість політичної поляризації й універсальних тверджень про алгоритми — нейтральне пояснення когнітивного упередження на побутовому прикладі.",
-  "ownerApprovalPending": true,
+  "ownerApprovalPending": false,
   "sources": [
     {
       "title": "APA Dictionary of Psychology — Confirmation bias",
@@ -19,7 +19,7 @@
     "proseCharacters": 1969,
     "proseWords": 264,
     "readingMinutes": 2,
-    "ownerApprovalPending": true,
+    "ownerApprovalPending": false,
     "changeNote": "Розкрито тему: Чому одного контрприкладу буває замало. Додано тематичну схему. Текст і підписи перевіряються окремо; попередню редакцію збережено.",
     "sources": [
       {
@@ -28,5 +28,11 @@
       }
     ],
     "bodySha256": "f6fd209347030f7cc421a61c7b2abb49f2e598dae3d179b8811aacb94f83d1cf"
+  },
+  "publication": {
+    "publishedOn": "2026-12-07",
+    "ownerApproved": true,
+    "approval": "Власник прямо доручив перенести всі тексти та картинки й зробити публічний сайт придатним до використання.",
+    "bodySha256": "10305908f1f632b4c938f4a1df34f8979ac91e47765740df28de3f1048fc07bd"
   }
 }

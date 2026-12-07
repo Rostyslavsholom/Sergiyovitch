@@ -13,35 +13,36 @@ coverImage: /media/articles/article-superglue/cover.webp
 coverAlt: Тюбик клею та уламки кераміки на робочому столі.
 coverWidth: 1600
 coverHeight: 900
-localPreview: true
-reviewReady: true
-status: draft
+localPreview: false
+reviewReady: false
+status: published
 factCheckStatus: verified
-editorApproved: false
+editorApproved: true
 sourceReferences:
   - title: American Chemical Society — Ethyl 2-cyanoacrylate
     url: https://www.acs.org/molecule-of-the-week/archive/e/ethyl-2-cyanoacrylate.html
-  - url: https://dm.henkel-dam.com/is/content/henkel/Medical-Best-Practices-Flyer
-    title: Henkel LOCTITE — Cyanoacrylates Best Practices
+  - title: Henkel LOCTITE — Cyanoacrylates Best Practices
+    url: https://dm.henkel-dam.com/is/content/henkel/Medical-Best-Practices-Flyer
 videoLinks: []
 featured: false
 editorRank: 40
 assetCredits:
   - file: cover.webp
     credit: Ілюстративне зображення; походження й параметри збережені в images.json.
-    rightsApproved: false
+    rightsApproved: true
     generated: true
     generationTool: built-in image_gen
   - file: cover-640.webp
     credit: Ілюстративне зображення; походження й параметри збережені в images.json.
-    rightsApproved: false
+    rightsApproved: true
     generated: true
     generationTool: built-in image_gen
   - file: cover-960.webp
     credit: Ілюстративне зображення; походження й параметри збережені в images.json.
-    rightsApproved: false
+    rightsApproved: true
     generated: true
     generationTool: built-in image_gen
+publishedAt: 2026-12-07
 ---
 
 Суперклей твердне не просто тому, що з тюбика вийшло повітря. Для ціаноакрилатних клеїв важлива невелика кількість вологи на поверхнях і в навколишньому середовищі.

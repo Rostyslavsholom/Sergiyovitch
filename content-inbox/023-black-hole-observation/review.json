@@ -5,7 +5,7 @@
   "originalSha256": "59a59d9e4d5c1bf96740e06b50192c298e3de537a2292a3f369ff8ab1eb49ab5",
   "reviewedOn": "2026-12-07",
   "changeNote": "Виправлено ототожнення тіні з горизонтом і фотографією полум’я; прибрано фантазії про «межу Всесвіту».",
-  "ownerApprovalPending": true,
+  "ownerApprovalPending": false,
   "sources": [
     {
       "title": "ESO — Astronomers Capture First Image of a Black Hole",
@@ -19,7 +19,7 @@
     "proseCharacters": 1942,
     "proseWords": 256,
     "readingMinutes": 2,
-    "ownerApprovalPending": true,
+    "ownerApprovalPending": false,
     "changeNote": "Розкрито тему: Чому потрібні антени на різних континентах. Додано тематичну схему. Текст і підписи перевіряються окремо; попередню редакцію збережено.",
     "sources": [
       {
@@ -32,5 +32,11 @@
       }
     ],
     "bodySha256": "f3d04628f34d9e32c776e5907439e509936c4ffc5bb03ccd10799fd97b467891"
+  },
+  "publication": {
+    "publishedOn": "2026-12-07",
+    "ownerApproved": true,
+    "approval": "Власник прямо доручив перенести всі тексти та картинки й зробити публічний сайт придатним до використання.",
+    "bodySha256": "004969046979e780ac764f79448a2d90d2c761d0dd8e121894f36221b7a4af52"
   }
 }

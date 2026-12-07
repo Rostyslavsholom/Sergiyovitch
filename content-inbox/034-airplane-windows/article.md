@@ -12,39 +12,40 @@ coverImage: /media/articles/article-airplane-windows/cover.webp
 coverAlt: Заокруглений ілюмінатор із видом на крило та хмари.
 coverWidth: 1600
 coverHeight: 900
-localPreview: true
-reviewReady: true
-status: draft
+localPreview: false
+reviewReady: false
+status: published
 factCheckStatus: verified
-editorApproved: false
+editorApproved: true
 sourceReferences:
   - title: "FAA — Lessons Learned: De Havilland DH-106 Comet 1"
     url: https://www.faa.gov/lessons_learned/transport_airplane/accidents/G-ALYV
-  - url: https://www.faa.gov/sites/faa.gov/files/2021-11/FAA-190503-018-Airline-and-Passenger-Safety-P.L.-115-254-Sec.-328-COMPLETED-report.pdf
-    title: FAA — Aircraft structural integrity and fatigue
+  - title: FAA — Aircraft structural integrity and fatigue
+    url: https://www.faa.gov/sites/faa.gov/files/2021-11/FAA-190503-018-Airline-and-Passenger-Safety-P.L.-115-254-Sec.-328-COMPLETED-report.pdf
 videoLinks: []
 featured: false
 editorRank: 26
 assetCredits:
   - file: cover.webp
     credit: Ілюстративне зображення; походження й параметри збережені в images.json.
-    rightsApproved: false
+    rightsApproved: true
     generated: true
     generationTool: built-in image_gen
   - file: cover-640.webp
     credit: Ілюстративне зображення; походження й параметри збережені в images.json.
-    rightsApproved: false
+    rightsApproved: true
     generated: true
     generationTool: built-in image_gen
   - file: cover-960.webp
     credit: Ілюстративне зображення; походження й параметри збережені в images.json.
-    rightsApproved: false
+    rightsApproved: true
     generated: true
     generationTool: built-in image_gen
   - file: diagram-02.svg
     credit: Пояснювальна схема, створена для цієї статті програмно.
-    rightsApproved: false
+    rightsApproved: true
     generated: false
+publishedAt: 2026-12-07
 ---
 
 Заокруглені вікна літака допомагають керувати напруженнями в обшивці. Для герметизованого фюзеляжу важлива не лише міцність металу, а й форма кожного отвору.

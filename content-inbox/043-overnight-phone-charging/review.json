@@ -5,7 +5,7 @@
   "originalSha256": "edfa250c4cb53f6587ed3df46ef275c15b518db927713da476b2b1edd77a0ad2",
   "reviewedOn": "2026-12-07",
   "changeNote": "Прибрано абсолютну гарантію безпеки, вигаданий єдиний режим BMS та неправильне узагальнення про старі телефони.",
-  "ownerApprovalPending": true,
+  "ownerApprovalPending": false,
   "sources": [
     {
       "title": "Apple Support — Charge the iPhone battery",
@@ -19,7 +19,7 @@
     "proseCharacters": 1979,
     "proseWords": 255,
     "readingMinutes": 2,
-    "ownerApprovalPending": true,
+    "ownerApprovalPending": false,
     "changeNote": "Розкрито тему: Для чого заряджання затримують біля 80%. Додано тематичну схему. Текст і підписи перевіряються окремо; попередню редакцію збережено.",
     "sources": [
       {
@@ -32,5 +32,11 @@
       }
     ],
     "bodySha256": "fcddbd85de00caae434757e0e7f6bbd29e11f7f633ecca34edff8a8fd7dc9b2c"
+  },
+  "publication": {
+    "publishedOn": "2026-12-07",
+    "ownerApproved": true,
+    "approval": "Власник прямо доручив перенести всі тексти та картинки й зробити публічний сайт придатним до використання.",
+    "bodySha256": "336347b68e73228245624549f6ac6c62ad2484649d366c8f26a2821564903b65"
   }
 }

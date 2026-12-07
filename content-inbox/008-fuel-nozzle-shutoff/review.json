@@ -5,7 +5,7 @@
   "originalSha256": "9d51f9c7796b0e2d04a25e0f6f676b73ea6b58a0653dce8d523b073e1fb71c16",
   "reviewedOn": "2026-12-07",
   "changeNote": "Прибрано жаргон і враження, що відсікання точно вимірює повний об’єм бака.",
-  "ownerApprovalPending": true,
+  "ownerApprovalPending": false,
   "sources": [
     {
       "title": "Husky — Pressure Activated/Interlock Nozzles",
@@ -19,7 +19,7 @@
     "proseCharacters": 1846,
     "proseWords": 247,
     "readingMinutes": 2,
-    "ownerApprovalPending": true,
+    "ownerApprovalPending": false,
     "changeNote": "Розкрито тему: Чому клацання не означає вимірювання бака. Додано тематичну схему. Текст і підписи перевіряються окремо; попередню редакцію збережено.",
     "sources": [
       {
@@ -32,5 +32,11 @@
       }
     ],
     "bodySha256": "9be65a1533b31435aee90bd23f0854df47e55af2e393fde48fb9fcde799525de"
+  },
+  "publication": {
+    "publishedOn": "2026-12-07",
+    "ownerApproved": true,
+    "approval": "Власник прямо доручив перенести всі тексти та картинки й зробити публічний сайт придатним до використання.",
+    "bodySha256": "ae6b88126d7c9f12b29f4fcaa5c818c0950c096817921d60028f449c01744a13"
   }
 }

@@ -1,0 +1,307 @@
+{
+  "publishedOn": "2026-12-07",
+  "site": "https://assured-coral-deer-16.hostingersite.com",
+  "ownerApproved": true,
+  "articles": [
+    {
+      "bundle": "001-wd40",
+      "stableId": "article-wd40",
+      "slug": "wd-40-how-it-works"
+    },
+    {
+      "bundle": "002-octopus",
+      "stableId": "article-octopus",
+      "slug": "octopus-three-hearts-blue-blood"
+    },
+    {
+      "bundle": "003-music-memory",
+      "stableId": "article-music",
+      "slug": "music-autobiographical-memory"
+    },
+    {
+      "bundle": "004-instant-coffee",
+      "stableId": "article-instant-coffee",
+      "slug": "instant-coffee"
+    },
+    {
+      "bundle": "005-round-manhole-covers",
+      "stableId": "article-round-manhole-covers",
+      "slug": "round-manhole-covers"
+    },
+    {
+      "bundle": "006-escalator-grooves",
+      "stableId": "article-escalator-grooves",
+      "slug": "escalator-grooves"
+    },
+    {
+      "bundle": "007-water-freezes-expands",
+      "stableId": "article-water-freezes-expands",
+      "slug": "water-freezes-expands"
+    },
+    {
+      "bundle": "008-fuel-nozzle-shutoff",
+      "stableId": "article-fuel-nozzle-shutoff",
+      "slug": "fuel-nozzle-shutoff"
+    },
+    {
+      "bundle": "009-embossed-bank-cards",
+      "stableId": "article-embossed-bank-cards",
+      "slug": "embossed-bank-cards"
+    },
+    {
+      "bundle": "010-why-tires-black",
+      "stableId": "article-why-tires-black",
+      "slug": "why-tires-black"
+    },
+    {
+      "bundle": "011-seatbelt-locking",
+      "stableId": "article-seatbelt-locking",
+      "slug": "seatbelt-locking"
+    },
+    {
+      "bundle": "012-ocean-blue",
+      "stableId": "article-ocean-blue",
+      "slug": "ocean-blue"
+    },
+    {
+      "bundle": "013-raindrop-falling-speed",
+      "stableId": "article-raindrop-falling-speed",
+      "slug": "raindrop-falling-speed"
+    },
+    {
+      "bundle": "014-orange-carrots",
+      "stableId": "article-orange-carrots",
+      "slug": "orange-carrots"
+    },
+    {
+      "bundle": "015-leaning-tower-pisa",
+      "stableId": "article-leaning-tower-pisa",
+      "slug": "leaning-tower-pisa"
+    },
+    {
+      "bundle": "016-microwave-heating",
+      "stableId": "article-microwave-heating",
+      "slug": "microwave-heating"
+    },
+    {
+      "bundle": "017-bubble-wrap-history",
+      "stableId": "article-bubble-wrap-history",
+      "slug": "bubble-wrap-history"
+    },
+    {
+      "bundle": "018-qr-code",
+      "stableId": "article-qr-code",
+      "slug": "qr-code"
+    },
+    {
+      "bundle": "019-barcode",
+      "stableId": "article-barcode",
+      "slug": "barcode"
+    },
+    {
+      "bundle": "020-superglue",
+      "stableId": "article-superglue",
+      "slug": "superglue"
+    },
+    {
+      "bundle": "021-hexagonal-honeycomb",
+      "stableId": "article-hexagonal-honeycomb",
+      "slug": "hexagonal-honeycomb"
+    },
+    {
+      "bundle": "022-speed-of-light-limit",
+      "stableId": "article-speed-of-light-limit",
+      "slug": "speed-of-light-limit"
+    },
+    {
+      "bundle": "023-black-hole-observation",
+      "stableId": "article-black-hole-observation",
+      "slug": "black-hole-observation"
+    },
+    {
+      "bundle": "024-living-soil",
+      "stableId": "article-living-soil",
+      "slug": "living-soil"
+    },
+    {
+      "bundle": "025-pareidolia",
+      "stableId": "article-pareidolia",
+      "slug": "pareidolia"
+    },
+    {
+      "bundle": "026-inattentional-blindness",
+      "stableId": "article-inattentional-blindness",
+      "slug": "inattentional-blindness"
+    },
+    {
+      "bundle": "027-survivorship-bias",
+      "stableId": "article-survivorship-bias",
+      "slug": "survivorship-bias"
+    },
+    {
+      "bundle": "028-barnum-effect",
+      "stableId": "article-barnum-effect",
+      "slug": "barnum-effect"
+    },
+    {
+      "bundle": "029-spotlight-effect",
+      "stableId": "article-spotlight-effect",
+      "slug": "spotlight-effect"
+    },
+    {
+      "bundle": "030-recorded-voice",
+      "stableId": "article-recorded-voice",
+      "slug": "recorded-voice"
+    },
+    {
+      "bundle": "031-cocktail-party-effect",
+      "stableId": "article-cocktail-party-effect",
+      "slug": "cocktail-party-effect"
+    },
+    {
+      "bundle": "032-confirmation-bias",
+      "stableId": "article-confirmation-bias",
+      "slug": "confirmation-bias"
+    },
+    {
+      "bundle": "033-qwerty-keyboard",
+      "stableId": "article-qwerty-keyboard",
+      "slug": "qwerty-keyboard"
+    },
+    {
+      "bundle": "034-airplane-windows",
+      "stableId": "article-airplane-windows",
+      "slug": "airplane-windows"
+    },
+    {
+      "bundle": "035-white-airplanes",
+      "stableId": "article-white-airplanes",
+      "slug": "white-airplanes"
+    },
+    {
+      "bundle": "036-airplane-food",
+      "stableId": "article-airplane-food",
+      "slug": "airplane-food"
+    },
+    {
+      "bundle": "037-octane-rating",
+      "stableId": "article-octane-rating",
+      "slug": "octane-rating"
+    },
+    {
+      "bundle": "038-tire-pressure",
+      "stableId": "article-tire-pressure",
+      "slug": "tire-pressure"
+    },
+    {
+      "bundle": "039-antifreeze-color",
+      "stableId": "article-antifreeze-color",
+      "slug": "antifreeze-color"
+    },
+    {
+      "bundle": "040-air-recirculation",
+      "stableId": "article-air-recirculation",
+      "slug": "air-recirculation"
+    },
+    {
+      "bundle": "041-inverter-air-conditioner",
+      "stableId": "article-inverter-air-conditioner",
+      "slug": "inverter-air-conditioner"
+    },
+    {
+      "bundle": "042-powerbank-capacity",
+      "stableId": "article-powerbank-capacity",
+      "slug": "powerbank-capacity"
+    },
+    {
+      "bundle": "043-overnight-phone-charging",
+      "stableId": "article-overnight-phone-charging",
+      "slug": "overnight-phone-charging"
+    },
+    {
+      "bundle": "044-lifepo4-agm",
+      "stableId": "article-lifepo4-agm",
+      "slug": "lifepo4-agm"
+    },
+    {
+      "bundle": "045-flight-recorder",
+      "stableId": "article-flight-recorder",
+      "slug": "flight-recorder"
+    },
+    {
+      "bundle": "046-brown-white-sugar",
+      "stableId": "article-brown-white-sugar",
+      "slug": "brown-white-sugar"
+    },
+    {
+      "bundle": "047-pink-salt",
+      "stableId": "article-pink-salt",
+      "slug": "pink-salt"
+    },
+    {
+      "bundle": "048-soap-cleaning",
+      "stableId": "article-soap-cleaning",
+      "slug": "soap-cleaning"
+    },
+    {
+      "bundle": "049-bread-fridge",
+      "stableId": "article-bread-fridge",
+      "slug": "bread-fridge"
+    },
+    {
+      "bundle": "050-mushrooms",
+      "stableId": "article-mushrooms",
+      "slug": "mushrooms"
+    },
+    {
+      "bundle": "051-defrost-meat",
+      "stableId": "article-defrost-meat",
+      "slug": "defrost-meat"
+    },
+    {
+      "bundle": "052-washing-raw-chicken",
+      "stableId": "article-washing-raw-chicken",
+      "slug": "washing-raw-chicken"
+    },
+    {
+      "bundle": "053-reboiling-water",
+      "stableId": "article-reboiling-water",
+      "slug": "reboiling-water"
+    },
+    {
+      "bundle": "054-flavor-and-smell",
+      "stableId": "article-flavor-and-smell",
+      "slug": "flavor-and-smell"
+    },
+    {
+      "bundle": "055-food-canning-history",
+      "stableId": "article-food-canning-history",
+      "slug": "food-canning-history"
+    },
+    {
+      "bundle": "056-viking-helmets",
+      "stableId": "article-viking-helmets",
+      "slug": "viking-helmets"
+    },
+    {
+      "bundle": "057-cleopatra-pyramids",
+      "stableId": "article-cleopatra-pyramids",
+      "slug": "cleopatra-pyramids"
+    },
+    {
+      "bundle": "058-penicillin-discovery",
+      "stableId": "article-penicillin-discovery",
+      "slug": "penicillin-discovery"
+    },
+    {
+      "bundle": "059-great-stink-london",
+      "stableId": "article-great-stink-london",
+      "slug": "great-stink-london"
+    },
+    {
+      "bundle": "060-stonehenge-stones",
+      "stableId": "article-stonehenge-stones",
+      "slug": "stonehenge-stones"
+    }
+  ]
+}

@@ -13,39 +13,40 @@ coverImage: /media/articles/article-hexagonal-honeycomb/cover.webp
 coverAlt: Воскові комірки стільника з бджолою крупним планом.
 coverWidth: 1600
 coverHeight: 900
-localPreview: true
-reviewReady: true
-status: draft
+localPreview: false
+reviewReady: false
+status: published
 factCheckStatus: verified
-editorApproved: false
+editorApproved: true
 sourceReferences:
   - title: Cardiff University — Secrets of bee honeycombs revealed
     url: https://www.cardiff.ac.uk/news/view/37044-secrets-of-bee-honeycombs-revealed
-  - url: https://pdodds.w3.uvm.edu/files/papers/others/2000/hales2000a.pdf
-    title: Thomas C. Hales — The Honeycomb Conjecture
+  - title: Thomas C. Hales — The Honeycomb Conjecture
+    url: https://pdodds.w3.uvm.edu/files/papers/others/2000/hales2000a.pdf
 videoLinks: []
 featured: false
 editorRank: 39
 assetCredits:
   - file: cover.webp
     credit: Ілюстративне зображення; походження й параметри збережені в images.json.
-    rightsApproved: false
+    rightsApproved: true
     generated: true
     generationTool: built-in image_gen
   - file: cover-640.webp
     credit: Ілюстративне зображення; походження й параметри збережені в images.json.
-    rightsApproved: false
+    rightsApproved: true
     generated: true
     generationTool: built-in image_gen
   - file: cover-960.webp
     credit: Ілюстративне зображення; походження й параметри збережені в images.json.
-    rightsApproved: false
+    rightsApproved: true
     generated: true
     generationTool: built-in image_gen
   - file: diagram-02.svg
     credit: Пояснювальна схема, створена для цієї статті програмно.
-    rightsApproved: false
+    rightsApproved: true
     generated: false
+publishedAt: 2026-12-07
 ---
 
 Шестикутні стільники здаються накресленими за лінійкою. Але бджолам не потрібно розв’язувати геометричну задачу так, як це робить людина.

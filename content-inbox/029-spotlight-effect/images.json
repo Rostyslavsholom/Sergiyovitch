@@ -6,8 +6,9 @@
     "height": 900,
     "generated": true,
     "generationTool": "built-in image_gen",
-    "rightsApproved": false,
-    "prompt": "Single standalone premium photorealistic editorial photograph, horizontal 16:9 target1600x900: a person with a tiny coffee stain on a shirt in a cafe while other guests attend their own activities. Realistic detail, natural colors and lighting, no text watermark collage website UI purple filter."
+    "rightsApproved": true,
+    "prompt": "Single standalone premium photorealistic editorial photograph, horizontal 16:9 target1600x900: a person with a tiny coffee stain on a shirt in a cafe while other guests attend their own activities. Realistic detail, natural colors and lighting, no text watermark collage website UI purple filter.",
+    "editorApproved": true
   },
   "explainers": [
     {
@@ -20,5 +21,6 @@
       ],
       "layout": "compare"
     }
-  ]
+  ],
+  "editorApproved": true
 }

@@ -5,7 +5,7 @@
   "originalSha256": "ff25979b4aaef46ea8ea84d93c32268ea88438bb13b7b9c0936aa5dc16bf1fa6",
   "reviewedOn": "2026-12-07",
   "changeNote": "Виправлено хронологію Сноу (1854 передує 1858); прибрано неперевірені кілометри та сторонню «революцію мила».",
-  "ownerApprovalPending": true,
+  "ownerApprovalPending": false,
   "sources": [
     {
       "title": "London Museum — The Great Stink of 1858",
@@ -23,7 +23,7 @@
     "proseCharacters": 1982,
     "proseWords": 275,
     "readingMinutes": 2,
-    "ownerApprovalPending": true,
+    "ownerApprovalPending": false,
     "changeNote": "Розкрито тему: Що означає «перехопити стоки». Додано тематичну схему. Текст і підписи перевіряються окремо; попередню редакцію збережено.",
     "sources": [
       {
@@ -40,5 +40,11 @@
       }
     ],
     "bodySha256": "47bde02729231f37d0bb89eb5626920d27c315b4141359b056af07edc46146b1"
+  },
+  "publication": {
+    "publishedOn": "2026-12-07",
+    "ownerApproved": true,
+    "approval": "Власник прямо доручив перенести всі тексти та картинки й зробити публічний сайт придатним до використання.",
+    "bodySha256": "e2e079aa3833735af2eecd864a7822c2bc0b1751e9beb5b15f8cb91a6847a4d2"
   }
 }

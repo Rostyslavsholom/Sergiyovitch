@@ -1,7 +1,7 @@
 {
   "generated": true,
   "generationTool": "built-in image_gen",
-  "editorApproved": false,
+  "editorApproved": true,
   "images": [
     {
       "name": "common-octopus-underwater-cover",
@@ -16,7 +16,7 @@
       "sourceHeight": 941,
       "generated": true,
       "generationTool": "built-in image_gen",
-      "editorApproved": false,
+      "editorApproved": true,
       "prompt": "Use case: photorealistic-natural. Asset type: standalone natural history article cover photograph, single raster image, target 1600×900 pixels, horizontal 16:9. Photorealistic underwater wildlife photograph of a common octopus resting on a rocky ocean floor, realistic anatomy, natural orange and brown skin texture, expressive eye, visible arms and suction cups, beautiful deep blue water, soft sunlight rays penetrating from above, premium natural history photography. Scientifically plausible common octopus appearance and arm arrangement. Natural colors; no purple filter. No text, no watermarks, no website interface, no collage.",
       "quality": 76
     },
@@ -33,7 +33,7 @@
       "sourceHeight": 941,
       "generated": true,
       "generationTool": "built-in image_gen",
-      "editorApproved": false,
+      "editorApproved": true,
       "prompt": "Use case: photorealistic-natural. Asset type: standalone internal natural history editorial photograph, single raster image, target 1600×900 pixels, horizontal 16:9. Extreme macro underwater photograph of an octopus arm with naturally arranged suction cups, highly detailed biological texture, realistic underwater lighting, professional wildlife photography. Natural orange-brown skin and anatomically plausible paired rows of suction cups, naturally receding along a continuous arm. Natural colors; no purple filter. No text, no watermarks, no website interface, no collage.",
       "quality": 80
     }

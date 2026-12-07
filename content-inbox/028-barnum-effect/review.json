@@ -5,7 +5,7 @@
   "originalSha256": "6067df718c85ceebb8b4e94dd97bb5f53cfa68a8787a4331bf0c297ce48d2c96",
   "reviewedOn": "2026-12-07",
   "changeNote": "Не відтворено вигадану атрибуцію цитати гороскопу Овна; прибрано неперевірені точні результати та образливі узагальнення.",
-  "ownerApprovalPending": true,
+  "ownerApprovalPending": false,
   "sources": [
     {
       "title": "APA Dictionary of Psychology — Barnum effect",
@@ -19,7 +19,7 @@
     "proseCharacters": 1918,
     "proseWords": 266,
     "readingMinutes": 2,
-    "ownerApprovalPending": true,
+    "ownerApprovalPending": false,
     "changeNote": "Розкрито тему: Чому суперечливий опис теж підходить. Додано тематичну схему. Текст і підписи перевіряються окремо; попередню редакцію збережено.",
     "sources": [
       {
@@ -32,5 +32,11 @@
       }
     ],
     "bodySha256": "37377e211ad73ee3d3a39947c93930cbfe3ea75aa5ba3adcdeb9e40b18e1dafa"
+  },
+  "publication": {
+    "publishedOn": "2026-12-07",
+    "ownerApproved": true,
+    "approval": "Власник прямо доручив перенести всі тексти та картинки й зробити публічний сайт придатним до використання.",
+    "bodySha256": "ef5ec7200a9fd51813ec077345390f2d2cf23c03f8ed79553241fbbaec1ba1b0"
   }
 }

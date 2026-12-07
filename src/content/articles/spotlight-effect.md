@@ -13,35 +13,36 @@ coverImage: /media/articles/article-spotlight-effect/cover.webp
 coverAlt: Людина з маленькою плямою на сорочці серед відвідувачів кафе.
 coverWidth: 1600
 coverHeight: 900
-localPreview: true
-reviewReady: true
-status: draft
+localPreview: false
+reviewReady: false
+status: published
 factCheckStatus: verified
-editorApproved: false
+editorApproved: true
 sourceReferences:
   - title: Cornell Alumni Magazine — Things That Make You Go Hmm
     url: https://cornellalumnimagazine.com/things-that-make-you-go-hmm/
-  - url: https://www.psychologyib.com/uploads/1/1/7/5/11758934/the_spotlight_effect_-_ib_psychology.pdf
-    title: Gilovich, Medvec & Savitsky — The Spotlight Effect in Social Judgment
+  - title: Gilovich, Medvec & Savitsky — The Spotlight Effect in Social Judgment
+    url: https://www.psychologyib.com/uploads/1/1/7/5/11758934/the_spotlight_effect_-_ib_psychology.pdf
 videoLinks: []
 featured: false
 editorRank: 31
 assetCredits:
   - file: cover.webp
     credit: Ілюстративне зображення; походження й параметри збережені в images.json.
-    rightsApproved: false
+    rightsApproved: true
     generated: true
     generationTool: built-in image_gen
   - file: cover-640.webp
     credit: Ілюстративне зображення; походження й параметри збережені в images.json.
-    rightsApproved: false
+    rightsApproved: true
     generated: true
     generationTool: built-in image_gen
   - file: cover-960.webp
     credit: Ілюстративне зображення; походження й параметри збережені в images.json.
-    rightsApproved: false
+    rightsApproved: true
     generated: true
     generationTool: built-in image_gen
+publishedAt: 2026-12-07
 ---
 
 Маленька пляма на сорочці може займати всі твої думки. Через це здається, що її так само уважно розглядають усі навколо. Дослідники назвали подібне переоцінювання чужої уваги ефектом прожектора.

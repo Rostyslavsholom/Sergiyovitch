@@ -5,7 +5,7 @@
   "originalSha256": "1f5468146046fecc972d88fa4bd0ad5a09d03f662269c2997f0553899090a1ff",
   "reviewedOn": "2026-12-07",
   "changeNote": "Вилучено суперечливі числа на грам ґрунту та категоричні узагальнення про добрива; метафори не подано як анатомію екосистеми.",
-  "ownerApprovalPending": true,
+  "ownerApprovalPending": false,
   "sources": [
     {
       "title": "FAO — The State of Knowledge of Soil Biodiversity",
@@ -19,7 +19,7 @@
     "proseCharacters": 1921,
     "proseWords": 268,
     "readingMinutes": 2,
-    "ownerApprovalPending": true,
+    "ownerApprovalPending": false,
     "changeNote": "Розкрито тему: Куди зникає опале листя. Додано тематичну схему. Текст і підписи перевіряються окремо; попередню редакцію збережено.",
     "sources": [
       {
@@ -32,5 +32,11 @@
       }
     ],
     "bodySha256": "36fb31ac614a3ff02d6ec3488bbf36e887192447157b51416d0e4e52cf70308f"
+  },
+  "publication": {
+    "publishedOn": "2026-12-07",
+    "ownerApproved": true,
+    "approval": "Власник прямо доручив перенести всі тексти та картинки й зробити публічний сайт придатним до використання.",
+    "bodySha256": "5c7e3a4abb2bce853f32b5e10c7937775c1878dbdbb25df15b68563d88badd36"
   }
 }

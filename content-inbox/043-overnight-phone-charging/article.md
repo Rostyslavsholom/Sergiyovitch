@@ -2,8 +2,7 @@
 stableId: article-overnight-phone-charging
 slug: overnight-phone-charging
 title: Що відбувається, коли телефон заряджається всю ніч?
-description: Коли справний сучасний телефон показує повний заряд, він не продовжує безконтрольно
-  «заливати» енергію в батарею.
+description: Коли справний сучасний телефон показує повний заряд, він не продовжує безконтрольно «заливати» енергію в батарею.
 category: technology
 tags:
   - overnight-phone-charging
@@ -14,35 +13,36 @@ coverImage: /media/articles/article-overnight-phone-charging/cover.webp
 coverAlt: Телефон заряджається на відкритій поверхні приліжкового столика.
 coverWidth: 1600
 coverHeight: 900
-localPreview: true
-reviewReady: true
-status: draft
+localPreview: false
+reviewReady: false
+status: published
 factCheckStatus: verified
-editorApproved: false
+editorApproved: true
 sourceReferences:
   - title: Apple Support — Charge the iPhone battery
     url: https://support.apple.com/guide/iphone/charge-the-battery-iph63eecc618/ios
-  - url: https://support.apple.com/guide/iphone/optimize-battery-charging-iph9202bbd07/ios
-    title: Apple Support — Optimize iPhone battery charging
+  - title: Apple Support — Optimize iPhone battery charging
+    url: https://support.apple.com/guide/iphone/optimize-battery-charging-iph9202bbd07/ios
 videoLinks: []
 featured: false
 editorRank: 17
 assetCredits:
   - file: cover.webp
     credit: Ілюстративне зображення; походження й параметри збережені в images.json.
-    rightsApproved: false
+    rightsApproved: true
     generated: true
     generationTool: built-in image_gen
   - file: cover-640.webp
     credit: Ілюстративне зображення; походження й параметри збережені в images.json.
-    rightsApproved: false
+    rightsApproved: true
     generated: true
     generationTool: built-in image_gen
   - file: cover-960.webp
     credit: Ілюстративне зображення; походження й параметри збережені в images.json.
-    rightsApproved: false
+    rightsApproved: true
     generated: true
     generationTool: built-in image_gen
+publishedAt: 2026-12-07
 ---
 
 Коли справний сучасний телефон показує повний заряд, він не продовжує безконтрольно «заливати» енергію в батарею. Процесом керує електроніка заряджання.

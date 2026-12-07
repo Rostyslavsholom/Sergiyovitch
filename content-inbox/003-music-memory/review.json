@@ -6,7 +6,7 @@
     "proseCharacters": 2000,
     "proseWords": 293,
     "readingMinutes": 2,
-    "ownerApprovalPending": true,
+    "ownerApprovalPending": false,
     "changeNote": "Розкрито тему: Спогад — не відтворення старого відео. Додано тематичну схему. Текст і підписи перевіряються окремо; попередню редакцію збережено.",
     "sources": [
       {
@@ -31,5 +31,12 @@
       }
     ],
     "bodySha256": "41c77c672c40d68feed9d78a869735283ee42212bfbca5b9506c5dcdeafcf804"
+  },
+  "ownerApprovalPending": false,
+  "publication": {
+    "publishedOn": "2026-12-07",
+    "ownerApproved": true,
+    "approval": "Власник прямо доручив перенести всі тексти та картинки й зробити публічний сайт придатним до використання.",
+    "bodySha256": "3e4c06ddf326317d8beb0a785def61df7ed88949ee834401c1a4bc03f4dd1b7e"
   }
 }

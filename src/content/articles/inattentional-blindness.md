@@ -12,35 +12,36 @@ coverImage: /media/articles/article-inattentional-blindness/cover.webp
 coverAlt: Пішоходи на жвавому міському переході.
 coverWidth: 1600
 coverHeight: 900
-localPreview: true
-reviewReady: true
-status: draft
+localPreview: false
+reviewReady: false
+status: published
 factCheckStatus: verified
-editorApproved: false
+editorApproved: true
 sourceReferences:
   - title: Smithsonian Magazine — The Problem With Inattentional Blindness
     url: https://www.smithsonianmag.com/science-nature/but-did-you-see-the-gorilla-the-problem-with-inattentional-blindness-17339778/
-  - url: https://www.chabris.com/Simons1999.pdf
-    title: Simons & Chabris (1999) — Gorillas in our midst
+  - title: Simons & Chabris (1999) — Gorillas in our midst
+    url: https://www.chabris.com/Simons1999.pdf
 videoLinks: []
 featured: false
 editorRank: 34
 assetCredits:
   - file: cover.webp
     credit: Ілюстративне зображення; походження й параметри збережені в images.json.
-    rightsApproved: false
+    rightsApproved: true
     generated: true
     generationTool: built-in image_gen
   - file: cover-640.webp
     credit: Ілюстративне зображення; походження й параметри збережені в images.json.
-    rightsApproved: false
+    rightsApproved: true
     generated: true
     generationTool: built-in image_gen
   - file: cover-960.webp
     credit: Ілюстративне зображення; походження й параметри збережені в images.json.
-    rightsApproved: false
+    rightsApproved: true
     generated: true
     generationTool: built-in image_gen
+publishedAt: 2026-12-07
 ---
 
 Можна дивитися на екран і пропустити незвичну подію просто посеред кадру. Причина іноді полягає не в очах, а в тому, на що спрямована увага.

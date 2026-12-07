@@ -11,37 +11,38 @@ coverImage: /media/articles/article-why-tires-black/cover.webp
 coverAlt: Чорний протектор автомобільної шини крупним планом.
 coverWidth: 1600
 coverHeight: 900
-localPreview: true
-reviewReady: true
-status: draft
+localPreview: false
+reviewReady: false
+status: published
 factCheckStatus: verified
-editorApproved: false
+editorApproved: true
 sourceReferences:
   - title: "Bridgestone — Basic Knowledge of Tires: Trivia"
     url: https://www.bridgestone.com/products/basic_knowledge/trivia/
   - title: Michelin — How are tires made?
     url: https://www.michelin.ca/en/auto/learn/tires-101/how-are-tires-made
-  - url: https://www.michelinman.com/auto/auto-tips-and-advice/tires-101/how-are-tires-made
-    title: Michelin — How Are Tires Made?
+  - title: Michelin — How Are Tires Made?
+    url: https://www.michelinman.com/auto/auto-tips-and-advice/tires-101/how-are-tires-made
 videoLinks: []
 featured: false
 editorRank: 50
 assetCredits:
   - file: cover.webp
     credit: Ілюстративне зображення; походження й параметри збережені в images.json.
-    rightsApproved: false
+    rightsApproved: true
     generated: true
     generationTool: built-in image_gen
   - file: cover-640.webp
     credit: Ілюстративне зображення; походження й параметри збережені в images.json.
-    rightsApproved: false
+    rightsApproved: true
     generated: true
     generationTool: built-in image_gen
   - file: cover-960.webp
     credit: Ілюстративне зображення; походження й параметри збережені в images.json.
-    rightsApproved: false
+    rightsApproved: true
     generated: true
     generationTool: built-in image_gen
+publishedAt: 2026-12-07
 ---
 
 Свіжий натуральний каучук не має звичного глибокого чорного кольору автомобільної шини. Цей колір значною мірою пов’язаний із технічним вуглецем — сажею, яку додають до гумової суміші.

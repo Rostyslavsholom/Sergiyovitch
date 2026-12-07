@@ -48,7 +48,7 @@
 .support-cta:hover { filter: brightness(1.08); }
 .next-story { display: flex; align-items: flex-start; gap: 20px; }
 .next-icon,.option-icon { display: inline-flex; align-items: center; justify-content: center; width: 56px; height: 56px; flex-shrink: 0; border-radius: 18px; color: var(--accent-light); background: linear-gradient(135deg, #b58af430, #b58af409); border: 1px solid #b58af445; box-shadow: inset 0 1px 0 #d6c2ff30; }
-.next-story a { margin: 12px 0; }
+.next-story .next-title { margin: 12px 0; }
 .next-story p { font-size: .9375rem; }
 .support-options { display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); gap: 24px; }
 .support-option { padding: 32px; display: flex; flex-direction: column; align-items: flex-start; gap: 20px; }
@@ -118,7 +118,7 @@
   .crypto-option { grid-column: auto; }
   .next-story { gap: 16px; }
   .next-icon { width: 44px; height: 44px; border-radius: 14px; }
-  .next-story a { font-size: 1.2rem; }
+  .next-story .next-title { font-size: 1.2rem; }
   .site-notice { bottom: calc(100px + env(safe-area-inset-bottom)); }
   .wallet-address { font-size: .9375rem; padding: 14px; }
   .support-cta { width: 100%; }

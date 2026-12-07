@@ -2,8 +2,7 @@
 stableId: article-wd40
 slug: wd-40-how-it-works
 title: "WD-40: що це насправді і чому він працює?"
-description: Для чого створили WD-40, як він допомагає захищати метал від корозії та чому не може
-  замінити всі спеціалізовані мастила.
+description: Для чого створили WD-40, як він допомагає захищати метал від корозії та чому не може замінити всі спеціалізовані мастила.
 category: technology
 tags:
   - WD-40
@@ -17,11 +16,12 @@ coverAlt: Балончик WD-40 на робочому столі в майст�
 coverWidth: 1600
 coverHeight: 900
 seoTitle: Що таке WD-40 і як він працює? | Сергійович знає
-localPreview: true
-reviewReady: true
-status: draft
+localPreview: false
+reviewReady: false
+publishedAt: 2026-12-07
+status: published
 factCheckStatus: verified
-editorApproved: false
+editorApproved: true
 sourceReferences:
   - title: WD-40 Company — Our History
     url: https://wd40company.com/our-company/our-history/
@@ -33,22 +33,22 @@ editorRank: 110
 assetCredits:
   - file: cover.webp
     credit: Ілюстративне зображення; походження й параметри збережені в images.json.
-    rightsApproved: false
+    rightsApproved: true
     generated: true
     generationTool: built-in image_gen
   - file: cover-640.webp
     credit: Ілюстративне зображення; походження й параметри збережені в images.json.
-    rightsApproved: false
+    rightsApproved: true
     generated: true
     generationTool: built-in image_gen
   - file: cover-960.webp
     credit: Ілюстративне зображення; походження й параметри збережені в images.json.
-    rightsApproved: false
+    rightsApproved: true
     generated: true
     generationTool: built-in image_gen
   - file: illustration-01.webp
     credit: Ілюстративне зображення; походження й параметри збережені в images.json.
-    rightsApproved: false
+    rightsApproved: true
     generated: true
     generationTool: built-in image_gen
 ---

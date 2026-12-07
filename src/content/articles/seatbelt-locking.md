@@ -14,35 +14,36 @@ coverImage: /media/articles/article-seatbelt-locking/cover.webp
 coverAlt: Ремінь безпеки та замок у порожньому автомобільному салоні.
 coverWidth: 1600
 coverHeight: 900
-localPreview: true
-reviewReady: true
-status: draft
+localPreview: false
+reviewReady: false
+status: published
 factCheckStatus: verified
-editorApproved: false
+editorApproved: true
 sourceReferences:
   - title: Volvo Cars — Buckling and unbuckling seat belts
     url: https://www.volvocars.com/en-ca/support/car/v90/16w46/article/c5bb7320aa344863c0a801e800e77fcb_edf5cc4baa386907c0a801e800a46f61_98d82d10575bac59c0a801516fdcbb30/
-  - url: https://www.volvocars.com/static/support-content/pdfs/ca_en-US_s60_2025_UM_fa413615c470f85974d5e0df2ed3ac0e.pdf
-    title: "Volvo S60 — Owner’s Manual: belt tensioners"
+  - title: "Volvo S60 — Owner’s Manual: belt tensioners"
+    url: https://www.volvocars.com/static/support-content/pdfs/ca_en-US_s60_2025_UM_fa413615c470f85974d5e0df2ed3ac0e.pdf
 videoLinks: []
 featured: false
 editorRank: 49
 assetCredits:
   - file: cover.webp
     credit: Ілюстративне зображення; походження й параметри збережені в images.json.
-    rightsApproved: false
+    rightsApproved: true
     generated: true
     generationTool: built-in image_gen
   - file: cover-640.webp
     credit: Ілюстративне зображення; походження й параметри збережені в images.json.
-    rightsApproved: false
+    rightsApproved: true
     generated: true
     generationTool: built-in image_gen
   - file: cover-960.webp
     credit: Ілюстративне зображення; походження й параметри збережені в images.json.
-    rightsApproved: false
+    rightsApproved: true
     generated: true
     generationTool: built-in image_gen
+publishedAt: 2026-12-07
 ---
 
 Якщо тягнути ремінь безпеки плавно, він дозволяє рухатися. Різкий ривок — і стрічка раптом перестає виходити з котушки. Це не випадкова несправність, а частина роботи втягувального механізму.

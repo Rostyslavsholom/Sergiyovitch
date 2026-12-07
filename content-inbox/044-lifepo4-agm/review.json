@@ -5,7 +5,7 @@
   "originalSha256": "f22d3e222c6deafe3c4db8f3237a94b7fef1fdc0c73ee17b4e740f47871836b3",
   "reviewedOn": "2026-12-07",
   "changeNote": "Виправлено AGM=гель і LiFePO₄≠літій-іонна; вилучено ціни, гарантовані цикли/строки та абсолютну пожежобезпечність.",
-  "ownerApprovalPending": true,
+  "ownerApprovalPending": false,
   "sources": [
     {
       "title": "Victron Energy — Gel and AGM Batteries",
@@ -23,7 +23,7 @@
     "proseCharacters": 1954,
     "proseWords": 273,
     "readingMinutes": 2,
-    "ownerApprovalPending": true,
+    "ownerApprovalPending": false,
     "changeNote": "Розкрито тему: Чому однакові ампер-години не дають однакового запасу. Додано тематичну схему. Текст і підписи перевіряються окремо; попередню редакцію збережено.",
     "sources": [
       {
@@ -36,5 +36,11 @@
       }
     ],
     "bodySha256": "8be20aeb315631240d9746c6f3ba2240ee7af59cc4b6625ac88bec55b6beca08"
+  },
+  "publication": {
+    "publishedOn": "2026-12-07",
+    "ownerApproved": true,
+    "approval": "Власник прямо доручив перенести всі тексти та картинки й зробити публічний сайт придатним до використання.",
+    "bodySha256": "c2e2f8d10295dd82da4dc7f49bb80c40057d9c3752a8eed4447b38f374edd675"
   }
 }

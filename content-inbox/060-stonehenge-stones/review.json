@@ -5,7 +5,7 @@
   "originalSha256": "a65c07ea5c273f2f3762936b918a1477a36c8d0ddab5d5610e459b236428b70e",
   "reviewedOn": "2026-12-07",
   "changeNote": "Додано дослідження 2024 року; прибрано точний маршрут як доконаний факт, правлячу династію й гіпотези призначення як установлені висновки.",
-  "ownerApprovalPending": true,
+  "ownerApprovalPending": false,
   "sources": [
     {
       "title": "UCL — Stonehenge Altar Stone came from Scotland, not Wales",
@@ -23,7 +23,7 @@
     "proseCharacters": 1933,
     "proseWords": 261,
     "readingMinutes": 2,
-    "ownerApprovalPending": true,
+    "ownerApprovalPending": false,
     "changeNote": "Розкрито тему: Як камінь може видати свою батьківщину. Додано тематичну схему. Текст і підписи перевіряються окремо; попередню редакцію збережено.",
     "sources": [
       {
@@ -36,5 +36,11 @@
       }
     ],
     "bodySha256": "edc2d4383891d49e1abb55f424a310216432f484418937cab60c25e337da1a8a"
+  },
+  "publication": {
+    "publishedOn": "2026-12-07",
+    "ownerApproved": true,
+    "approval": "Власник прямо доручив перенести всі тексти та картинки й зробити публічний сайт придатним до використання.",
+    "bodySha256": "07f2f3c829971a4248411faa467a105484b0d1dece436a1952b914fa44e0c9c1"
   }
 }

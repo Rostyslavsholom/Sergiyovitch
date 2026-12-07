@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="800" viewBox="0 0 960 800" role="img" aria-labelledby="title desc"><title id="title">Як сигнальний отвір зупиняє подачу пального</title><desc id="desc">Два умовні стани автоматичного заправного пістолета: відкритий отвір пропускає повітря; перекритий пальним отвір змінює розрідження, мембрана запускає закриття клапана.</desc><defs><marker id="fuel-arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0 10 5 0 10Z" fill="#d07a1c"/></marker></defs><rect width="960" height="800" rx="24" fill="white"/><g font-family="Arial,sans-serif" fill="#17253b"><text x="28" y="45" font-size="30" font-weight="700">Один отвір — два стани</text><g transform="translate(0 70)"><rect x="20" y="0" width="920" height="330" rx="22" fill="#f2f6fa" stroke="#cbd5e1"/><text x="48" y="43" font-size="29" font-weight="700">1. Отвір відкритий</text>
+ <path d="M510 250 H900 V285 H510Z" fill="#ffdba5"/><path d="M510 250 H900" stroke="#d39036" stroke-width="3"/>
+ <path d="M92 128 H438 Q482 128 514 166 L585 234" fill="none" stroke="#64748b" stroke-width="27" stroke-linecap="round"/>
+ <path d="M92 128 H438 Q482 128 514 166 L585 234" fill="none" stroke="#e2e8f0" stroke-width="17"/>
+ <path d="M272 128 H442 Q482 128 510 164 L553 205" fill="none" stroke="#d07a1c" stroke-width="6" marker-end="url(#fuel-arrow)"/>
+ <circle cx="563" cy="224" r="8" fill="#197eae" stroke="white" stroke-width="3"/>
+ <path d="M563 224 506 178 H221 V204" fill="none" stroke="#197eae" stroke-width="4" stroke-dasharray="8 5"/>
+ <rect x="134" y="204" width="174" height="56" rx="12" fill="white" stroke="#64748b" stroke-width="2"/><text x="151" y="239" font-size="24">Мембрана</text>
+ <circle cx="221" cy="128" r="18" fill="#18734e" stroke="white" stroke-width="3"/>
+ <path d="M221 204 V151" stroke="#64748b" stroke-width="3"/>
+ <text x="48" y="90" font-size="24" fill="#18734e">Пальне надходить</text>
+ <path d="M563 224 638 116" stroke="#197eae" stroke-width="2"/><text x="635" y="93" font-size="24" fill="#12678f">Сигнальний отвір</text>
+ <text x="635" y="124" font-size="23" fill="#12678f">надходить повітря</text>
+ <text x="640" y="287" font-size="24" fill="#7e4f12">Рівень пального</text>
+ <text x="48" y="305" font-size="22" fill="#475569">Потік створює розрідження, повітря надходить через канал.</text></g><g transform="translate(0 425)"><rect x="20" y="0" width="920" height="330" rx="22" fill="#f2f6fa" stroke="#cbd5e1"/><text x="48" y="43" font-size="29" font-weight="700">2. Рідина перекрила отвір</text>
+ <path d="M510 192 H900 V285 H510Z" fill="#ffdba5"/><path d="M510 192 H900" stroke="#d39036" stroke-width="3"/>
+ <path d="M92 128 H438 Q482 128 514 166 L585 234" fill="none" stroke="#64748b" stroke-width="27" stroke-linecap="round"/>
+ <path d="M92 128 H438 Q482 128 514 166 L585 234" fill="none" stroke="#e2e8f0" stroke-width="17"/>
+ <path d="M272 128 H442 Q482 128 510 164 L553 205" fill="none" stroke="#94a3b8" stroke-width="6" stroke-dasharray="6 6"/>
+ <circle cx="563" cy="224" r="8" fill="#197eae" stroke="white" stroke-width="3"/>
+ <path d="M563 224 506 178 H221 V204" fill="none" stroke="#197eae" stroke-width="4" stroke-dasharray="8 5"/>
+ <rect x="134" y="204" width="174" height="56" rx="12" fill="white" stroke="#64748b" stroke-width="2"/><text x="151" y="239" font-size="24">Мембрана</text>
+ <circle cx="221" cy="128" r="18" fill="#b3403c" stroke="white" stroke-width="3"/>
+ <path d="M221 204 V151" stroke="#64748b" stroke-width="3"/>
+ <text x="48" y="90" font-size="24" fill="#b3403c">Клапан закрито</text>
+ <path d="M563 224 638 116" stroke="#197eae" stroke-width="2"/><text x="635" y="93" font-size="24" fill="#12678f">Сигнальний отвір</text>
+ <text x="635" y="124" font-size="23" fill="#12678f">повітря не надходить</text>
+ <text x="640" y="267" font-size="24" fill="#7e4f12">Рівень пального</text>
+ <text x="48" y="305" font-size="22" fill="#475569">Розрідження діє на мембрану → механізм закриває клапан.</text></g><text x="28" y="786" font-size="21" fill="#475569">Умовна схема принципу роботи; не креслення конкретної моделі.</text></g></svg>

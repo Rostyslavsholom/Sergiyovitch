@@ -5,7 +5,7 @@
   "originalSha256": "695cf054425891a5775b596dc0f716fbde495334552d8e933e0c9953f88861c6",
   "reviewedOn": "2026-12-07",
   "changeNote": "Виправлено «майже вся біла сіль йодована» й універсальні цифри складу; прибрано смертельні розрахунки та медичні гарантії.",
-  "ownerApprovalPending": true,
+  "ownerApprovalPending": false,
   "sources": [
     {
       "title": "Fayet-Moore et al. — An Analysis of the Mineral Composition of Pink Salt Available in Australia",
@@ -19,7 +19,7 @@
     "proseCharacters": 1936,
     "proseWords": 273,
     "readingMinutes": 2,
-    "ownerApprovalPending": true,
+    "ownerApprovalPending": false,
     "changeNote": "Розкрито тему: Кристал розповідає про походження, але не про порцію. Додано тематичну схему. Текст і підписи перевіряються окремо; попередню редакцію збережено.",
     "sources": [
       {
@@ -32,5 +32,11 @@
       }
     ],
     "bodySha256": "eaab3403e32a6f6b0d86a3bca4739e64618a0f2393af0851b7e6025ecd48f503"
+  },
+  "publication": {
+    "publishedOn": "2026-12-07",
+    "ownerApproved": true,
+    "approval": "Власник прямо доручив перенести всі тексти та картинки й зробити публічний сайт придатним до використання.",
+    "bodySha256": "4cae8eee3aa1633c38a7f75c283ea6209d5da49aff9e854ba6be70c6c8f156d0"
   }
 }

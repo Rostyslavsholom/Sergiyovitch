@@ -1,7 +1,7 @@
 {
   "generated": true,
   "generationTool": "built-in image_gen",
-  "editorApproved": false,
+  "editorApproved": true,
   "images": [
     {
       "name": "headphones-photographs-cassette-cover",
@@ -16,7 +16,7 @@
       "sourceHeight": 941,
       "generated": true,
       "generationTool": "built-in image_gen",
-      "editorApproved": false,
+      "editorApproved": true,
       "prompt": "Use case: photorealistic-natural. Asset type: standalone editorial article cover photograph, single raster image, target 1600×900 pixels, horizontal 16:9. Cinematic editorial photograph of premium over-ear headphones resting on a wooden table surrounded by old printed photographs and a vintage audio cassette. Warm afternoon sunlight through a window, nostalgic emotional atmosphere, natural realistic colors, shallow depth of field, professional photography. No added text, no watermarks, no website interface, no collage layout, no purple filter. This is one cohesive photographic still life, not a collage; the printed photographs are physical props on the table.",
       "quality": 84
     },
@@ -33,7 +33,7 @@
       "sourceHeight": 941,
       "generated": true,
       "generationTool": "built-in image_gen",
-      "editorApproved": false,
+      "editorApproved": true,
       "prompt": "Use case: photorealistic-natural. Asset type: standalone internal editorial photograph for an article about music and memory, single raster image, target 1600×900 pixels, horizontal 16:9. Photorealistic cinematic photograph of a person wearing over-ear headphones while looking through a rainy train window, thoughtful expression, warm reflections, nostalgic atmosphere, natural lighting, premium editorial photography. Realistic human anatomy and natural skin texture. Natural realistic colors, no purple filter. No text, no watermarks, no website interface, no collage.",
       "quality": 80
     }

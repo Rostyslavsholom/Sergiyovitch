@@ -2,8 +2,7 @@
 stableId: article-viking-helmets
 slug: viking-helmets
 title: Чи носили вікінги рогаті шоломи?
-description: Рогатий шолом добре впізнається на карнавалі, але погано описує звичне бойове
-  спорядження епохи вікінгів.
+description: Рогатий шолом добре впізнається на карнавалі, але погано описує звичне бойове спорядження епохи вікінгів.
 category: history
 tags:
   - viking-helmets
@@ -15,11 +14,11 @@ coverImage: /media/articles/article-viking-helmets/cover.webp
 coverAlt: Ілюстративна реконструкція ранньосередньовічного залізного шолома без рогів.
 coverWidth: 1600
 coverHeight: 900
-localPreview: true
-reviewReady: true
-status: draft
+localPreview: false
+reviewReady: false
+status: published
 factCheckStatus: verified
-editorApproved: false
+editorApproved: true
 sourceReferences:
   - title: National Museum of Denmark — Viking helmets
     url: https://en.natmus.dk/historical-knowledge/denmark/prehistoric-period-until-1050-ad/the-viking-age/weapons/helmets/
@@ -31,19 +30,20 @@ editorRank: 4
 assetCredits:
   - file: cover.webp
     credit: Ілюстративне зображення; походження й параметри збережені в images.json.
-    rightsApproved: false
+    rightsApproved: true
     generated: true
     generationTool: built-in image_gen
   - file: cover-640.webp
     credit: Ілюстративне зображення; походження й параметри збережені в images.json.
-    rightsApproved: false
+    rightsApproved: true
     generated: true
     generationTool: built-in image_gen
   - file: cover-960.webp
     credit: Ілюстративне зображення; походження й параметри збережені в images.json.
-    rightsApproved: false
+    rightsApproved: true
     generated: true
     generationTool: built-in image_gen
+publishedAt: 2026-12-07
 ---
 
 Рогатий шолом добре впізнається на карнавалі, але погано описує звичне бойове спорядження епохи вікінгів. Популярний образ і археологічні свідчення тут розходяться.

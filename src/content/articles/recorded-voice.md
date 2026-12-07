@@ -14,35 +14,36 @@ coverImage: /media/articles/article-recorded-voice/cover.webp
 coverAlt: Навушники та мікрофон на домашньому робочому столі.
 coverWidth: 1600
 coverHeight: 900
-localPreview: true
-reviewReady: true
-status: draft
+localPreview: false
+reviewReady: false
+status: published
 factCheckStatus: verified
-editorApproved: false
+editorApproved: true
 sourceReferences:
   - title: University of Tokyo — Why do recordings of one’s own voice sound so strange?
     url: https://www.u-tokyo.ac.jp/focus/en/features/z1304_00237.html
-  - url: https://kids.frontiersin.org/articles/10.3389/frym.2025.1480846
-    title: Frontiers for Young Minds — How Air and Bones Can Help You to Hear
+  - title: Frontiers for Young Minds — How Air and Bones Can Help You to Hear
+    url: https://kids.frontiersin.org/articles/10.3389/frym.2025.1480846
 videoLinks: []
 featured: false
 editorRank: 30
 assetCredits:
   - file: cover.webp
     credit: Ілюстративне зображення; походження й параметри збережені в images.json.
-    rightsApproved: false
+    rightsApproved: true
     generated: true
     generationTool: built-in image_gen
   - file: cover-640.webp
     credit: Ілюстративне зображення; походження й параметри збережені в images.json.
-    rightsApproved: false
+    rightsApproved: true
     generated: true
     generationTool: built-in image_gen
   - file: cover-960.webp
     credit: Ілюстративне зображення; походження й параметри збережені в images.json.
-    rightsApproved: false
+    rightsApproved: true
     generated: true
     generationTool: built-in image_gen
+publishedAt: 2026-12-07
 ---
 
 На записі власний голос часто здається чужим. Під час розмови ти чуєш його іншим набором шляхів, ніж мікрофон.

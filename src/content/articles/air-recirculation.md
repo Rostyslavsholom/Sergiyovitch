@@ -13,35 +13,36 @@ coverImage: /media/articles/article-air-recirculation/cover.webp
 coverAlt: Вентиляційні отвори та передня панель автомобіля.
 coverWidth: 1600
 coverHeight: 900
-localPreview: true
-reviewReady: true
-status: draft
+localPreview: false
+reviewReady: false
+status: published
 factCheckStatus: verified
-editorApproved: false
+editorApproved: true
 sourceReferences:
   - title: Toyota — Heating, ventilation and air conditioning controls
     url: https://support.toyota.com/s/article/How-do-I-operate-the-7990?language=en_US
-  - url: https://www.volvocars.com/static/support-content/pdfs/uk_en-GB_ec40_2025_UM_124aa17f96feb3ebbe15194944a1b2e6.pdf
-    title: "Volvo EC40 — Owner’s Manual: recirculation and condensation"
+  - title: "Volvo EC40 — Owner’s Manual: recirculation and condensation"
+    url: https://www.volvocars.com/static/support-content/pdfs/uk_en-GB_ec40_2025_UM_124aa17f96feb3ebbe15194944a1b2e6.pdf
 videoLinks: []
 featured: false
 editorRank: 20
 assetCredits:
   - file: cover.webp
     credit: Ілюстративне зображення; походження й параметри збережені в images.json.
-    rightsApproved: false
+    rightsApproved: true
     generated: true
     generationTool: built-in image_gen
   - file: cover-640.webp
     credit: Ілюстративне зображення; походження й параметри збережені в images.json.
-    rightsApproved: false
+    rightsApproved: true
     generated: true
     generationTool: built-in image_gen
   - file: cover-960.webp
     credit: Ілюстративне зображення; походження й параметри збережені в images.json.
-    rightsApproved: false
+    rightsApproved: true
     generated: true
     generationTool: built-in image_gen
+publishedAt: 2026-12-07
 ---
 
 Кнопка з автомобілем і закрученою стрілкою змінює шлях повітря. У режимі рециркуляції кліматична система переважно використовує повітря салону замість постійного забору ззовні.

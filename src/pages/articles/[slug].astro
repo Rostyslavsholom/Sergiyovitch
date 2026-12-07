@@ -1,7 +1,6 @@
 ---
 import { render } from 'astro:content';
 import BaseLayout from '../../layouts/BaseLayout.astro';
-import GlassPanel from '../../components/glass/GlassPanel.astro';
 import ArticleCard from '../../components/ArticleCard.astro';
 import SupportPanel from '../../components/SupportPanel.astro';
 import { getArticles, readingMinutes } from '../../lib/articles';
@@ -28,7 +27,7 @@ const imageCredits = [...new Set(data.assetCredits.filter(asset => asset.rightsA
     <div class="reader-content" data-reading-id={data.stableId}><div class="prose"><Content /></div><section class="reader-source"><h2>Джерела</h2>{data.sourceReferences.length ? <ul>{data.sourceReferences.map(source => <li><a href={source.url} target="_blank" rel="noopener noreferrer">{source.title}</a></li>)}</ul> : <p class="muted">Це демонстраційний макет, а не перевірена публікація. Джерела ще не додано. Фактчекінг очікується.</p>}{data.videoLinks.map(url => <p><a href={url} target="_blank" rel="noopener noreferrer">Оригінальне відео</a></p>)}</section>{imageCredits.length > 0 && <section class="reader-source"><h2>Ілюстрації</h2><ul>{imageCredits.map(credit => <li>{credit}</li>)}</ul></section>}</div>
     <div style="margin-top:32px" data-pagefind-ignore><SupportPanel /></div>
     <div class="reader-random" data-pagefind-ignore><button class="glass-button primary" data-random><Shuffle size={19} />Здивуй мене ще раз</button></div>
-    <div data-pagefind-ignore><GlassPanel class="next-story"><span class="next-icon"><ArrowRight size={28} /></span><div><p class="eyebrow">ПРОДОВЖИ ДОСЛІДЖУВАТИ</p><a href={next && next.data.stableId !== data.stableId ? `/articles/${next.data.slug}/` : '/articles/'} data-track="related_article_click">{next && next.data.stableId !== data.stableId ? next.data.title : 'Обрати іншу історію'}</a><p class="muted">Ще одне маленьке відкриття вже чекає.</p></div></GlassPanel></div>
+    <div data-pagefind-ignore><a class="glass-panel next-story" href={next && next.data.stableId !== data.stableId ? `/articles/${next.data.slug}/` : '/articles/'} data-track="related_article_click"><span class="next-icon"><ArrowRight size={28} /></span><div><p class="eyebrow">ПРОДОВЖИ ДОСЛІДЖУВАТИ</p><span class="next-title">{next && next.data.stableId !== data.stableId ? next.data.title : 'Обрати іншу історію'}</span><p class="muted">Ще одне маленьке відкриття вже чекає.</p></div></a></div>
   </article>
   {related.length > 0 && <section class="content-section"><div class="section-heading"><h2>Тобі також може бути цікаво</h2></div><div class="article-grid" data-track="related_article_click">{related.map(item => <ArticleCard article={item} />)}</div></section>}
 </BaseLayout>

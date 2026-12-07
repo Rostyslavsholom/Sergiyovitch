@@ -13,11 +13,11 @@ coverImage: /media/articles/article-survivorship-bias/cover.webp
 coverAlt: Аркуші й чернетки на столі в архівній обстановці.
 coverWidth: 1600
 coverHeight: 900
-localPreview: true
-reviewReady: true
-status: draft
+localPreview: false
+reviewReady: false
+status: published
 factCheckStatus: verified
-editorApproved: false
+editorApproved: true
 sourceReferences:
   - title: Scribbr — What Is Survivorship Bias?
     url: https://www.scribbr.com/research-bias/survivorship-bias/
@@ -27,19 +27,20 @@ editorRank: 33
 assetCredits:
   - file: cover.webp
     credit: Ілюстративне зображення; походження й параметри збережені в images.json.
-    rightsApproved: false
+    rightsApproved: true
     generated: true
     generationTool: built-in image_gen
   - file: cover-640.webp
     credit: Ілюстративне зображення; походження й параметри збережені в images.json.
-    rightsApproved: false
+    rightsApproved: true
     generated: true
     generationTool: built-in image_gen
   - file: cover-960.webp
     credit: Ілюстративне зображення; походження й параметри збережені в images.json.
-    rightsApproved: false
+    rightsApproved: true
     generated: true
     generationTool: built-in image_gen
+publishedAt: 2026-12-07
 ---
 
 Уяви добірку історій людей, які відкрили кав’ярню й стали успішними. Якщо вивчати лише їх, легко вирішити, що знайдено надійний рецепт. Але з добірки зникли ті, хто робив схоже й закрився.

@@ -5,7 +5,7 @@
   "originalSha256": "2e4f47b9ec8b443d718a397abd15fc2ea8eeb1c25385c8fbddcb991a17ae302a",
   "reviewedOn": "2026-12-07",
   "changeNote": "Прибрано універсальні 2,2–2,4, вигадане трикратне зменшення контакту й трактування максимального тиску як точки вибуху.",
-  "ownerApprovalPending": true,
+  "ownerApprovalPending": false,
   "sources": [
     {
       "title": "NHTSA — Tire Safety: TireWise",
@@ -19,7 +19,7 @@
     "proseCharacters": 1922,
     "proseWords": 267,
     "readingMinutes": 2,
-    "ownerApprovalPending": true,
+    "ownerApprovalPending": false,
     "changeNote": "Розкрито тему: Чому на вигляд колесо може бути нормальним. Додано тематичну схему. Текст і підписи перевіряються окремо; попередню редакцію збережено.",
     "sources": [
       {
@@ -32,5 +32,11 @@
       }
     ],
     "bodySha256": "773d73553ab6651b04ae23afe3e23c79949e5e51ff7fb44b22da81e8715cbec9"
+  },
+  "publication": {
+    "publishedOn": "2026-12-07",
+    "ownerApproved": true,
+    "approval": "Власник прямо доручив перенести всі тексти та картинки й зробити публічний сайт придатним до використання.",
+    "bodySha256": "e62276e8d56039abdc31991ae98574d7c3979c10111d0675254e4bcc8d8121f6"
   }
 }

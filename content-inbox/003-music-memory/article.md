@@ -2,8 +2,7 @@
 stableId: article-music
 slug: music-autobiographical-memory
 title: Чому знайома пісня миттєво повертає тебе в минуле?
-description: Чому знайомі пісні викликають яскраві спогади, як музика пов'язана з емоціями та що
-  таке автобіографічна пам'ять.
+description: Чому знайомі пісні викликають яскраві спогади, як музика пов'язана з емоціями та що таке автобіографічна пам'ять.
 category: human
 tags:
   - музика
@@ -17,11 +16,12 @@ coverAlt: Навушники, старі фотографії та аудіок�
 coverWidth: 1600
 coverHeight: 900
 seoTitle: Чому музика повертає старі спогади? | Сергійович знає
-localPreview: true
-reviewReady: true
-status: draft
+localPreview: false
+reviewReady: false
+publishedAt: 2026-12-07
+status: published
 factCheckStatus: verified
-editorApproved: false
+editorApproved: true
 sourceReferences:
   - title: Дослідження автобіографічної пам’яті
     url: https://pmc.ncbi.nlm.nih.gov/articles/PMC9059816/
@@ -31,30 +31,30 @@ sourceReferences:
     url: https://pubmed.ncbi.nlm.nih.gov/40083173/
   - title: Belfi et al. (2022) — Involuntary retrieval in music-evoked autobiographical memories
     url: https://pubmed.ncbi.nlm.nih.gov/35278896/
-  - url: https://pubmed.ncbi.nlm.nih.gov/19240137/
-    title: Janata (2009) — The neural architecture of music-evoked autobiographical memories
+  - title: Janata (2009) — The neural architecture of music-evoked autobiographical memories
+    url: https://pubmed.ncbi.nlm.nih.gov/19240137/
 videoLinks: []
 featured: false
 editorRank: 100
 assetCredits:
   - file: cover.webp
     credit: Ілюстративне зображення; походження й параметри збережені в images.json.
-    rightsApproved: false
+    rightsApproved: true
     generated: true
     generationTool: built-in image_gen
   - file: cover-640.webp
     credit: Ілюстративне зображення; походження й параметри збережені в images.json.
-    rightsApproved: false
+    rightsApproved: true
     generated: true
     generationTool: built-in image_gen
   - file: cover-960.webp
     credit: Ілюстративне зображення; походження й параметри збережені в images.json.
-    rightsApproved: false
+    rightsApproved: true
     generated: true
     generationTool: built-in image_gen
   - file: illustration-01.webp
     credit: Ілюстративне зображення; походження й параметри збережені в images.json.
-    rightsApproved: false
+    rightsApproved: true
     generated: true
     generationTool: built-in image_gen
 ---

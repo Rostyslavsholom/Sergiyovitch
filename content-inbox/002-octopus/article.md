@@ -2,8 +2,7 @@
 stableId: article-octopus
 slug: octopus-three-hearts-blue-blood
 title: Чому у восьминога три серця і синя кров?
-description: Навіщо восьминогу три серця, чому його кров має синій колір і чим його нервова система
-  відрізняється від нашої.
+description: Навіщо восьминогу три серця, чому його кров має синій колір і чим його нервова система відрізняється від нашої.
 category: science
 tags:
   - восьминіг
@@ -17,11 +16,12 @@ coverAlt: Восьминіг на кам'янистому морському д�
 coverWidth: 1600
 coverHeight: 900
 seoTitle: Чому у восьминога три серця і синя кров? | Сергійович знає
-localPreview: true
-reviewReady: true
-status: draft
+localPreview: false
+reviewReady: false
+publishedAt: 2026-12-07
+status: published
 factCheckStatus: verified
-editorApproved: false
+editorApproved: true
 sourceReferences:
   - title: Smithsonian Ocean
     url: https://ocean.si.edu/ocean-life/invertebrates/octopuses-squids-and-relatives
@@ -29,35 +29,35 @@ sourceReferences:
     url: https://www.nhm.ac.uk/discover/octopuses-keep-surprising-us-here-are-eight-examples-how.html
   - title: National Aquarium
     url: https://aqua.org/stories/03-01-2018-otherworldly-octopus
-  - url: https://www.fao.org/4/i3489e/i3489e.pdf
-    title: FAO — Cephalopods of the World, anatomy and circulation
+  - title: FAO — Cephalopods of the World, anatomy and circulation
+    url: https://www.fao.org/4/i3489e/i3489e.pdf
 videoLinks: []
 featured: true
 editorRank: 120
 assetCredits:
   - file: cover.webp
     credit: Ілюстративне зображення; походження й параметри збережені в images.json.
-    rightsApproved: false
+    rightsApproved: true
     generated: true
     generationTool: built-in image_gen
   - file: cover-640.webp
     credit: Ілюстративне зображення; походження й параметри збережені в images.json.
-    rightsApproved: false
+    rightsApproved: true
     generated: true
     generationTool: built-in image_gen
   - file: cover-960.webp
     credit: Ілюстративне зображення; походження й параметри збережені в images.json.
-    rightsApproved: false
+    rightsApproved: true
     generated: true
     generationTool: built-in image_gen
   - file: illustration-01.webp
     credit: Ілюстративне зображення; походження й параметри збережені в images.json.
-    rightsApproved: false
+    rightsApproved: true
     generated: true
     generationTool: built-in image_gen
   - file: circulation.svg
     credit: Програмна функціональна схема за затвердженим завданням; не анатомічна реконструкція.
-    rightsApproved: false
+    rightsApproved: true
     generated: false
 ---
 

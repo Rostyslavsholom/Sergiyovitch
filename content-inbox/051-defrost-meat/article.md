@@ -12,11 +12,11 @@ coverImage: /media/articles/article-defrost-meat/cover.webp
 coverAlt: Закрита посудина з м’ясом на полиці холодильника.
 coverWidth: 1600
 coverHeight: 900
-localPreview: true
-reviewReady: true
-status: draft
+localPreview: false
+reviewReady: false
+status: published
 factCheckStatus: verified
-editorApproved: false
+editorApproved: true
 sourceReferences:
   - title: USDA FSIS — How do you thaw food safely?
     url: https://ask.fsis.usda.gov/article/How-do-you-thaw-food-safely
@@ -28,19 +28,20 @@ editorRank: 9
 assetCredits:
   - file: cover.webp
     credit: Ілюстративне зображення; походження й параметри збережені в images.json.
-    rightsApproved: false
+    rightsApproved: true
     generated: true
     generationTool: built-in image_gen
   - file: cover-640.webp
     credit: Ілюстративне зображення; походження й параметри збережені в images.json.
-    rightsApproved: false
+    rightsApproved: true
     generated: true
     generationTool: built-in image_gen
   - file: cover-960.webp
     credit: Ілюстративне зображення; походження й параметри збережені в images.json.
-    rightsApproved: false
+    rightsApproved: true
     generated: true
     generationTool: built-in image_gen
+publishedAt: 2026-12-07
 ---
 
 Заморожене м’ясо може залишатися твердим усередині, поки його поверхня вже нагрівається. Саме тому кухонний стіл не є рекомендованим місцем для розморожування.

@@ -5,7 +5,7 @@
   "originalSha256": "a4d701695d9fd8f4222d943f096fd383f5f81628cb800f64be595cf2872980f4",
   "reviewedOn": "2026-12-07",
   "changeNote": "Прибрано хибну гарантію повного запису й аналізу всіх розмов та еволюційну байку як доведений механізм.",
-  "ownerApprovalPending": true,
+  "ownerApprovalPending": false,
   "sources": [
     {
       "title": "Preregistered replication — One’s Name Captures Attention",
@@ -19,7 +19,7 @@
     "proseCharacters": 1882,
     "proseWords": 257,
     "readingMinutes": 2,
-    "ownerApprovalPending": true,
+    "ownerApprovalPending": false,
     "changeNote": "Розкрито тему: Як один голос відділяється від інших. Додано тематичну схему. Текст і підписи перевіряються окремо; попередню редакцію збережено.",
     "sources": [
       {
@@ -32,5 +32,11 @@
       }
     ],
     "bodySha256": "52219e31bf433090d60c9013188aa23bca1bc1241346dea5d70a3c9c8ab02bdc"
+  },
+  "publication": {
+    "publishedOn": "2026-12-07",
+    "ownerApproved": true,
+    "approval": "Власник прямо доручив перенести всі тексти та картинки й зробити публічний сайт придатним до використання.",
+    "bodySha256": "673b5c297f4f87154a6448d9001641dfcc13e5d552b299bde9726543c572eb95"
   }
 }

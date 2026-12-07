@@ -12,35 +12,36 @@ coverImage: /media/articles/article-pink-salt/cover.webp
 coverAlt: Рожеві та білі кристали солі в невеликих мисках.
 coverWidth: 1600
 coverHeight: 900
-localPreview: true
-reviewReady: true
-status: draft
+localPreview: false
+reviewReady: false
+status: published
 factCheckStatus: verified
-editorApproved: false
+editorApproved: true
 sourceReferences:
   - title: Fayet-Moore et al. — An Analysis of the Mineral Composition of Pink Salt Available in Australia
     url: https://research-management.mq.edu.au/ws/portalfiles/portal/164917103/164394399.pdf
-  - url: https://australian.museum/learn/minerals/geological-deposits/geological-ore-deposits/
-    title: "Australian Museum — Geological deposits: evaporites"
+  - title: "Australian Museum — Geological deposits: evaporites"
+    url: https://australian.museum/learn/minerals/geological-deposits/geological-ore-deposits/
 videoLinks: []
 featured: false
 editorRank: 13
 assetCredits:
   - file: cover.webp
     credit: Ілюстративне зображення; походження й параметри збережені в images.json.
-    rightsApproved: false
+    rightsApproved: true
     generated: true
     generationTool: built-in image_gen
   - file: cover-640.webp
     credit: Ілюстративне зображення; походження й параметри збережені в images.json.
-    rightsApproved: false
+    rightsApproved: true
     generated: true
     generationTool: built-in image_gen
   - file: cover-960.webp
     credit: Ілюстративне зображення; походження й параметри збережені в images.json.
-    rightsApproved: false
+    rightsApproved: true
     generated: true
     generationTool: built-in image_gen
+publishedAt: 2026-12-07
 ---
 
 Рожева сіль приваблює кольором кристалів. Але відтінок не є шкалою її користі й не показує точний набір мінералів у кожному пакуванні.

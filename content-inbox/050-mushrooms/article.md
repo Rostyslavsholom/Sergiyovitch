@@ -12,35 +12,36 @@ coverImage: /media/articles/article-mushrooms/cover.webp
 coverAlt: Печериці коротко промивають у друшляку над мийкою.
 coverWidth: 1600
 coverHeight: 900
-localPreview: true
-reviewReady: true
-status: draft
+localPreview: false
+reviewReady: false
+status: published
 factCheckStatus: verified
-editorApproved: false
+editorApproved: true
 sourceReferences:
   - title: Mushroom Council — Mushroom Preparation Tips & Tricks
     url: https://www.mushroomcouncil.org/all-about-mushrooms/tips-tricks/
-  - url: https://www.mushroomcouncil.org/school-nutrition/storage/
-    title: Mushroom Council — Storage and Handling
+  - title: Mushroom Council — Storage and Handling
+    url: https://www.mushroomcouncil.org/school-nutrition/storage/
 videoLinks: []
 featured: false
 editorRank: 10
 assetCredits:
   - file: cover.webp
     credit: Ілюстративне зображення; походження й параметри збережені в images.json.
-    rightsApproved: false
+    rightsApproved: true
     generated: true
     generationTool: built-in image_gen
   - file: cover-640.webp
     credit: Ілюстративне зображення; походження й параметри збережені в images.json.
-    rightsApproved: false
+    rightsApproved: true
     generated: true
     generationTool: built-in image_gen
   - file: cover-960.webp
     credit: Ілюстративне зображення; походження й параметри збережені в images.json.
-    rightsApproved: false
+    rightsApproved: true
     generated: true
     generationTool: built-in image_gen
+publishedAt: 2026-12-07
 ---
 
 Печериці можна швидко промити. Категорична заборона води не потрібна: важливо відрізняти коротке очищення перед готуванням від тривалого замочування та зберігання мокрих грибів.

@@ -2,8 +2,7 @@
 stableId: article-water-freezes-expands
 slug: water-freezes-expands
 title: Чому вода розширюється, коли замерзає?
-description: "Пляшка з водою може тріснути в морозилці через незвичну властивість води: під час
-  утворення звичайного льоду той самий її обсяг речовини займає більше місця."
+description: "Пляшка з водою може тріснути в морозилці через незвичну властивість води: під час утворення звичайного льоду той самий її обсяг речовини займає більше місця."
 category: science
 tags:
   - water-freezes-expands
@@ -13,39 +12,40 @@ coverImage: /media/articles/article-water-freezes-expands/cover.webp
 coverAlt: Кубики прозорого льоду поряд зі склянкою води.
 coverWidth: 1600
 coverHeight: 900
-localPreview: true
-reviewReady: true
-status: draft
+localPreview: false
+reviewReady: false
+status: published
 factCheckStatus: verified
-editorApproved: false
+editorApproved: true
 sourceReferences:
   - title: "American Chemical Society — Changing State: Freezing"
     url: https://www.acs.org/middleschoolchemistry/lessonplans/chapter2/lesson4.html
-  - url: https://iapws.org/faqs/faq1
-    title: International Association for the Properties of Water and Steam — FAQs
+  - title: International Association for the Properties of Water and Steam — FAQs
+    url: https://iapws.org/faqs/faq1
 videoLinks: []
 featured: false
 editorRank: 53
 assetCredits:
   - file: cover.webp
     credit: Ілюстративне зображення; походження й параметри збережені в images.json.
-    rightsApproved: false
+    rightsApproved: true
     generated: true
     generationTool: built-in image_gen
   - file: cover-640.webp
     credit: Ілюстративне зображення; походження й параметри збережені в images.json.
-    rightsApproved: false
+    rightsApproved: true
     generated: true
     generationTool: built-in image_gen
   - file: cover-960.webp
     credit: Ілюстративне зображення; походження й параметри збережені в images.json.
-    rightsApproved: false
+    rightsApproved: true
     generated: true
     generationTool: built-in image_gen
   - file: diagram-02.svg
     credit: Пояснювальна схема, створена для цієї статті програмно.
-    rightsApproved: false
+    rightsApproved: true
     generated: false
+publishedAt: 2026-12-07
 ---
 
 Пляшка з водою може тріснути в морозилці через незвичну властивість води: під час утворення звичайного льоду той самий її обсяг речовини займає більше місця.

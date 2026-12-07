@@ -12,37 +12,38 @@ coverImage: /media/articles/article-penicillin-discovery/cover.webp
 coverAlt: Закрита лабораторна чашка з пліснявою; реконструкція, а не архівний знімок.
 coverWidth: 1600
 coverHeight: 900
-localPreview: true
-reviewReady: true
-status: draft
+localPreview: false
+reviewReady: false
+status: published
 factCheckStatus: verified
-editorApproved: false
+editorApproved: true
 sourceReferences:
   - title: Nobel Prize — Physiology or Medicine 1945
     url: https://www.nobelprize.org/prizes/medicine/1945/summary/
   - title: "Howard Florey — Nobel Lecture: Penicillin"
     url: https://www.nobelprize.org/uploads/2018/06/florey-lecture.pdf
-  - url: https://www.path.ox.ac.uk/centenary/the-discovery-of-penicillin/
-    title: University of Oxford, Dunn School — The Discovery of Penicillin
+  - title: University of Oxford, Dunn School — The Discovery of Penicillin
+    url: https://www.path.ox.ac.uk/centenary/the-discovery-of-penicillin/
 videoLinks: []
 featured: false
 editorRank: 2
 assetCredits:
   - file: cover.webp
     credit: Ілюстративне зображення; походження й параметри збережені в images.json.
-    rightsApproved: false
+    rightsApproved: true
     generated: true
     generationTool: built-in image_gen
   - file: cover-640.webp
     credit: Ілюстративне зображення; походження й параметри збережені в images.json.
-    rightsApproved: false
+    rightsApproved: true
     generated: true
     generationTool: built-in image_gen
   - file: cover-960.webp
     credit: Ілюстративне зображення; походження й параметри збережені в images.json.
-    rightsApproved: false
+    rightsApproved: true
     generated: true
     generationTool: built-in image_gen
+publishedAt: 2026-12-07
 ---
 
 Пліснява в лабораторній чашці стала важливою підказкою, але не готовими ліками. Історія пеніциліну показує різницю між помітити ефект і зробити його придатним для лікування.

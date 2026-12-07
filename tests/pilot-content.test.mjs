@@ -16,7 +16,7 @@ test('article author is optional; only explicitly approved drafts can be preview
   assert(!isVisibleArticle(approved,false));
   assert.throws(()=>articleSchema.parse({...data,localPreview:true}));
 });
-test('pilot originals remain archived; expanded drafts require fresh owner approval',async()=>{
+test('pilot originals remain archived; owner-approved expanded editions are published',async()=>{
   const pilots=JSON.parse(await readFile('content-inbox/pilots.json','utf8'));
   const inventory=await articleInventory(process.cwd());
   const normalize=text=>text.replace(/\s+/g,' ').trim();
@@ -33,10 +33,10 @@ test('pilot originals remain archived; expanded drafts require fresh owner appro
     assert.equal(normalize(prose),normalize(approved),'Historical approved manuscript was changed');
     assert(article.body.includes('article-explainer'));
     assert.equal(article.data.author,undefined);
-    assert.equal(article.data.publishedAt,undefined);
-    assert.equal(article.data.status,'draft');
-    assert.equal(article.data.editorApproved,false);
-    assert.equal(article.data.reviewReady,true);
+    assert(article.data.publishedAt);
+    assert.equal(article.data.status,'published');
+    assert.equal(article.data.editorApproved,true);
+    assert.equal(article.data.localPreview,false);
     const live=inventory.filter(entry=>entry.data.stableId===pilot.stableId);
     assert.equal(live.length,1);
     assert.deepEqual(live[0].bytes,source,'Inbox and site manuscript differ');

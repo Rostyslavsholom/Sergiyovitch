@@ -5,7 +5,7 @@
   "originalSha256": "97cbee02b9849dbabe2cef23720a29f96e95fc8d0f600c3f021ad40a44e0bf04",
   "reviewedOn": "2026-12-07",
   "changeNote": "Порівняння обмежено Великою пірамідою й Клеопатрою; прибрано сторонні сюжети та бездоказове нейробіологічне пояснення «мозок не створений для часу».",
-  "ownerApprovalPending": true,
+  "ownerApprovalPending": false,
   "sources": [
     {
       "title": "Harvard Digital Giza — People and Places of Giza",
@@ -23,7 +23,7 @@
     "proseCharacters": 1868,
     "proseWords": 273,
     "readingMinutes": 2,
-    "ownerApprovalPending": true,
+    "ownerApprovalPending": false,
     "changeNote": "Розкрито тему: Як порівнювати дуже давні дати. Додано тематичну схему та окремий рисунок. Текст і підписи перевіряються окремо; попередню редакцію збережено.",
     "sources": [
       {
@@ -36,5 +36,11 @@
       }
     ],
     "bodySha256": "5186fe05c9ee8387ac13fa9ceb644752aa3dd4c186fc55869515d47c0bfb712e"
+  },
+  "publication": {
+    "publishedOn": "2026-12-07",
+    "ownerApproved": true,
+    "approval": "Власник прямо доручив перенести всі тексти та картинки й зробити публічний сайт придатним до використання.",
+    "bodySha256": "6bacfd0a5fd3b41c20bbb9d94578502f50354829961ce12997dd051ad904cd70"
   }
 }

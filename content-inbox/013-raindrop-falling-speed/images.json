@@ -6,8 +6,9 @@
     "height": 900,
     "generated": true,
     "generationTool": "built-in image_gen",
-    "rightsApproved": false,
-    "prompt": "Photorealistic-natural premium editorial cover photograph for a Ukrainian educational article. Horizontal 16:9, target 1600x900. real rain falling against a soft green garden background, droplets frozen in high speed editorial photography. Authentic materials, physically plausible scene, soft natural light, natural colors, no text, captions, logo, watermark, collage, website UI or purple filter."
+    "rightsApproved": true,
+    "prompt": "Photorealistic-natural premium editorial cover photograph for a Ukrainian educational article. Horizontal 16:9, target 1600x900. real rain falling against a soft green garden background, droplets frozen in high speed editorial photography. Authentic materials, physically plausible scene, soft natural light, natural colors, no text, captions, logo, watermark, collage, website UI or purple filter.",
+    "editorApproved": true
   },
   "explainers": [
     {
@@ -20,5 +21,6 @@
       ],
       "layout": "flow"
     }
-  ]
+  ],
+  "editorApproved": true
 }

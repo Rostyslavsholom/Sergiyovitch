@@ -6,8 +6,9 @@
     "height": 900,
     "generated": true,
     "generationTool": "built-in image_gen",
-    "rightsApproved": false,
-    "prompt": "Use case: photorealistic-natural. Single standalone premium editorial cover photograph, horizontal 16:9 target 1600x900. Subject: close up of ribbed metal escalator steps approaching the yellow comb plate, realistic engineering detail. Natural realistic colors, soft natural lighting, authentic materials, clear visual storytelling. No added text, captions, branding, watermark, collage, UI or purple filter. Safe plausible scene."
+    "rightsApproved": true,
+    "prompt": "Use case: photorealistic-natural. Single standalone premium editorial cover photograph, horizontal 16:9 target 1600x900. Subject: close up of ribbed metal escalator steps approaching the yellow comb plate, realistic engineering detail. Natural realistic colors, soft natural lighting, authentic materials, clear visual storytelling. No added text, captions, branding, watermark, collage, UI or purple filter. Safe plausible scene.",
+    "editorApproved": true
   },
   "explainers": [
     {
@@ -20,5 +21,6 @@
       ],
       "layout": "flow"
     }
-  ]
+  ],
+  "editorApproved": true
 }

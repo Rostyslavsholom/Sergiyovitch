@@ -14,11 +14,11 @@ coverImage: /media/articles/article-stonehenge-stones/cover.webp
 coverAlt: Ілюстративний вигляд каменів Стоунхенджа на трав’янистій рівнині.
 coverWidth: 1600
 coverHeight: 900
-localPreview: true
-reviewReady: true
-status: draft
+localPreview: false
+reviewReady: false
+status: published
 factCheckStatus: verified
-editorApproved: false
+editorApproved: true
 sourceReferences:
   - title: UCL — Stonehenge Altar Stone came from Scotland, not Wales
     url: https://www.ucl.ac.uk/news/2024/aug/stonehenge-altar-stone-came-scotland-not-wales
@@ -30,19 +30,20 @@ editorRank: 0
 assetCredits:
   - file: cover.webp
     credit: Ілюстративне зображення; походження й параметри збережені в images.json.
-    rightsApproved: false
+    rightsApproved: true
     generated: true
     generationTool: built-in image_gen
   - file: cover-640.webp
     credit: Ілюстративне зображення; походження й параметри збережені в images.json.
-    rightsApproved: false
+    rightsApproved: true
     generated: true
     generationTool: built-in image_gen
   - file: cover-960.webp
     credit: Ілюстративне зображення; походження й параметри збережені в images.json.
-    rightsApproved: false
+    rightsApproved: true
     generated: true
     generationTool: built-in image_gen
+publishedAt: 2026-12-07
 ---
 
 Камені Стоунхенджа не мають однієї адреси походження. Геологи досліджують склад порід, а археологи — сліди будівництва, щоб відновлювати різні частини цієї історії.

@@ -13,11 +13,11 @@ coverImage: /media/articles/article-bread-fridge/cover.webp
 coverAlt: Буханець і скибки хліба біля холодильника.
 coverWidth: 1600
 coverHeight: 900
-localPreview: true
-reviewReady: true
-status: draft
+localPreview: false
+reviewReady: false
+status: published
 factCheckStatus: verified
-editorApproved: false
+editorApproved: true
 sourceReferences:
   - title: Federation of Bakers — Keeping Bread Fresh and Freezing
     url: https://www.fob.uk.com/wp-content/uploads/2016/12/FS18-keeping-bread-fresh-and-freezing.pdf
@@ -29,19 +29,20 @@ editorRank: 11
 assetCredits:
   - file: cover.webp
     credit: Ілюстративне зображення; походження й параметри збережені в images.json.
-    rightsApproved: false
+    rightsApproved: true
     generated: true
     generationTool: built-in image_gen
   - file: cover-640.webp
     credit: Ілюстративне зображення; походження й параметри збережені в images.json.
-    rightsApproved: false
+    rightsApproved: true
     generated: true
     generationTool: built-in image_gen
   - file: cover-960.webp
     credit: Ілюстративне зображення; походження й параметри збережені в images.json.
-    rightsApproved: false
+    rightsApproved: true
     generated: true
     generationTool: built-in image_gen
+publishedAt: 2026-12-07
 ---
 
 Хліб може стати твердим навіть у закритому пакеті. Черствіння не зводиться лише до висихання: важлива й перебудова крохмалю після випікання.

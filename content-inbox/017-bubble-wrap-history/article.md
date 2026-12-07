@@ -13,11 +13,11 @@ coverImage: /media/articles/article-bubble-wrap-history/cover.webp
 coverAlt: Прозора бульбашкова плівка навколо чашки в картонній коробці.
 coverWidth: 1600
 coverHeight: 900
-localPreview: true
-reviewReady: true
-status: draft
+localPreview: false
+reviewReady: false
+status: published
 factCheckStatus: verified
-editorApproved: false
+editorApproved: true
 sourceReferences:
   - title: Sealed Air — BUBBLE WRAP
     url: https://www.sealedair.com/products/brand/bubble-wrap
@@ -29,19 +29,20 @@ editorRank: 43
 assetCredits:
   - file: cover.webp
     credit: Ілюстративне зображення; походження й параметри збережені в images.json.
-    rightsApproved: false
+    rightsApproved: true
     generated: true
     generationTool: built-in image_gen
   - file: cover-640.webp
     credit: Ілюстративне зображення; походження й параметри збережені в images.json.
-    rightsApproved: false
+    rightsApproved: true
     generated: true
     generationTool: built-in image_gen
   - file: cover-960.webp
     credit: Ілюстративне зображення; походження й параметри збережені в images.json.
-    rightsApproved: false
+    rightsApproved: true
     generated: true
     generationTool: built-in image_gen
+publishedAt: 2026-12-07
 ---
 
 Бульбашкова плівка починалася не з посилок. За історією виробника Sealed Air, у 1957 році Альфред Філдінг і Марк Шаванн експериментували з текстурними шпалерами.

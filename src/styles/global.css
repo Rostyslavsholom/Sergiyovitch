@@ -136,7 +136,7 @@
   .reader-source { margin-top: 32px; border-top: 1px solid var(--border); padding-top: 24px; }
   .reader-source h2 { margin-bottom: 12px; }
   .next-story { max-width: 752px; margin: 32px auto; padding: 28px; }
-  .next-story a { display: block; font-size: 1.5rem; font-weight: 650; margin-top: 12px; }
+  .next-story .next-title { display: block; font-size: 1.5rem; font-weight: 650; margin-top: 12px; }
   @media (hover: hover) { .article-card:hover { transform: translateY(-2px); box-shadow: 0 20px 50px #0b061c30, 0 0 24px #b58af412; } .article-card:hover img { transform: scale(1.025); } .glass-button:not(:disabled):hover,.glass-icon-button:not(:disabled):hover { transform: translateY(-1px); } }
   @supports not (backdrop-filter: blur(20px)) { .glass-panel,.glass-card,.glass-navigation { background-color: var(--bg-secondary); } }
 }

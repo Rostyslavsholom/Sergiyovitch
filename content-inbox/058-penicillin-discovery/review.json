@@ -5,7 +5,7 @@
   "originalSha256": "dda6b1e1bb7c90efe132524910cdf105c6a525249be76b3bddc091734b63ca2e",
   "reviewedOn": "2026-12-07",
   "changeNote": "Вилучено знецінення Флемінга, неперевірені діалоги та помилковий строк смерті пацієнта; не названо пеніцилін безумовно першим антибіотиком.",
-  "ownerApprovalPending": true,
+  "ownerApprovalPending": false,
   "sources": [
     {
       "title": "Nobel Prize — Physiology or Medicine 1945",
@@ -23,7 +23,7 @@
     "proseCharacters": 2017,
     "proseWords": 257,
     "readingMinutes": 2,
-    "ownerApprovalPending": true,
+    "ownerApprovalPending": false,
     "changeNote": "Розкрито тему: Чому чашка Петрі не є фабрикою ліків. Додано тематичну схему. Текст і підписи перевіряються окремо; попередню редакцію збережено.",
     "sources": [
       {
@@ -40,5 +40,11 @@
       }
     ],
     "bodySha256": "481f61b3cedd2ce5718df378285b99dc5a528b16c2aed3910005a2ba67bfa80c"
+  },
+  "publication": {
+    "publishedOn": "2026-12-07",
+    "ownerApproved": true,
+    "approval": "Власник прямо доручив перенести всі тексти та картинки й зробити публічний сайт придатним до використання.",
+    "bodySha256": "e6d91dae3499514b664c3133f2f3b48cc2db912dc9063dbd7aefd6beb8ddf0f8"
   }
 }

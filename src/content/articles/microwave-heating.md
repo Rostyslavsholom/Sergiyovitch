@@ -12,35 +12,36 @@ coverImage: /media/articles/article-microwave-heating/cover.webp
 coverAlt: Відчинена мікрохвильова піч із керамічною мискою всередині.
 coverWidth: 1600
 coverHeight: 900
-localPreview: true
-reviewReady: true
-status: draft
+localPreview: false
+reviewReady: false
+status: published
 factCheckStatus: verified
-editorApproved: false
+editorApproved: true
 sourceReferences:
   - title: FDA — Microwave Ovens
     url: https://www.fda.gov/radiation-emitting-products/resources-you-radiation-emitting-products/microwave-ovens
-  - url: https://www.si.edu/collections/snapshot/microwave-oven
-    title: Smithsonian Institution — Microwave Oven
+  - title: Smithsonian Institution — Microwave Oven
+    url: https://www.si.edu/collections/snapshot/microwave-oven
 videoLinks: []
 featured: false
 editorRank: 44
 assetCredits:
   - file: cover.webp
     credit: Ілюстративне зображення; походження й параметри збережені в images.json.
-    rightsApproved: false
+    rightsApproved: true
     generated: true
     generationTool: built-in image_gen
   - file: cover-640.webp
     credit: Ілюстративне зображення; походження й параметри збережені в images.json.
-    rightsApproved: false
+    rightsApproved: true
     generated: true
     generationTool: built-in image_gen
   - file: cover-960.webp
     credit: Ілюстративне зображення; походження й параметри збережені в images.json.
-    rightsApproved: false
+    rightsApproved: true
     generated: true
     generationTool: built-in image_gen
+publishedAt: 2026-12-07
 ---
 
 Мікрохвильовка нагріває суп без розпеченої конфорки. Енергію до їжі передають електромагнітні хвилі, які утворює магнетрон усередині печі.

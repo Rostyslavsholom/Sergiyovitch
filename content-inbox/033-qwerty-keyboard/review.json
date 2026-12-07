@@ -5,7 +5,7 @@
   "originalSha256": "668d71468ef710b7534c3b5dd53770f84bf2bc983874847722b4325c3cdfc152",
   "reviewedOn": "2026-12-07",
   "changeNote": "Прибрано міф про доведену навмисну затримку друку та вигаданий приклад рознесення T і H.",
-  "ownerApprovalPending": true,
+  "ownerApprovalPending": false,
   "sources": [
     {
       "title": "Smithsonian Lemelson Center — Typewriter patent and QWERTY",
@@ -23,7 +23,7 @@
     "proseCharacters": 2031,
     "proseWords": 273,
     "readingMinutes": 2,
-    "ownerApprovalPending": true,
+    "ownerApprovalPending": false,
     "changeNote": "Розкрито тему: Механічна клавіша мала довгий шлях до паперу. Додано тематичну схему. Текст і підписи перевіряються окремо; попередню редакцію збережено.",
     "sources": [
       {
@@ -36,5 +36,11 @@
       }
     ],
     "bodySha256": "20e8201e1f4b1d92ad9c1c607d8450f7f3f15ef8caf411bba4bdbf52f5ec9810"
+  },
+  "publication": {
+    "publishedOn": "2026-12-07",
+    "ownerApproved": true,
+    "approval": "Власник прямо доручив перенести всі тексти та картинки й зробити публічний сайт придатним до використання.",
+    "bodySha256": "108eba3c15583e3cf537274df964c82fdbd201ae2c9cde745af129cf6b53df63"
   }
 }

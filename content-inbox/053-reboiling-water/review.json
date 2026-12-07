@@ -5,7 +5,7 @@
   "originalSha256": "5deb50c513589135e0f883493b568c8e07f490c8a20518d7765d3fa2e4400b59",
   "reviewedOn": "2026-12-07",
   "changeNote": "Вилучено неправильне означення дейтерію як радіоактивного, вигаданий розрахунок 30 000 літрів та хибне твердження, що осад робить воду жорсткішою.",
-  "ownerApprovalPending": true,
+  "ownerApprovalPending": false,
   "sources": [
     {
       "title": "CDC — How to Make Water Safe in an Emergency",
@@ -19,7 +19,7 @@
     "proseCharacters": 1998,
     "proseWords": 284,
     "readingMinutes": 2,
-    "ownerApprovalPending": true,
+    "ownerApprovalPending": false,
     "changeNote": "Розкрито тему: Що відбувається в чайнику фізично. Додано тематичну схему. Текст і підписи перевіряються окремо; попередню редакцію збережено.",
     "sources": [
       {
@@ -32,5 +32,11 @@
       }
     ],
     "bodySha256": "67dc5e35ae5d3ede3d8121d98c175f872860601d481742b3e106cbf2b1f39a78"
+  },
+  "publication": {
+    "publishedOn": "2026-12-07",
+    "ownerApproved": true,
+    "approval": "Власник прямо доручив перенести всі тексти та картинки й зробити публічний сайт придатним до використання.",
+    "bodySha256": "a4b39bc97c4fbda50d137b07f1914da266b957b7429124a253dacd4387f214bf"
   }
 }

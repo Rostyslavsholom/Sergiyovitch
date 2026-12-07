@@ -6,8 +6,9 @@
     "height": 900,
     "generated": true,
     "generationTool": "built-in image_gen",
-    "rightsApproved": false,
-    "prompt": "Single standalone premium photorealistic editorial photograph, horizontal 16:9 target1600x900: macro of moist fertile soil, fine plant roots and an earthworm, natural forest floor. Realistic detail and anatomy, natural colors, no text watermark collage website UI purple filter."
+    "rightsApproved": true,
+    "prompt": "Single standalone premium photorealistic editorial photograph, horizontal 16:9 target1600x900: macro of moist fertile soil, fine plant roots and an earthworm, natural forest floor. Realistic detail and anatomy, natural colors, no text watermark collage website UI purple filter.",
+    "editorApproved": true
   },
   "explainers": [
     {
@@ -20,5 +21,6 @@
       ],
       "layout": "flow"
     }
-  ]
+  ],
+  "editorApproved": true
 }

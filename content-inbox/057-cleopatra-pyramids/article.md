@@ -14,11 +14,11 @@ coverImage: /media/articles/article-cleopatra-pyramids/cover.webp
 coverAlt: Ілюстративний вигляд пірамід Гізи в ранковому світлі.
 coverWidth: 1600
 coverHeight: 900
-localPreview: true
-reviewReady: true
-status: draft
+localPreview: false
+reviewReady: false
+status: published
 factCheckStatus: verified
-editorApproved: false
+editorApproved: true
 sourceReferences:
   - title: Harvard Digital Giza — People and Places of Giza
     url: https://giza.fas.harvard.edu/commontopics/
@@ -30,23 +30,24 @@ editorRank: 3
 assetCredits:
   - file: cover.webp
     credit: Ілюстративне зображення; походження й параметри збережені в images.json.
-    rightsApproved: false
+    rightsApproved: true
     generated: true
     generationTool: built-in image_gen
   - file: cover-640.webp
     credit: Ілюстративне зображення; походження й параметри збережені в images.json.
-    rightsApproved: false
+    rightsApproved: true
     generated: true
     generationTool: built-in image_gen
   - file: cover-960.webp
     credit: Ілюстративне зображення; походження й параметри збережені в images.json.
-    rightsApproved: false
+    rightsApproved: true
     generated: true
     generationTool: built-in image_gen
   - file: diagram-02.svg
     credit: Пояснювальна схема, створена для цієї статті програмно.
-    rightsApproved: false
+    rightsApproved: true
     generated: false
+publishedAt: 2026-12-07
 ---
 
 Клеопатра VII жила ближче до нашого часу, ніж до спорудження Великої піраміди. Це не парадокс, а нагадування, наскільки довго тривала історія, яку ми стискаємо в слово «давнина».

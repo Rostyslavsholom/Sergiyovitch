@@ -13,11 +13,11 @@ coverImage: /media/articles/article-pareidolia/cover.webp
 coverAlt: Вузли й тріщини на стовбурі дерева нагадують обличчя.
 coverWidth: 1600
 coverHeight: 900
-localPreview: true
-reviewReady: true
-status: draft
+localPreview: false
+reviewReady: false
+status: published
 factCheckStatus: verified
-editorApproved: false
+editorApproved: true
 sourceReferences:
   - title: UNSW — Why the brain is programmed to see faces in everyday objects
     url: https://www.unsw.edu.au/news/2020/08/why-the-brain-is-programmed-to-see-faces-in-everyday-objects
@@ -27,19 +27,20 @@ editorRank: 35
 assetCredits:
   - file: cover.webp
     credit: Ілюстративне зображення; походження й параметри збережені в images.json.
-    rightsApproved: false
+    rightsApproved: true
     generated: true
     generationTool: built-in image_gen
   - file: cover-640.webp
     credit: Ілюстративне зображення; походження й параметри збережені в images.json.
-    rightsApproved: false
+    rightsApproved: true
     generated: true
     generationTool: built-in image_gen
   - file: cover-960.webp
     credit: Ілюстративне зображення; походження й параметри збережені в images.json.
-    rightsApproved: false
+    rightsApproved: true
     generated: true
     generationTool: built-in image_gen
+publishedAt: 2026-12-07
 ---
 
 Дві темні плями й тріщина нижче — і дерев’яний стовбур раптом наче усміхається. Предмет не змінився, але ти вже помітив обличчя. Так проявляється парейдолія.

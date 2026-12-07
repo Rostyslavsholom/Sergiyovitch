@@ -5,7 +5,7 @@
   "originalSha256": "3f00ccc4f988b7da0282f35923da890a91de4fddefc244cdb6e406664a2fb5b4",
   "reviewedOn": "2026-12-07",
   "changeNote": "Прибрано неперевірений радіус бризок і гарантію знищення «всіх бактерій»; додано перевірку термометром та коректне перехресне забруднення.",
-  "ownerApprovalPending": true,
+  "ownerApprovalPending": false,
   "sources": [
     {
       "title": "CDC — Chicken and Food Poisoning",
@@ -23,7 +23,7 @@
     "proseCharacters": 1865,
     "proseWords": 264,
     "readingMinutes": 2,
-    "ownerApprovalPending": true,
+    "ownerApprovalPending": false,
     "changeNote": "Розкрито тему: Як забруднення потрапляє до готової їжі. Додано тематичну схему. Текст і підписи перевіряються окремо; попередню редакцію збережено.",
     "sources": [
       {
@@ -36,5 +36,11 @@
       }
     ],
     "bodySha256": "879bc0d2311033ca829468ae860cfb29d437034858530e23c3513670f892644b"
+  },
+  "publication": {
+    "publishedOn": "2026-12-07",
+    "ownerApproved": true,
+    "approval": "Власник прямо доручив перенести всі тексти та картинки й зробити публічний сайт придатним до використання.",
+    "bodySha256": "aba76fba5643c237b1b4eb8c84b902fade94f75acfdf45cd249a6712265f4eac"
   }
 }

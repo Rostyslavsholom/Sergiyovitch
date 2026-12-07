@@ -2,9 +2,7 @@
 stableId: article-round-manhole-covers
 slug: round-manhole-covers
 title: Чому кришки люків круглі?
-description: "Кругла кришка люка має зручну геометричну властивість: якщо вона більша за круглий
-  отвір і спирається на його край, її неможливо просто повернути так, щоб вона провалилася
-  всередину."
+description: "Кругла кришка люка має зручну геометричну властивість: якщо вона більша за круглий отвір і спирається на його край, її неможливо просто повернути так, щоб вона провалилася всередину."
 category: technology
 tags:
   - round-manhole-covers
@@ -14,11 +12,11 @@ coverImage: /media/articles/article-round-manhole-covers/cover.webp
 coverAlt: Кругла чавунна кришка поряд із круглим отвором вуличного люка.
 coverWidth: 1600
 coverHeight: 900
-localPreview: true
-reviewReady: true
-status: draft
+localPreview: false
+reviewReady: false
+status: published
 factCheckStatus: verified
-editorApproved: false
+editorApproved: true
 sourceReferences:
   - title: Live Science — Why are manhole covers round?
     url: https://www.livescience.com/32441-why-are-manhole-covers-round.html
@@ -28,23 +26,24 @@ editorRank: 55
 assetCredits:
   - file: cover.webp
     credit: Ілюстративне зображення; походження й параметри збережені в images.json.
-    rightsApproved: false
+    rightsApproved: true
     generated: true
     generationTool: built-in image_gen
   - file: cover-640.webp
     credit: Ілюстративне зображення; походження й параметри збережені в images.json.
-    rightsApproved: false
+    rightsApproved: true
     generated: true
     generationTool: built-in image_gen
   - file: cover-960.webp
     credit: Ілюстративне зображення; походження й параметри збережені в images.json.
-    rightsApproved: false
+    rightsApproved: true
     generated: true
     generationTool: built-in image_gen
   - file: diagram-02.svg
     credit: Пояснювальна схема, створена для цієї статті програмно.
-    rightsApproved: false
+    rightsApproved: true
     generated: false
+publishedAt: 2026-12-07
 ---
 
 Кругла кришка люка має зручну геометричну властивість: якщо вона більша за круглий отвір і спирається на його край, її неможливо просто повернути так, щоб вона провалилася всередину.

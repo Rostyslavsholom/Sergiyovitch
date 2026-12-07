@@ -13,35 +13,36 @@ coverImage: /media/articles/article-octane-rating/cover.webp
 coverAlt: Заправний пістолет біля паливної горловини автомобіля.
 coverWidth: 1600
 coverHeight: 900
-localPreview: true
-reviewReady: true
-status: draft
+localPreview: false
+reviewReady: false
+status: published
 factCheckStatus: verified
-editorApproved: false
+editorApproved: true
 sourceReferences:
   - title: US Department of Energy — Selecting the Right Octane Fuel
     url: https://www.fueleconomy.gov/feg/octane.shtml
-  - url: https://www.eia.gov/energyexplained/gasoline/octane-in-depth.php
-    title: "US EIA — Gasoline explained: octane in depth"
+  - title: "US EIA — Gasoline explained: octane in depth"
+    url: https://www.eia.gov/energyexplained/gasoline/octane-in-depth.php
 videoLinks: []
 featured: false
 editorRank: 23
 assetCredits:
   - file: cover.webp
     credit: Ілюстративне зображення; походження й параметри збережені в images.json.
-    rightsApproved: false
+    rightsApproved: true
     generated: true
     generationTool: built-in image_gen
   - file: cover-640.webp
     credit: Ілюстративне зображення; походження й параметри збережені в images.json.
-    rightsApproved: false
+    rightsApproved: true
     generated: true
     generationTool: built-in image_gen
   - file: cover-960.webp
     credit: Ілюстративне зображення; походження й параметри збережені в images.json.
-    rightsApproved: false
+    rightsApproved: true
     generated: true
     generationTool: built-in image_gen
+publishedAt: 2026-12-07
 ---
 
 Октанове число не є загальною оцінкою чистоти бензину. Воно характеризує стійкість пального до детонаційного згоряння в стандартизованому випробуванні.

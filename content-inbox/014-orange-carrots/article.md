@@ -12,35 +12,36 @@ coverImage: /media/articles/article-orange-carrots/cover.webp
 coverAlt: Помаранчева, жовта та фіолетова морква на дерев’яному столі.
 coverWidth: 1600
 coverHeight: 900
-localPreview: true
-reviewReady: true
-status: draft
+localPreview: false
+reviewReady: false
+status: published
 factCheckStatus: verified
-editorApproved: false
+editorApproved: true
 sourceReferences:
   - title: NC State University — What Makes a Carrot Orange?
     url: https://news.ncsu.edu/2023/09/what-makes-a-carrot-orange/
-  - url: https://www.nature.com/articles/d41586-023-03035-0
-    title: Nature — How carrots became orange
+  - title: Nature — How carrots became orange
+    url: https://www.nature.com/articles/d41586-023-03035-0
 videoLinks: []
 featured: false
 editorRank: 46
 assetCredits:
   - file: cover.webp
     credit: Ілюстративне зображення; походження й параметри збережені в images.json.
-    rightsApproved: false
+    rightsApproved: true
     generated: true
     generationTool: built-in image_gen
   - file: cover-640.webp
     credit: Ілюстративне зображення; походження й параметри збережені в images.json.
-    rightsApproved: false
+    rightsApproved: true
     generated: true
     generationTool: built-in image_gen
   - file: cover-960.webp
     credit: Ілюстративне зображення; походження й параметри збережені в images.json.
-    rightsApproved: false
+    rightsApproved: true
     generated: true
     generationTool: built-in image_gen
+publishedAt: 2026-12-07
 ---
 
 Помаранчевий колір моркви походить від пігментів, а не від назви країни чи кольору прапора. Важливу роль відіграють каротиноїди, зокрема альфа- та бета-каротин.

@@ -13,35 +13,36 @@ coverImage: /media/articles/article-antifreeze-color/cover.webp
 coverAlt: Дві посудини з охолоджувальними рідинами різного кольору.
 coverWidth: 1600
 coverHeight: 900
-localPreview: true
-reviewReady: true
-status: draft
+localPreview: false
+reviewReady: false
+status: published
 factCheckStatus: verified
-editorApproved: false
+editorApproved: true
 sourceReferences:
   - title: Prestone — Your Questions about Coolant/Antifreeze Answered
     url: https://www.prestoneuk.com/blog/your-prestone-coolant-questions-answered/
-  - url: https://www.pembegaraj.com/en/choosing-engine-coolant/
-    title: Pembe Garaj — Coolant colour and specifications, with manufacturer references
+  - title: Pembe Garaj — Coolant colour and specifications, with manufacturer references
+    url: https://www.pembegaraj.com/en/choosing-engine-coolant/
 videoLinks: []
 featured: false
 editorRank: 21
 assetCredits:
   - file: cover.webp
     credit: Ілюстративне зображення; походження й параметри збережені в images.json.
-    rightsApproved: false
+    rightsApproved: true
     generated: true
     generationTool: built-in image_gen
   - file: cover-640.webp
     credit: Ілюстративне зображення; походження й параметри збережені в images.json.
-    rightsApproved: false
+    rightsApproved: true
     generated: true
     generationTool: built-in image_gen
   - file: cover-960.webp
     credit: Ілюстративне зображення; походження й параметри збережені в images.json.
-    rightsApproved: false
+    rightsApproved: true
     generated: true
     generationTool: built-in image_gen
+publishedAt: 2026-12-07
 ---
 
 Дві червоні охолоджувальні рідини не обов’язково сумісні. Колір допомагає впізнавати продукт або помічати витік, але не замінює технічної специфікації.

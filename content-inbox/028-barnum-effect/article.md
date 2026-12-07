@@ -13,35 +13,36 @@ coverImage: /media/articles/article-barnum-effect/cover.webp
 coverAlt: Людина розглядає порожню картку за столом.
 coverWidth: 1600
 coverHeight: 900
-localPreview: true
-reviewReady: true
-status: draft
+localPreview: false
+reviewReady: false
+status: published
 factCheckStatus: verified
-editorApproved: false
+editorApproved: true
 sourceReferences:
   - title: APA Dictionary of Psychology — Barnum effect
     url: https://dictionary.apa.org/barnum-effect
-  - url: https://onlinelibrary.wiley.com/doi/abs/10.1002/9780470479216.corpsy0108
-    title: Wiley Corsini Encyclopedia — Barnum Effect
+  - title: Wiley Corsini Encyclopedia — Barnum Effect
+    url: https://onlinelibrary.wiley.com/doi/abs/10.1002/9780470479216.corpsy0108
 videoLinks: []
 featured: false
 editorRank: 32
 assetCredits:
   - file: cover.webp
     credit: Ілюстративне зображення; походження й параметри збережені в images.json.
-    rightsApproved: false
+    rightsApproved: true
     generated: true
     generationTool: built-in image_gen
   - file: cover-640.webp
     credit: Ілюстративне зображення; походження й параметри збережені в images.json.
-    rightsApproved: false
+    rightsApproved: true
     generated: true
     generationTool: built-in image_gen
   - file: cover-960.webp
     credit: Ілюстративне зображення; походження й параметри збережені в images.json.
-    rightsApproved: false
+    rightsApproved: true
     generated: true
     generationTool: built-in image_gen
+publishedAt: 2026-12-07
 ---
 
 «Тобі важлива думка інших, але інколи хочеться побути наодинці». Такий опис легко впізнати в собі. Однак відчуття точності ще не означає, що автор знає саме тебе.

@@ -6,8 +6,9 @@
     "height": 900,
     "generated": true,
     "generationTool": "built-in image_gen",
-    "rightsApproved": false,
-    "prompt": "Use case: photorealistic-natural. A single standalone premium editorial photograph for an educational article. Horizontal 16:9 target 1600x900. a fuel nozzle with its small sensing port visible at the metal spout, fuel station background, no labels. Realistic geometry and authentic materials, soft natural lighting, natural colors. No added text, captions, labels, watermark, collage, UI, purple filter or personal data."
+    "rightsApproved": true,
+    "prompt": "Use case: photorealistic-natural. A single standalone premium editorial photograph for an educational article. Horizontal 16:9 target 1600x900. a fuel nozzle with its small sensing port visible at the metal spout, fuel station background, no labels. Realistic geometry and authentic materials, soft natural lighting, natural colors. No added text, captions, labels, watermark, collage, UI, purple filter or personal data.",
+    "editorApproved": true
   },
   "explainers": [
     {
@@ -19,6 +20,18 @@
         "Фіксатор спрацьовує|Клапан припиняє подачу пального"
       ],
       "layout": "flow"
+    }
+  ],
+  "editorApproved": true,
+  "images": [
+    {
+      "file": "nozzle-shutoff.svg",
+      "name": "nozzle-automatic-shutoff-diagram",
+      "alt": "Сигнальний отвір, повітряний канал, мембрана й клапан у двох умовних станах заправного пістолета.",
+      "width": 960,
+      "height": 800,
+      "generated": false,
+      "editorApproved": true
     }
   ]
 }

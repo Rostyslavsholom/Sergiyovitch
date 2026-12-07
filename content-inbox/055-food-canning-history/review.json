@@ -5,7 +5,7 @@
   "originalSha256": "b726183ec2643db59a5602f163358cd7528f43faabf40c7c6aabc2f192291041",
   "reviewedOn": "2026-12-07",
   "changeNote": "Прибрано перебільшення про Наполеона, вигадані смерті творців і бездоказову загальну причину загибелі полярних експедицій; не подано старий спосіб як безпечний домашній рецепт.",
-  "ownerApprovalPending": true,
+  "ownerApprovalPending": false,
   "sources": [
     {
       "title": "US Bureau of Fisheries — Historical Outline of the Canning of Fishery Products",
@@ -23,7 +23,7 @@
     "proseCharacters": 1954,
     "proseWords": 254,
     "readingMinutes": 2,
-    "ownerApprovalPending": true,
+    "ownerApprovalPending": false,
     "changeNote": "Розкрито тему: Чому вид упаковки не визначає безпеку. Додано тематичну схему. Текст і підписи перевіряються окремо; попередню редакцію збережено.",
     "sources": [
       {
@@ -40,5 +40,11 @@
       }
     ],
     "bodySha256": "46b440d7ee5dd88ef7e0188111c7a84d649f079bcc8750c5c94eb289835ec90f"
+  },
+  "publication": {
+    "publishedOn": "2026-12-07",
+    "ownerApproved": true,
+    "approval": "Власник прямо доручив перенести всі тексти та картинки й зробити публічний сайт придатним до використання.",
+    "bodySha256": "435de109b4953734fc5c0e75ba2ed064880d4dde899ff055d7cb6b5c56cb0637"
   }
 }

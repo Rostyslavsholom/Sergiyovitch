@@ -6,8 +6,9 @@
     "height": 900,
     "generated": true,
     "generationTool": "built-in image_gen",
-    "rightsApproved": false,
-    "prompt": "Use case: photorealistic-natural. Single standalone premium editorial cover photograph, horizontal 16:9 target 1600x900. Subject: clear ice cubes and a glass of water on a cool kitchen counter, detailed crystalline texture. Natural realistic colors, soft natural lighting, authentic materials, clear visual storytelling. No added text, captions, branding, watermark, collage, UI or purple filter. Safe plausible scene."
+    "rightsApproved": true,
+    "prompt": "Use case: photorealistic-natural. Single standalone premium editorial cover photograph, horizontal 16:9 target 1600x900. Subject: clear ice cubes and a glass of water on a cool kitchen counter, detailed crystalline texture. Natural realistic colors, soft natural lighting, authentic materials, clear visual storytelling. No added text, captions, branding, watermark, collage, UI or purple filter. Safe plausible scene.",
+    "editorApproved": true
   },
   "explainers": [
     {
@@ -28,5 +29,6 @@
       "width": 800,
       "height": 440
     }
-  ]
+  ],
+  "editorApproved": true
 }

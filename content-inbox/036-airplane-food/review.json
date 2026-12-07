@@ -5,7 +5,7 @@
   "originalSha256": "b3268cd69b848bc38fc61f16a8a55cc871e7d6362b143de35fade1ff843efae1",
   "reviewedOn": "2026-12-07",
   "changeNote": "Вилучено непідтверджені 80% нюху, «вимкнення рецепторів» і універсальні відсотки; результат експерименту обмежено його умовами.",
-  "ownerApprovalPending": true,
+  "ownerApprovalPending": false,
   "sources": [
     {
       "title": "Cornell Chronicle — On planes, savory tomato becomes favored flavor",
@@ -19,7 +19,7 @@
     "proseCharacters": 1864,
     "proseWords": 265,
     "readingMinutes": 2,
-    "ownerApprovalPending": true,
+    "ownerApprovalPending": false,
     "changeNote": "Розкрито тему: Смак — це більше за роботу язика. Додано тематичну схему. Текст і підписи перевіряються окремо; попередню редакцію збережено.",
     "sources": [
       {
@@ -32,5 +32,11 @@
       }
     ],
     "bodySha256": "a4563ca852621c398e58977238c3aa26187aac4fd2698244d685d554e6b4e354"
+  },
+  "publication": {
+    "publishedOn": "2026-12-07",
+    "ownerApproved": true,
+    "approval": "Власник прямо доручив перенести всі тексти та картинки й зробити публічний сайт придатним до використання.",
+    "bodySha256": "3da4430d07e03f01f655760a6c8c229b32a59a3bb610849d383e916eed27d047"
   }
 }

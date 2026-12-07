@@ -5,7 +5,7 @@
   "originalSha256": "69875838ed923324bfc754bc614217f64004c4611d6b687ee8699c311754a492",
   "reviewedOn": "2026-12-07",
   "changeNote": "Вилучено універсальне «вшестеро», незворотність усіх змін томатів і заборону холодильника для будь-якого хлібного виробу.",
-  "ownerApprovalPending": true,
+  "ownerApprovalPending": false,
   "sources": [
     {
       "title": "Federation of Bakers — Keeping Bread Fresh and Freezing",
@@ -23,7 +23,7 @@
     "proseCharacters": 1973,
     "proseWords": 260,
     "readingMinutes": 2,
-    "ownerApprovalPending": true,
+    "ownerApprovalPending": false,
     "changeNote": "Розкрито тему: Повернути м’якість — не повернути молодість. Додано тематичну схему. Текст і підписи перевіряються окремо; попередню редакцію збережено.",
     "sources": [
       {
@@ -36,5 +36,11 @@
       }
     ],
     "bodySha256": "34978823b81db2ccd2afb3f14910663068b685bfac809ced3a7c6c252cd8bcce"
+  },
+  "publication": {
+    "publishedOn": "2026-12-07",
+    "ownerApproved": true,
+    "approval": "Власник прямо доручив перенести всі тексти та картинки й зробити публічний сайт придатним до використання.",
+    "bodySha256": "d811691f3e05897c59055dd9bb5daf352f75b331bc15693d7d0b148473aad364"
   }
 }

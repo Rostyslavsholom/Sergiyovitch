@@ -5,7 +5,7 @@
   "originalSha256": "d49e4c65db3f1d02ccc50913f4cb2a904a7406cb4ef27dcbc80bc0036767bcfb",
   "reviewedOn": "2026-12-07",
   "changeNote": "Звужено матеріал до перевірених функцій і кольору; вилучено вигадані діалоги, неточні дати обов’язковості та необґрунтоване одноосібне авторство.",
-  "ownerApprovalPending": true,
+  "ownerApprovalPending": false,
   "sources": [
     {
       "title": "ATSB — Black box flight recorders: Fact Sheet",
@@ -19,7 +19,7 @@
     "proseCharacters": 1916,
     "proseWords": 261,
     "readingMinutes": 2,
-    "ownerApprovalPending": true,
+    "ownerApprovalPending": false,
     "changeNote": "Розкрито тему: Як до даних додали голоси. Додано тематичну схему. Текст і підписи перевіряються окремо; попередню редакцію збережено.",
     "sources": [
       {
@@ -32,5 +32,11 @@
       }
     ],
     "bodySha256": "1de4cda9fe947cf5dcd5a33c1b9182cb9df64af2934e0fbc8b0c390c3fb95f2e"
+  },
+  "publication": {
+    "publishedOn": "2026-12-07",
+    "ownerApproved": true,
+    "approval": "Власник прямо доручив перенести всі тексти та картинки й зробити публічний сайт придатним до використання.",
+    "bodySha256": "3dfaab540a380d5530d2658c22db6f6cacab6eaff07bfffb6dd52fa4dc93eb89"
   }
 }

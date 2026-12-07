@@ -2,8 +2,7 @@
 stableId: article-great-stink-london
 slug: great-stink-london
 title: Як Великий сморід змінив Лондон?
-description: У спекотне літо 1858 року запах забрудненої Темзи став настільки сильним, що його
-  відчули й у британському парламенті.
+description: У спекотне літо 1858 року запах забрудненої Темзи став настільки сильним, що його відчули й у британському парламенті.
 category: history
 tags:
   - great-stink-london
@@ -15,37 +14,38 @@ coverImage: /media/articles/article-great-stink-london/cover.webp
 coverAlt: Ілюстративний вигляд цегляного каналізаційного тунелю з арками.
 coverWidth: 1600
 coverHeight: 900
-localPreview: true
-reviewReady: true
-status: draft
+localPreview: false
+reviewReady: false
+status: published
 factCheckStatus: verified
-editorApproved: false
+editorApproved: true
 sourceReferences:
   - title: London Museum — The Great Stink of 1858
     url: https://www.londonmuseum.org.uk/collections/london-stories/great-stink-of-1858/
   - title: WHO — Cholera
     url: https://www.who.int/news-room/fact-sheets/detail/cholera
-  - url: https://epi-snow.ph.ucla.edu/Stream2_BSPoutbreak_d.html
-    title: UCLA John Snow archive — Broad Street investigation of 1854
+  - title: UCLA John Snow archive — Broad Street investigation of 1854
+    url: https://epi-snow.ph.ucla.edu/Stream2_BSPoutbreak_d.html
 videoLinks: []
 featured: false
 editorRank: 1
 assetCredits:
   - file: cover.webp
     credit: Ілюстративне зображення; походження й параметри збережені в images.json.
-    rightsApproved: false
+    rightsApproved: true
     generated: true
     generationTool: built-in image_gen
   - file: cover-640.webp
     credit: Ілюстративне зображення; походження й параметри збережені в images.json.
-    rightsApproved: false
+    rightsApproved: true
     generated: true
     generationTool: built-in image_gen
   - file: cover-960.webp
     credit: Ілюстративне зображення; походження й параметри збережені в images.json.
-    rightsApproved: false
+    rightsApproved: true
     generated: true
     generationTool: built-in image_gen
+publishedAt: 2026-12-07
 ---
 
 У спекотне літо 1858 року запах забрудненої Темзи став настільки сильним, що його відчули й у британському парламенті. Подія увійшла в історію як Великий сморід.

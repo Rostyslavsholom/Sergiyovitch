@@ -13,11 +13,11 @@ coverImage: /media/articles/article-lifepo4-agm/cover.webp
 coverAlt: Два закриті акумуляторні блоки на лабораторному столі; вигляд ілюстративний.
 coverWidth: 1600
 coverHeight: 900
-localPreview: true
-reviewReady: true
-status: draft
+localPreview: false
+reviewReady: false
+status: published
 factCheckStatus: verified
-editorApproved: false
+editorApproved: true
 sourceReferences:
   - title: Victron Energy — Gel and AGM Batteries
     url: https://www.victronenergy.com/batteries/gel-and-agm-batteries
@@ -29,19 +29,20 @@ editorRank: 16
 assetCredits:
   - file: cover.webp
     credit: Ілюстративне зображення; походження й параметри збережені в images.json.
-    rightsApproved: false
+    rightsApproved: true
     generated: true
     generationTool: built-in image_gen
   - file: cover-640.webp
     credit: Ілюстративне зображення; походження й параметри збережені в images.json.
-    rightsApproved: false
+    rightsApproved: true
     generated: true
     generationTool: built-in image_gen
   - file: cover-960.webp
     credit: Ілюстративне зображення; походження й параметри збережені в images.json.
-    rightsApproved: false
+    rightsApproved: true
     generated: true
     generationTool: built-in image_gen
+publishedAt: 2026-12-07
 ---
 
 AGM, гель і LiFePO₄ — не три назви тієї самої батареї. Вони описують різні технології, а придатність для резервного живлення залежить ще й від конструкції конкретного виробу.

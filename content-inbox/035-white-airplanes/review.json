@@ -5,7 +5,7 @@
   "originalSha256": "b427043cf5c764d169135b0ea992ee9a93223dda83d82df4a693657cf6655915",
   "reviewedOn": "2026-12-07",
   "changeNote": "Прибрано вигадані 95%, подвоєння ціни квитка, абсолютне відбиття світла й сенсаційну історію Concorde.",
-  "ownerApprovalPending": true,
+  "ownerApprovalPending": false,
   "sources": [
     {
       "title": "Finavia — Why are airplanes usually painted white?",
@@ -19,7 +19,7 @@
     "proseCharacters": 1950,
     "proseWords": 260,
     "readingMinutes": 2,
-    "ownerApprovalPending": true,
+    "ownerApprovalPending": false,
     "changeNote": "Розкрито тему: Фарба працює не лише як колір. Додано тематичну схему. Текст і підписи перевіряються окремо; попередню редакцію збережено.",
     "sources": [
       {
@@ -32,5 +32,11 @@
       }
     ],
     "bodySha256": "dc0bc82ed916d6856357a25f8cad0569e4210847d5999cef1118ffb6c2f7f322"
+  },
+  "publication": {
+    "publishedOn": "2026-12-07",
+    "ownerApproved": true,
+    "approval": "Власник прямо доручив перенести всі тексти та картинки й зробити публічний сайт придатним до використання.",
+    "bodySha256": "fbd73c66f572dc4c7a462c5e3ad01cd62f3c911d2435912846d53c1a228eb5f8"
   }
 }

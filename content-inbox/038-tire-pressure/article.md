@@ -12,35 +12,36 @@ coverImage: /media/articles/article-tire-pressure/cover.webp
 coverAlt: Рука перевіряє тиск автомобільної шини манометром.
 coverWidth: 1600
 coverHeight: 900
-localPreview: true
-reviewReady: true
-status: draft
+localPreview: false
+reviewReady: false
+status: published
 factCheckStatus: verified
-editorApproved: false
+editorApproved: true
 sourceReferences:
   - title: "NHTSA — Tire Safety: TireWise"
     url: https://www.nhtsa.gov/vehicle-safety/tires
-  - url: https://www.michelinman.com/auto/assistance/michelin-faqs
-    title: Michelin — Tire pressure and cold measurements
+  - title: Michelin — Tire pressure and cold measurements
+    url: https://www.michelinman.com/auto/assistance/michelin-faqs
 videoLinks: []
 featured: false
 editorRank: 22
 assetCredits:
   - file: cover.webp
     credit: Ілюстративне зображення; походження й параметри збережені в images.json.
-    rightsApproved: false
+    rightsApproved: true
     generated: true
     generationTool: built-in image_gen
   - file: cover-640.webp
     credit: Ілюстративне зображення; походження й параметри збережені в images.json.
-    rightsApproved: false
+    rightsApproved: true
     generated: true
     generationTool: built-in image_gen
   - file: cover-960.webp
     credit: Ілюстративне зображення; походження й параметри збережені в images.json.
-    rightsApproved: false
+    rightsApproved: true
     generated: true
     generationTool: built-in image_gen
+publishedAt: 2026-12-07
 ---
 
 На боковині шини можна знайти максимальний тиск. Але це не автоматично правильне налаштування для твого автомобіля в повсякденній їзді.

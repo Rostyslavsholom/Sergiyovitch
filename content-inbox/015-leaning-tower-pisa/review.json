@@ -5,7 +5,7 @@
   "originalSha256": "256b57ee7e81d0c197f382de644d0bf3351e74ab883ceb844aea46ca4a7881c8",
   "reviewedOn": "2026-12-07",
   "changeNote": "Прибрано вигадану мотивацію еліт і діагноз «синдром втраченої вигоди»; залишено інженерне пояснення.",
-  "ownerApprovalPending": true,
+  "ownerApprovalPending": false,
   "sources": [
     {
       "title": "Comune di Pisa — La torre pendente",
@@ -19,7 +19,7 @@
     "proseCharacters": 1842,
     "proseWords": 250,
     "readingMinutes": 2,
-    "ownerApprovalPending": true,
+    "ownerApprovalPending": false,
     "changeNote": "Розкрито тему: Як нахил зменшували знизу. Додано тематичну схему. Текст і підписи перевіряються окремо; попередню редакцію збережено.",
     "sources": [
       {
@@ -32,5 +32,11 @@
       }
     ],
     "bodySha256": "956062bc5c90e00f49f5114d2f1970501781fb48d5c84778ca8be8a393c8053a"
+  },
+  "publication": {
+    "publishedOn": "2026-12-07",
+    "ownerApproved": true,
+    "approval": "Власник прямо доручив перенести всі тексти та картинки й зробити публічний сайт придатним до використання.",
+    "bodySha256": "e4dccdef9009d6b0ffd976547edcf23d2fcf6d9bd7fc004e18ab40040a25a28a"
   }
 }

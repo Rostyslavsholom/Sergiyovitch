@@ -5,7 +5,7 @@
   "originalSha256": "83d0705dc8016eeaa9f83077d8e16a46a184150e227d8bcbeb97dac795aa66f8",
   "reviewedOn": "2026-12-07",
   "changeNote": "Прибрано вигадані діалоги, неперевірені фінансові подробиці та твердження про доведену дофамінову терапію.",
-  "ownerApprovalPending": true,
+  "ownerApprovalPending": false,
   "sources": [
     {
       "title": "Sealed Air — BUBBLE WRAP",
@@ -23,7 +23,7 @@
     "proseCharacters": 1945,
     "proseWords": 266,
     "readingMinutes": 2,
-    "ownerApprovalPending": true,
+    "ownerApprovalPending": false,
     "changeNote": "Розкрито тему: Упаковка має зупиняти удар поступово. Додано тематичну схему. Текст і підписи перевіряються окремо; попередню редакцію збережено.",
     "sources": [
       {
@@ -36,5 +36,11 @@
       }
     ],
     "bodySha256": "0d42c49314ac8401e7a8230c7a08e9ddd0056c5407d5ae5f8c041bebddbe255f"
+  },
+  "publication": {
+    "publishedOn": "2026-12-07",
+    "ownerApproved": true,
+    "approval": "Власник прямо доручив перенести всі тексти та картинки й зробити публічний сайт придатним до використання.",
+    "bodySha256": "aa38d4d659799be2a8c7cf3589adf7063b99dfed78f0d1d9cdbc6e5e0ffaad8a"
   }
 }

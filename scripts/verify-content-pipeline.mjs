@@ -12,7 +12,8 @@ const root = resolve('.'), work = join(root, 'work');
 await mkdir(work, {recursive:true});
 const scratch = await mkdtemp(join(work,'pipeline-build-'));
 try {
-  await cp(join(root,'src'),join(scratch,'src'),{recursive:true});
+  // Isolate fixtures from the live library, whether that library is draft or published.
+  await cp(join(root,'src'),join(scratch,'src'),{recursive:true,filter:source=>source!==join(root,'src/content/articles')});
   await cp(join(root,'public'),join(scratch,'public'),{recursive:true});
   await mkdir(join(scratch,'scripts'),{recursive:true});
   await copyFile(join(root,'scripts/demo-media.mjs'),join(scratch,'scripts/demo-media.mjs'));

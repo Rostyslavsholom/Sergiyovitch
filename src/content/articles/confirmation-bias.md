@@ -14,11 +14,11 @@ coverImage: /media/articles/article-confirmation-bias/cover.webp
 coverAlt: Людина порівнює дві розгорнуті книжки.
 coverWidth: 1600
 coverHeight: 900
-localPreview: true
-reviewReady: true
-status: draft
+localPreview: false
+reviewReady: false
+status: published
 factCheckStatus: verified
-editorApproved: false
+editorApproved: true
 sourceReferences:
   - title: APA Dictionary of Psychology — Confirmation bias
     url: https://dictionary.apa.org/confirmation-bias
@@ -28,19 +28,20 @@ editorRank: 28
 assetCredits:
   - file: cover.webp
     credit: Ілюстративне зображення; походження й параметри збережені в images.json.
-    rightsApproved: false
+    rightsApproved: true
     generated: true
     generationTool: built-in image_gen
   - file: cover-640.webp
     credit: Ілюстративне зображення; походження й параметри збережені в images.json.
-    rightsApproved: false
+    rightsApproved: true
     generated: true
     generationTool: built-in image_gen
   - file: cover-960.webp
     credit: Ілюстративне зображення; походження й параметри збережені в images.json.
-    rightsApproved: false
+    rightsApproved: true
     generated: true
     generationTool: built-in image_gen
+publishedAt: 2026-12-07
 ---
 
 Коли вже маєш відповідь, знайти її підтвердження особливо приємно. Складніше помітити факт, який змушує цю відповідь переглянути. Так може проявлятися упередження підтвердження.

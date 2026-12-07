@@ -5,7 +5,7 @@
   "originalSha256": "cd75596fa9f46379acc8f72436369c43263aa1db45593e4d853ca75287146db6",
   "reviewedOn": "2026-12-07",
   "changeNote": "Вилучено вигадану репліку генералів і непідтверджену історію про дельфінів; приклад кав’ярні позначений як уявний.",
-  "ownerApprovalPending": true,
+  "ownerApprovalPending": false,
   "sources": [
     {
       "title": "Scribbr — What Is Survivorship Bias?",
@@ -19,7 +19,7 @@
     "proseCharacters": 1848,
     "proseWords": 274,
     "readingMinutes": 2,
-    "ownerApprovalPending": true,
+    "ownerApprovalPending": false,
     "changeNote": "Розкрито тему: Як відбір створює переконливу легенду. Додано тематичну схему. Текст і підписи перевіряються окремо; попередню редакцію збережено.",
     "sources": [
       {
@@ -28,5 +28,11 @@
       }
     ],
     "bodySha256": "a8f26306db56ceac63273c6371bd242ab64bcfcfb31fa073719ae331398f002e"
+  },
+  "publication": {
+    "publishedOn": "2026-12-07",
+    "ownerApproved": true,
+    "approval": "Власник прямо доручив перенести всі тексти та картинки й зробити публічний сайт придатним до використання.",
+    "bodySha256": "9beac08a2b85186f17ddfaed92be5146f2209cce85c2e4286af19f5121e22ce3"
   }
 }

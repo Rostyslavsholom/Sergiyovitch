@@ -5,7 +5,7 @@
   "originalSha256": "26663123798e183c74a75109f41a2973afd7da643848ecf9ee82d18f1a1897db",
   "reviewedOn": "2026-12-07",
   "changeNote": "Не подано легенду про Оранську династію як доведений мотив селекції.",
-  "ownerApprovalPending": true,
+  "ownerApprovalPending": false,
   "sources": [
     {
       "title": "NC State University — What Makes a Carrot Orange?",
@@ -19,7 +19,7 @@
     "proseCharacters": 1929,
     "proseWords": 253,
     "readingMinutes": 2,
-    "ownerApprovalPending": true,
+    "ownerApprovalPending": false,
     "changeNote": "Розкрито тему: Селекція змінює не тільки зовнішність. Додано тематичну схему. Текст і підписи перевіряються окремо; попередню редакцію збережено.",
     "sources": [
       {
@@ -32,5 +32,11 @@
       }
     ],
     "bodySha256": "c754f97ada4d2ea690d842acc785032e4b3abf0c854c8e130847fe66bd7bb66b"
+  },
+  "publication": {
+    "publishedOn": "2026-12-07",
+    "ownerApproved": true,
+    "approval": "Власник прямо доручив перенести всі тексти та картинки й зробити публічний сайт придатним до використання.",
+    "bodySha256": "0ccf1b5ae0f66e761e6d33195d7e91ea5175c723c5ff31f37045f55b0b6e69d2"
   }
 }

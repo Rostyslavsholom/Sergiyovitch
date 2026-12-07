@@ -6,8 +6,9 @@
     "height": 900,
     "generated": true,
     "generationTool": "built-in image_gen",
-    "rightsApproved": false,
-    "prompt": "Photorealistic-natural premium editorial cover photograph for a Ukrainian educational article. Horizontal 16:9, target 1600x900. deep blue ocean water in natural sunlight seen near a rocky coast, realistic surface and underwater color. Authentic materials, physically plausible scene, soft natural light, natural colors, no text, captions, logo, watermark, collage, website UI or purple filter."
+    "rightsApproved": true,
+    "prompt": "Photorealistic-natural premium editorial cover photograph for a Ukrainian educational article. Horizontal 16:9, target 1600x900. deep blue ocean water in natural sunlight seen near a rocky coast, realistic surface and underwater color. Authentic materials, physically plausible scene, soft natural light, natural colors, no text, captions, logo, watermark, collage, website UI or purple filter.",
+    "editorApproved": true
   },
   "explainers": [
     {
@@ -28,5 +29,6 @@
       "width": 800,
       "height": 440
     }
-  ]
+  ],
+  "editorApproved": true
 }

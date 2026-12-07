@@ -5,7 +5,7 @@
   "originalSha256": "0f89abc7ffecf0df8e936b76b57daa5df1bbbdf931618d6386dd64f09476b1a9",
   "reviewedOn": "2026-12-07",
   "changeNote": "Прибрано зайві спектральні числа; відокремлено поглинання, розсіювання й відбиття.",
-  "ownerApprovalPending": true,
+  "ownerApprovalPending": false,
   "sources": [
     {
       "title": "NOAA — Why is the ocean blue?",
@@ -19,7 +19,7 @@
     "proseCharacters": 1803,
     "proseWords": 254,
     "readingMinutes": 2,
-    "ownerApprovalPending": true,
+    "ownerApprovalPending": false,
     "changeNote": "Розкрито тему: Чому під водою зникає червоне. Додано тематичну схему та окремий рисунок. Текст і підписи перевіряються окремо; попередню редакцію збережено.",
     "sources": [
       {
@@ -32,5 +32,11 @@
       }
     ],
     "bodySha256": "9bbfe0de170601bc7f1a06a7805505dc551c80aaab6b573f731dd58f6063028b"
+  },
+  "publication": {
+    "publishedOn": "2026-12-07",
+    "ownerApproved": true,
+    "approval": "Власник прямо доручив перенести всі тексти та картинки й зробити публічний сайт придатним до використання.",
+    "bodySha256": "dbfcddd3ea38d7963f16f97b65677ecc22f5c1415016f0e5c3e4d8ead205c5d4"
   }
 }

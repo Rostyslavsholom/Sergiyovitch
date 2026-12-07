@@ -5,7 +5,7 @@
   "originalSha256": "e6cd6dfaabb2e0a852f0f57c4c1d5df583f71ae4353f9c6a24a8d856bb5fec0a",
   "reviewedOn": "2026-12-07",
   "changeNote": "Виправлено зведення причин катастроф до одного пасажирського вікна; вилучено сенсаційні перебільшення.",
-  "ownerApprovalPending": true,
+  "ownerApprovalPending": false,
   "sources": [
     {
       "title": "FAA — Lessons Learned: De Havilland DH-106 Comet 1",
@@ -19,7 +19,7 @@
     "proseCharacters": 1951,
     "proseWords": 257,
     "readingMinutes": 2,
-    "ownerApprovalPending": true,
+    "ownerApprovalPending": false,
     "changeNote": "Розкрито тему: Чому невеликі навантаження накопичуються. Додано тематичну схему та окремий рисунок. Текст і підписи перевіряються окремо; попередню редакцію збережено.",
     "sources": [
       {
@@ -32,5 +32,11 @@
       }
     ],
     "bodySha256": "276b78326e84f7a85658ea924d8e2b1c83fc6ec1638fccf287b21a3b9b849a67"
+  },
+  "publication": {
+    "publishedOn": "2026-12-07",
+    "ownerApproved": true,
+    "approval": "Власник прямо доручив перенести всі тексти та картинки й зробити публічний сайт придатним до використання.",
+    "bodySha256": "49765ae0334c4cb090ec86f0862e4ab00d04066f7f39d652769a1e96808d78a6"
   }
 }

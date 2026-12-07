@@ -5,7 +5,7 @@
   "originalSha256": "a1fb2715ffd8ff0c76cdfc6f571da1b4ebcc240cefbb36923387fe0bd1b298a4",
   "reviewedOn": "2026-12-07",
   "changeNote": "Прибрано абсолютне заперечення хімічної дії, обіцянку зміцнення імунітету та сторонній текст про жувальну гумку.",
-  "ownerApprovalPending": true,
+  "ownerApprovalPending": false,
   "sources": [
     {
       "title": "American Cleaning Institute — The Chemistry of Cleaning",
@@ -19,7 +19,7 @@
     "proseCharacters": 1870,
     "proseWords": 261,
     "readingMinutes": 2,
-    "ownerApprovalPending": true,
+    "ownerApprovalPending": false,
     "changeNote": "Розкрито тему: Чому піна не є точним лічильником чистоти. Додано тематичну схему. Текст і підписи перевіряються окремо; попередню редакцію збережено.",
     "sources": [
       {
@@ -32,5 +32,11 @@
       }
     ],
     "bodySha256": "f5a21f6dab4f34cc4eaa7c8f2c376c653f3a0413b00969005c1c9e04b0401f7d"
+  },
+  "publication": {
+    "publishedOn": "2026-12-07",
+    "ownerApproved": true,
+    "approval": "Власник прямо доручив перенести всі тексти та картинки й зробити публічний сайт придатним до використання.",
+    "bodySha256": "faf129b776ef0798626949305ad1f97149cc1a2b265abd5f064d935cf6336391"
   }
 }

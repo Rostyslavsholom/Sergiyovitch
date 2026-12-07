@@ -5,7 +5,7 @@
   "originalSha256": "698a08eba8e6710535b5ff7bed814526d5c319f86e42b9ca0de3c962f04e2034",
   "reviewedOn": "2026-12-07",
   "changeNote": "Уточнено різницю між масою, об’ємом і густиною; прибрано зайві неперевірені числові деталі.",
-  "ownerApprovalPending": true,
+  "ownerApprovalPending": false,
   "sources": [
     {
       "title": "American Chemical Society — Changing State: Freezing",
@@ -19,7 +19,7 @@
     "proseCharacters": 1923,
     "proseWords": 277,
     "readingMinutes": 2,
-    "ownerApprovalPending": true,
+    "ownerApprovalPending": false,
     "changeNote": "Розкрито тему: Чому молекули займають більше місця. Додано тематичну схему та окремий рисунок. Текст і підписи перевіряються окремо; попередню редакцію збережено.",
     "sources": [
       {
@@ -32,5 +32,11 @@
       }
     ],
     "bodySha256": "5dfc699763b93048da794258ba7f8da7794e681ba5e4cd6de2b6f2788067716a"
+  },
+  "publication": {
+    "publishedOn": "2026-12-07",
+    "ownerApproved": true,
+    "approval": "Власник прямо доручив перенести всі тексти та картинки й зробити публічний сайт придатним до використання.",
+    "bodySha256": "5d36ef094b96201cada8d2210e61aa5a161cf41a301a02d69f2f101de205a0f0"
   }
 }

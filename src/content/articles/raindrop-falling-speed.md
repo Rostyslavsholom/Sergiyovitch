@@ -13,35 +13,36 @@ coverImage: /media/articles/article-raindrop-falling-speed/cover.webp
 coverAlt: Краплі дощу на розмитому тлі зеленого саду.
 coverWidth: 1600
 coverHeight: 900
-localPreview: true
-reviewReady: true
-status: draft
+localPreview: false
+reviewReady: false
+status: published
 factCheckStatus: verified
-editorApproved: false
+editorApproved: true
 sourceReferences:
   - title: NASA GPM — How fast do raindrops fall?
     url: https://gpm.nasa.gov/resources/faq/how-fast-do-raindrops-fall
-  - url: https://www.metoffice.gov.uk/research/weather/observations-research/raindrops-and-radar
-    title: Met Office — Raindrops and radar
+  - title: Met Office — Raindrops and radar
+    url: https://www.metoffice.gov.uk/research/weather/observations-research/raindrops-and-radar
 videoLinks: []
 featured: false
 editorRank: 47
 assetCredits:
   - file: cover.webp
     credit: Ілюстративне зображення; походження й параметри збережені в images.json.
-    rightsApproved: false
+    rightsApproved: true
     generated: true
     generationTool: built-in image_gen
   - file: cover-640.webp
     credit: Ілюстративне зображення; походження й параметри збережені в images.json.
-    rightsApproved: false
+    rightsApproved: true
     generated: true
     generationTool: built-in image_gen
   - file: cover-960.webp
     credit: Ілюстративне зображення; походження й параметри збережені в images.json.
-    rightsApproved: false
+    rightsApproved: true
     generated: true
     generationTool: built-in image_gen
+publishedAt: 2026-12-07
 ---
 
 Крапля дощу не прискорюється весь шлях від хмари до землі. Чим швидше вона падає, тим сильніше повітря протидіє її руху.

@@ -13,35 +13,36 @@ coverImage: /media/articles/article-airplane-food/cover.webp
 coverAlt: Таця з їжею біля вікна пасажирського літака.
 coverWidth: 1600
 coverHeight: 900
-localPreview: true
-reviewReady: true
-status: draft
+localPreview: false
+reviewReady: false
+status: published
 factCheckStatus: verified
-editorApproved: false
+editorApproved: true
 sourceReferences:
   - title: Cornell Chronicle — On planes, savory tomato becomes favored flavor
     url: https://news.cornell.edu/stories/2015/05/planes-savory-tomato-becomes-favored-flavor
-  - url: https://www.nidcd.nih.gov/health/taste-disorders
-    title: "NIDCD — Taste Disorders: taste, aroma and flavor"
+  - title: "NIDCD — Taste Disorders: taste, aroma and flavor"
+    url: https://www.nidcd.nih.gov/health/taste-disorders
 videoLinks: []
 featured: false
 editorRank: 24
 assetCredits:
   - file: cover.webp
     credit: Ілюстративне зображення; походження й параметри збережені в images.json.
-    rightsApproved: false
+    rightsApproved: true
     generated: true
     generationTool: built-in image_gen
   - file: cover-640.webp
     credit: Ілюстративне зображення; походження й параметри збережені в images.json.
-    rightsApproved: false
+    rightsApproved: true
     generated: true
     generationTool: built-in image_gen
   - file: cover-960.webp
     credit: Ілюстративне зображення; походження й параметри збережені в images.json.
-    rightsApproved: false
+    rightsApproved: true
     generated: true
     generationTool: built-in image_gen
+publishedAt: 2026-12-07
 ---
 
 Та сама страва на землі й у літаку може здаватися різною. Смакове враження залежить не лише від рецепта, а й від умов, у яких ти їси.

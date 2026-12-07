@@ -11,35 +11,36 @@ coverImage: /media/articles/article-black-hole-observation/cover.webp
 coverAlt: Ілюстративна сцена спостережень біля радіотелескопа в сутінках.
 coverWidth: 1600
 coverHeight: 900
-localPreview: true
-reviewReady: true
-status: draft
+localPreview: false
+reviewReady: false
+status: published
 factCheckStatus: verified
-editorApproved: false
+editorApproved: true
 sourceReferences:
   - title: ESO — Astronomers Capture First Image of a Black Hole
     url: https://www.eso.org/public/news/eso1907/
-  - url: https://www.nist.gov/atomic-clocks/a-powerful-tool-for-science/telescope-size-earth
-    title: NIST — A Telescope the Size of Earth
+  - title: NIST — A Telescope the Size of Earth
+    url: https://www.nist.gov/atomic-clocks/a-powerful-tool-for-science/telescope-size-earth
 videoLinks: []
 featured: false
 editorRank: 37
 assetCredits:
   - file: cover.webp
     credit: Ілюстративне зображення; походження й параметри збережені в images.json.
-    rightsApproved: false
+    rightsApproved: true
     generated: true
     generationTool: built-in image_gen
   - file: cover-640.webp
     credit: Ілюстративне зображення; походження й параметри збережені в images.json.
-    rightsApproved: false
+    rightsApproved: true
     generated: true
     generationTool: built-in image_gen
   - file: cover-960.webp
     credit: Ілюстративне зображення; походження й параметри збережені в images.json.
-    rightsApproved: false
+    rightsApproved: true
     generated: true
     generationTool: built-in image_gen
+publishedAt: 2026-12-07
 ---
 
 Як сфотографувати те, звідки не виходить світло? Астрономи спостерігають не поверхню чорної діри, а випромінювання речовини поруч і темну область на його тлі.

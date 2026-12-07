@@ -13,35 +13,36 @@ coverImage: /media/articles/article-flight-recorder/cover.webp
 coverAlt: Помаранчевий бортовий самописець на столі; ілюстративна реконструкція.
 coverWidth: 1600
 coverHeight: 900
-localPreview: true
-reviewReady: true
-status: draft
+localPreview: false
+reviewReady: false
+status: published
 factCheckStatus: verified
-editorApproved: false
+editorApproved: true
 sourceReferences:
   - title: "ATSB — Black box flight recorders: Fact Sheet"
     url: https://www.atsb.gov.au/sites/default/files/2022-12/Black%20Box%20Flight%20Recorders%20Fact%20Sheet_1_0.pdf
-  - url: https://www.nma.gov.au/defining-moments/resources/black-box-invented
-    title: National Museum of Australia — Black box flight recorder invented
+  - title: National Museum of Australia — Black box flight recorder invented
+    url: https://www.nma.gov.au/defining-moments/resources/black-box-invented
 videoLinks: []
 featured: false
 editorRank: 15
 assetCredits:
   - file: cover.webp
     credit: Ілюстративне зображення; походження й параметри збережені в images.json.
-    rightsApproved: false
+    rightsApproved: true
     generated: true
     generationTool: built-in image_gen
   - file: cover-640.webp
     credit: Ілюстративне зображення; походження й параметри збережені в images.json.
-    rightsApproved: false
+    rightsApproved: true
     generated: true
     generationTool: built-in image_gen
   - file: cover-960.webp
     credit: Ілюстративне зображення; походження й параметри збережені в images.json.
-    rightsApproved: false
+    rightsApproved: true
     generated: true
     generationTool: built-in image_gen
+publishedAt: 2026-12-07
 ---
 
 Авіаційну «чорну скриньку» роблять помітною. Захищені бортові самописці зазвичай мають яскраво-помаранчеве забарвлення, яке допомагає пошуку після події.

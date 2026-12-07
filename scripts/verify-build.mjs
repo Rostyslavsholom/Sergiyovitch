@@ -26,15 +26,20 @@ for (const {bundle,stableId,slug} of pilots) {
   for (const file of await readdir(join('content-inbox',bundle))) {
     if(!/\.(webp|svg)$/.test(file)) continue;
     assert.deepEqual(await readFile(join('dist-demo', 'media/articles', stableId, file)), await readFile(join('content-inbox', bundle, file)), `Preview asset changed: ${bundle}/${file}`);
-    await assert.rejects(stat(join('dist','media/articles',stableId,file)), 'Draft media must not be public');
+    const entry = inventory.find(item=>item.data.stableId===stableId);
+    if(entry.data.status==='published') assert.deepEqual(await readFile(join('dist','media/articles',stableId,file)),await readFile(join('content-inbox',bundle,file)),`Published asset changed: ${bundle}/${file}`);
+    else await assert.rejects(stat(join('dist','media/articles',stableId,file)), 'Draft media must not be public');
   }
   const page=await readFile(join('dist-demo/articles',slug,'index.html'),'utf8');
   assert(!page.includes('Ростислав') && !page.includes('data-author'), 'Article author must not be displayed');
-  assert(page.includes('Чернетка · локальний перегляд'));
+  const entry=inventory.find(item=>item.data.stableId===stableId);
+  assert.equal(page.includes('Чернетка · локальний перегляд'),entry.data.status==='draft');
   assert(page.includes('Здивуй мене ще раз'));
   assert(page.includes('article-explainer'));
   assert(!page.includes('Згенерована ілюстрація')&&!page.includes('Ілюстрацію згенеровано')&&!page.includes('вбудований image_gen'));
-  assert(!page.includes('<time '), 'Do not fabricate publication dates');
+  assert.equal(page.includes('<time '),Boolean(entry.data.publishedAt));
+  assert(/<a[^>]*class="glass-panel next-story"[^>]*href="\/articles\//.test(page),'Entire next-story panel must be a link');
+  if(slug==='fuel-nozzle-shutoff') assert(page.includes('nozzle-shutoff.svg'));
 }
 for (const [root, count] of [['dist', published.length], ['dist-demo', visibleDemo.length]]) {
   const index = JSON.parse(await readFile(join(root, 'pagefind/pagefind-entry.json'), 'utf8'));
@@ -52,7 +57,11 @@ let checkedLinks = 0;
 for (const [root, paths] of [['dist', production], ['dist-demo', demo]]) {
   for (const path of paths) {
     const html = await readFile(path, 'utf8');
-    if (root === 'dist') assert(!html.includes('/demo-media/'), 'Preview asset URL leaked into production');
+    if (root === 'dist') {
+      assert(!html.includes('/demo-media/'), 'Preview asset URL leaked into production');
+      assert(!html.includes('Чернетка · локальний перегляд')&&!html.includes('Локальний перегляд · чернетки'), 'Draft label in production');
+      assert(!html.includes('noindex, nofollow'),'Production must not inherit preview robots');
+    }
     assert.equal((html.match(/<h1[\s>]/g) ?? []).length, 1, `${path}: exactly one H1`);
     for (const entry of inventory.filter(entry => !isVisibleArticle(entry.data,root==='dist-demo'))) {
       assert(!html.includes(`/articles/${entry.data.slug}/`), `Hidden article URL leaked: ${entry.data.slug}`);

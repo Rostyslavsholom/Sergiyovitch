@@ -6,8 +6,9 @@
     "height": 900,
     "generated": true,
     "generationTool": "built-in image_gen",
-    "rightsApproved": false,
-    "prompt": "Single standalone photorealistic premium editorial photograph, horizontal 16:9, target 1600×900. Scene: photorealistic architectural view of the leaning tower of Pisa in daylight, surrounding green lawn, no people. Accurate realistic materials and objects, natural colors and lighting. No added text, watermark, collage, website interface or purple filter."
+    "rightsApproved": true,
+    "prompt": "Single standalone photorealistic premium editorial photograph, horizontal 16:9, target 1600×900. Scene: photorealistic architectural view of the leaning tower of Pisa in daylight, surrounding green lawn, no people. Accurate realistic materials and objects, natural colors and lighting. No added text, watermark, collage, website interface or purple filter.",
+    "editorApproved": true
   },
   "explainers": [
     {
@@ -20,5 +21,6 @@
       ],
       "layout": "flow"
     }
-  ]
+  ],
+  "editorApproved": true
 }

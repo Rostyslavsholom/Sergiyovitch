@@ -12,35 +12,36 @@ coverImage: /media/articles/article-leaning-tower-pisa/cover.webp
 coverAlt: Ілюстративний вигляд нахиленої Пізанської вежі та газону.
 coverWidth: 1600
 coverHeight: 900
-localPreview: true
-reviewReady: true
-status: draft
+localPreview: false
+reviewReady: false
+status: published
 factCheckStatus: verified
-editorApproved: false
+editorApproved: true
 sourceReferences:
   - title: Comune di Pisa — La torre pendente
     url: https://www.turismo.pisa.it/en/culture/detail/Piazza-del-Duomo-La-torre-pendente?context=220
-  - url: https://arpi.unipi.it/retrieve/0e1537a4-1780-41b5-a618-2a85db9b6c08/10.1201_9781003308867-49_chapterpdf.pdf
-    title: University of Pisa repository — Stabilisation by underexcavation
+  - title: University of Pisa repository — Stabilisation by underexcavation
+    url: https://arpi.unipi.it/retrieve/0e1537a4-1780-41b5-a618-2a85db9b6c08/10.1201_9781003308867-49_chapterpdf.pdf
 videoLinks: []
 featured: false
 editorRank: 45
 assetCredits:
   - file: cover.webp
     credit: Ілюстративне зображення; походження й параметри збережені в images.json.
-    rightsApproved: false
+    rightsApproved: true
     generated: true
     generationTool: built-in image_gen
   - file: cover-640.webp
     credit: Ілюстративне зображення; походження й параметри збережені в images.json.
-    rightsApproved: false
+    rightsApproved: true
     generated: true
     generationTool: built-in image_gen
   - file: cover-960.webp
     credit: Ілюстративне зображення; походження й параметри збережені в images.json.
-    rightsApproved: false
+    rightsApproved: true
     generated: true
     generationTool: built-in image_gen
+publishedAt: 2026-12-07
 ---
 
 Пізанська вежа не чекала століттями, щоб почати нахилятися. Проблеми з осіданням виникли вже під час її тривалого будівництва.

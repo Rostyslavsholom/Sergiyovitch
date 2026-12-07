@@ -1,7 +1,7 @@
 {
   "generated": true,
   "generationTool": "built-in image_gen",
-  "editorApproved": false,
+  "editorApproved": true,
   "images": [
     {
       "name": "wd40-workshop-cover",
@@ -16,7 +16,7 @@
       "sourceHeight": 941,
       "generated": true,
       "generationTool": "built-in image_gen",
-      "editorApproved": false,
+      "editorApproved": true,
       "prompt": "Use case: product-mockup. Asset type: article cover photograph, single standalone raster image, target 1600×900 pixels, horizontal 16:9. Photorealistic premium editorial photograph of a classic blue and yellow WD-40 aerosol can with a red spray cap standing on a wooden workbench in a mechanic's workshop. Rusty bolts and nuts nearby, softly blurred tools in the background, cinematic natural lighting, realistic materials, sharp details, professional product photography. Natural realistic colors, no purple filter. The entire can fits comfortably in the composition with breathing room. No added text, no captions, no watermarks, no website interface, no collage. Only the authentic WD-40 product branding may appear on the physical can; no extra graphic typography.",
       "quality": 84
     },
@@ -33,7 +33,7 @@
       "sourceHeight": 941,
       "generated": true,
       "generationTool": "built-in image_gen",
-      "editorApproved": false,
+      "editorApproved": true,
       "prompt": "Use case: photorealistic-natural. Asset type: standalone internal editorial photograph for a WD-40 article, single raster image, target 1600×900 pixels, horizontal 16:9. Extreme macro editorial photograph of a rusty steel bolt and nut on a mechanic's wooden workbench, detailed orange-brown corrosion texture and threaded steel, realistic metallic surfaces, cinematic natural lighting, shallow depth of field. Natural realistic colors. No text, no watermarks, no website interface, no collage, no purple filter.",
       "quality": 80
     }

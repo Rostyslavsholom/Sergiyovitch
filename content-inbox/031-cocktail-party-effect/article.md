@@ -10,35 +10,36 @@ coverImage: /media/articles/article-cocktail-party-effect/cover.webp
 coverAlt: Люди спілкуються за столами в кафе.
 coverWidth: 1600
 coverHeight: 900
-localPreview: true
-reviewReady: true
-status: draft
+localPreview: false
+reviewReady: false
+status: published
 factCheckStatus: verified
-editorApproved: false
+editorApproved: true
 sourceReferences:
   - title: Preregistered replication — One’s Name Captures Attention
     url: https://pmc.ncbi.nlm.nih.gov/articles/PMC8908911/
-  - url: https://www.ucsf.edu/news/2012/04/98585/how-selective-hearing-works-brain
-    title: UCSF — How Selective Hearing Works in the Brain
+  - title: UCSF — How Selective Hearing Works in the Brain
+    url: https://www.ucsf.edu/news/2012/04/98585/how-selective-hearing-works-brain
 videoLinks: []
 featured: false
 editorRank: 29
 assetCredits:
   - file: cover.webp
     credit: Ілюстративне зображення; походження й параметри збережені в images.json.
-    rightsApproved: false
+    rightsApproved: true
     generated: true
     generationTool: built-in image_gen
   - file: cover-640.webp
     credit: Ілюстративне зображення; походження й параметри збережені в images.json.
-    rightsApproved: false
+    rightsApproved: true
     generated: true
     generationTool: built-in image_gen
   - file: cover-960.webp
     credit: Ілюстративне зображення; походження й параметри збережені в images.json.
-    rightsApproved: false
+    rightsApproved: true
     generated: true
     generationTool: built-in image_gen
+publishedAt: 2026-12-07
 ---
 
 У шумній кімнаті ти слухаєш одну людину, а раптом помічаєш власне ім’я в чужій розмові. Цей знайомий приклад пов’язаний з ефектом коктейльної вечірки.

@@ -11,35 +11,36 @@ coverImage: /media/articles/article-flavor-and-smell/cover.webp
 coverAlt: Миска гарячої страви з травами й легкою парою.
 coverWidth: 1600
 coverHeight: 900
-localPreview: true
-reviewReady: true
-status: draft
+localPreview: false
+reviewReady: false
+status: published
 factCheckStatus: verified
-editorApproved: false
+editorApproved: true
 sourceReferences:
   - title: "NIDCD — Taste Disorders: how taste and smell form flavor"
     url: https://www.nidcd.nih.gov/health/taste-disorders
-  - url: https://www.nidcd.nih.gov/health/smell-disorders
-    title: "NIDCD — Smell Disorders: two pathways to smell"
+  - title: "NIDCD — Smell Disorders: two pathways to smell"
+    url: https://www.nidcd.nih.gov/health/smell-disorders
 videoLinks: []
 featured: false
 editorRank: 6
 assetCredits:
   - file: cover.webp
     credit: Ілюстративне зображення; походження й параметри збережені в images.json.
-    rightsApproved: false
+    rightsApproved: true
     generated: true
     generationTool: built-in image_gen
   - file: cover-640.webp
     credit: Ілюстративне зображення; походження й параметри збережені в images.json.
-    rightsApproved: false
+    rightsApproved: true
     generated: true
     generationTool: built-in image_gen
   - file: cover-960.webp
     credit: Ілюстративне зображення; походження й параметри збережені в images.json.
-    rightsApproved: false
+    rightsApproved: true
     generated: true
     generationTool: built-in image_gen
+publishedAt: 2026-12-07
 ---
 
 Чому їжа може здаватися прісною, коли закладений ніс? Язик і далі відчуває базові смакові якості, але звичний ароматний образ страви стає біднішим.

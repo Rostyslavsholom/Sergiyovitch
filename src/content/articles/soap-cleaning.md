@@ -12,35 +12,36 @@ coverImage: /media/articles/article-soap-cleaning/cover.webp
 coverAlt: Шматок мила з піною біля умивальника.
 coverWidth: 1600
 coverHeight: 900
-localPreview: true
-reviewReady: true
-status: draft
+localPreview: false
+reviewReady: false
+status: published
 factCheckStatus: verified
-editorApproved: false
+editorApproved: true
 sourceReferences:
   - title: American Cleaning Institute — The Chemistry of Cleaning
     url: https://www.cleaninginstitute.org/understanding-products/science-soap/chemistry-cleaning
-  - url: https://teachers.yale.edu/curriculum/units/2011/5/1/3
-    title: Yale National Initiative — Soap, fatty-acid salts and micelles
+  - title: Yale National Initiative — Soap, fatty-acid salts and micelles
+    url: https://teachers.yale.edu/curriculum/units/2011/5/1/3
 videoLinks: []
 featured: false
 editorRank: 12
 assetCredits:
   - file: cover.webp
     credit: Ілюстративне зображення; походження й параметри збережені в images.json.
-    rightsApproved: false
+    rightsApproved: true
     generated: true
     generationTool: built-in image_gen
   - file: cover-640.webp
     credit: Ілюстративне зображення; походження й параметри збережені в images.json.
-    rightsApproved: false
+    rightsApproved: true
     generated: true
     generationTool: built-in image_gen
   - file: cover-960.webp
     credit: Ілюстративне зображення; походження й параметри збережені в images.json.
-    rightsApproved: false
+    rightsApproved: true
     generated: true
     generationTool: built-in image_gen
+publishedAt: 2026-12-07
 ---
 
 Вода сама по собі погано забирає жир із рук. Мило допомагає поєднати те, що зазвичай неохоче змішується: воду й жирні забруднення.

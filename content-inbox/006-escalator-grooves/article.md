@@ -14,35 +14,36 @@ coverImage: /media/articles/article-escalator-grooves/cover.webp
 coverAlt: Ребристі металеві сходинки ескалатора біля жовтої гребінки.
 coverWidth: 1600
 coverHeight: 900
-localPreview: true
-reviewReady: true
-status: draft
+localPreview: false
+reviewReady: false
+status: published
 factCheckStatus: verified
-editorApproved: false
+editorApproved: true
 sourceReferences:
   - title: Otis — Comb plate for people mover, EP1311445B1
     url: https://patents.google.com/patent/EP1311445B1/en
-  - url: https://www.schindler.com/content/dam/website/us/docs/safety/schindler-owners-guide.pdf/_jcr_content/renditions/original./schindler-owners-guide.pdf
-    title: Schindler — An Owner’s Guide, escalator components
+  - title: Schindler — An Owner’s Guide, escalator components
+    url: https://www.schindler.com/content/dam/website/us/docs/safety/schindler-owners-guide.pdf/_jcr_content/renditions/original./schindler-owners-guide.pdf
 videoLinks: []
 featured: false
 editorRank: 54
 assetCredits:
   - file: cover.webp
     credit: Ілюстративне зображення; походження й параметри збережені в images.json.
-    rightsApproved: false
+    rightsApproved: true
     generated: true
     generationTool: built-in image_gen
   - file: cover-640.webp
     credit: Ілюстративне зображення; походження й параметри збережені в images.json.
-    rightsApproved: false
+    rightsApproved: true
     generated: true
     generationTool: built-in image_gen
   - file: cover-960.webp
     credit: Ілюстративне зображення; походження й параметри збережені в images.json.
-    rightsApproved: false
+    rightsApproved: true
     generated: true
     generationTool: built-in image_gen
+publishedAt: 2026-12-07
 ---
 
 Борозни на сходинці ескалатора потрібні не лише для зчеплення з підошвою. Вони є частиною того, як рухомі сходинки зустрічаються з нерухомою підлогою.

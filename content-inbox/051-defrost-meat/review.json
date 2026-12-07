@@ -5,7 +5,7 @@
   "originalSha256": "6eb1367848e79e0df927b1a42310a4b1392ceca4b553177a19983683b2bd61e1",
   "reviewedOn": "2026-12-07",
   "changeNote": "Додано пропущений безпечний спосіб холодної води; прибрано універсальне подвоєння бактерій за 20 хвилин і хибні абсолютні гарантії холодильника.",
-  "ownerApprovalPending": true,
+  "ownerApprovalPending": false,
   "sources": [
     {
       "title": "USDA FSIS — How do you thaw food safely?",
@@ -23,7 +23,7 @@
     "proseCharacters": 1983,
     "proseWords": 272,
     "readingMinutes": 2,
-    "ownerApprovalPending": true,
+    "ownerApprovalPending": false,
     "changeNote": "Розкрито тему: Чому ніч у холодильнику не підходить кожному шматку. Додано тематичну схему. Текст і підписи перевіряються окремо; попередню редакцію збережено.",
     "sources": [
       {
@@ -36,5 +36,11 @@
       }
     ],
     "bodySha256": "e5395ff00691238b062df66915c6f16084d27d65d73d07849df32c2291f91840"
+  },
+  "publication": {
+    "publishedOn": "2026-12-07",
+    "ownerApproved": true,
+    "approval": "Власник прямо доручив перенести всі тексти та картинки й зробити публічний сайт придатним до використання.",
+    "bodySha256": "4515c05c821ab23106d7a1df7347217a533cdbbbd19985e585a1b4ca6db6a907"
   }
 }

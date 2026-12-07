@@ -14,35 +14,36 @@ coverImage: /media/articles/article-inverter-air-conditioner/cover.webp
 coverAlt: Настінний кондиціонер у світлій кімнаті.
 coverWidth: 1600
 coverHeight: 900
-localPreview: true
-reviewReady: true
-status: draft
+localPreview: false
+reviewReady: false
+status: published
 factCheckStatus: verified
-editorApproved: false
+editorApproved: true
 sourceReferences:
   - title: Daikin — Inverter technology
     url: https://www.daikin.com/air/daikin_techknowledge/benefits/inverter
-  - url: https://www.iea.org/reports/the-future-of-heat-pumps/how-a-heat-pump-works
-    title: IEA — How a heat pump works
+  - title: IEA — How a heat pump works
+    url: https://www.iea.org/reports/the-future-of-heat-pumps/how-a-heat-pump-works
 videoLinks: []
 featured: false
 editorRank: 19
 assetCredits:
   - file: cover.webp
     credit: Ілюстративне зображення; походження й параметри збережені в images.json.
-    rightsApproved: false
+    rightsApproved: true
     generated: true
     generationTool: built-in image_gen
   - file: cover-640.webp
     credit: Ілюстративне зображення; походження й параметри збережені в images.json.
-    rightsApproved: false
+    rightsApproved: true
     generated: true
     generationTool: built-in image_gen
   - file: cover-960.webp
     credit: Ілюстративне зображення; походження й параметри збережені в images.json.
-    rightsApproved: false
+    rightsApproved: true
     generated: true
     generationTool: built-in image_gen
+publishedAt: 2026-12-07
 ---
 
 Слово «інвертор» у кондиціонері описує спосіб керування компресором. Воно не є окремим джерелом холоду й саме по собі не гарантує певної суми в платіжці.

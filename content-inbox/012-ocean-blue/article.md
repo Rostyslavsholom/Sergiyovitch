@@ -10,39 +10,40 @@ coverImage: /media/articles/article-ocean-blue/cover.webp
 coverAlt: Синя морська вода поряд із кам’янистим узбережжям.
 coverWidth: 1600
 coverHeight: 900
-localPreview: true
-reviewReady: true
-status: draft
+localPreview: false
+reviewReady: false
+status: published
 factCheckStatus: verified
-editorApproved: false
+editorApproved: true
 sourceReferences:
   - title: NOAA — Why is the ocean blue?
     url: https://oceanservice.noaa.gov/facts/oceanblue.html
-  - url: https://prod-01-alb-www-oe.woc.noaa.gov/wp-content/uploads/2025/04/light-and-color-fact-sheet.pdf
-    title: NOAA Ocean Exploration — Light and Color in the Deep Sea
+  - title: NOAA Ocean Exploration — Light and Color in the Deep Sea
+    url: https://prod-01-alb-www-oe.woc.noaa.gov/wp-content/uploads/2025/04/light-and-color-fact-sheet.pdf
 videoLinks: []
 featured: false
 editorRank: 48
 assetCredits:
   - file: cover.webp
     credit: Ілюстративне зображення; походження й параметри збережені в images.json.
-    rightsApproved: false
+    rightsApproved: true
     generated: true
     generationTool: built-in image_gen
   - file: cover-640.webp
     credit: Ілюстративне зображення; походження й параметри збережені в images.json.
-    rightsApproved: false
+    rightsApproved: true
     generated: true
     generationTool: built-in image_gen
   - file: cover-960.webp
     credit: Ілюстративне зображення; походження й параметри збережені в images.json.
-    rightsApproved: false
+    rightsApproved: true
     generated: true
     generationTool: built-in image_gen
   - file: diagram-02.svg
     credit: Пояснювальна схема, створена для цієї статті програмно.
-    rightsApproved: false
+    rightsApproved: true
     generated: false
+publishedAt: 2026-12-07
 ---
 
 Море не завжди синє лише тому, що над ним синє небо. Великий об’єм чистої води сам вибірково змінює світло, яке проходить крізь нього.

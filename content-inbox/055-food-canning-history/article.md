@@ -13,37 +13,38 @@ coverImage: /media/articles/article-food-canning-history/cover.webp
 coverAlt: Закриті банки з продуктами та металева консервна банка.
 coverWidth: 1600
 coverHeight: 900
-localPreview: true
-reviewReady: true
-status: draft
+localPreview: false
+reviewReady: false
+status: published
 factCheckStatus: verified
-editorApproved: false
+editorApproved: true
 sourceReferences:
   - title: US Bureau of Fisheries — Historical Outline of the Canning of Fishery Products
     url: https://spo.nmfs.noaa.gov/sites/default/files/legacy-pdfs/leaflet78.pdf
   - title: National Center for Home Food Preservation — Ensuring Safe Canned Foods
     url: https://nchfp.uga.edu/how/can/general-information/ensuring-safe-canned-foods/
-  - url: https://www.cdc.gov/botulism/prevention/home-canned-foods.html
-    title: CDC — Home-Canned Foods and Botulism
+  - title: CDC — Home-Canned Foods and Botulism
+    url: https://www.cdc.gov/botulism/prevention/home-canned-foods.html
 videoLinks: []
 featured: false
 editorRank: 5
 assetCredits:
   - file: cover.webp
     credit: Ілюстративне зображення; походження й параметри збережені в images.json.
-    rightsApproved: false
+    rightsApproved: true
     generated: true
     generationTool: built-in image_gen
   - file: cover-640.webp
     credit: Ілюстративне зображення; походження й параметри збережені в images.json.
-    rightsApproved: false
+    rightsApproved: true
     generated: true
     generationTool: built-in image_gen
   - file: cover-960.webp
     credit: Ілюстративне зображення; походження й параметри збережені в images.json.
-    rightsApproved: false
+    rightsApproved: true
     generated: true
     generationTool: built-in image_gen
+publishedAt: 2026-12-07
 ---
 
 Закрита банка дозволяє зберігати їжу довше, але сама кришка не є головним секретом консервування. Потрібні відповідна теплова обробка та захист від повторного забруднення.

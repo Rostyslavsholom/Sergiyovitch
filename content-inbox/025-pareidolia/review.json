@@ -5,7 +5,7 @@
   "originalSha256": "e97034f7cf84a93e1396ab3cd85485429f538cafd516cfcf01e60449d9fddb8b",
   "reviewedOn": "2026-12-07",
   "changeNote": "Прибрано еволюційну байку як доказ, діагностичні запевнення та неперевірені мілісекунди; відсічено початок сусіднього тексту про авокадо.",
-  "ownerApprovalPending": true,
+  "ownerApprovalPending": false,
   "sources": [
     {
       "title": "UNSW — Why the brain is programmed to see faces in everyday objects",
@@ -19,7 +19,7 @@
     "proseCharacters": 1951,
     "proseWords": 267,
     "readingMinutes": 2,
-    "ownerApprovalPending": true,
+    "ownerApprovalPending": false,
     "changeNote": "Розкрито тему: Чому обличчя ніби має настрій. Додано тематичну схему. Текст і підписи перевіряються окремо; попередню редакцію збережено.",
     "sources": [
       {
@@ -28,5 +28,11 @@
       }
     ],
     "bodySha256": "575a1c2edfe0fcc3011a2c896531dfbe477a3c59452a0482bfcf3503fb78f00b"
+  },
+  "publication": {
+    "publishedOn": "2026-12-07",
+    "ownerApproved": true,
+    "approval": "Власник прямо доручив перенести всі тексти та картинки й зробити публічний сайт придатним до використання.",
+    "bodySha256": "0b71892a538997f1a5c41da3677070f4daae2eab973a82884584a081c77d1b3f"
   }
 }

@@ -5,7 +5,7 @@
   "originalSha256": "9a0c5d152ae54387cea0b0bd0ec55a9af6924cba3ab2565ea3f06e9e25a8e99d",
   "reviewedOn": "2026-12-07",
   "changeNote": "Вилучено небезпечні поради щодо ран, соди й дихання на деталі; розділено побутові та медичні клеї.",
-  "ownerApprovalPending": true,
+  "ownerApprovalPending": false,
   "sources": [
     {
       "title": "American Chemical Society — Ethyl 2-cyanoacrylate",
@@ -19,7 +19,7 @@
     "proseCharacters": 1950,
     "proseWords": 263,
     "readingMinutes": 2,
-    "ownerApprovalPending": true,
+    "ownerApprovalPending": false,
     "changeNote": "Розкрито тему: Чому цілий тюбик залишається рідким. Додано тематичну схему. Текст і підписи перевіряються окремо; попередню редакцію збережено.",
     "sources": [
       {
@@ -32,5 +32,11 @@
       }
     ],
     "bodySha256": "4681a45ab8f5e8b734133008cf8c80744bafa2e73260c8e549d72db2dbc68170"
+  },
+  "publication": {
+    "publishedOn": "2026-12-07",
+    "ownerApproved": true,
+    "approval": "Власник прямо доручив перенести всі тексти та картинки й зробити публічний сайт придатним до використання.",
+    "bodySha256": "b08a3732961157d208a834282e390ee0a8e3d813dc346947d942074ec59f3e3d"
   }
 }

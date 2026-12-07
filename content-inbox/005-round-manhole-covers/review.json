@@ -5,7 +5,7 @@
   "originalSha256": "33e7ccccb32472dec7a0c3a1fda82fe530eadb6c680d89485b0292e3febfcb14",
   "reviewedOn": "2026-12-07",
   "changeNote": "Уточнено умову опори кришки; прибрано абсолютну обіцянку безпеки.",
-  "ownerApprovalPending": true,
+  "ownerApprovalPending": false,
   "sources": [
     {
       "title": "Live Science — Why are manhole covers round?",
@@ -19,7 +19,7 @@
     "proseCharacters": 1805,
     "proseWords": 247,
     "readingMinutes": 2,
-    "ownerApprovalPending": true,
+    "ownerApprovalPending": false,
     "changeNote": "Розкрито тему: Уявний дослід із двома отворами. Додано тематичну схему та окремий рисунок. Текст і підписи перевіряються окремо; попередню редакцію збережено.",
     "sources": [
       {
@@ -28,5 +28,11 @@
       }
     ],
     "bodySha256": "457351160e642d71ead973e221e3ff775222f7c8cd6dbca0e2832539b42c9022"
+  },
+  "publication": {
+    "publishedOn": "2026-12-07",
+    "ownerApproved": true,
+    "approval": "Власник прямо доручив перенести всі тексти та картинки й зробити публічний сайт придатним до використання.",
+    "bodySha256": "0f935dabe373c41a3fbe86ab6cdf28ef8cc2590fe61594f2b09803c4fcdce507"
   }
 }

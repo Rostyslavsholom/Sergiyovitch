@@ -12,35 +12,36 @@ coverImage: /media/articles/article-speed-of-light-limit/cover.webp
 coverAlt: Промінь світла проходить крізь скляну призму в лабораторії.
 coverWidth: 1600
 coverHeight: 900
-localPreview: true
-reviewReady: true
-status: draft
+localPreview: false
+reviewReady: false
+status: published
 factCheckStatus: verified
-editorApproved: false
+editorApproved: true
 sourceReferences:
   - title: "Max Planck Institute — Einstein Online: E=mc²"
     url: https://www.einstein-online.info/en/emc/
-  - url: https://cds.cern.ch/record/2905272/files/4_Passport_E-mc2.pdf?version=1
-    title: "CERN — Passport to the Infinite: mass and energy"
+  - title: "CERN — Passport to the Infinite: mass and energy"
+    url: https://cds.cern.ch/record/2905272/files/4_Passport_E-mc2.pdf?version=1
 videoLinks: []
 featured: false
 editorRank: 38
 assetCredits:
   - file: cover.webp
     credit: Ілюстративне зображення; походження й параметри збережені в images.json.
-    rightsApproved: false
+    rightsApproved: true
     generated: true
     generationTool: built-in image_gen
   - file: cover-640.webp
     credit: Ілюстративне зображення; походження й параметри збережені в images.json.
-    rightsApproved: false
+    rightsApproved: true
     generated: true
     generationTool: built-in image_gen
   - file: cover-960.webp
     credit: Ілюстративне зображення; походження й параметри збережені в images.json.
-    rightsApproved: false
+    rightsApproved: true
     generated: true
     generationTool: built-in image_gen
+publishedAt: 2026-12-07
 ---
 
 Чому не можна просто додавати потужність двигуна, доки корабель не пережене світло? У спеціальній теорії відносності швидкість світла у вакуумі є особливою межею.

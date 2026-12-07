@@ -14,35 +14,36 @@ coverImage: /media/articles/article-embossed-bank-cards/cover.webp
 coverAlt: Ілюстративна реконструкція механічного імпринтера та картки з рельєфними знаками.
 coverWidth: 1600
 coverHeight: 900
-localPreview: true
-reviewReady: true
-status: draft
+localPreview: false
+reviewReady: false
+status: published
 factCheckStatus: verified
-editorApproved: false
+editorApproved: true
 sourceReferences:
   - title: Smithsonian National Postal Museum — American Express
     url: https://postalmuseum.si.edu/exhibition/america%E2%80%99s-mailing-industry-industry-segments-direct-marketing-advertising-agencies-and-6
-  - url: https://americanhistory.si.edu/collections/object/nmah_1131680
-    title: National Museum of American History — Credit Card Imprinter
+  - title: National Museum of American History — Credit Card Imprinter
+    url: https://americanhistory.si.edu/collections/object/nmah_1131680
 videoLinks: []
 featured: false
 editorRank: 51
 assetCredits:
   - file: cover.webp
     credit: Ілюстративне зображення; походження й параметри збережені в images.json.
-    rightsApproved: false
+    rightsApproved: true
     generated: true
     generationTool: built-in image_gen
   - file: cover-640.webp
     credit: Ілюстративне зображення; походження й параметри збережені в images.json.
-    rightsApproved: false
+    rightsApproved: true
     generated: true
     generationTool: built-in image_gen
   - file: cover-960.webp
     credit: Ілюстративне зображення; походження й параметри збережені в images.json.
-    rightsApproved: false
+    rightsApproved: true
     generated: true
     generationTool: built-in image_gen
+publishedAt: 2026-12-07
 ---
 
 Випуклі символи на старих банківських картках були робочою поверхнею. Вони дозволяли переносити дані картки на папір механічно, ще до звичних електронних терміналів.

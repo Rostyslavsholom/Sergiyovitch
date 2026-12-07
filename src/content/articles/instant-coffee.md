@@ -12,33 +12,34 @@ coverImage: /media/articles/article-instant-coffee/cover.webp
 coverAlt: Гранули розчинної кави, кавові зерна та чашка на дерев’яному столі.
 coverWidth: 1600
 coverHeight: 900
-localPreview: true
-reviewReady: true
-status: draft
+localPreview: false
+reviewReady: false
+publishedAt: 2026-12-07
+status: published
 factCheckStatus: verified
-editorApproved: false
+editorApproved: true
 sourceReferences:
   - title: NESCAFÉ — Is instant coffee real coffee?
     url: https://www.nescafe.com/mena/en-ae/coffee-culture/coffee-knowledge/instant-coffee-real
-  - url: https://www.abics.com.br/wp-content/uploads/2023/03/abics_instant-coffee-guide-for-baristas.pdf
-    title: ABICS — Instant Coffee Guide for Baristas
+  - title: ABICS — Instant Coffee Guide for Baristas
+    url: https://www.abics.com.br/wp-content/uploads/2023/03/abics_instant-coffee-guide-for-baristas.pdf
 videoLinks: []
 featured: false
 editorRank: 56
 assetCredits:
   - file: cover.webp
     credit: Ілюстративне зображення; походження й параметри збережені в images.json.
-    rightsApproved: false
+    rightsApproved: true
     generated: true
     generationTool: built-in image_gen
   - file: cover-640.webp
     credit: Ілюстративне зображення; походження й параметри збережені в images.json.
-    rightsApproved: false
+    rightsApproved: true
     generated: true
     generationTool: built-in image_gen
   - file: cover-960.webp
     credit: Ілюстративне зображення; походження й параметри збережені в images.json.
-    rightsApproved: false
+    rightsApproved: true
     generated: true
     generationTool: built-in image_gen
 ---

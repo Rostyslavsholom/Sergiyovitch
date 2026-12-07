@@ -5,7 +5,7 @@
   "originalSha256": "1766f783e47862d50697485f038d59c5abaff3960d870aa3543f7d93301e5f1a",
   "reviewedOn": "2026-12-07",
   "changeNote": "Розділено блокування котушки й переднатягувач; не узагальнено одну конструкцію на всі автомобілі.",
-  "ownerApprovalPending": true,
+  "ownerApprovalPending": false,
   "sources": [
     {
       "title": "Volvo Cars — Buckling and unbuckling seat belts",
@@ -19,7 +19,7 @@
     "proseCharacters": 1951,
     "proseWords": 259,
     "readingMinutes": 2,
-    "ownerApprovalPending": true,
+    "ownerApprovalPending": false,
     "changeNote": "Розкрито тему: Два режими одного механізму. Додано тематичну схему. Текст і підписи перевіряються окремо; попередню редакцію збережено.",
     "sources": [
       {
@@ -32,5 +32,11 @@
       }
     ],
     "bodySha256": "0e32e601aad2a61ad9085f273da57c0fa35b39586e9a9f5d8f2e6eabd2d61ac6"
+  },
+  "publication": {
+    "publishedOn": "2026-12-07",
+    "ownerApproved": true,
+    "approval": "Власник прямо доручив перенести всі тексти та картинки й зробити публічний сайт придатним до використання.",
+    "bodySha256": "ed1ced32623c1df24f8d7470fa9d81b76de9bd1e4b4884a597c67d556822864d"
   }
 }

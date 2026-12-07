@@ -5,7 +5,7 @@
   "originalSha256": "5e96bb15387a777ff8519b5a37dbde27f3b23be0a4467868f45260ccaff11168",
   "reviewedOn": "2026-12-07",
   "changeNote": "Вилучено вигадані діалоги та оцінку преміальності; пояснено історичне призначення.",
-  "ownerApprovalPending": true,
+  "ownerApprovalPending": false,
   "sources": [
     {
       "title": "Smithsonian National Postal Museum — American Express",
@@ -23,7 +23,7 @@
     "proseCharacters": 1806,
     "proseWords": 238,
     "readingMinutes": 2,
-    "ownerApprovalPending": true,
+    "ownerApprovalPending": false,
     "changeNote": "Розкрито тему: Як платили до повсюдних терміналів. Додано тематичну схему. Текст і підписи перевіряються окремо; попередню редакцію збережено.",
     "sources": [
       {
@@ -36,5 +36,11 @@
       }
     ],
     "bodySha256": "85ca4cb54ce8b0a6dd5d45b60313a7ef8186dee3396e7aed610bd8461b03abc1"
+  },
+  "publication": {
+    "publishedOn": "2026-12-07",
+    "ownerApproved": true,
+    "approval": "Власник прямо доручив перенести всі тексти та картинки й зробити публічний сайт придатним до використання.",
+    "bodySha256": "7acdbfd58f1b5ee6a3661edde1811dfbd80be8a98eb369647329264b3bffa04c"
   }
 }

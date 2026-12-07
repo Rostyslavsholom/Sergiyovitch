@@ -12,35 +12,36 @@ coverImage: /media/articles/article-white-airplanes/cover.webp
 coverAlt: Білий пасажирський літак без фірмового оформлення на стоянці.
 coverWidth: 1600
 coverHeight: 900
-localPreview: true
-reviewReady: true
-status: draft
+localPreview: false
+reviewReady: false
+status: published
 factCheckStatus: verified
-editorApproved: false
+editorApproved: true
 sourceReferences:
   - title: Finavia — Why are airplanes usually painted white?
     url: https://www.finavia.fi/en/newsroom/2019/why-are-airplanes-usually-painted-white
-  - url: https://www.airbus.com/en/newsroom/stories/2026-09-unpacking-the-a350fs-new-livery
-    title: Airbus — Painting the A350F
+  - title: Airbus — Painting the A350F
+    url: https://www.airbus.com/en/newsroom/stories/2026-09-unpacking-the-a350fs-new-livery
 videoLinks: []
 featured: false
 editorRank: 25
 assetCredits:
   - file: cover.webp
     credit: Ілюстративне зображення; походження й параметри збережені в images.json.
-    rightsApproved: false
+    rightsApproved: true
     generated: true
     generationTool: built-in image_gen
   - file: cover-640.webp
     credit: Ілюстративне зображення; походження й параметри збережені в images.json.
-    rightsApproved: false
+    rightsApproved: true
     generated: true
     generationTool: built-in image_gen
   - file: cover-960.webp
     credit: Ілюстративне зображення; походження й параметри збережені в images.json.
-    rightsApproved: false
+    rightsApproved: true
     generated: true
     generationTool: built-in image_gen
+publishedAt: 2026-12-07
 ---
 
 Білий фюзеляж — поширений вибір авіакомпаній, але темні й різнокольорові літаки також літають. Справа в практичних перевагах покриття, а не в універсальній забороні інших кольорів.

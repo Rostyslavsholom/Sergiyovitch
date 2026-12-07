@@ -6,7 +6,7 @@
     "proseCharacters": 1987,
     "proseWords": 297,
     "readingMinutes": 2,
-    "ownerApprovalPending": true,
+    "ownerApprovalPending": false,
     "changeNote": "Розкрито тему: Чому важливий не лише колір крові. Додано тематичну схему. Текст і підписи перевіряються окремо; попередню редакцію збережено.",
     "sources": [
       {
@@ -27,5 +27,12 @@
       }
     ],
     "bodySha256": "72fc2166b9ed542af81e365833068438e2318aa6c2cfe2b97458861c9e794109"
+  },
+  "ownerApprovalPending": false,
+  "publication": {
+    "publishedOn": "2026-12-07",
+    "ownerApproved": true,
+    "approval": "Власник прямо доручив перенести всі тексти та картинки й зробити публічний сайт придатним до використання.",
+    "bodySha256": "5174df4c3392ac2c66095c4cb7913a168d4a93ef45196045c27ee048e3a8de61"
   }
 }

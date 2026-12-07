@@ -5,7 +5,7 @@
   "originalSha256": "1616241e7e541665489f7d8edd9355f51b5cbc5b943b58315dc620e531a7698a",
   "reviewedOn": "2026-12-07",
   "changeNote": "Вилучено сумнівний розрахунок часу падіння й жорстку універсальну межу діаметра.",
-  "ownerApprovalPending": true,
+  "ownerApprovalPending": false,
   "sources": [
     {
       "title": "NASA GPM — How fast do raindrops fall?",
@@ -19,7 +19,7 @@
     "proseCharacters": 1940,
     "proseWords": 276,
     "readingMinutes": 2,
-    "ownerApprovalPending": true,
+    "ownerApprovalPending": false,
     "changeNote": "Розкрито тему: Поверхневий натяг проти повітря. Додано тематичну схему. Текст і підписи перевіряються окремо; попередню редакцію збережено.",
     "sources": [
       {
@@ -32,5 +32,11 @@
       }
     ],
     "bodySha256": "7373aafe2c87f6e3c839ab33840d951f553aa3f8c5c31ee8543b7e26a0b05f67"
+  },
+  "publication": {
+    "publishedOn": "2026-12-07",
+    "ownerApproved": true,
+    "approval": "Власник прямо доручив перенести всі тексти та картинки й зробити публічний сайт придатним до використання.",
+    "bodySha256": "6974d24943c079a6a7e3ce99467b484ecc675385fed08dc115debe62ebd0e9f5"
   }
 }

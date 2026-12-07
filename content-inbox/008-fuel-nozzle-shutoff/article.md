@@ -14,35 +14,42 @@ coverImage: /media/articles/article-fuel-nozzle-shutoff/cover.webp
 coverAlt: Металевий носик заправного пістолета з отвором біля кінця.
 coverWidth: 1600
 coverHeight: 900
-localPreview: true
-reviewReady: true
-status: draft
+localPreview: false
+reviewReady: false
+publishedAt: 2026-12-07
+status: published
 factCheckStatus: verified
-editorApproved: false
+editorApproved: true
 sourceReferences:
   - title: Husky — Pressure Activated/Interlock Nozzles
     url: https://www.husky.com/technical-bulletins/pressure-activated-interlock-nozzles/
-  - url: https://www.husky.com/wp-content/uploads/2023/04/009026.pdf
-    title: Husky — Installation, maintenance and sensing-port checks
+  - title: Husky — Installation, maintenance and sensing-port checks
+    url: https://www.husky.com/wp-content/uploads/2023/04/009026.pdf
+  - title: "OPW — Conventional Nozzles Troubleshooting Guide: sensing/venturi port"
+    url: https://www.opwglobal.com/docs/libraries/retail-fueling/retail-fueling/above-ground/conventional_nozzles_troubleshooting_guide.pdf
 videoLinks: []
 featured: false
 editorRank: 52
 assetCredits:
   - file: cover.webp
     credit: Ілюстративне зображення; походження й параметри збережені в images.json.
-    rightsApproved: false
+    rightsApproved: true
     generated: true
     generationTool: built-in image_gen
   - file: cover-640.webp
     credit: Ілюстративне зображення; походження й параметри збережені в images.json.
-    rightsApproved: false
+    rightsApproved: true
     generated: true
     generationTool: built-in image_gen
   - file: cover-960.webp
     credit: Ілюстративне зображення; походження й параметри збережені в images.json.
-    rightsApproved: false
+    rightsApproved: true
     generated: true
     generationTool: built-in image_gen
+  - file: nozzle-shutoff.svg
+    credit: Власна навчальна SVG-схема принципу роботи за технічними матеріалами Husky та OPW.
+    rightsApproved: true
+    generated: false
 ---
 
 Заправний пістолет може зупинити подачу пального без повідомлення від автомобіля. У багатьох автоматичних конструкціях для цього використовують потік рідини, розрідження та маленький отвір на носику.
@@ -53,6 +60,8 @@ assetCredits:
 
 Коли рівень пального закриває отвір, надходження повітря обмежується. Розрідження змінюється, діє на мембрану та механізм фіксації. Клапан перекриває потік — ти чуєш характерне клацання.
 
+
+<figure data-editorial-insert="visual"><a href="/media/articles/article-fuel-nozzle-shutoff/nozzle-shutoff.svg" target="_blank" rel="noopener noreferrer" aria-label="Відкрити схему заправного пістолета у повному розмірі"><img src="/media/articles/article-fuel-nozzle-shutoff/nozzle-shutoff.svg" alt="Два стани заправного пістолета: відкритий сигнальний отвір пропускає повітря; перекритий пальним отвір запускає закриття клапана через мембрану." width="960" height="800" loading="lazy" /></a><figcaption>Умовна схема принципу роботи: отвір, повітряний канал, мембрана й клапан. Не креслення конкретної моделі. Натисни на схему, щоб відкрити її у повному розмірі.</figcaption></figure>
 
 ## Чому клацання не означає вимірювання бака
 

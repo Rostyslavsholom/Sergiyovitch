@@ -13,35 +13,36 @@ coverImage: /media/articles/article-brown-white-sugar/cover.webp
 coverAlt: Білий і коричневий цукор у двох керамічних мисках.
 coverWidth: 1600
 coverHeight: 900
-localPreview: true
-reviewReady: true
-status: draft
+localPreview: false
+reviewReady: false
+status: published
 factCheckStatus: verified
-editorApproved: false
+editorApproved: true
 sourceReferences:
   - title: World Sugar Research Organisation — Types of sugar from cane and beet
     url: https://wsro.org/about-sugar/what-sugar-is/types-sugar-cane-and-beet
-  - url: https://www.kingarthurbaking.com/recipes/soft-brown-sugar-cookies-recipe
-    title: King Arthur Baking — Brown sugar, molasses and cookie texture
+  - title: King Arthur Baking — Brown sugar, molasses and cookie texture
+    url: https://www.kingarthurbaking.com/recipes/soft-brown-sugar-cookies-recipe
 videoLinks: []
 featured: false
 editorRank: 14
 assetCredits:
   - file: cover.webp
     credit: Ілюстративне зображення; походження й параметри збережені в images.json.
-    rightsApproved: false
+    rightsApproved: true
     generated: true
     generationTool: built-in image_gen
   - file: cover-640.webp
     credit: Ілюстративне зображення; походження й параметри збережені в images.json.
-    rightsApproved: false
+    rightsApproved: true
     generated: true
     generationTool: built-in image_gen
   - file: cover-960.webp
     credit: Ілюстративне зображення; походження й параметри збережені в images.json.
-    rightsApproved: false
+    rightsApproved: true
     generated: true
     generationTool: built-in image_gen
+publishedAt: 2026-12-07
 ---
 
 Коричневий цукор відрізняється від білого не лише кольором. Меляса надає йому характерного аромату, вологості та поведінки у випічці.

@@ -11,11 +11,11 @@ coverImage: /media/articles/article-washing-raw-chicken/cover.webp
 coverAlt: Сира курятина в лотку поряд з окремою дошкою.
 coverWidth: 1600
 coverHeight: 900
-localPreview: true
-reviewReady: true
-status: draft
+localPreview: false
+reviewReady: false
+status: published
 factCheckStatus: verified
-editorApproved: false
+editorApproved: true
 sourceReferences:
   - title: CDC — Chicken and Food Poisoning
     url: https://www.cdc.gov/food-safety/foods/chicken.html
@@ -27,19 +27,20 @@ editorRank: 8
 assetCredits:
   - file: cover.webp
     credit: Ілюстративне зображення; походження й параметри збережені в images.json.
-    rightsApproved: false
+    rightsApproved: true
     generated: true
     generationTool: built-in image_gen
   - file: cover-640.webp
     credit: Ілюстративне зображення; походження й параметри збережені в images.json.
-    rightsApproved: false
+    rightsApproved: true
     generated: true
     generationTool: built-in image_gen
   - file: cover-960.webp
     credit: Ілюстративне зображення; походження й параметри збережені в images.json.
-    rightsApproved: false
+    rightsApproved: true
     generated: true
     generationTool: built-in image_gen
+publishedAt: 2026-12-07
 ---
 
 Промивання сирої курки під краном не є необхідним етапом її безпечного приготування. Вода може перенести мікроорганізми з м’яса на інші поверхні.

@@ -2,8 +2,7 @@
 stableId: article-reboiling-water
 slug: reboiling-water
 title: Що змінюється, коли воду кип’ятять повторно?
-description: Друге натискання кнопки чайника не створює нової отруйної речовини просто через те, що
-  вода вже кипіла.
+description: Друге натискання кнопки чайника не створює нової отруйної речовини просто через те, що вода вже кипіла.
 category: science
 tags:
   - reboiling-water
@@ -14,35 +13,36 @@ coverImage: /media/articles/article-reboiling-water/cover.webp
 coverAlt: Прозорий електричний чайник із водою та парою.
 coverWidth: 1600
 coverHeight: 900
-localPreview: true
-reviewReady: true
-status: draft
+localPreview: false
+reviewReady: false
+status: published
 factCheckStatus: verified
-editorApproved: false
+editorApproved: true
 sourceReferences:
   - title: CDC — How to Make Water Safe in an Emergency
     url: https://www.cdc.gov/water-emergency/about/index.html
-  - url: https://www.usgs.gov/water-science-school/science/hardness-water
-    title: USGS — Hardness of Water
+  - title: USGS — Hardness of Water
+    url: https://www.usgs.gov/water-science-school/science/hardness-water
 videoLinks: []
 featured: false
 editorRank: 7
 assetCredits:
   - file: cover.webp
     credit: Ілюстративне зображення; походження й параметри збережені в images.json.
-    rightsApproved: false
+    rightsApproved: true
     generated: true
     generationTool: built-in image_gen
   - file: cover-640.webp
     credit: Ілюстративне зображення; походження й параметри збережені в images.json.
-    rightsApproved: false
+    rightsApproved: true
     generated: true
     generationTool: built-in image_gen
   - file: cover-960.webp
     credit: Ілюстративне зображення; походження й параметри збережені в images.json.
-    rightsApproved: false
+    rightsApproved: true
     generated: true
     generationTool: built-in image_gen
+publishedAt: 2026-12-07
 ---
 
 Друге натискання кнопки чайника не створює нової отруйної речовини просто через те, що вода вже кипіла. Але повторне кип’ятіння також не є способом виправити будь-яку погану воду.

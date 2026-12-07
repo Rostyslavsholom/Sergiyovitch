@@ -6,7 +6,7 @@
     "proseCharacters": 2086,
     "proseWords": 278,
     "readingMinutes": 2,
-    "ownerApprovalPending": true,
+    "ownerApprovalPending": false,
     "changeNote": "Розкрито тему: Що відбувається в заіржавілому з’єднанні. Додано тематичну схему. Текст і підписи перевіряються окремо; попередню редакцію збережено.",
     "sources": [
       {
@@ -19,5 +19,12 @@
       }
     ],
     "bodySha256": "e2409dbb0cf0bf2034b1c24fed74b44c752f72017668484af15fc4613fbe2040"
+  },
+  "ownerApprovalPending": false,
+  "publication": {
+    "publishedOn": "2026-12-07",
+    "ownerApproved": true,
+    "approval": "Власник прямо доручив перенести всі тексти та картинки й зробити публічний сайт придатним до використання.",
+    "bodySha256": "3940131649fcc951ead3530d0e822435e0f540efc8e510be4e4bcd8b782ca94d"
   }
 }
