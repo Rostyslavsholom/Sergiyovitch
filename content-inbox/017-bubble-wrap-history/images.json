@@ -1,0 +1,24 @@
+{
+  "cover": {
+    "file": "cover.webp",
+    "alt": "Прозора бульбашкова плівка навколо чашки в картонній коробці.",
+    "width": 1600,
+    "height": 900,
+    "generated": true,
+    "generationTool": "built-in image_gen",
+    "rightsApproved": false,
+    "prompt": "Single standalone photorealistic premium editorial photograph, horizontal 16:9, target 1600×900. Scene: close up transparent bubble wrap protecting a plain ceramic cup in a cardboard box. Accurate realistic materials and objects, natural colors and lighting. No added text, watermark, collage, website interface or purple filter."
+  },
+  "explainers": [
+    {
+      "kind": "responsive-html",
+      "title": "Три складові захищеної посилки",
+      "nodes": [
+        "Комірки|Деформуються під коротким навантаженням",
+        "Прошарок|Відділяє крихку річ від жорсткої стінки",
+        "Фіксація|Не дає предмету вільно рухатися в коробці"
+      ],
+      "layout": "compare"
+    }
+  ]
+}

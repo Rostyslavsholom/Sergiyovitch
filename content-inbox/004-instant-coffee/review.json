@@ -1,0 +1,36 @@
+{
+  "document": "К_Короткі відео.docx",
+  "paragraphStart": 1567,
+  "paragraphEnd": 1586,
+  "originalSha256": "bb0ed28e3b46dee0c799a355c0fe85acdc5791ea247f3c3564af9255464aa5db",
+  "reviewedOn": "2026-12-07",
+  "changeNote": "Прибрано сценічні ремарки, конкретні температури та непідтверджене порівняння вартості технологій.",
+  "ownerApprovalPending": true,
+  "sources": [
+    {
+      "title": "NESCAFÉ — Is instant coffee real coffee?",
+      "url": "https://www.nescafe.com/mena/en-ae/coffee-culture/coffee-knowledge/instant-coffee-real"
+    }
+  ],
+  "revision2": {
+    "version": 2,
+    "reviewedOn": "2026-12-07",
+    "previousProseCharacters": 890,
+    "proseCharacters": 1804,
+    "proseWords": 257,
+    "readingMinutes": 2,
+    "ownerApprovalPending": true,
+    "changeNote": "Розкрито тему: Чому гранули зникають без гущі. Додано тематичну схему. Текст і підписи перевіряються окремо; попередню редакцію збережено.",
+    "sources": [
+      {
+        "title": "NESCAFÉ — Is instant coffee real coffee?",
+        "url": "https://www.nescafe.com/mena/en-ae/coffee-culture/coffee-knowledge/instant-coffee-real"
+      },
+      {
+        "url": "https://www.abics.com.br/wp-content/uploads/2023/03/abics_instant-coffee-guide-for-baristas.pdf",
+        "title": "ABICS — Instant Coffee Guide for Baristas"
+      }
+    ],
+    "bodySha256": "0af7cd4a3c7287088aca9fcd87b288745bd4d9127b5d66dc6a8e1d3666f9aa44"
+  }
+}

@@ -1,0 +1,36 @@
+{
+  "document": "Короткі відео_ тексти.docx",
+  "paragraphStart": 2052,
+  "paragraphEnd": 2059,
+  "originalSha256": "d49e4c65db3f1d02ccc50913f4cb2a904a7406cb4ef27dcbc80bc0036767bcfb",
+  "reviewedOn": "2026-12-07",
+  "changeNote": "Звужено матеріал до перевірених функцій і кольору; вилучено вигадані діалоги, неточні дати обов’язковості та необґрунтоване одноосібне авторство.",
+  "ownerApprovalPending": true,
+  "sources": [
+    {
+      "title": "ATSB — Black box flight recorders: Fact Sheet",
+      "url": "https://www.atsb.gov.au/sites/default/files/2022-12/Black%20Box%20Flight%20Recorders%20Fact%20Sheet_1_0.pdf"
+    }
+  ],
+  "revision2": {
+    "version": 2,
+    "reviewedOn": "2026-12-07",
+    "previousProseCharacters": 904,
+    "proseCharacters": 1916,
+    "proseWords": 261,
+    "readingMinutes": 2,
+    "ownerApprovalPending": true,
+    "changeNote": "Розкрито тему: Як до даних додали голоси. Додано тематичну схему. Текст і підписи перевіряються окремо; попередню редакцію збережено.",
+    "sources": [
+      {
+        "title": "ATSB — Black box flight recorders: Fact Sheet",
+        "url": "https://www.atsb.gov.au/sites/default/files/2022-12/Black%20Box%20Flight%20Recorders%20Fact%20Sheet_1_0.pdf"
+      },
+      {
+        "url": "https://www.nma.gov.au/defining-moments/resources/black-box-invented",
+        "title": "National Museum of Australia — Black box flight recorder invented"
+      }
+    ],
+    "bodySha256": "1de4cda9fe947cf5dcd5a33c1b9182cb9df64af2934e0fbc8b0c390c3fb95f2e"
+  }
+}

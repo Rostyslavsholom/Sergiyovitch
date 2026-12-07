@@ -8,32 +8,46 @@
       "file": "cover.webp",
       "relativePath": "content-inbox/001-wd40/cover.webp",
       "directory": "001-wd40",
-      "alt": "Синьо-жовтий балон WD-40 з червоним ковпачком на дерев’яному верстаку поруч з іржавими болтами й гайками.",
+      "alt": "Балончик WD-40 на робочому столі в майстерні поруч з іржавими болтами.",
       "width": 1600,
       "height": 900,
-      "bytes": 175806,
+      "bytes": 140876,
       "sourceWidth": 1672,
       "sourceHeight": 941,
       "generated": true,
       "generationTool": "built-in image_gen",
       "editorApproved": false,
-      "prompt": "Use case: product-mockup. Asset type: article cover photograph, single standalone raster image, target 1600×900 pixels, horizontal 16:9. Photorealistic premium editorial photograph of a classic blue and yellow WD-40 aerosol can with a red spray cap standing on a wooden workbench in a mechanic's workshop. Rusty bolts and nuts nearby, softly blurred tools in the background, cinematic natural lighting, realistic materials, sharp details, professional product photography. Natural realistic colors, no purple filter. The entire can fits comfortably in the composition with breathing room. No added text, no captions, no watermarks, no website interface, no collage. Only the authentic WD-40 product branding may appear on the physical can; no extra graphic typography."
+      "prompt": "Use case: product-mockup. Asset type: article cover photograph, single standalone raster image, target 1600×900 pixels, horizontal 16:9. Photorealistic premium editorial photograph of a classic blue and yellow WD-40 aerosol can with a red spray cap standing on a wooden workbench in a mechanic's workshop. Rusty bolts and nuts nearby, softly blurred tools in the background, cinematic natural lighting, realistic materials, sharp details, professional product photography. Natural realistic colors, no purple filter. The entire can fits comfortably in the composition with breathing room. No added text, no captions, no watermarks, no website interface, no collage. Only the authentic WD-40 product branding may appear on the physical can; no extra graphic typography.",
+      "quality": 84
     },
     {
       "name": "rusty-bolt-and-nut-macro",
       "file": "illustration-01.webp",
       "relativePath": "content-inbox/001-wd40/illustration-01.webp",
       "directory": "001-wd40",
-      "alt": "Крупний план іржавого сталевого болта й гайки на дерев’яному верстаку.",
+      "alt": "Іржавий сталевий болт і гайка з вираженими слідами корозії.",
       "width": 1600,
       "height": 900,
-      "bytes": 292440,
+      "bytes": 193164,
       "sourceWidth": 1672,
       "sourceHeight": 941,
       "generated": true,
       "generationTool": "built-in image_gen",
       "editorApproved": false,
-      "prompt": "Use case: photorealistic-natural. Asset type: standalone internal editorial photograph for a WD-40 article, single raster image, target 1600×900 pixels, horizontal 16:9. Extreme macro editorial photograph of a rusty steel bolt and nut on a mechanic's wooden workbench, detailed orange-brown corrosion texture and threaded steel, realistic metallic surfaces, cinematic natural lighting, shallow depth of field. Natural realistic colors. No text, no watermarks, no website interface, no collage, no purple filter."
+      "prompt": "Use case: photorealistic-natural. Asset type: standalone internal editorial photograph for a WD-40 article, single raster image, target 1600×900 pixels, horizontal 16:9. Extreme macro editorial photograph of a rusty steel bolt and nut on a mechanic's wooden workbench, detailed orange-brown corrosion texture and threaded steel, realistic metallic surfaces, cinematic natural lighting, shallow depth of field. Natural realistic colors. No text, no watermarks, no website interface, no collage, no purple filter.",
+      "quality": 80
+    }
+  ],
+  "explainers": [
+    {
+      "kind": "responsive-html",
+      "title": "Один бренд — різні задачі",
+      "nodes": [
+        "Multi-Use|Волога, забруднення й заіржавілі з’єднання",
+        "Спеціальне мастило|Регулярне змащування певного механізму",
+        "Очищувач контактів|Окремий засіб із власними вимогами"
+      ],
+      "layout": "compare"
     }
   ]
 }

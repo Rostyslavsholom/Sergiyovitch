@@ -1,0 +1,24 @@
+{
+  "cover": {
+    "file": "cover.webp",
+    "alt": "Тюбик клею та уламки кераміки на робочому столі.",
+    "width": 1600,
+    "height": 900,
+    "generated": true,
+    "generationTool": "built-in image_gen",
+    "rightsApproved": false,
+    "prompt": "Single standalone premium photorealistic editorial photograph, horizontal 16:9 target1600x900: small unlabelled superglue tube and two pieces of broken ceramic on a craft workbench, no application to skin. Realistic detail and anatomy, natural colors, no text watermark collage website UI purple filter."
+  },
+  "explainers": [
+    {
+      "kind": "responsive-html",
+      "title": "Реакція та якість ремонту — різні речі",
+      "nodes": [
+        "Волога|Допомагає запустити полімеризацію",
+        "Полімер|Утворює твердий шар",
+        "Поверхні й навантаження|Визначають придатність з’єднання"
+      ],
+      "layout": "flow"
+    }
+  ]
+}

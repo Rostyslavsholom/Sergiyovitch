@@ -1,0 +1,32 @@
+{
+  "document": "Короткі відео_ тексти.docx",
+  "paragraphStart": 2476,
+  "paragraphEnd": 2488,
+  "originalSha256": "cd75596fa9f46379acc8f72436369c43263aa1db45593e4d853ca75287146db6",
+  "reviewedOn": "2026-12-07",
+  "changeNote": "Вилучено вигадану репліку генералів і непідтверджену історію про дельфінів; приклад кав’ярні позначений як уявний.",
+  "ownerApprovalPending": true,
+  "sources": [
+    {
+      "title": "Scribbr — What Is Survivorship Bias?",
+      "url": "https://www.scribbr.com/research-bias/survivorship-bias/"
+    }
+  ],
+  "revision2": {
+    "version": 2,
+    "reviewedOn": "2026-12-07",
+    "previousProseCharacters": 872,
+    "proseCharacters": 1848,
+    "proseWords": 274,
+    "readingMinutes": 2,
+    "ownerApprovalPending": true,
+    "changeNote": "Розкрито тему: Як відбір створює переконливу легенду. Додано тематичну схему. Текст і підписи перевіряються окремо; попередню редакцію збережено.",
+    "sources": [
+      {
+        "title": "Scribbr — What Is Survivorship Bias?",
+        "url": "https://www.scribbr.com/research-bias/survivorship-bias/"
+      }
+    ],
+    "bodySha256": "a8f26306db56ceac63273c6371bd242ab64bcfcfb31fa073719ae331398f002e"
+  }
+}

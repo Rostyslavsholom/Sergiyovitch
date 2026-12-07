@@ -1,0 +1,44 @@
+{
+  "document": "К_Короткі відео.docx",
+  "paragraphStart": 1779,
+  "paragraphEnd": 1805,
+  "originalSha256": "7abdceedc12db0280337b242b5b552bbd0db1b5c676e2b0a619b10554817ecf7",
+  "reviewedOn": "2026-12-07",
+  "changeNote": "Замінено твердження «завжди чорні» поясненням ролі наповнювача; виключено неперевірені історичні анекдоти.",
+  "ownerApprovalPending": true,
+  "sources": [
+    {
+      "title": "Bridgestone — Basic Knowledge of Tires: Trivia",
+      "url": "https://www.bridgestone.com/products/basic_knowledge/trivia/"
+    },
+    {
+      "title": "Michelin — How are tires made?",
+      "url": "https://www.michelin.ca/en/auto/learn/tires-101/how-are-tires-made"
+    }
+  ],
+  "revision2": {
+    "version": 2,
+    "reviewedOn": "2026-12-07",
+    "previousProseCharacters": 918,
+    "proseCharacters": 1892,
+    "proseWords": 259,
+    "readingMinutes": 2,
+    "ownerApprovalPending": true,
+    "changeNote": "Розкрито тему: Чому суміш складніша за шматок гуми. Додано тематичну схему. Текст і підписи перевіряються окремо; попередню редакцію збережено.",
+    "sources": [
+      {
+        "title": "Bridgestone — Basic Knowledge of Tires: Trivia",
+        "url": "https://www.bridgestone.com/products/basic_knowledge/trivia/"
+      },
+      {
+        "title": "Michelin — How are tires made?",
+        "url": "https://www.michelin.ca/en/auto/learn/tires-101/how-are-tires-made"
+      },
+      {
+        "url": "https://www.michelinman.com/auto/auto-tips-and-advice/tires-101/how-are-tires-made",
+        "title": "Michelin — How Are Tires Made?"
+      }
+    ],
+    "bodySha256": "38bfd195b4c9a8f192d6e9504ce0b281c503fc5c08b76f4f71df77d38ad602fa"
+  }
+}

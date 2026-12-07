@@ -1,19 +1,24 @@
 ---
 stableId: demo-003
 slug: deodorants
-title: "Дезодоранти та антиперспіранти"
-description: "Знайомі засоби й різні назви. На що звернути увагу?"
+title: Дезодоранти та антиперспіранти
+description: Знайомі засоби й різні назви. На що звернути увагу?
 category: everyday
-tags: [демо]
+tags:
+  - демо
 coverImage: /images/objects.svg
 coverAlt: "Графічна заглушка для теми: Дезодоранти та антиперспіранти"
 author: Ростислав
-status: demo
+localPreview: false
+reviewReady: false
+status: draft
 factCheckStatus: pending
+editorApproved: false
 sourceReferences: []
 videoLinks: []
 featured: false
 editorRank: 88
+assetCredits: []
 ---
 
 Знайомі засоби й різні назви. На що звернути увагу? Ця сторінка показує, як виглядатиме майбутня ілюстрована історія у бібліотеці «Сергійович знає».

@@ -1,0 +1,32 @@
+{
+  "cover": {
+    "file": "cover.webp",
+    "alt": "Павербанк під’єднаний кабелем до смартфона.",
+    "width": 1600,
+    "height": 900,
+    "generated": true,
+    "generationTool": "built-in image_gen",
+    "rightsApproved": false,
+    "prompt": "Single standalone premium photorealistic editorial photograph, horizontal 16:9 target1600x900: a plain power bank charging a smartphone on a desk, no visible screen UI or labels. Accurate physical detail and natural colors, no text watermark collage website UI purple filter."
+  },
+  "explainers": [
+    {
+      "kind": "responsive-html",
+      "title": "Порівнюємо енергію, а не різні ампер-години",
+      "nodes": [
+        "Павербанк|Умовний запас: 74 Вт·год",
+        "Телефон|4 А·год × 3,85 В ≈ 15,4 Вт·год",
+        "Ідеальна межа|74 ÷ 15,4 ≈ 4,8; реально менше"
+      ],
+      "layout": "flow"
+    },
+    {
+      "kind": "svg",
+      "file": "diagram-02.svg",
+      "alt": "Приклад порівняння енергозапасів у ват-годинах",
+      "caption": "Умовний розрахунок без втрат. Не прогноз кількості заряджань конкретного пристрою.",
+      "width": 800,
+      "height": 440
+    }
+  ]
+}

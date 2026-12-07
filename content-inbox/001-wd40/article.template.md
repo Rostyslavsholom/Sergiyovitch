@@ -1,11 +1,10 @@
 ---
 stableId: article-wd40
-slug: wd40
+slug: wd-40-how-it-works
 title: "WD-40: що це насправді і чому він працює?"
 description: "" # Погоджений короткий опис
-category: everyday
+category: technology
 tags: []
-author: Ростислав
 coverImage: /media/articles/article-wd40/cover.webp
 coverAlt: "Синьо-жовтий балон WD-40 з червоним ковпачком на дерев’яному верстаку поруч з іржавими болтами й гайками."
 coverWidth: 1600

@@ -1,0 +1,31 @@
+{
+  "revision2": {
+    "version": 2,
+    "reviewedOn": "2026-12-07",
+    "previousProseCharacters": 1303,
+    "proseCharacters": 1987,
+    "proseWords": 297,
+    "readingMinutes": 2,
+    "ownerApprovalPending": true,
+    "changeNote": "Розкрито тему: Чому важливий не лише колір крові. Додано тематичну схему. Текст і підписи перевіряються окремо; попередню редакцію збережено.",
+    "sources": [
+      {
+        "title": "Smithsonian Ocean",
+        "url": "https://ocean.si.edu/ocean-life/invertebrates/octopuses-squids-and-relatives"
+      },
+      {
+        "title": "Natural History Museum",
+        "url": "https://www.nhm.ac.uk/discover/octopuses-keep-surprising-us-here-are-eight-examples-how.html"
+      },
+      {
+        "title": "National Aquarium",
+        "url": "https://aqua.org/stories/03-01-2018-otherworldly-octopus"
+      },
+      {
+        "url": "https://www.fao.org/4/i3489e/i3489e.pdf",
+        "title": "FAO — Cephalopods of the World, anatomy and circulation"
+      }
+    ],
+    "bodySha256": "72fc2166b9ed542af81e365833068438e2318aa6c2cfe2b97458861c9e794109"
+  }
+}

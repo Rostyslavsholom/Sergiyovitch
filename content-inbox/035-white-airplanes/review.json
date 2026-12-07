@@ -1,0 +1,36 @@
+{
+  "document": "Короткі відео_ тексти.docx",
+  "paragraphStart": 3397,
+  "paragraphEnd": 3411,
+  "originalSha256": "b427043cf5c764d169135b0ea992ee9a93223dda83d82df4a693657cf6655915",
+  "reviewedOn": "2026-12-07",
+  "changeNote": "Прибрано вигадані 95%, подвоєння ціни квитка, абсолютне відбиття світла й сенсаційну історію Concorde.",
+  "ownerApprovalPending": true,
+  "sources": [
+    {
+      "title": "Finavia — Why are airplanes usually painted white?",
+      "url": "https://www.finavia.fi/en/newsroom/2019/why-are-airplanes-usually-painted-white"
+    }
+  ],
+  "revision2": {
+    "version": 2,
+    "reviewedOn": "2026-12-07",
+    "previousProseCharacters": 939,
+    "proseCharacters": 1950,
+    "proseWords": 260,
+    "readingMinutes": 2,
+    "ownerApprovalPending": true,
+    "changeNote": "Розкрито тему: Фарба працює не лише як колір. Додано тематичну схему. Текст і підписи перевіряються окремо; попередню редакцію збережено.",
+    "sources": [
+      {
+        "title": "Finavia — Why are airplanes usually painted white?",
+        "url": "https://www.finavia.fi/en/newsroom/2019/why-are-airplanes-usually-painted-white"
+      },
+      {
+        "url": "https://www.airbus.com/en/newsroom/stories/2026-09-unpacking-the-a350fs-new-livery",
+        "title": "Airbus — Painting the A350F"
+      }
+    ],
+    "bodySha256": "dc0bc82ed916d6856357a25f8cad0569e4210847d5999cef1118ffb6c2f7f322"
+  }
+}

@@ -1,0 +1,40 @@
+{
+  "document": "Короткі відео_ тексти.docx",
+  "paragraphStart": 3911,
+  "paragraphEnd": 3918,
+  "originalSha256": "69875838ed923324bfc754bc614217f64004c4611d6b687ee8699c311754a492",
+  "reviewedOn": "2026-12-07",
+  "changeNote": "Вилучено універсальне «вшестеро», незворотність усіх змін томатів і заборону холодильника для будь-якого хлібного виробу.",
+  "ownerApprovalPending": true,
+  "sources": [
+    {
+      "title": "Federation of Bakers — Keeping Bread Fresh and Freezing",
+      "url": "https://www.fob.uk.com/wp-content/uploads/2016/12/FS18-keeping-bread-fresh-and-freezing.pdf"
+    },
+    {
+      "title": "King Arthur Baking — The best way to store yeast bread",
+      "url": "https://www.kingarthurbaking.com/blog/2020/07/08/the-best-way-to-store-yeast-bread"
+    }
+  ],
+  "revision2": {
+    "version": 2,
+    "reviewedOn": "2026-12-07",
+    "previousProseCharacters": 947,
+    "proseCharacters": 1973,
+    "proseWords": 260,
+    "readingMinutes": 2,
+    "ownerApprovalPending": true,
+    "changeNote": "Розкрито тему: Повернути м’якість — не повернути молодість. Додано тематичну схему. Текст і підписи перевіряються окремо; попередню редакцію збережено.",
+    "sources": [
+      {
+        "title": "Federation of Bakers — Keeping Bread Fresh and Freezing",
+        "url": "https://www.fob.uk.com/wp-content/uploads/2016/12/FS18-keeping-bread-fresh-and-freezing.pdf"
+      },
+      {
+        "title": "King Arthur Baking — The best way to store yeast bread",
+        "url": "https://www.kingarthurbaking.com/blog/2020/07/08/the-best-way-to-store-yeast-bread"
+      }
+    ],
+    "bodySha256": "34978823b81db2ccd2afb3f14910663068b685bfac809ced3a7c6c252cd8bcce"
+  }
+}

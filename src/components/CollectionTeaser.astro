@@ -1,7 +1,9 @@
 ---
-import { Telescope } from '@lucide/astro';
+import { Telescope, Lightbulb, Cog, Brain, Hourglass } from '@lucide/astro';
 import type { collections } from '../data/collections';
 interface Props { collection: typeof collections[number]; }
 const { collection } = Astro.props;
+const icons = { 'world-of-wonders': Telescope, 'everyday-discoveries': Lightbulb, 'how-it-works': Cog, 'mind-and-memory': Brain, 'objects-with-a-history': Hourglass };
+const Icon = icons[collection.slug as keyof typeof icons] ?? Telescope;
 ---
-<a href={`/collections/${collection.slug}/`} class="glass-panel collection-panel collection-teaser"><Telescope size={27} class="support-icon" /><h3>{collection.title}</h3><p>{collection.description}</p><span class="glass-button collection-cta">Відкрити добірку</span></a>
+<a href={`/collections/${collection.slug}/`} class="glass-panel collection-panel collection-teaser"><Icon size={27} class="support-icon" aria-hidden="true" /><h3>{collection.title}</h3><p>{collection.description}</p><span class="glass-button collection-cta">Відкрити добірку</span></a>

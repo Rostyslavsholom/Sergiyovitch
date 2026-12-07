@@ -31,7 +31,7 @@ const featured = articles.find(a => a.data.featured) ?? articles[0];
   </section>
   <section class="topic-section"><div class="section-heading"><h2>Досліджуй теми</h2><a href="/topics/">Усі теми</a></div><div class="topic-strip">{topics.map(topic => <GlassCategory slug={topic.slug} />)}</div></section>
   <GlassPanel class="saved-promo"><Bookmark size={27} /><div><h2>Зберігай цікаве</h2><p>Додавай статті в збережені, щоб повернутися до них пізніше.</p><a href="/saved/" class="text-link">До збережених історій</a></div></GlassPanel>
-  <section class="content-section"><div class="section-heading"><h2>Нові історії</h2><a href="/articles/">Усі історії</a></div>{demoMode && <p class="section-note">Демонстраційні матеріали позначені «ДЕМО».</p>}<div class="article-grid">{newest.slice(0,3).map(article => <ArticleCard article={article} />)}</div></section>
+  <section class="content-section"><div class="section-heading"><h2>Нові історії</h2><a href="/articles/">Усі історії</a></div>{demoMode && <p class="section-note">Локальний редакційний перегляд — матеріали очікують затвердження.</p>}<div class="article-grid">{newest.slice(0,3).map(article => <ArticleCard article={article} />)}</div></section>
   <section class="content-section"><div class="section-heading"><h2>Популярні історії</h2><a href="/articles/">До бібліотеки</a></div><p class="section-note">За редакційним вибором.</p><div class="article-grid">{articles.slice(0,3).map(article => <ArticleCard article={article} />)}</div></section>
   <SupportPanel />
   <section class="content-section"><div class="section-heading"><h2>Тематичні добірки</h2><a href="/collections/">Усі добірки</a></div><div class="collection-grid">

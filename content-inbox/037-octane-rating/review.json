@@ -1,0 +1,36 @@
+{
+  "document": "Короткі відео_ тексти.docx",
+  "paragraphStart": 3827,
+  "paragraphEnd": 3833,
+  "originalSha256": "970c333a5ea33832b9f44e6cd7f0a06efcbb1ff86b72d280adc62e13357ac93a",
+  "reviewedOn": "2026-12-07",
+  "changeNote": "Виправлено змішування детонації з передчасним запалюванням і міф про гарантоване прогорання клапанів; прибрано вигадані 90% водіїв.",
+  "ownerApprovalPending": true,
+  "sources": [
+    {
+      "title": "US Department of Energy — Selecting the Right Octane Fuel",
+      "url": "https://www.fueleconomy.gov/feg/octane.shtml"
+    }
+  ],
+  "revision2": {
+    "version": 2,
+    "reviewedOn": "2026-12-07",
+    "previousProseCharacters": 932,
+    "proseCharacters": 1957,
+    "proseWords": 260,
+    "readingMinutes": 2,
+    "ownerApprovalPending": true,
+    "changeNote": "Розкрито тему: Детонація не є другим словом для іскри. Додано тематичну схему. Текст і підписи перевіряються окремо; попередню редакцію збережено.",
+    "sources": [
+      {
+        "title": "US Department of Energy — Selecting the Right Octane Fuel",
+        "url": "https://www.fueleconomy.gov/feg/octane.shtml"
+      },
+      {
+        "url": "https://www.eia.gov/energyexplained/gasoline/octane-in-depth.php",
+        "title": "US EIA — Gasoline explained: octane in depth"
+      }
+    ],
+    "bodySha256": "b19876a293453b7f6cb69e91263535c03e63796a44c6a03a863a69be28214171"
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "cover": {
+    "file": "cover.webp",
+    "alt": "Закриті банки з продуктами та металева консервна банка.",
+    "width": 1600,
+    "height": 900,
+    "generated": true,
+    "generationTool": "built-in image_gen",
+    "rightsApproved": false,
+    "prompt": "Single standalone premium photorealistic editorial photograph, horizontal 16:9 target1600x900: sealed glass preserving jars with vegetables and an unlabelled metal food can, pantry still life. Realistic detail, natural colors and lighting, no text watermark collage website UI purple filter."
+  },
+  "explainers": [
+    {
+      "kind": "responsive-html",
+      "title": "Для збереження потрібні обидві умови",
+      "nodes": [
+        "Відповідна обробка|Режим залежить від конкретного продукту",
+        "Герметична тара|Захист від повторного забруднення",
+        "Контроль процесу|Перевірена технологія та цілісна упаковка"
+      ],
+      "layout": "compare"
+    }
+  ]
+}

@@ -5,7 +5,6 @@ title: "Чому знайома пісня миттєво повертає те�
 description: "" # Погоджений короткий опис
 category: human
 tags: []
-author: Ростислав
 coverImage: /media/articles/article-music/cover.webp
 coverAlt: "" # Точний опис ілюстрації
 # coverWidth: фактична ширина в пікселях, число

@@ -5,7 +5,6 @@ title: "Чому у восьминога три серця і синя кров?
 description: "" # Погоджений короткий опис
 category: science
 tags: []
-author: Ростислав
 coverImage: /media/articles/article-octopus/cover.webp
 coverAlt: "" # Точний опис ілюстрації
 # coverWidth: фактична ширина в пікселях, число

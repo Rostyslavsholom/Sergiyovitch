@@ -1,0 +1,36 @@
+{
+  "document": "Короткі відео_ тексти.docx",
+  "paragraphStart": 4829,
+  "paragraphEnd": 4831,
+  "originalSha256": "a1fb2715ffd8ff0c76cdfc6f571da1b4ebcc240cefbb36923387fe0bd1b298a4",
+  "reviewedOn": "2026-12-07",
+  "changeNote": "Прибрано абсолютне заперечення хімічної дії, обіцянку зміцнення імунітету та сторонній текст про жувальну гумку.",
+  "ownerApprovalPending": true,
+  "sources": [
+    {
+      "title": "American Cleaning Institute — The Chemistry of Cleaning",
+      "url": "https://www.cleaninginstitute.org/understanding-products/science-soap/chemistry-cleaning"
+    }
+  ],
+  "revision2": {
+    "version": 2,
+    "reviewedOn": "2026-12-07",
+    "previousProseCharacters": 862,
+    "proseCharacters": 1870,
+    "proseWords": 261,
+    "readingMinutes": 2,
+    "ownerApprovalPending": true,
+    "changeNote": "Розкрито тему: Чому піна не є точним лічильником чистоти. Додано тематичну схему. Текст і підписи перевіряються окремо; попередню редакцію збережено.",
+    "sources": [
+      {
+        "title": "American Cleaning Institute — The Chemistry of Cleaning",
+        "url": "https://www.cleaninginstitute.org/understanding-products/science-soap/chemistry-cleaning"
+      },
+      {
+        "url": "https://teachers.yale.edu/curriculum/units/2011/5/1/3",
+        "title": "Yale National Initiative — Soap, fatty-acid salts and micelles"
+      }
+    ],
+    "bodySha256": "f5a21f6dab4f34cc4eaa7c8f2c376c653f3a0413b00969005c1c9e04b0401f7d"
+  }
+}

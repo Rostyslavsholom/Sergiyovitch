@@ -1,0 +1,24 @@
+{
+  "cover": {
+    "file": "cover.webp",
+    "alt": "Рука перевіряє тиск автомобільної шини манометром.",
+    "width": 1600,
+    "height": 900,
+    "generated": true,
+    "generationTool": "built-in image_gen",
+    "rightsApproved": false,
+    "prompt": "Single standalone premium photorealistic editorial photograph, horizontal 16:9 target1600x900: a mechanic hand using a tire pressure gauge on a car wheel, realistic safe workshop setting, no readable digits. Accurate physical detail and natural colors, no text watermark collage website UI purple filter."
+  },
+  "explainers": [
+    {
+      "kind": "responsive-html",
+      "title": "Один показник потребує трьох уточнень",
+      "nodes": [
+        "Автомобіль|Який розмір шин і яке завантаження",
+        "Умови|Холодні шини чи після поїздки",
+        "Вимірювання|Манометр замість оцінювання на око"
+      ],
+      "layout": "compare"
+    }
+  ]
+}

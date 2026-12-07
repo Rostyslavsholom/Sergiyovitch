@@ -1,0 +1,24 @@
+{
+  "cover": {
+    "file": "cover.webp",
+    "alt": "Настінний кондиціонер у світлій кімнаті.",
+    "width": 1600,
+    "height": 900,
+    "generated": true,
+    "generationTool": "built-in image_gen",
+    "rightsApproved": false,
+    "prompt": "Single standalone premium photorealistic editorial photograph, horizontal 16:9 target1600x900: an unbranded wall mounted air conditioner in a quiet naturally lit room. Accurate physical detail and natural colors, no text watermark collage website UI purple filter."
+  },
+  "explainers": [
+    {
+      "kind": "responsive-html",
+      "title": "Інвертор керує частиною теплового циклу",
+      "nodes": [
+        "Теплообмінник у кімнаті|Поглинає тепло під час охолодження",
+        "Компресор|Підтримує рух холодоагенту й тиск",
+        "Зовнішній теплообмінник|Віддає перенесене тепло назовні"
+      ],
+      "layout": "flow"
+    }
+  ]
+}

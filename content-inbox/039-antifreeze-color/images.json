@@ -1,0 +1,24 @@
+{
+  "cover": {
+    "file": "cover.webp",
+    "alt": "Дві посудини з охолоджувальними рідинами різного кольору.",
+    "width": 1600,
+    "height": 900,
+    "generated": true,
+    "generationTool": "built-in image_gen",
+    "rightsApproved": false,
+    "prompt": "Single standalone premium photorealistic editorial photograph, horizontal 16:9 target1600x900: two clear laboratory containers of different colored automotive coolant, workshop setting, no labels. Accurate physical detail and natural colors, no text watermark collage website UI purple filter."
+  },
+  "explainers": [
+    {
+      "kind": "responsive-html",
+      "title": "Три перевірки перед вибором рідини",
+      "nodes": [
+        "Допуск|Чи відповідає продукт вимогам автомобіля",
+        "Форма продукту|Концентрат або готова суміш",
+        "Сумісність|Чи дозволене змішування з наявною рідиною"
+      ],
+      "layout": "compare"
+    }
+  ]
+}

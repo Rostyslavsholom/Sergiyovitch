@@ -1,0 +1,24 @@
+{
+  "cover": {
+    "file": "cover.webp",
+    "alt": "Ілюстративний вигляд цегляного каналізаційного тунелю з арками.",
+    "width": 1600,
+    "height": 900,
+    "generated": true,
+    "generationTool": "built-in image_gen",
+    "rightsApproved": false,
+    "prompt": "Single standalone premium photorealistic editorial photograph, horizontal 16:9 target1600x900: Victorian brick sewer tunnel with an arched ceiling, clean museum-style architectural editorial photograph. Accurate realistic materials and objects, natural colors and light, no text watermark collage website UI purple filter."
+  },
+  "explainers": [
+    {
+      "kind": "responsive-html",
+      "title": "Від локальних скидів до спланованої мережі",
+      "nodes": [
+        "Малі канали|Збирають стоки з окремих районів",
+        "Перехоплювальні колектори|Об’єднують і відводять потоки",
+        "Подальший розвиток|Водопостачання та очищення лишаються окремими задачами"
+      ],
+      "layout": "flow"
+    }
+  ]
+}

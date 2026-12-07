@@ -1,0 +1,36 @@
+{
+  "document": "Короткі відео_ тексти.docx",
+  "paragraphStart": 3505,
+  "paragraphEnd": 3516,
+  "originalSha256": "a746253af399f4e58c144631371c5eb92778fa5d877a7c99a400b8b7b0041ec4",
+  "reviewedOn": "2026-12-07",
+  "changeNote": "Механічну модель подано як дослідницьке пояснення, а не остаточне зведення поведінки бджіл до плавлення; вилучено неперевірені співвідношення меду й воску.",
+  "ownerApprovalPending": true,
+  "sources": [
+    {
+      "title": "Cardiff University — Secrets of bee honeycombs revealed",
+      "url": "https://www.cardiff.ac.uk/news/view/37044-secrets-of-bee-honeycombs-revealed"
+    }
+  ],
+  "revision2": {
+    "version": 2,
+    "reviewedOn": "2026-12-07",
+    "previousProseCharacters": 998,
+    "proseCharacters": 2030,
+    "proseWords": 266,
+    "readingMinutes": 2,
+    "ownerApprovalPending": true,
+    "changeNote": "Розкрито тему: Що саме доводить геометрія. Додано тематичну схему та окремий рисунок. Текст і підписи перевіряються окремо; попередню редакцію збережено.",
+    "sources": [
+      {
+        "title": "Cardiff University — Secrets of bee honeycombs revealed",
+        "url": "https://www.cardiff.ac.uk/news/view/37044-secrets-of-bee-honeycombs-revealed"
+      },
+      {
+        "url": "https://pdodds.w3.uvm.edu/files/papers/others/2000/hales2000a.pdf",
+        "title": "Thomas C. Hales — The Honeycomb Conjecture"
+      }
+    ],
+    "bodySha256": "076cf8a24df25d068f23e8891acf33216261a9185f522d594a29206fd2e01d20"
+  }
+}

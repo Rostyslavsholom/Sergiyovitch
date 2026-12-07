@@ -1,0 +1,36 @@
+{
+  "document": "К_Короткі відео.docx",
+  "paragraphStart": 1618,
+  "paragraphEnd": 1632,
+  "originalSha256": "520a766d09c166e7827ac44d4cc21a2feade6739c8bb72edcdfb263ba086ebd0",
+  "reviewedOn": "2026-12-07",
+  "changeNote": "Виправлено перебільшення про гребінку як гарантований захист від усіх сторонніх предметів.",
+  "ownerApprovalPending": true,
+  "sources": [
+    {
+      "title": "Otis — Comb plate for people mover, EP1311445B1",
+      "url": "https://patents.google.com/patent/EP1311445B1/en"
+    }
+  ],
+  "revision2": {
+    "version": 2,
+    "reviewedOn": "2026-12-07",
+    "previousProseCharacters": 831,
+    "proseCharacters": 1903,
+    "proseWords": 269,
+    "readingMinutes": 2,
+    "ownerApprovalPending": true,
+    "changeNote": "Розкрито тему: Що трапляється на самому виході. Додано тематичну схему. Текст і підписи перевіряються окремо; попередню редакцію збережено.",
+    "sources": [
+      {
+        "title": "Otis — Comb plate for people mover, EP1311445B1",
+        "url": "https://patents.google.com/patent/EP1311445B1/en"
+      },
+      {
+        "url": "https://www.schindler.com/content/dam/website/us/docs/safety/schindler-owners-guide.pdf/_jcr_content/renditions/original./schindler-owners-guide.pdf",
+        "title": "Schindler — An Owner’s Guide, escalator components"
+      }
+    ],
+    "bodySha256": "f5aad804fbcd0cb69c835c5eaac23b63273d7338bc8cf137993b604b35f95808"
+  }
+}

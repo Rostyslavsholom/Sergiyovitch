@@ -1,11 +1,10 @@
 ---
 stableId: article-octopus
-slug: octopus-hearts
+slug: octopus-three-hearts-blue-blood
 title: "Чому у восьминога три серця і синя кров?"
 description: "" # Погоджений короткий опис
 category: science
 tags: []
-author: Ростислав
 coverImage: /media/articles/article-octopus/cover.webp
 coverAlt: "Помаранчево-коричневий восьминіг на кам’янистому морському дні в блакитній воді під променями сонця."
 coverWidth: 1600

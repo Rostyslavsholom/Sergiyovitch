@@ -1,0 +1,40 @@
+{
+  "document": "Короткі відео_ тексти.docx",
+  "paragraphStart": 3063,
+  "paragraphEnd": 3077,
+  "originalSha256": "f22d3e222c6deafe3c4db8f3237a94b7fef1fdc0c73ee17b4e740f47871836b3",
+  "reviewedOn": "2026-12-07",
+  "changeNote": "Виправлено AGM=гель і LiFePO₄≠літій-іонна; вилучено ціни, гарантовані цикли/строки та абсолютну пожежобезпечність.",
+  "ownerApprovalPending": true,
+  "sources": [
+    {
+      "title": "Victron Energy — Gel and AGM Batteries",
+      "url": "https://www.victronenergy.com/batteries/gel-and-agm-batteries"
+    },
+    {
+      "title": "Victron Energy — Lithium Smart Battery Manual",
+      "url": "https://www.victronenergy.com/upload/documents/Lithium_Battery_Smart/15958-Manual_Lithium_Smart_Battery-pdf-en.pdf"
+    }
+  ],
+  "revision2": {
+    "version": 2,
+    "reviewedOn": "2026-12-07",
+    "previousProseCharacters": 924,
+    "proseCharacters": 1954,
+    "proseWords": 273,
+    "readingMinutes": 2,
+    "ownerApprovalPending": true,
+    "changeNote": "Розкрито тему: Чому однакові ампер-години не дають однакового запасу. Додано тематичну схему. Текст і підписи перевіряються окремо; попередню редакцію збережено.",
+    "sources": [
+      {
+        "title": "Victron Energy — Gel and AGM Batteries",
+        "url": "https://www.victronenergy.com/batteries/gel-and-agm-batteries"
+      },
+      {
+        "title": "Victron Energy — Lithium Smart Battery Manual",
+        "url": "https://www.victronenergy.com/upload/documents/Lithium_Battery_Smart/15958-Manual_Lithium_Smart_Battery-pdf-en.pdf"
+      }
+    ],
+    "bodySha256": "8be20aeb315631240d9746c6f3ba2240ee7af59cc4b6625ac88bec55b6beca08"
+  }
+}

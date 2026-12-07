@@ -1,0 +1,24 @@
+{
+  "cover": {
+    "file": "cover.webp",
+    "alt": "Промінь світла проходить крізь скляну призму в лабораторії.",
+    "width": 1600,
+    "height": 900,
+    "generated": true,
+    "generationTool": "built-in image_gen",
+    "rightsApproved": false,
+    "prompt": "Single standalone premium photorealistic editorial photograph, horizontal 16:9 target1600x900: a beam of light passing through a glass prism in a dark physics laboratory, natural rainbow spectrum. Realistic detail and anatomy, natural colors, no text watermark collage website UI purple filter."
+  },
+  "explainers": [
+    {
+      "kind": "responsive-html",
+      "title": "Різні правила для різних масштабів швидкості",
+      "nodes": [
+        "Повсякденний рух|Звичайне додавання є добрим наближенням",
+        "Релятивістський рух|Потрібне інше узгодження часу й відстаней",
+        "Граничний випадок|Масивне тіло потребувало б необмеженої енергії"
+      ],
+      "layout": "flow"
+    }
+  ]
+}

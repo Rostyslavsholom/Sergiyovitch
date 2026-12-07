@@ -1,0 +1,24 @@
+{
+  "cover": {
+    "file": "cover.webp",
+    "alt": "Білий і коричневий цукор у двох керамічних мисках.",
+    "width": 1600,
+    "height": 900,
+    "generated": true,
+    "generationTool": "built-in image_gen",
+    "rightsApproved": false,
+    "prompt": "Single standalone premium photorealistic editorial photograph, horizontal 16:9 target1600x900: two small ceramic bowls of white and brown sugar crystals, natural kitchen still life. Accurate realistic objects, natural light and colors, no text watermark collage website UI purple filter."
+  },
+  "explainers": [
+    {
+      "kind": "responsive-html",
+      "title": "Де проявляється різниця між цукрами",
+      "nodes": [
+        "Меляса|Додає аромат, колір і вологість",
+        "Кристали|Розмір і щільність впливають на відмірювання",
+        "Рецепт|Властивості змінюють текстуру та результат"
+      ],
+      "layout": "flow"
+    }
+  ]
+}

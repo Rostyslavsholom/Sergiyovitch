@@ -1,0 +1,44 @@
+{
+  "document": "Короткі відео_ тексти.docx",
+  "paragraphStart": 3459,
+  "paragraphEnd": 3471,
+  "originalSha256": "36928d72f6c0ee854d250d075afcdee364c0538759e8f42fa46c74c00de45e6f",
+  "reviewedOn": "2026-12-07",
+  "changeNote": "Вилучено непідтверджений час зчитування та некоректну гарантію відновлення будь-яких 30% площі.",
+  "ownerApprovalPending": true,
+  "sources": [
+    {
+      "title": "DENSO WAVE — QR Code structure",
+      "url": "https://www.qrcode.com/en/howto/code.html"
+    },
+    {
+      "title": "GS1 — 2D Barcodes at Retail Point-of-Sale",
+      "url": "https://ref.gs1.org/guidelines/2d-in-retail/1.1.0/"
+    }
+  ],
+  "revision2": {
+    "version": 2,
+    "reviewedOn": "2026-12-07",
+    "previousProseCharacters": 894,
+    "proseCharacters": 1824,
+    "proseWords": 264,
+    "readingMinutes": 2,
+    "ownerApprovalPending": true,
+    "changeNote": "Розкрито тему: Код починався з виробництва. Додано тематичну схему та окремий рисунок. Текст і підписи перевіряються окремо; попередню редакцію збережено.",
+    "sources": [
+      {
+        "title": "DENSO WAVE — QR Code structure",
+        "url": "https://www.qrcode.com/en/howto/code.html"
+      },
+      {
+        "title": "GS1 — 2D Barcodes at Retail Point-of-Sale",
+        "url": "https://ref.gs1.org/guidelines/2d-in-retail/1.1.0/"
+      },
+      {
+        "url": "https://www.qrcode.com/en/history/",
+        "title": "DENSO WAVE — History of QR Code"
+      }
+    ],
+    "bodySha256": "aca5eb7595add8667c54d9d04da838ce4b193daedfdd2714689b19fb677879df"
+  }
+}

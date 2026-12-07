@@ -1,0 +1,36 @@
+{
+  "document": "Короткі відео_ тексти.docx",
+  "paragraphStart": 3813,
+  "paragraphEnd": 3819,
+  "originalSha256": "5deb50c513589135e0f883493b568c8e07f490c8a20518d7765d3fa2e4400b59",
+  "reviewedOn": "2026-12-07",
+  "changeNote": "Вилучено неправильне означення дейтерію як радіоактивного, вигаданий розрахунок 30 000 літрів та хибне твердження, що осад робить воду жорсткішою.",
+  "ownerApprovalPending": true,
+  "sources": [
+    {
+      "title": "CDC — How to Make Water Safe in an Emergency",
+      "url": "https://www.cdc.gov/water-emergency/about/index.html"
+    }
+  ],
+  "revision2": {
+    "version": 2,
+    "reviewedOn": "2026-12-07",
+    "previousProseCharacters": 950,
+    "proseCharacters": 1998,
+    "proseWords": 284,
+    "readingMinutes": 2,
+    "ownerApprovalPending": true,
+    "changeNote": "Розкрито тему: Що відбувається в чайнику фізично. Додано тематичну схему. Текст і підписи перевіряються окремо; попередню редакцію збережено.",
+    "sources": [
+      {
+        "title": "CDC — How to Make Water Safe in an Emergency",
+        "url": "https://www.cdc.gov/water-emergency/about/index.html"
+      },
+      {
+        "url": "https://www.usgs.gov/water-science-school/science/hardness-water",
+        "title": "USGS — Hardness of Water"
+      }
+    ],
+    "bodySha256": "67dc5e35ae5d3ede3d8121d98c175f872860601d481742b3e106cbf2b1f39a78"
+  }
+}

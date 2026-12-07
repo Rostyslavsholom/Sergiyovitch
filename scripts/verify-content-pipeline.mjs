@@ -14,6 +14,8 @@ const scratch = await mkdtemp(join(work,'pipeline-build-'));
 try {
   await cp(join(root,'src'),join(scratch,'src'),{recursive:true});
   await cp(join(root,'public'),join(scratch,'public'),{recursive:true});
+  await mkdir(join(scratch,'scripts'),{recursive:true});
+  await copyFile(join(root,'scripts/demo-media.mjs'),join(scratch,'scripts/demo-media.mjs'));
   for (const file of ['astro.config.mjs','package.json','tsconfig.json']) await copyFile(join(root,file),join(scratch,file));
   for (const [slug,extension,status] of [['qa-published-md','md','published'],['qa-published-mdx','mdx','published'],['qa-private-draft','md','draft']]) {
     const dir = join(scratch,'content-inbox',slug);

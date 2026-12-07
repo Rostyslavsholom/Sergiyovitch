@@ -1,0 +1,40 @@
+{
+  "document": "Короткі відео_ тексти.docx",
+  "paragraphStart": 4413,
+  "paragraphEnd": 4418,
+  "originalSha256": "6eb1367848e79e0df927b1a42310a4b1392ceca4b553177a19983683b2bd61e1",
+  "reviewedOn": "2026-12-07",
+  "changeNote": "Додано пропущений безпечний спосіб холодної води; прибрано універсальне подвоєння бактерій за 20 хвилин і хибні абсолютні гарантії холодильника.",
+  "ownerApprovalPending": true,
+  "sources": [
+    {
+      "title": "USDA FSIS — How do you thaw food safely?",
+      "url": "https://ask.fsis.usda.gov/article/How-do-you-thaw-food-safely"
+    },
+    {
+      "title": "USDA FSIS — The Big Thaw",
+      "url": "https://www.govinfo.gov/content/pkg/GOVPUB-A110-PURL-gpo127393/pdf/GOVPUB-A110-PURL-gpo127393.pdf"
+    }
+  ],
+  "revision2": {
+    "version": 2,
+    "reviewedOn": "2026-12-07",
+    "previousProseCharacters": 983,
+    "proseCharacters": 1983,
+    "proseWords": 272,
+    "readingMinutes": 2,
+    "ownerApprovalPending": true,
+    "changeNote": "Розкрито тему: Чому ніч у холодильнику не підходить кожному шматку. Додано тематичну схему. Текст і підписи перевіряються окремо; попередню редакцію збережено.",
+    "sources": [
+      {
+        "title": "USDA FSIS — How do you thaw food safely?",
+        "url": "https://ask.fsis.usda.gov/article/How-do-you-thaw-food-safely"
+      },
+      {
+        "title": "USDA FSIS — The Big Thaw",
+        "url": "https://www.govinfo.gov/content/pkg/GOVPUB-A110-PURL-gpo127393/pdf/GOVPUB-A110-PURL-gpo127393.pdf"
+      }
+    ],
+    "bodySha256": "e5395ff00691238b062df66915c6f16084d27d65d73d07849df32c2291f91840"
+  }
+}

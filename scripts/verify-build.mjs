@@ -2,6 +2,8 @@ import { readdir, readFile, stat } from 'node:fs/promises';
 import { join } from 'node:path';
 import assert from 'node:assert/strict';
 import { articleInventory } from './content-import.mjs';
+import { isVisibleArticle } from '../src/lib/content-visibility.ts';
+import { collections } from '../src/data/collections.ts';
 async function files(dir) {
   const result = [];
   for (const entry of await readdir(dir, { withFileTypes: true })) {
@@ -15,13 +17,32 @@ const production = await files('dist');
 const demo = await files('dist-demo');
 const inventory = await articleInventory(process.cwd());
 const published = inventory.filter(entry => entry.data.status === 'published');
-const visibleDemo = inventory.filter(entry => entry.data.status !== 'draft');
+const visibleDemo = inventory.filter(entry => isVisibleArticle(entry.data,true));
+const pilots = [...JSON.parse(await readFile('content-inbox/pilots.json','utf8')), ...JSON.parse(await readFile('content-inbox/library.json','utf8'))];
+assert.equal(pilots.length,60);
+assert.equal(visibleDemo.length,60);
+assert(!(await readdir('dist')).includes('demo-media'), 'Preview media must not be included in production');
+for (const {bundle,stableId,slug} of pilots) {
+  for (const file of await readdir(join('content-inbox',bundle))) {
+    if(!/\.(webp|svg)$/.test(file)) continue;
+    assert.deepEqual(await readFile(join('dist-demo', 'media/articles', stableId, file)), await readFile(join('content-inbox', bundle, file)), `Preview asset changed: ${bundle}/${file}`);
+    await assert.rejects(stat(join('dist','media/articles',stableId,file)), 'Draft media must not be public');
+  }
+  const page=await readFile(join('dist-demo/articles',slug,'index.html'),'utf8');
+  assert(!page.includes('Ростислав') && !page.includes('data-author'), 'Article author must not be displayed');
+  assert(page.includes('Чернетка · локальний перегляд'));
+  assert(page.includes('Здивуй мене ще раз'));
+  assert(page.includes('article-explainer'));
+  assert(!page.includes('Згенерована ілюстрація')&&!page.includes('Ілюстрацію згенеровано')&&!page.includes('вбудований image_gen'));
+  assert(!page.includes('<time '), 'Do not fabricate publication dates');
+}
 for (const [root, count] of [['dist', published.length], ['dist-demo', visibleDemo.length]]) {
   const index = JSON.parse(await readFile(join(root, 'pagefind/pagefind-entry.json'), 'utf8'));
   assert.equal(index.languages.uk?.page_count ?? 0, count, `Unexpected Pagefind article count in ${root}`);
 }
-assert.equal(production.length, 21 + published.length);
-assert.equal(demo.length, 21 + visibleDemo.length);
+const servicePages=18+collections.length;
+assert.equal(production.length, servicePages + published.length);
+assert.equal(demo.length, servicePages + visibleDemo.length);
 for (const [root, entries] of [['dist', published], ['dist-demo', visibleDemo]]) {
   const routes = (await files(join(root,'articles'))).filter(path => /articles[\\/][^\\/]+[\\/]index\.html$/.test(path));
   assert.equal(routes.length, entries.length);
@@ -31,8 +52,9 @@ let checkedLinks = 0;
 for (const [root, paths] of [['dist', production], ['dist-demo', demo]]) {
   for (const path of paths) {
     const html = await readFile(path, 'utf8');
+    if (root === 'dist') assert(!html.includes('/demo-media/'), 'Preview asset URL leaked into production');
     assert.equal((html.match(/<h1[\s>]/g) ?? []).length, 1, `${path}: exactly one H1`);
-    for (const entry of inventory.filter(entry => entry.data.status === 'draft' || (root === 'dist' && entry.data.status === 'demo'))) {
+    for (const entry of inventory.filter(entry => !isVisibleArticle(entry.data,root==='dist-demo'))) {
       assert(!html.includes(`/articles/${entry.data.slug}/`), `Hidden article URL leaked: ${entry.data.slug}`);
       assert(!html.includes(`"id":"${entry.data.stableId}"`), `Hidden article data leaked: ${entry.data.stableId}`);
     }

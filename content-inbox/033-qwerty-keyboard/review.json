@@ -1,0 +1,40 @@
+{
+  "document": "Короткі відео_ тексти.docx",
+  "paragraphStart": 5007,
+  "paragraphEnd": 5014,
+  "originalSha256": "668d71468ef710b7534c3b5dd53770f84bf2bc983874847722b4325c3cdfc152",
+  "reviewedOn": "2026-12-07",
+  "changeNote": "Прибрано міф про доведену навмисну затримку друку та вигаданий приклад рознесення T і H.",
+  "ownerApprovalPending": true,
+  "sources": [
+    {
+      "title": "Smithsonian Lemelson Center — Typewriter patent and QWERTY",
+      "url": "https://invention.si.edu/invention-stories/was-patent-application-typewriter-handwritten"
+    },
+    {
+      "title": "MIT-hosted explainer — The Dvorak Keyboard",
+      "url": "https://web.mit.edu/people/jcb/Dvorak/"
+    }
+  ],
+  "revision2": {
+    "version": 2,
+    "reviewedOn": "2026-12-07",
+    "previousProseCharacters": 988,
+    "proseCharacters": 2031,
+    "proseWords": 273,
+    "readingMinutes": 2,
+    "ownerApprovalPending": true,
+    "changeNote": "Розкрито тему: Механічна клавіша мала довгий шлях до паперу. Додано тематичну схему. Текст і підписи перевіряються окремо; попередню редакцію збережено.",
+    "sources": [
+      {
+        "title": "Smithsonian Lemelson Center — Typewriter patent and QWERTY",
+        "url": "https://invention.si.edu/invention-stories/was-patent-application-typewriter-handwritten"
+      },
+      {
+        "title": "MIT-hosted explainer — The Dvorak Keyboard",
+        "url": "https://web.mit.edu/people/jcb/Dvorak/"
+      }
+    ],
+    "bodySha256": "20e8201e1f4b1d92ad9c1c607d8450f7f3f15ef8caf411bba4bdbf52f5ec9810"
+  }
+}

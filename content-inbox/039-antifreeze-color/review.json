@@ -1,0 +1,36 @@
+{
+  "document": "Короткі відео_ тексти.docx",
+  "paragraphStart": 3727,
+  "paragraphEnd": 3738,
+  "originalSha256": "95242efcb12ea80c36fc9465b0e16fa5f61013822a625bfc3d7de34b13122a07",
+  "reviewedOn": "2026-12-07",
+  "changeNote": "Прибрано гарантоване утворення желе, універсальну класифікацію G для всіх авто й пораду безумовно доливати воду.",
+  "ownerApprovalPending": true,
+  "sources": [
+    {
+      "title": "Prestone — Your Questions about Coolant/Antifreeze Answered",
+      "url": "https://www.prestoneuk.com/blog/your-prestone-coolant-questions-answered/"
+    }
+  ],
+  "revision2": {
+    "version": 2,
+    "reviewedOn": "2026-12-07",
+    "previousProseCharacters": 979,
+    "proseCharacters": 2033,
+    "proseWords": 273,
+    "readingMinutes": 2,
+    "ownerApprovalPending": true,
+    "changeNote": "Розкрито тему: Рідина виконує кілька робіт одночасно. Додано тематичну схему. Текст і підписи перевіряються окремо; попередню редакцію збережено.",
+    "sources": [
+      {
+        "title": "Prestone — Your Questions about Coolant/Antifreeze Answered",
+        "url": "https://www.prestoneuk.com/blog/your-prestone-coolant-questions-answered/"
+      },
+      {
+        "url": "https://www.pembegaraj.com/en/choosing-engine-coolant/",
+        "title": "Pembe Garaj — Coolant colour and specifications, with manufacturer references"
+      }
+    ],
+    "bodySha256": "c1c0c9bf845873eeb46b914f67e8a3f2c7d2bbeb94e7b1e641669f76a04c0e34"
+  }
+}

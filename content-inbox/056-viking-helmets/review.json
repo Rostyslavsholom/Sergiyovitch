@@ -1,0 +1,40 @@
+{
+  "document": "Короткі відео_ тексти.docx",
+  "paragraphStart": 4199,
+  "paragraphEnd": 4210,
+  "originalSha256": "686b07ccffccc6bbebb93fc5be7dac6253d2be51bd00492f54ba50c05494c762",
+  "reviewedOn": "2026-12-07",
+  "changeNote": "Вилучено абсолютне «ніколи», неперевірену одноосібну дату народження міфу й політично чутливий сторонній фрагмент про походження Русі.",
+  "ownerApprovalPending": true,
+  "sources": [
+    {
+      "title": "National Museum of Denmark — Viking helmets",
+      "url": "https://en.natmus.dk/historical-knowledge/denmark/prehistoric-period-until-1050-ad/the-viking-age/weapons/helmets/"
+    },
+    {
+      "title": "The Metropolitan Museum of Art — Arms and Armor: Common Misconceptions",
+      "url": "https://www.metmuseum.org/essays/arms-and-armor-common-misconceptions-and-frequently-asked-questions"
+    }
+  ],
+  "revision2": {
+    "version": 2,
+    "reviewedOn": "2026-12-07",
+    "previousProseCharacters": 950,
+    "proseCharacters": 1976,
+    "proseWords": 261,
+    "readingMinutes": 2,
+    "ownerApprovalPending": true,
+    "changeNote": "Розкрито тему: Чому відсутність знахідки формулюють обережно. Додано тематичну схему. Текст і підписи перевіряються окремо; попередню редакцію збережено.",
+    "sources": [
+      {
+        "title": "National Museum of Denmark — Viking helmets",
+        "url": "https://en.natmus.dk/historical-knowledge/denmark/prehistoric-period-until-1050-ad/the-viking-age/weapons/helmets/"
+      },
+      {
+        "title": "The Metropolitan Museum of Art — Arms and Armor: Common Misconceptions",
+        "url": "https://www.metmuseum.org/essays/arms-and-armor-common-misconceptions-and-frequently-asked-questions"
+      }
+    ],
+    "bodySha256": "dd792dc71bd289bd50e9d2d82accb26740e795fea700ee1514cb8a3a5dc15721"
+  }
+}

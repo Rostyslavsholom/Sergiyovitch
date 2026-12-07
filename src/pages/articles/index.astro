@@ -5,6 +5,6 @@ import { getArticles } from '../../lib/articles';
 const articles = await getArticles();
 ---
 <BaseLayout title="Усі історії" description="Бібліотека коротких ілюстрованих історій про світ навколо нас.">
-  <div class="page-heading"><p class="eyebrow">БІБЛІОТЕКА ЦІКАВОГО</p><h1>З чого почнеться твоє відкриття?</h1><p>Обирай історію за настроєм. На читання макета знадобиться лише хвилина.</p></div>
+  <div class="page-heading"><p class="eyebrow">БІБЛІОТЕКА ЦІКАВОГО</p><h1>З чого почнеться твоє відкриття?</h1><p>Обирай історію за настроєм. Час читання вказано на кожній картці.</p></div>
   <ArticleList articles={articles} controls />
 </BaseLayout>

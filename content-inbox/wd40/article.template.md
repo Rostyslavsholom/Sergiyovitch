@@ -5,7 +5,6 @@ title: "WD-40: що це насправді і чому він працює?"
 description: "" # Погоджений короткий опис
 category: everyday
 tags: []
-author: Ростислав
 coverImage: /media/articles/article-wd40/cover.webp
 coverAlt: "" # Точний опис ілюстрації
 # coverWidth: фактична ширина в пікселях, число

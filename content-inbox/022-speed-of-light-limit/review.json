@@ -1,0 +1,36 @@
+{
+  "document": "Короткі відео_ тексти.docx",
+  "paragraphStart": 3281,
+  "paragraphEnd": 3305,
+  "originalSha256": "f69ddfd6d8355aad0b21069e2c4cef5518c5c7f17e12399cae6e3e49cc0ab3e7",
+  "reviewedOn": "2026-12-07",
+  "changeNote": "Виправлено нескінченну «вагу», експоненційне зростання маси та некоректну систему відліку фотона; вилучено спекуляції про неможливість міжзоряних подорожей.",
+  "ownerApprovalPending": true,
+  "sources": [
+    {
+      "title": "Max Planck Institute — Einstein Online: E=mc²",
+      "url": "https://www.einstein-online.info/en/emc/"
+    }
+  ],
+  "revision2": {
+    "version": 2,
+    "reviewedOn": "2026-12-07",
+    "previousProseCharacters": 901,
+    "proseCharacters": 1896,
+    "proseWords": 271,
+    "readingMinutes": 2,
+    "ownerApprovalPending": true,
+    "changeNote": "Розкрито тему: Чому додавання швидкостей підводить. Додано тематичну схему. Текст і підписи перевіряються окремо; попередню редакцію збережено.",
+    "sources": [
+      {
+        "title": "Max Planck Institute — Einstein Online: E=mc²",
+        "url": "https://www.einstein-online.info/en/emc/"
+      },
+      {
+        "url": "https://cds.cern.ch/record/2905272/files/4_Passport_E-mc2.pdf?version=1",
+        "title": "CERN — Passport to the Infinite: mass and energy"
+      }
+    ],
+    "bodySha256": "af6c0c068298e18b8cc81aa3a0b42457d46d20fa0b6230358658d55c1a028dea"
+  }
+}

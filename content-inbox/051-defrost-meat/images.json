@@ -1,0 +1,24 @@
+{
+  "cover": {
+    "file": "cover.webp",
+    "alt": "Закрита посудина з м’ясом на полиці холодильника.",
+    "width": 1600,
+    "height": 900,
+    "generated": true,
+    "generationTool": "built-in image_gen",
+    "rightsApproved": false,
+    "prompt": "Single standalone premium photorealistic editorial photograph, horizontal 16:9 target1600x900: a sealed container of frozen meat on a refrigerator shelf, clean food storage photography. Realistic detail, natural colors and lighting, no text watermark collage website UI purple filter."
+  },
+  "explainers": [
+    {
+      "kind": "responsive-html",
+      "title": "Спосіб розморожування визначає наступний крок",
+      "nodes": [
+        "Холодильник|Планувати час і збирати сік у посудину",
+        "Холодна вода|Герметична упаковка та контроль води",
+        "Мікрохвильовка|Після розморожування одразу готувати"
+      ],
+      "layout": "compare"
+    }
+  ]
+}

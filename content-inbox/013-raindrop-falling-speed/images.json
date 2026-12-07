@@ -1,0 +1,24 @@
+{
+  "cover": {
+    "file": "cover.webp",
+    "alt": "Краплі дощу на розмитому тлі зеленого саду.",
+    "width": 1600,
+    "height": 900,
+    "generated": true,
+    "generationTool": "built-in image_gen",
+    "rightsApproved": false,
+    "prompt": "Photorealistic-natural premium editorial cover photograph for a Ukrainian educational article. Horizontal 16:9, target 1600x900. real rain falling against a soft green garden background, droplets frozen in high speed editorial photography. Authentic materials, physically plausible scene, soft natural light, natural colors, no text, captions, logo, watermark, collage, website UI or purple filter."
+  },
+  "explainers": [
+    {
+      "kind": "responsive-html",
+      "title": "Розмір змінює форму й рух",
+      "nodes": [
+        "Дрібна крапля|Поверхневий натяг підтримує округлу форму",
+        "Більша крапля|Повітря сильніше деформує поверхню",
+        "Повітряний потік|Змінює рух краплі відносно землі"
+      ],
+      "layout": "flow"
+    }
+  ]
+}

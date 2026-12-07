@@ -169,7 +169,8 @@ async function main() {
   if (args.includes('--status')) {
     const inbox = join(process.cwd(), 'content-inbox');
     const config = join(inbox, 'pilots.json');
-    const pilots = await exists(config) ? JSON.parse(await readFile(config,'utf8')).map(pilot => pilot.bundle) : null;
+    const library = join(inbox, 'library.json');
+    const pilots = await exists(config) ? [...JSON.parse(await readFile(config,'utf8')), ...(await exists(library)?JSON.parse(await readFile(library,'utf8')):[])].map(pilot => pilot.bundle) : null;
     for (const entry of await readdir(inbox, { withFileTypes: true })) if (entry.isDirectory() && !entry.name.startsWith('.') && (!pilots || pilots.includes(entry.name))) {
       const ready = await exists(join(inbox, entry.name, 'article.md')) || await exists(join(inbox, entry.name, 'article.mdx'));
       const images = await exists(join(inbox,entry.name,'cover.webp'));

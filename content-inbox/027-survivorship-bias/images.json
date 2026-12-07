@@ -1,0 +1,24 @@
+{
+  "cover": {
+    "file": "cover.webp",
+    "alt": "Аркуші й чернетки на столі в архівній обстановці.",
+    "width": 1600,
+    "height": 900,
+    "generated": true,
+    "generationTool": "built-in image_gen",
+    "rightsApproved": false,
+    "prompt": "Single standalone premium photorealistic editorial photograph, horizontal 16:9 target1600x900: an archive desk with mixed successful and rejected paper drafts, no readable words, natural light. Realistic detail, natural colors and lighting, no text watermark collage website UI purple filter."
+  },
+  "explainers": [
+    {
+      "kind": "responsive-html",
+      "title": "Що випало зі списку успішних закладів",
+      "nodes": [
+        "Усі старти|Відкриті кав’ярні на початку спостереження",
+        "Видима частина|Ті, що залишилися працювати",
+        "Відсутні дані|Закриті заклади та втрачені спостереження"
+      ],
+      "layout": "compare"
+    }
+  ]
+}

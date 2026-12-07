@@ -1,0 +1,36 @@
+{
+  "document": "Короткі відео_ тексти.docx",
+  "paragraphStart": 5073,
+  "paragraphEnd": 5077,
+  "originalSha256": "a4d701695d9fd8f4222d943f096fd383f5f81628cb800f64be595cf2872980f4",
+  "reviewedOn": "2026-12-07",
+  "changeNote": "Прибрано хибну гарантію повного запису й аналізу всіх розмов та еволюційну байку як доведений механізм.",
+  "ownerApprovalPending": true,
+  "sources": [
+    {
+      "title": "Preregistered replication — One’s Name Captures Attention",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8908911/"
+    }
+  ],
+  "revision2": {
+    "version": 2,
+    "reviewedOn": "2026-12-07",
+    "previousProseCharacters": 877,
+    "proseCharacters": 1882,
+    "proseWords": 257,
+    "readingMinutes": 2,
+    "ownerApprovalPending": true,
+    "changeNote": "Розкрито тему: Як один голос відділяється від інших. Додано тематичну схему. Текст і підписи перевіряються окремо; попередню редакцію збережено.",
+    "sources": [
+      {
+        "title": "Preregistered replication — One’s Name Captures Attention",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8908911/"
+      },
+      {
+        "url": "https://www.ucsf.edu/news/2012/04/98585/how-selective-hearing-works-brain",
+        "title": "UCSF — How Selective Hearing Works in the Brain"
+      }
+    ],
+    "bodySha256": "52219e31bf433090d60c9013188aa23bca1bc1241346dea5d70a3c9c8ab02bdc"
+  }
+}

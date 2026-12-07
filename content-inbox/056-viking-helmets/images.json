@@ -1,0 +1,24 @@
+{
+  "cover": {
+    "file": "cover.webp",
+    "alt": "Ілюстративна реконструкція ранньосередньовічного залізного шолома без рогів.",
+    "width": 1600,
+    "height": 900,
+    "generated": true,
+    "generationTool": "built-in image_gen",
+    "rightsApproved": false,
+    "prompt": "Single standalone premium photorealistic editorial photograph, horizontal 16:9 target1600x900: museum editorial photo of a simple early medieval iron helmet without horns, dark neutral background. Accurate realistic materials and objects, natural colors and light, no text watermark collage website UI purple filter."
+  },
+  "explainers": [
+    {
+      "kind": "responsive-html",
+      "title": "Предмет, контекст та образ не є одним доказом",
+      "nodes": [
+        "Археологічна знахідка|Потребує датування та визначення призначення",
+        "Історичне твердження|Має відповідати наявним свідченням",
+        "Сценічний костюм|Працює на впізнаваність, а не на доказовість"
+      ],
+      "layout": "compare"
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "cover": {
+    "file": "cover.webp",
+    "alt": "Гранули розчинної кави, кавові зерна та чашка на дерев’яному столі.",
+    "width": 1600,
+    "height": 900,
+    "generated": true,
+    "generationTool": "built-in image_gen",
+    "rightsApproved": false,
+    "prompt": "Instant coffee granules, beans and coffee cup; editorial photograph, natural colors, 16:9."
+  },
+  "explainers": [
+    {
+      "kind": "responsive-html",
+      "title": "Шлях від зерна до гранули",
+      "nodes": [
+        "Зерно|Обсмажування та подрібнення",
+        "Екстракт|Заварювання й відділення гущі",
+        "Сухий продукт|Видалення води та формування частинок"
+      ],
+      "layout": "flow"
+    }
+  ]
+}

@@ -1,0 +1,542 @@
+[
+  {
+    "number": 1,
+    "bundle": "001-wd40",
+    "stableId": "article-wd40",
+    "slug": "wd-40-how-it-works",
+    "proseCharacters": 2086,
+    "diagramType": "compare",
+    "svg": false
+  },
+  {
+    "number": 2,
+    "bundle": "002-octopus",
+    "stableId": "article-octopus",
+    "slug": "octopus-three-hearts-blue-blood",
+    "proseCharacters": 1987,
+    "diagramType": "flow",
+    "svg": false
+  },
+  {
+    "number": 3,
+    "bundle": "003-music-memory",
+    "stableId": "article-music",
+    "slug": "music-autobiographical-memory",
+    "proseCharacters": 2000,
+    "diagramType": "flow",
+    "svg": false
+  },
+  {
+    "number": 4,
+    "bundle": "004-instant-coffee",
+    "stableId": "article-instant-coffee",
+    "slug": "instant-coffee",
+    "proseCharacters": 1804,
+    "diagramType": "flow",
+    "svg": false
+  },
+  {
+    "number": 5,
+    "bundle": "005-round-manhole-covers",
+    "stableId": "article-round-manhole-covers",
+    "slug": "round-manhole-covers",
+    "proseCharacters": 1805,
+    "diagramType": "compare",
+    "svg": true
+  },
+  {
+    "number": 6,
+    "bundle": "006-escalator-grooves",
+    "stableId": "article-escalator-grooves",
+    "slug": "escalator-grooves",
+    "proseCharacters": 1903,
+    "diagramType": "flow",
+    "svg": false
+  },
+  {
+    "number": 7,
+    "bundle": "007-water-freezes-expands",
+    "stableId": "article-water-freezes-expands",
+    "slug": "water-freezes-expands",
+    "proseCharacters": 1923,
+    "diagramType": "flow",
+    "svg": true
+  },
+  {
+    "number": 8,
+    "bundle": "008-fuel-nozzle-shutoff",
+    "stableId": "article-fuel-nozzle-shutoff",
+    "slug": "fuel-nozzle-shutoff",
+    "proseCharacters": 1846,
+    "diagramType": "flow",
+    "svg": false
+  },
+  {
+    "number": 9,
+    "bundle": "009-embossed-bank-cards",
+    "stableId": "article-embossed-bank-cards",
+    "slug": "embossed-bank-cards",
+    "proseCharacters": 1806,
+    "diagramType": "flow",
+    "svg": false
+  },
+  {
+    "number": 10,
+    "bundle": "010-why-tires-black",
+    "stableId": "article-why-tires-black",
+    "slug": "why-tires-black",
+    "proseCharacters": 1892,
+    "diagramType": "flow",
+    "svg": false
+  },
+  {
+    "number": 11,
+    "bundle": "011-seatbelt-locking",
+    "stableId": "article-seatbelt-locking",
+    "slug": "seatbelt-locking",
+    "proseCharacters": 1951,
+    "diagramType": "compare",
+    "svg": false
+  },
+  {
+    "number": 12,
+    "bundle": "012-ocean-blue",
+    "stableId": "article-ocean-blue",
+    "slug": "ocean-blue",
+    "proseCharacters": 1803,
+    "diagramType": "compare",
+    "svg": true
+  },
+  {
+    "number": 13,
+    "bundle": "013-raindrop-falling-speed",
+    "stableId": "article-raindrop-falling-speed",
+    "slug": "raindrop-falling-speed",
+    "proseCharacters": 1940,
+    "diagramType": "flow",
+    "svg": false
+  },
+  {
+    "number": 14,
+    "bundle": "014-orange-carrots",
+    "stableId": "article-orange-carrots",
+    "slug": "orange-carrots",
+    "proseCharacters": 1929,
+    "diagramType": "flow",
+    "svg": false
+  },
+  {
+    "number": 15,
+    "bundle": "015-leaning-tower-pisa",
+    "stableId": "article-leaning-tower-pisa",
+    "slug": "leaning-tower-pisa",
+    "proseCharacters": 1842,
+    "diagramType": "flow",
+    "svg": false
+  },
+  {
+    "number": 16,
+    "bundle": "016-microwave-heating",
+    "stableId": "article-microwave-heating",
+    "slug": "microwave-heating",
+    "proseCharacters": 1910,
+    "diagramType": "flow",
+    "svg": false
+  },
+  {
+    "number": 17,
+    "bundle": "017-bubble-wrap-history",
+    "stableId": "article-bubble-wrap-history",
+    "slug": "bubble-wrap-history",
+    "proseCharacters": 1945,
+    "diagramType": "compare",
+    "svg": false
+  },
+  {
+    "number": 18,
+    "bundle": "018-qr-code",
+    "stableId": "article-qr-code",
+    "slug": "qr-code",
+    "proseCharacters": 1824,
+    "diagramType": "flow",
+    "svg": true
+  },
+  {
+    "number": 19,
+    "bundle": "019-barcode",
+    "stableId": "article-barcode",
+    "slug": "barcode",
+    "proseCharacters": 1854,
+    "diagramType": "flow",
+    "svg": false
+  },
+  {
+    "number": 20,
+    "bundle": "020-superglue",
+    "stableId": "article-superglue",
+    "slug": "superglue",
+    "proseCharacters": 1950,
+    "diagramType": "flow",
+    "svg": false
+  },
+  {
+    "number": 21,
+    "bundle": "021-hexagonal-honeycomb",
+    "stableId": "article-hexagonal-honeycomb",
+    "slug": "hexagonal-honeycomb",
+    "proseCharacters": 2030,
+    "diagramType": "compare",
+    "svg": true
+  },
+  {
+    "number": 22,
+    "bundle": "022-speed-of-light-limit",
+    "stableId": "article-speed-of-light-limit",
+    "slug": "speed-of-light-limit",
+    "proseCharacters": 1896,
+    "diagramType": "flow",
+    "svg": false
+  },
+  {
+    "number": 23,
+    "bundle": "023-black-hole-observation",
+    "stableId": "article-black-hole-observation",
+    "slug": "black-hole-observation",
+    "proseCharacters": 1942,
+    "diagramType": "flow",
+    "svg": false
+  },
+  {
+    "number": 24,
+    "bundle": "024-living-soil",
+    "stableId": "article-living-soil",
+    "slug": "living-soil",
+    "proseCharacters": 1921,
+    "diagramType": "flow",
+    "svg": false
+  },
+  {
+    "number": 25,
+    "bundle": "025-pareidolia",
+    "stableId": "article-pareidolia",
+    "slug": "pareidolia",
+    "proseCharacters": 1951,
+    "diagramType": "flow",
+    "svg": false
+  },
+  {
+    "number": 26,
+    "bundle": "026-inattentional-blindness",
+    "stableId": "article-inattentional-blindness",
+    "slug": "inattentional-blindness",
+    "proseCharacters": 1851,
+    "diagramType": "flow",
+    "svg": false
+  },
+  {
+    "number": 27,
+    "bundle": "027-survivorship-bias",
+    "stableId": "article-survivorship-bias",
+    "slug": "survivorship-bias",
+    "proseCharacters": 1848,
+    "diagramType": "compare",
+    "svg": false
+  },
+  {
+    "number": 28,
+    "bundle": "028-barnum-effect",
+    "stableId": "article-barnum-effect",
+    "slug": "barnum-effect",
+    "proseCharacters": 1918,
+    "diagramType": "flow",
+    "svg": false
+  },
+  {
+    "number": 29,
+    "bundle": "029-spotlight-effect",
+    "stableId": "article-spotlight-effect",
+    "slug": "spotlight-effect",
+    "proseCharacters": 1862,
+    "diagramType": "compare",
+    "svg": false
+  },
+  {
+    "number": 30,
+    "bundle": "030-recorded-voice",
+    "stableId": "article-recorded-voice",
+    "slug": "recorded-voice",
+    "proseCharacters": 1850,
+    "diagramType": "compare",
+    "svg": false
+  },
+  {
+    "number": 31,
+    "bundle": "031-cocktail-party-effect",
+    "stableId": "article-cocktail-party-effect",
+    "slug": "cocktail-party-effect",
+    "proseCharacters": 1882,
+    "diagramType": "flow",
+    "svg": false
+  },
+  {
+    "number": 32,
+    "bundle": "032-confirmation-bias",
+    "stableId": "article-confirmation-bias",
+    "slug": "confirmation-bias",
+    "proseCharacters": 1969,
+    "diagramType": "compare",
+    "svg": false
+  },
+  {
+    "number": 33,
+    "bundle": "033-qwerty-keyboard",
+    "stableId": "article-qwerty-keyboard",
+    "slug": "qwerty-keyboard",
+    "proseCharacters": 2031,
+    "diagramType": "flow",
+    "svg": false
+  },
+  {
+    "number": 34,
+    "bundle": "034-airplane-windows",
+    "stableId": "article-airplane-windows",
+    "slug": "airplane-windows",
+    "proseCharacters": 1951,
+    "diagramType": "flow",
+    "svg": true
+  },
+  {
+    "number": 35,
+    "bundle": "035-white-airplanes",
+    "stableId": "article-white-airplanes",
+    "slug": "white-airplanes",
+    "proseCharacters": 1950,
+    "diagramType": "compare",
+    "svg": false
+  },
+  {
+    "number": 36,
+    "bundle": "036-airplane-food",
+    "stableId": "article-airplane-food",
+    "slug": "airplane-food",
+    "proseCharacters": 1864,
+    "diagramType": "compare",
+    "svg": false
+  },
+  {
+    "number": 37,
+    "bundle": "037-octane-rating",
+    "stableId": "article-octane-rating",
+    "slug": "octane-rating",
+    "proseCharacters": 1957,
+    "diagramType": "compare",
+    "svg": false
+  },
+  {
+    "number": 38,
+    "bundle": "038-tire-pressure",
+    "stableId": "article-tire-pressure",
+    "slug": "tire-pressure",
+    "proseCharacters": 1922,
+    "diagramType": "compare",
+    "svg": false
+  },
+  {
+    "number": 39,
+    "bundle": "039-antifreeze-color",
+    "stableId": "article-antifreeze-color",
+    "slug": "antifreeze-color",
+    "proseCharacters": 2033,
+    "diagramType": "compare",
+    "svg": false
+  },
+  {
+    "number": 40,
+    "bundle": "040-air-recirculation",
+    "stableId": "article-air-recirculation",
+    "slug": "air-recirculation",
+    "proseCharacters": 2001,
+    "diagramType": "flow",
+    "svg": false
+  },
+  {
+    "number": 41,
+    "bundle": "041-inverter-air-conditioner",
+    "stableId": "article-inverter-air-conditioner",
+    "slug": "inverter-air-conditioner",
+    "proseCharacters": 2074,
+    "diagramType": "flow",
+    "svg": false
+  },
+  {
+    "number": 42,
+    "bundle": "042-powerbank-capacity",
+    "stableId": "article-powerbank-capacity",
+    "slug": "powerbank-capacity",
+    "proseCharacters": 1919,
+    "diagramType": "flow",
+    "svg": true
+  },
+  {
+    "number": 43,
+    "bundle": "043-overnight-phone-charging",
+    "stableId": "article-overnight-phone-charging",
+    "slug": "overnight-phone-charging",
+    "proseCharacters": 1979,
+    "diagramType": "compare",
+    "svg": false
+  },
+  {
+    "number": 44,
+    "bundle": "044-lifepo4-agm",
+    "stableId": "article-lifepo4-agm",
+    "slug": "lifepo4-agm",
+    "proseCharacters": 1954,
+    "diagramType": "compare",
+    "svg": false
+  },
+  {
+    "number": 45,
+    "bundle": "045-flight-recorder",
+    "stableId": "article-flight-recorder",
+    "slug": "flight-recorder",
+    "proseCharacters": 1916,
+    "diagramType": "compare",
+    "svg": false
+  },
+  {
+    "number": 46,
+    "bundle": "046-brown-white-sugar",
+    "stableId": "article-brown-white-sugar",
+    "slug": "brown-white-sugar",
+    "proseCharacters": 1879,
+    "diagramType": "flow",
+    "svg": false
+  },
+  {
+    "number": 47,
+    "bundle": "047-pink-salt",
+    "stableId": "article-pink-salt",
+    "slug": "pink-salt",
+    "proseCharacters": 1936,
+    "diagramType": "compare",
+    "svg": false
+  },
+  {
+    "number": 48,
+    "bundle": "048-soap-cleaning",
+    "stableId": "article-soap-cleaning",
+    "slug": "soap-cleaning",
+    "proseCharacters": 1870,
+    "diagramType": "flow",
+    "svg": false
+  },
+  {
+    "number": 49,
+    "bundle": "049-bread-fridge",
+    "stableId": "article-bread-fridge",
+    "slug": "bread-fridge",
+    "proseCharacters": 1973,
+    "diagramType": "compare",
+    "svg": false
+  },
+  {
+    "number": 50,
+    "bundle": "050-mushrooms",
+    "stableId": "article-mushrooms",
+    "slug": "mushrooms",
+    "proseCharacters": 1974,
+    "diagramType": "flow",
+    "svg": false
+  },
+  {
+    "number": 51,
+    "bundle": "051-defrost-meat",
+    "stableId": "article-defrost-meat",
+    "slug": "defrost-meat",
+    "proseCharacters": 1983,
+    "diagramType": "compare",
+    "svg": false
+  },
+  {
+    "number": 52,
+    "bundle": "052-washing-raw-chicken",
+    "stableId": "article-washing-raw-chicken",
+    "slug": "washing-raw-chicken",
+    "proseCharacters": 1865,
+    "diagramType": "flow",
+    "svg": false
+  },
+  {
+    "number": 53,
+    "bundle": "053-reboiling-water",
+    "stableId": "article-reboiling-water",
+    "slug": "reboiling-water",
+    "proseCharacters": 1998,
+    "diagramType": "compare",
+    "svg": false
+  },
+  {
+    "number": 54,
+    "bundle": "054-flavor-and-smell",
+    "stableId": "article-flavor-and-smell",
+    "slug": "flavor-and-smell",
+    "proseCharacters": 1863,
+    "diagramType": "compare",
+    "svg": false
+  },
+  {
+    "number": 55,
+    "bundle": "055-food-canning-history",
+    "stableId": "article-food-canning-history",
+    "slug": "food-canning-history",
+    "proseCharacters": 1954,
+    "diagramType": "compare",
+    "svg": false
+  },
+  {
+    "number": 56,
+    "bundle": "056-viking-helmets",
+    "stableId": "article-viking-helmets",
+    "slug": "viking-helmets",
+    "proseCharacters": 1976,
+    "diagramType": "compare",
+    "svg": false
+  },
+  {
+    "number": 57,
+    "bundle": "057-cleopatra-pyramids",
+    "stableId": "article-cleopatra-pyramids",
+    "slug": "cleopatra-pyramids",
+    "proseCharacters": 1868,
+    "diagramType": "timeline",
+    "svg": true
+  },
+  {
+    "number": 58,
+    "bundle": "058-penicillin-discovery",
+    "stableId": "article-penicillin-discovery",
+    "slug": "penicillin-discovery",
+    "proseCharacters": 2017,
+    "diagramType": "timeline",
+    "svg": false
+  },
+  {
+    "number": 59,
+    "bundle": "059-great-stink-london",
+    "stableId": "article-great-stink-london",
+    "slug": "great-stink-london",
+    "proseCharacters": 1982,
+    "diagramType": "flow",
+    "svg": false
+  },
+  {
+    "number": 60,
+    "bundle": "060-stonehenge-stones",
+    "stableId": "article-stonehenge-stones",
+    "slug": "stonehenge-stones",
+    "proseCharacters": 1933,
+    "diagramType": "compare",
+    "svg": false
+  }
+]

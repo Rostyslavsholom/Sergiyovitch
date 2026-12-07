@@ -1,0 +1,24 @@
+{
+  "cover": {
+    "file": "cover.webp",
+    "alt": "Вологий ґрунт із коренями та дощовим черв’яком.",
+    "width": 1600,
+    "height": 900,
+    "generated": true,
+    "generationTool": "built-in image_gen",
+    "rightsApproved": false,
+    "prompt": "Single standalone premium photorealistic editorial photograph, horizontal 16:9 target1600x900: macro of moist fertile soil, fine plant roots and an earthworm, natural forest floor. Realistic detail and anatomy, natural colors, no text watermark collage website UI purple filter."
+  },
+  "explainers": [
+    {
+      "kind": "responsive-html",
+      "title": "Рештки входять у ґрунтову харчову мережу",
+      "nodes": [
+        "Органічні рештки|Джерело речовини та енергії",
+        "Спільнота організмів|Подрібнення, розкладання й живлення",
+        "Обіг елементів|Частина речовин знову доступна рослинам"
+      ],
+      "layout": "flow"
+    }
+  ]
+}

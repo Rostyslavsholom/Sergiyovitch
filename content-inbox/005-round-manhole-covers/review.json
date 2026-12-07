@@ -1,0 +1,32 @@
+{
+  "document": "К_Короткі відео.docx",
+  "paragraphStart": 1598,
+  "paragraphEnd": 1616,
+  "originalSha256": "33e7ccccb32472dec7a0c3a1fda82fe530eadb6c680d89485b0292e3febfcb14",
+  "reviewedOn": "2026-12-07",
+  "changeNote": "Уточнено умову опори кришки; прибрано абсолютну обіцянку безпеки.",
+  "ownerApprovalPending": true,
+  "sources": [
+    {
+      "title": "Live Science — Why are manhole covers round?",
+      "url": "https://www.livescience.com/32441-why-are-manhole-covers-round.html"
+    }
+  ],
+  "revision2": {
+    "version": 2,
+    "reviewedOn": "2026-12-07",
+    "previousProseCharacters": 862,
+    "proseCharacters": 1805,
+    "proseWords": 247,
+    "readingMinutes": 2,
+    "ownerApprovalPending": true,
+    "changeNote": "Розкрито тему: Уявний дослід із двома отворами. Додано тематичну схему та окремий рисунок. Текст і підписи перевіряються окремо; попередню редакцію збережено.",
+    "sources": [
+      {
+        "title": "Live Science — Why are manhole covers round?",
+        "url": "https://www.livescience.com/32441-why-are-manhole-covers-round.html"
+      }
+    ],
+    "bodySha256": "457351160e642d71ead973e221e3ff775222f7c8cd6dbca0e2832539b42c9022"
+  }
+}

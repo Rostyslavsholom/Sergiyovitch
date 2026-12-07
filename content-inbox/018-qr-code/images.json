@@ -1,0 +1,32 @@
+{
+  "cover": {
+    "file": "cover.webp",
+    "alt": "Смартфон біля паперового QR-коду на столі; код є ілюстративним.",
+    "width": 1600,
+    "height": 900,
+    "generated": true,
+    "generationTool": "built-in image_gen",
+    "rightsApproved": false,
+    "prompt": "Single standalone photorealistic premium editorial photograph, horizontal 16:9, target 1600×900. Scene: a smartphone camera aimed at a plain paper QR code on a cafe table, no readable text or UI. Accurate realistic materials and objects, natural colors and lighting. No added text, watermark, collage, website interface or purple filter."
+  },
+  "explainers": [
+    {
+      "kind": "responsive-html",
+      "title": "Службові елементи й дані мають різні задачі",
+      "nodes": [
+        "Кутові мітки|Знайти символ і його орієнтацію",
+        "Сітка|Визначити розташування дрібних комірок",
+        "Дані й корекція|Прочитати повідомлення та виправити частину помилок"
+      ],
+      "layout": "flow"
+    },
+    {
+      "kind": "svg",
+      "file": "diagram-02.svg",
+      "alt": "Три кутові орієнтири QR-коду",
+      "caption": "Навчальна схема службових міток. Малюнок не містить закодованого повідомлення й не призначений для сканування.",
+      "width": 800,
+      "height": 440
+    }
+  ]
+}

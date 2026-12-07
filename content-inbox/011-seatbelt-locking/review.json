@@ -1,0 +1,36 @@
+{
+  "document": "К_Короткі відео.docx",
+  "paragraphStart": 1807,
+  "paragraphEnd": 1837,
+  "originalSha256": "1766f783e47862d50697485f038d59c5abaff3960d870aa3543f7d93301e5f1a",
+  "reviewedOn": "2026-12-07",
+  "changeNote": "Розділено блокування котушки й переднатягувач; не узагальнено одну конструкцію на всі автомобілі.",
+  "ownerApprovalPending": true,
+  "sources": [
+    {
+      "title": "Volvo Cars — Buckling and unbuckling seat belts",
+      "url": "https://www.volvocars.com/en-ca/support/car/v90/16w46/article/c5bb7320aa344863c0a801e800e77fcb_edf5cc4baa386907c0a801e800a46f61_98d82d10575bac59c0a801516fdcbb30/"
+    }
+  ],
+  "revision2": {
+    "version": 2,
+    "reviewedOn": "2026-12-07",
+    "previousProseCharacters": 957,
+    "proseCharacters": 1951,
+    "proseWords": 259,
+    "readingMinutes": 2,
+    "ownerApprovalPending": true,
+    "changeNote": "Розкрито тему: Два режими одного механізму. Додано тематичну схему. Текст і підписи перевіряються окремо; попередню редакцію збережено.",
+    "sources": [
+      {
+        "title": "Volvo Cars — Buckling and unbuckling seat belts",
+        "url": "https://www.volvocars.com/en-ca/support/car/v90/16w46/article/c5bb7320aa344863c0a801e800e77fcb_edf5cc4baa386907c0a801e800a46f61_98d82d10575bac59c0a801516fdcbb30/"
+      },
+      {
+        "url": "https://www.volvocars.com/static/support-content/pdfs/ca_en-US_s60_2025_UM_fa413615c470f85974d5e0df2ed3ac0e.pdf",
+        "title": "Volvo S60 — Owner’s Manual: belt tensioners"
+      }
+    ],
+    "bodySha256": "0e32e601aad2a61ad9085f273da57c0fa35b39586e9a9f5d8f2e6eabd2d61ac6"
+  }
+}

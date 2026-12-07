@@ -1,0 +1,36 @@
+{
+  "document": "К_Короткі відео.docx",
+  "paragraphStart": 1720,
+  "paragraphEnd": 1748,
+  "originalSha256": "9d51f9c7796b0e2d04a25e0f6f676b73ea6b58a0653dce8d523b073e1fb71c16",
+  "reviewedOn": "2026-12-07",
+  "changeNote": "Прибрано жаргон і враження, що відсікання точно вимірює повний об’єм бака.",
+  "ownerApprovalPending": true,
+  "sources": [
+    {
+      "title": "Husky — Pressure Activated/Interlock Nozzles",
+      "url": "https://www.husky.com/technical-bulletins/pressure-activated-interlock-nozzles/"
+    }
+  ],
+  "revision2": {
+    "version": 2,
+    "reviewedOn": "2026-12-07",
+    "previousProseCharacters": 887,
+    "proseCharacters": 1846,
+    "proseWords": 247,
+    "readingMinutes": 2,
+    "ownerApprovalPending": true,
+    "changeNote": "Розкрито тему: Чому клацання не означає вимірювання бака. Додано тематичну схему. Текст і підписи перевіряються окремо; попередню редакцію збережено.",
+    "sources": [
+      {
+        "title": "Husky — Pressure Activated/Interlock Nozzles",
+        "url": "https://www.husky.com/technical-bulletins/pressure-activated-interlock-nozzles/"
+      },
+      {
+        "url": "https://www.husky.com/wp-content/uploads/2023/04/009026.pdf",
+        "title": "Husky — Installation, maintenance and sensing-port checks"
+      }
+    ],
+    "bodySha256": "9be65a1533b31435aee90bd23f0854df47e55af2e393fde48fb9fcde799525de"
+  }
+}

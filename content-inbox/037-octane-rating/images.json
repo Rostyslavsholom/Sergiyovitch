@@ -1,0 +1,24 @@
+{
+  "cover": {
+    "file": "cover.webp",
+    "alt": "Заправний пістолет біля паливної горловини автомобіля.",
+    "width": 1600,
+    "height": 900,
+    "generated": true,
+    "generationTool": "built-in image_gen",
+    "rightsApproved": false,
+    "prompt": "Single standalone premium photorealistic editorial photograph, horizontal 16:9 target1600x900: an unbranded petrol station nozzle and car fuel filler in natural daylight, no text. Realistic detail, natural colors and lighting, no text watermark collage website UI purple filter."
+  },
+  "explainers": [
+    {
+      "kind": "responsive-html",
+      "title": "Не плутай три різні речі",
+      "nodes": [
+        "Іскрове запалювання|Запланований початок нормального згоряння",
+        "Детонація|Самозаймання частини суміші й хвилі тиску",
+        "Октанове число|Стандартизована оцінка детонаційної стійкості"
+      ],
+      "layout": "compare"
+    }
+  ]
+}

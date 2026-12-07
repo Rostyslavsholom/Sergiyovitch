@@ -1,0 +1,36 @@
+{
+  "document": "Короткі відео_ тексти.docx",
+  "paragraphStart": 3412,
+  "paragraphEnd": 3428,
+  "originalSha256": "714533c65606adbfed4b85f6049652ab165de7d4965f3995b35c1d54d5ebc3df",
+  "reviewedOn": "2026-12-07",
+  "changeNote": "Замість легенд і змов подано перевірений принцип ідентифікації; враховано винятки для вагових товарів.",
+  "ownerApprovalPending": true,
+  "sources": [
+    {
+      "title": "GS1 — Are the description and price included in the barcode?",
+      "url": "https://support.gs1.org/support/solutions/articles/43000734158-are-the-description-and-price-of-the-item-included-in-the-barcode-"
+    }
+  ],
+  "revision2": {
+    "version": 2,
+    "reviewedOn": "2026-12-07",
+    "previousProseCharacters": 882,
+    "proseCharacters": 1854,
+    "proseWords": 261,
+    "readingMinutes": 2,
+    "ownerApprovalPending": true,
+    "changeNote": "Розкрито тему: Чому стандарт важливіший за смужки. Додано тематичну схему. Текст і підписи перевіряються окремо; попередню редакцію збережено.",
+    "sources": [
+      {
+        "title": "GS1 — Are the description and price included in the barcode?",
+        "url": "https://support.gs1.org/support/solutions/articles/43000734158-are-the-description-and-price-of-the-item-included-in-the-barcode-"
+      },
+      {
+        "url": "https://www.multivu.com/players/English/9256251-gs1-us-celebrates-50-year-barcode-scanniversary/docs/50YearsHistoryOverview_1718127304046-1475846059.pdf",
+        "title": "GS1 US — Brief History, first UPC checkout scan"
+      }
+    ],
+    "bodySha256": "b1dfac2fab9d6de0a53890ec6c9972e2d3f51adbffadca4d73991035f9e6baa1"
+  }
+}

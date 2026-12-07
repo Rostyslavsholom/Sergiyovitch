@@ -1,0 +1,36 @@
+{
+  "document": "Короткі відео_ тексти.docx",
+  "paragraphStart": 3739,
+  "paragraphEnd": 3746,
+  "originalSha256": "edfa250c4cb53f6587ed3df46ef275c15b518db927713da476b2b1edd77a0ad2",
+  "reviewedOn": "2026-12-07",
+  "changeNote": "Прибрано абсолютну гарантію безпеки, вигаданий єдиний режим BMS та неправильне узагальнення про старі телефони.",
+  "ownerApprovalPending": true,
+  "sources": [
+    {
+      "title": "Apple Support — Charge the iPhone battery",
+      "url": "https://support.apple.com/guide/iphone/charge-the-battery-iph63eecc618/ios"
+    }
+  ],
+  "revision2": {
+    "version": 2,
+    "reviewedOn": "2026-12-07",
+    "previousProseCharacters": 970,
+    "proseCharacters": 1979,
+    "proseWords": 255,
+    "readingMinutes": 2,
+    "ownerApprovalPending": true,
+    "changeNote": "Розкрито тему: Для чого заряджання затримують біля 80%. Додано тематичну схему. Текст і підписи перевіряються окремо; попередню редакцію збережено.",
+    "sources": [
+      {
+        "title": "Apple Support — Charge the iPhone battery",
+        "url": "https://support.apple.com/guide/iphone/charge-the-battery-iph63eecc618/ios"
+      },
+      {
+        "url": "https://support.apple.com/guide/iphone/optimize-battery-charging-iph9202bbd07/ios",
+        "title": "Apple Support — Optimize iPhone battery charging"
+      }
+    ],
+    "bodySha256": "fcddbd85de00caae434757e0e7f6bbd29e11f7f633ecca34edff8a8fd7dc9b2c"
+  }
+}

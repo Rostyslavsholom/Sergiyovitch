@@ -1,0 +1,32 @@
+{
+  "document": "Короткі відео_ тексти.docx",
+  "paragraphStart": 3201,
+  "paragraphEnd": 3230,
+  "originalSha256": "e3d3536a1271a276bd43e5581456748fe8b81206275705697dff60baf9be9416",
+  "reviewedOn": "2026-12-07",
+  "changeNote": "Виправлено плутанину заряду й енергії; прибрано подвійний перерахунок у кількість заряджань та твердження, що швидка зарядка завжди менш ефективна.",
+  "ownerApprovalPending": true,
+  "sources": [
+    {
+      "title": "Anker Support — Rated Capacity of Power Banks",
+      "url": "https://service.anker.com/uk/article-description/Why-is-the-Rated-Capacity-of-Power-Banks-Lower-Than-Expected"
+    }
+  ],
+  "revision2": {
+    "version": 2,
+    "reviewedOn": "2026-12-07",
+    "previousProseCharacters": 908,
+    "proseCharacters": 1919,
+    "proseWords": 286,
+    "readingMinutes": 2,
+    "ownerApprovalPending": true,
+    "changeNote": "Розкрито тему: Порахуймо один умовний приклад. Додано тематичну схему та окремий рисунок. Текст і підписи перевіряються окремо; попередню редакцію збережено.",
+    "sources": [
+      {
+        "title": "Anker Support — Rated Capacity of Power Banks",
+        "url": "https://service.anker.com/uk/article-description/Why-is-the-Rated-Capacity-of-Power-Banks-Lower-Than-Expected"
+      }
+    ],
+    "bodySha256": "33af02ddfa2243b2afc1c79363f0f6d38341fad68b08f19bb6c6fcbdacd57540"
+  }
+}

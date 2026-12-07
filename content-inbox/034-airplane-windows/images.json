@@ -1,0 +1,32 @@
+{
+  "cover": {
+    "file": "cover.webp",
+    "alt": "Заокруглений ілюмінатор із видом на крило та хмари.",
+    "width": 1600,
+    "height": 900,
+    "generated": true,
+    "generationTool": "built-in image_gen",
+    "rightsApproved": false,
+    "prompt": "Single standalone premium photorealistic editorial photograph, horizontal 16:9 target1600x900: airplane cabin rounded window with clouds and wing outside, photorealistic aviation editorial. Realistic detail, natural colors and lighting, no text watermark collage website UI purple filter."
+  },
+  "explainers": [
+    {
+      "kind": "responsive-html",
+      "title": "Одноразова міцність і втома — різні задачі",
+      "nodes": [
+        "Один цикл|Обшивка отримує та втрачає навантаження",
+        "Багато циклів|Можливий поступовий розвиток тріщини",
+        "Контроль конструкції|Геометрія, кріплення, випробування й огляди"
+      ],
+      "layout": "flow"
+    },
+    {
+      "kind": "svg",
+      "file": "diagram-02.svg",
+      "alt": "Різкий і плавний перехід контуру",
+      "caption": "Порівняння форм отворів. Це не розрахунок міцності або карта напружень.",
+      "width": 800,
+      "height": 440
+    }
+  ]
+}

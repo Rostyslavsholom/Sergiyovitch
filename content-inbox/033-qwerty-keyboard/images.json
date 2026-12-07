@@ -1,0 +1,24 @@
+{
+  "cover": {
+    "file": "cover.webp",
+    "alt": "Механічна друкарська машинка поряд із сучасною клавіатурою.",
+    "width": 1600,
+    "height": 900,
+    "generated": true,
+    "generationTool": "built-in image_gen",
+    "rightsApproved": false,
+    "prompt": "Single standalone premium photorealistic editorial photograph, horizontal 16:9 target1600x900: antique mechanical typewriter beside a modern keyboard on a wooden desk, photorealistic closeup. Realistic detail, natural colors and lighting, no text watermark collage website UI purple filter."
+  },
+  "explainers": [
+    {
+      "kind": "responsive-html",
+      "title": "Розкладка закріпилася в системі звичок",
+      "nodes": [
+        "Машинка|Геометрія механізму та послідовність ударів",
+        "Навчання|Люди опановують розташування знаків",
+        "Сумісність|Нові пристрої підтримують знайому розкладку"
+      ],
+      "layout": "flow"
+    }
+  ]
+}

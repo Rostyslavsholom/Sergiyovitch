@@ -1,0 +1,36 @@
+{
+  "document": "Короткі відео_ тексти.docx",
+  "paragraphStart": 2771,
+  "paragraphEnd": 2787,
+  "originalSha256": "6067df718c85ceebb8b4e94dd97bb5f53cfa68a8787a4331bf0c297ce48d2c96",
+  "reviewedOn": "2026-12-07",
+  "changeNote": "Не відтворено вигадану атрибуцію цитати гороскопу Овна; прибрано неперевірені точні результати та образливі узагальнення.",
+  "ownerApprovalPending": true,
+  "sources": [
+    {
+      "title": "APA Dictionary of Psychology — Barnum effect",
+      "url": "https://dictionary.apa.org/barnum-effect"
+    }
+  ],
+  "revision2": {
+    "version": 2,
+    "reviewedOn": "2026-12-07",
+    "previousProseCharacters": 913,
+    "proseCharacters": 1918,
+    "proseWords": 266,
+    "readingMinutes": 2,
+    "ownerApprovalPending": true,
+    "changeNote": "Розкрито тему: Чому суперечливий опис теж підходить. Додано тематичну схему. Текст і підписи перевіряються окремо; попередню редакцію збережено.",
+    "sources": [
+      {
+        "title": "APA Dictionary of Psychology — Barnum effect",
+        "url": "https://dictionary.apa.org/barnum-effect"
+      },
+      {
+        "url": "https://onlinelibrary.wiley.com/doi/abs/10.1002/9780470479216.corpsy0108",
+        "title": "Wiley Corsini Encyclopedia — Barnum Effect"
+      }
+    ],
+    "bodySha256": "37377e211ad73ee3d3a39947c93930cbfe3ea75aa5ba3adcdeb9e40b18e1dafa"
+  }
+}

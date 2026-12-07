@@ -1,0 +1,44 @@
+{
+  "document": "Короткі відео_ тексти.docx",
+  "paragraphStart": 202,
+  "paragraphEnd": 214,
+  "originalSha256": "ff25979b4aaef46ea8ea84d93c32268ea88438bb13b7b9c0936aa5dc16bf1fa6",
+  "reviewedOn": "2026-12-07",
+  "changeNote": "Виправлено хронологію Сноу (1854 передує 1858); прибрано неперевірені кілометри та сторонню «революцію мила».",
+  "ownerApprovalPending": true,
+  "sources": [
+    {
+      "title": "London Museum — The Great Stink of 1858",
+      "url": "https://www.londonmuseum.org.uk/collections/london-stories/great-stink-of-1858/"
+    },
+    {
+      "title": "WHO — Cholera",
+      "url": "https://www.who.int/news-room/fact-sheets/detail/cholera"
+    }
+  ],
+  "revision2": {
+    "version": 2,
+    "reviewedOn": "2026-12-07",
+    "previousProseCharacters": 923,
+    "proseCharacters": 1982,
+    "proseWords": 275,
+    "readingMinutes": 2,
+    "ownerApprovalPending": true,
+    "changeNote": "Розкрито тему: Що означає «перехопити стоки». Додано тематичну схему. Текст і підписи перевіряються окремо; попередню редакцію збережено.",
+    "sources": [
+      {
+        "title": "London Museum — The Great Stink of 1858",
+        "url": "https://www.londonmuseum.org.uk/collections/london-stories/great-stink-of-1858/"
+      },
+      {
+        "title": "WHO — Cholera",
+        "url": "https://www.who.int/news-room/fact-sheets/detail/cholera"
+      },
+      {
+        "url": "https://epi-snow.ph.ucla.edu/Stream2_BSPoutbreak_d.html",
+        "title": "UCLA John Snow archive — Broad Street investigation of 1854"
+      }
+    ],
+    "bodySha256": "47bde02729231f37d0bb89eb5626920d27c315b4141359b056af07edc46146b1"
+  }
+}

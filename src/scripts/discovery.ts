@@ -1,4 +1,4 @@
-import { chooseRandom, validIds } from '../lib/discovery';
+import { chooseRandom, validIds, rememberRead } from '../lib/discovery';
 import { track, type EventName } from '../lib/events';
 type Entry = { id: string; title: string; url: string; category: string; tags: string[]; rank: number; date: number; text: string };
 const index: Entry[] = JSON.parse(document.querySelector('#article-index')?.textContent ?? '[]');
@@ -48,7 +48,7 @@ document.querySelectorAll<HTMLButtonElement>('[data-save-id]').forEach(button =>
 window.addEventListener('storage', () => { fallback.clear(); syncSaved(); });
 const current = document.querySelector<HTMLElement>('[data-reading-id]')?.dataset.readingId;
 if (current && available.has(current)) {
-  write('recent', [...read('recent').filter(id => id !== current), current].slice(-20));
+  write('recent', rememberRead(read('recent'), current));
   track('article_view', { id: current });
 }
 document.querySelectorAll<HTMLButtonElement>('[data-random]').forEach(button => {

@@ -1,0 +1,24 @@
+{
+  "cover": {
+    "file": "cover.webp",
+    "alt": "Ілюстративний вигляд каменів Стоунхенджа на трав’янистій рівнині.",
+    "width": 1600,
+    "height": 900,
+    "generated": true,
+    "generationTool": "built-in image_gen",
+    "rightsApproved": false,
+    "prompt": "Single standalone premium photorealistic editorial photograph, horizontal 16:9 target1600x900: Stonehenge standing stones in soft natural English countryside light, realistic archaeological landscape. Accurate realistic materials and objects, natural colors and light, no text watermark collage website UI purple filter."
+  },
+  "explainers": [
+    {
+      "kind": "responsive-html",
+      "title": "Різні докази відповідають на різні запитання",
+      "nodes": [
+        "Геологія|Звідки могла походити порода",
+        "Археологія|Які сліди робіт і переміщення збереглися",
+        "Експеримент|Чи можливий певний спосіб за заданих умов"
+      ],
+      "layout": "compare"
+    }
+  ]
+}

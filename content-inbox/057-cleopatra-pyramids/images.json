@@ -1,0 +1,32 @@
+{
+  "cover": {
+    "file": "cover.webp",
+    "alt": "Ілюстративний вигляд пірамід Гізи в ранковому світлі.",
+    "width": 1600,
+    "height": 900,
+    "generated": true,
+    "generationTool": "built-in image_gen",
+    "rightsApproved": false,
+    "prompt": "Single standalone premium photorealistic editorial photograph, horizontal 16:9 target1600x900: the pyramids of Giza in natural desert sunrise light, wide architectural photograph, no people. Accurate realistic materials and objects, natural colors and light, no text watermark collage website UI purple filter."
+  },
+  "explainers": [
+    {
+      "kind": "responsive-html",
+      "title": "Три орієнтири на історичній шкалі",
+      "nodes": [
+        "III тисячоліття до н. е.|Спорудження Великої піраміди Хуфу",
+        "69–30 до н. е.|Життя Клеопатри VII",
+        "Сучасність|Наступний проміжок коротший за попередній"
+      ],
+      "layout": "timeline"
+    },
+    {
+      "kind": "svg",
+      "file": "diagram-02.svg",
+      "alt": "Велика піраміда, Клеопатра й сучасність на приблизній шкалі",
+      "caption": "Відстані на шкалі приблизні; датування спорудження піраміди не прив’язане до точного дня.",
+      "width": 800,
+      "height": 440
+    }
+  ]
+}

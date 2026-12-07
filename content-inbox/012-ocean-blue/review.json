@@ -1,0 +1,36 @@
+{
+  "document": "К_Короткі відео.docx",
+  "paragraphStart": 1879,
+  "paragraphEnd": 1908,
+  "originalSha256": "0f89abc7ffecf0df8e936b76b57daa5df1bbbdf931618d6386dd64f09476b1a9",
+  "reviewedOn": "2026-12-07",
+  "changeNote": "Прибрано зайві спектральні числа; відокремлено поглинання, розсіювання й відбиття.",
+  "ownerApprovalPending": true,
+  "sources": [
+    {
+      "title": "NOAA — Why is the ocean blue?",
+      "url": "https://oceanservice.noaa.gov/facts/oceanblue.html"
+    }
+  ],
+  "revision2": {
+    "version": 2,
+    "reviewedOn": "2026-12-07",
+    "previousProseCharacters": 855,
+    "proseCharacters": 1803,
+    "proseWords": 254,
+    "readingMinutes": 2,
+    "ownerApprovalPending": true,
+    "changeNote": "Розкрито тему: Чому під водою зникає червоне. Додано тематичну схему та окремий рисунок. Текст і підписи перевіряються окремо; попередню редакцію збережено.",
+    "sources": [
+      {
+        "title": "NOAA — Why is the ocean blue?",
+        "url": "https://oceanservice.noaa.gov/facts/oceanblue.html"
+      },
+      {
+        "url": "https://prod-01-alb-www-oe.woc.noaa.gov/wp-content/uploads/2025/04/light-and-color-fact-sheet.pdf",
+        "title": "NOAA Ocean Exploration — Light and Color in the Deep Sea"
+      }
+    ],
+    "bodySha256": "9bbfe0de170601bc7f1a06a7805505dc551c80aaab6b573f731dd58f6063028b"
+  }
+}

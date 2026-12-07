@@ -1,0 +1,40 @@
+{
+  "document": "Короткі відео_ тексти.docx",
+  "paragraphStart": 1816,
+  "paragraphEnd": 1822,
+  "originalSha256": "a65c07ea5c273f2f3762936b918a1477a36c8d0ddab5d5610e459b236428b70e",
+  "reviewedOn": "2026-12-07",
+  "changeNote": "Додано дослідження 2024 року; прибрано точний маршрут як доконаний факт, правлячу династію й гіпотези призначення як установлені висновки.",
+  "ownerApprovalPending": true,
+  "sources": [
+    {
+      "title": "UCL — Stonehenge Altar Stone came from Scotland, not Wales",
+      "url": "https://www.ucl.ac.uk/news/2024/aug/stonehenge-altar-stone-came-scotland-not-wales"
+    },
+    {
+      "title": "Nature — A Scottish provenance for the Altar Stone of Stonehenge",
+      "url": "https://www.nature.com/articles/s41586-024-07652-1"
+    }
+  ],
+  "revision2": {
+    "version": 2,
+    "reviewedOn": "2026-12-07",
+    "previousProseCharacters": 936,
+    "proseCharacters": 1933,
+    "proseWords": 261,
+    "readingMinutes": 2,
+    "ownerApprovalPending": true,
+    "changeNote": "Розкрито тему: Як камінь може видати свою батьківщину. Додано тематичну схему. Текст і підписи перевіряються окремо; попередню редакцію збережено.",
+    "sources": [
+      {
+        "title": "UCL — Stonehenge Altar Stone came from Scotland, not Wales",
+        "url": "https://www.ucl.ac.uk/news/2024/aug/stonehenge-altar-stone-came-scotland-not-wales"
+      },
+      {
+        "title": "Nature — A Scottish provenance for the Altar Stone of Stonehenge",
+        "url": "https://www.nature.com/articles/s41586-024-07652-1"
+      }
+    ],
+    "bodySha256": "edc2d4383891d49e1abb55f424a310216432f484418937cab60c25e337da1a8a"
+  }
+}

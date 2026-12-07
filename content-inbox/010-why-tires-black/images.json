@@ -1,0 +1,24 @@
+{
+  "cover": {
+    "file": "cover.webp",
+    "alt": "Чорний протектор автомобільної шини крупним планом.",
+    "width": 1600,
+    "height": 900,
+    "generated": true,
+    "generationTool": "built-in image_gen",
+    "rightsApproved": false,
+    "prompt": "Use case: photorealistic-natural. A single standalone premium editorial photograph for an educational article. Horizontal 16:9 target 1600x900. macro of black rubber car tire tread with realistic texture, natural workshop light. Realistic geometry and authentic materials, soft natural lighting, natural colors. No added text, captions, labels, watermark, collage, UI, purple filter or personal data."
+  },
+  "explainers": [
+    {
+      "kind": "responsive-html",
+      "title": "Колір є наслідком рецептури",
+      "nodes": [
+        "Каучуки|Пружна полімерна основа",
+        "Наповнювачі|Налаштовують міцність і поведінку суміші",
+        "Шина|Працює під навантаженням і багаторазово згинається"
+      ],
+      "layout": "flow"
+    }
+  ]
+}

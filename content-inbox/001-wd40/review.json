@@ -1,0 +1,23 @@
+{
+  "revision2": {
+    "version": 2,
+    "reviewedOn": "2026-12-07",
+    "previousProseCharacters": 1509,
+    "proseCharacters": 2086,
+    "proseWords": 278,
+    "readingMinutes": 2,
+    "ownerApprovalPending": true,
+    "changeNote": "Розкрито тему: Що відбувається в заіржавілому з’єднанні. Додано тематичну схему. Текст і підписи перевіряються окремо; попередню редакцію збережено.",
+    "sources": [
+      {
+        "title": "WD-40 Company — Our History",
+        "url": "https://wd40company.com/our-company/our-history/"
+      },
+      {
+        "title": "WD-40 — Frequently Asked Questions",
+        "url": "https://wd-40.ua/en/faqs"
+      }
+    ],
+    "bodySha256": "e2409dbb0cf0bf2034b1c24fed74b44c752f72017668484af15fc4613fbe2040"
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "cover": {
+    "file": "cover.webp",
+    "alt": "Навушники та мікрофон на домашньому робочому столі.",
+    "width": 1600,
+    "height": 900,
+    "generated": true,
+    "generationTool": "built-in image_gen",
+    "rightsApproved": false,
+    "prompt": "Single standalone premium photorealistic editorial photograph, horizontal 16:9 target1600x900: headphones and a studio microphone on a home desk, natural warm light, no screen UI. Realistic detail, natural colors and lighting, no text watermark collage website UI purple filter."
+  },
+  "explainers": [
+    {
+      "kind": "responsive-html",
+      "title": "Три різні шляхи слухання",
+      "nodes": [
+        "Під час мовлення|Повітря плюс коливання через тканини й кістки",
+        "На записі|Мікрофон переважно фіксує звук у повітрі",
+        "Під час відтворення|Додаються властивості динаміка або навушників"
+      ],
+      "layout": "compare"
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "cover": {
+    "file": "cover.webp",
+    "alt": "Шматок мила з піною біля умивальника.",
+    "width": 1600,
+    "height": 900,
+    "generated": true,
+    "generationTool": "built-in image_gen",
+    "rightsApproved": false,
+    "prompt": "Single standalone premium photorealistic editorial photograph, horizontal 16:9 target1600x900: a plain bar of soap with gentle lather beside a washbasin, clean natural bathroom light. Accurate realistic objects, natural light and colors, no text watermark collage website UI purple filter."
+  },
+  "explainers": [
+    {
+      "kind": "responsive-html",
+      "title": "Піна й очищення не є одним вимірюванням",
+      "nodes": [
+        "Змочування|Засіб розподіляється по поверхні",
+        "Взаємодія з жиром|Молекули допомагають відділити забруднення",
+        "Змивання|Вода забирає відділені частинки"
+      ],
+      "layout": "flow"
+    }
+  ]
+}

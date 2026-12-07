@@ -3,10 +3,14 @@
   "type": "module",
   "version": "0.1.0",
   "private": true,
+  "engines": {
+    "node": ">=22.23.4"
+  },
   "scripts": {
     "dev": "node scripts/astro.mjs dev",
     "check": "node scripts/astro.mjs check",
     "build": "node scripts/astro.mjs build",
+    "build:hosting": "node scripts/hosting-build.mjs",
     "build:demo": "node scripts/astro.mjs build --demo",
     "preview": "node scripts/astro.mjs preview",
     "preview:demo": "node scripts/astro.mjs preview --demo",

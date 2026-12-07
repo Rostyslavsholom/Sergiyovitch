@@ -1,0 +1,36 @@
+{
+  "document": "К_Короткі відео.docx",
+  "paragraphStart": 1588,
+  "paragraphEnd": 1594,
+  "originalSha256": "c7911e6b5b001d3aba1f96ee691475a256a3e88c36a700f6c4ed7a3b86eaa4cb",
+  "reviewedOn": "2026-12-07",
+  "changeNote": "Збережено тему ретроназального нюху; прибрано рекламний контекст і неперевірені подробиці хімії копчення.",
+  "ownerApprovalPending": true,
+  "sources": [
+    {
+      "title": "NIDCD — Taste Disorders: how taste and smell form flavor",
+      "url": "https://www.nidcd.nih.gov/health/taste-disorders"
+    }
+  ],
+  "revision2": {
+    "version": 2,
+    "reviewedOn": "2026-12-07",
+    "previousProseCharacters": 869,
+    "proseCharacters": 1863,
+    "proseWords": 262,
+    "readingMinutes": 2,
+    "ownerApprovalPending": true,
+    "changeNote": "Розкрито тему: Чому яблуко не зводиться до солодкого. Додано тематичну схему. Текст і підписи перевіряються окремо; попередню редакцію збережено.",
+    "sources": [
+      {
+        "title": "NIDCD — Taste Disorders: how taste and smell form flavor",
+        "url": "https://www.nidcd.nih.gov/health/taste-disorders"
+      },
+      {
+        "url": "https://www.nidcd.nih.gov/health/smell-disorders",
+        "title": "NIDCD — Smell Disorders: two pathways to smell"
+      }
+    ],
+    "bodySha256": "61a5115271014d4dcd87376b89912f720f244c316ff064713cf6a6e920712ed2"
+  }
+}

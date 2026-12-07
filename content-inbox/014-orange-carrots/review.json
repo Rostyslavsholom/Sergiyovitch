@@ -1,0 +1,36 @@
+{
+  "document": "К_Короткі відео.docx",
+  "paragraphStart": 1550,
+  "paragraphEnd": 1559,
+  "originalSha256": "26663123798e183c74a75109f41a2973afd7da643848ecf9ee82d18f1a1897db",
+  "reviewedOn": "2026-12-07",
+  "changeNote": "Не подано легенду про Оранську династію як доведений мотив селекції.",
+  "ownerApprovalPending": true,
+  "sources": [
+    {
+      "title": "NC State University — What Makes a Carrot Orange?",
+      "url": "https://news.ncsu.edu/2023/09/what-makes-a-carrot-orange/"
+    }
+  ],
+  "revision2": {
+    "version": 2,
+    "reviewedOn": "2026-12-07",
+    "previousProseCharacters": 931,
+    "proseCharacters": 1929,
+    "proseWords": 253,
+    "readingMinutes": 2,
+    "ownerApprovalPending": true,
+    "changeNote": "Розкрито тему: Селекція змінює не тільки зовнішність. Додано тематичну схему. Текст і підписи перевіряються окремо; попередню редакцію збережено.",
+    "sources": [
+      {
+        "title": "NC State University — What Makes a Carrot Orange?",
+        "url": "https://news.ncsu.edu/2023/09/what-makes-a-carrot-orange/"
+      },
+      {
+        "url": "https://www.nature.com/articles/d41586-023-03035-0",
+        "title": "Nature — How carrots became orange"
+      }
+    ],
+    "bodySha256": "c754f97ada4d2ea690d842acc785032e4b3abf0c854c8e130847fe66bd7bb66b"
+  }
+}

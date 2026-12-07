@@ -1,0 +1,36 @@
+{
+  "document": "Короткі відео_ тексти.docx",
+  "paragraphStart": 2271,
+  "paragraphEnd": 2292,
+  "originalSha256": "1f5468146046fecc972d88fa4bd0ad5a09d03f662269c2997f0553899090a1ff",
+  "reviewedOn": "2026-12-07",
+  "changeNote": "Вилучено суперечливі числа на грам ґрунту та категоричні узагальнення про добрива; метафори не подано як анатомію екосистеми.",
+  "ownerApprovalPending": true,
+  "sources": [
+    {
+      "title": "FAO — The State of Knowledge of Soil Biodiversity",
+      "url": "https://www.fao.org/interactive/soil-biodiversity/en/"
+    }
+  ],
+  "revision2": {
+    "version": 2,
+    "reviewedOn": "2026-12-07",
+    "previousProseCharacters": 931,
+    "proseCharacters": 1921,
+    "proseWords": 268,
+    "readingMinutes": 2,
+    "ownerApprovalPending": true,
+    "changeNote": "Розкрито тему: Куди зникає опале листя. Додано тематичну схему. Текст і підписи перевіряються окремо; попередню редакцію збережено.",
+    "sources": [
+      {
+        "title": "FAO — The State of Knowledge of Soil Biodiversity",
+        "url": "https://www.fao.org/interactive/soil-biodiversity/en/"
+      },
+      {
+        "url": "https://www.nrcs.usda.gov/state-offices/north-dakota/soil-health-glossary",
+        "title": "USDA NRCS — Soil Health Glossary"
+      }
+    ],
+    "bodySha256": "36fb31ac614a3ff02d6ec3488bbf36e887192447157b51416d0e4e52cf70308f"
+  }
+}

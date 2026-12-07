@@ -8,32 +8,46 @@
       "file": "cover.webp",
       "relativePath": "content-inbox/002-octopus/cover.webp",
       "directory": "002-octopus",
-      "alt": "Помаранчево-коричневий восьминіг на кам’янистому морському дні в блакитній воді під променями сонця.",
+      "alt": "Восьминіг на кам'янистому морському дні.",
       "width": 1600,
       "height": 900,
-      "bytes": 368592,
+      "bytes": 207368,
       "sourceWidth": 1672,
       "sourceHeight": 941,
       "generated": true,
       "generationTool": "built-in image_gen",
       "editorApproved": false,
-      "prompt": "Use case: photorealistic-natural. Asset type: standalone natural history article cover photograph, single raster image, target 1600×900 pixels, horizontal 16:9. Photorealistic underwater wildlife photograph of a common octopus resting on a rocky ocean floor, realistic anatomy, natural orange and brown skin texture, expressive eye, visible arms and suction cups, beautiful deep blue water, soft sunlight rays penetrating from above, premium natural history photography. Scientifically plausible common octopus appearance and arm arrangement. Natural colors; no purple filter. No text, no watermarks, no website interface, no collage."
+      "prompt": "Use case: photorealistic-natural. Asset type: standalone natural history article cover photograph, single raster image, target 1600×900 pixels, horizontal 16:9. Photorealistic underwater wildlife photograph of a common octopus resting on a rocky ocean floor, realistic anatomy, natural orange and brown skin texture, expressive eye, visible arms and suction cups, beautiful deep blue water, soft sunlight rays penetrating from above, premium natural history photography. Scientifically plausible common octopus appearance and arm arrangement. Natural colors; no purple filter. No text, no watermarks, no website interface, no collage.",
+      "quality": 76
     },
     {
       "name": "octopus-arm-suction-cups-macro",
       "file": "illustration-01.webp",
       "relativePath": "content-inbox/002-octopus/illustration-01.webp",
       "directory": "002-octopus",
-      "alt": "Макрозображення присосок на руці восьминога під водою.",
+      "alt": "Рука восьминога з присосками крупним планом.",
       "width": 1600,
       "height": 900,
-      "bytes": 274146,
+      "bytes": 180354,
       "sourceWidth": 1672,
       "sourceHeight": 941,
       "generated": true,
       "generationTool": "built-in image_gen",
       "editorApproved": false,
-      "prompt": "Use case: photorealistic-natural. Asset type: standalone internal natural history editorial photograph, single raster image, target 1600×900 pixels, horizontal 16:9. Extreme macro underwater photograph of an octopus arm with naturally arranged suction cups, highly detailed biological texture, realistic underwater lighting, professional wildlife photography. Natural orange-brown skin and anatomically plausible paired rows of suction cups, naturally receding along a continuous arm. Natural colors; no purple filter. No text, no watermarks, no website interface, no collage."
+      "prompt": "Use case: photorealistic-natural. Asset type: standalone internal natural history editorial photograph, single raster image, target 1600×900 pixels, horizontal 16:9. Extreme macro underwater photograph of an octopus arm with naturally arranged suction cups, highly detailed biological texture, realistic underwater lighting, professional wildlife photography. Natural orange-brown skin and anatomically plausible paired rows of suction cups, naturally receding along a continuous arm. Natural colors; no purple filter. No text, no watermarks, no website interface, no collage.",
+      "quality": 80
+    }
+  ],
+  "explainers": [
+    {
+      "kind": "responsive-html",
+      "title": "Три насоси працюють у спільному колі",
+      "nodes": [
+        "Зяброві серця|Спрямовують кров до двох зябер",
+        "Зябра|Місце газообміну з водою",
+        "Системне серце|Подає насичену киснем кров до тіла"
+      ],
+      "layout": "flow"
     }
   ]
 }

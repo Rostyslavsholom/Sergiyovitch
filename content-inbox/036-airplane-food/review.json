@@ -1,0 +1,36 @@
+{
+  "document": "Короткі відео_ тексти.docx",
+  "paragraphStart": 5062,
+  "paragraphEnd": 5066,
+  "originalSha256": "b3268cd69b848bc38fc61f16a8a55cc871e7d6362b143de35fade1ff843efae1",
+  "reviewedOn": "2026-12-07",
+  "changeNote": "Вилучено непідтверджені 80% нюху, «вимкнення рецепторів» і універсальні відсотки; результат експерименту обмежено його умовами.",
+  "ownerApprovalPending": true,
+  "sources": [
+    {
+      "title": "Cornell Chronicle — On planes, savory tomato becomes favored flavor",
+      "url": "https://news.cornell.edu/stories/2015/05/planes-savory-tomato-becomes-favored-flavor"
+    }
+  ],
+  "revision2": {
+    "version": 2,
+    "reviewedOn": "2026-12-07",
+    "previousProseCharacters": 859,
+    "proseCharacters": 1864,
+    "proseWords": 265,
+    "readingMinutes": 2,
+    "ownerApprovalPending": true,
+    "changeNote": "Розкрито тему: Смак — це більше за роботу язика. Додано тематичну схему. Текст і підписи перевіряються окремо; попередню редакцію збережено.",
+    "sources": [
+      {
+        "title": "Cornell Chronicle — On planes, savory tomato becomes favored flavor",
+        "url": "https://news.cornell.edu/stories/2015/05/planes-savory-tomato-becomes-favored-flavor"
+      },
+      {
+        "url": "https://www.nidcd.nih.gov/health/taste-disorders",
+        "title": "NIDCD — Taste Disorders: taste, aroma and flavor"
+      }
+    ],
+    "bodySha256": "a4563ca852621c398e58977238c3aa26187aac4fd2698244d685d554e6b4e354"
+  }
+}

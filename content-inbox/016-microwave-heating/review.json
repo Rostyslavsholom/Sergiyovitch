@@ -1,0 +1,36 @@
+{
+  "document": "Короткі відео_ тексти.docx",
+  "paragraphStart": 3709,
+  "paragraphEnd": 3717,
+  "originalSha256": "064a8e492399afe4950fa24d6a7399cd5df68cb20eef12455ebaab974d250fc2",
+  "reviewedOn": "2026-12-07",
+  "changeNote": "Виправлено нагрівання «зсередини назовні»; вилучено неперевірені історичні подробиці й універсальну обіцянку збереження вітамінів.",
+  "ownerApprovalPending": true,
+  "sources": [
+    {
+      "title": "FDA — Microwave Ovens",
+      "url": "https://www.fda.gov/radiation-emitting-products/resources-you-radiation-emitting-products/microwave-ovens"
+    }
+  ],
+  "revision2": {
+    "version": 2,
+    "reviewedOn": "2026-12-07",
+    "previousProseCharacters": 952,
+    "proseCharacters": 1910,
+    "proseWords": 260,
+    "readingMinutes": 2,
+    "ownerApprovalPending": true,
+    "changeNote": "Розкрито тему: Від магнетрона до кухонного приладу. Додано тематичну схему. Текст і підписи перевіряються окремо; попередню редакцію збережено.",
+    "sources": [
+      {
+        "title": "FDA — Microwave Ovens",
+        "url": "https://www.fda.gov/radiation-emitting-products/resources-you-radiation-emitting-products/microwave-ovens"
+      },
+      {
+        "url": "https://www.si.edu/collections/snapshot/microwave-oven",
+        "title": "Smithsonian Institution — Microwave Oven"
+      }
+    ],
+    "bodySha256": "7e46dca20da3251bb895ca4333aa03ca2d60e9f9030f045f0700031078e21c67"
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "document": "Короткі відео_ тексти.docx",
+  "paragraphStart": 2102,
+  "paragraphEnd": 2114,
+  "originalSha256": "742025b43d874303ece9d2264a3e0406ba2a2dd5e4ce65d577aad6b151f9af54",
+  "reviewedOn": "2026-12-07",
+  "changeNote": "Суттєва переробка: замість політичної поляризації й універсальних тверджень про алгоритми — нейтральне пояснення когнітивного упередження на побутовому прикладі.",
+  "ownerApprovalPending": true,
+  "sources": [
+    {
+      "title": "APA Dictionary of Psychology — Confirmation bias",
+      "url": "https://dictionary.apa.org/confirmation-bias"
+    }
+  ],
+  "revision2": {
+    "version": 2,
+    "reviewedOn": "2026-12-07",
+    "previousProseCharacters": 951,
+    "proseCharacters": 1969,
+    "proseWords": 264,
+    "readingMinutes": 2,
+    "ownerApprovalPending": true,
+    "changeNote": "Розкрито тему: Чому одного контрприкладу буває замало. Додано тематичну схему. Текст і підписи перевіряються окремо; попередню редакцію збережено.",
+    "sources": [
+      {
+        "title": "APA Dictionary of Psychology — Confirmation bias",
+        "url": "https://dictionary.apa.org/confirmation-bias"
+      }
+    ],
+    "bodySha256": "f6fd209347030f7cc421a61c7b2abb49f2e598dae3d179b8811aacb94f83d1cf"
+  }
+}

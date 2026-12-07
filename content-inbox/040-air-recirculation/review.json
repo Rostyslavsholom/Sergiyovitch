@@ -1,0 +1,36 @@
+{
+  "document": "Короткі відео_ тексти.docx",
+  "paragraphStart": 4570,
+  "paragraphEnd": 4576,
+  "originalSha256": "387acc140b6607bc2b7dae2f81875dc3b9c20d4530dbc28d8215eaf626589aa4",
+  "reviewedOn": "2026-12-07",
+  "changeNote": "Вилучено залякування «газовою камерою», непідтверджені 30–40 хвилин та однозначне пояснення засинання водіїв.",
+  "ownerApprovalPending": true,
+  "sources": [
+    {
+      "title": "Toyota — Heating, ventilation and air conditioning controls",
+      "url": "https://support.toyota.com/s/article/How-do-I-operate-the-7990?language=en_US"
+    }
+  ],
+  "revision2": {
+    "version": 2,
+    "reviewedOn": "2026-12-07",
+    "previousProseCharacters": 1004,
+    "proseCharacters": 2001,
+    "proseWords": 262,
+    "readingMinutes": 2,
+    "ownerApprovalPending": true,
+    "changeNote": "Розкрито тему: Чому скло показує стан повітря. Додано тематичну схему. Текст і підписи перевіряються окремо; попередню редакцію збережено.",
+    "sources": [
+      {
+        "title": "Toyota — Heating, ventilation and air conditioning controls",
+        "url": "https://support.toyota.com/s/article/How-do-I-operate-the-7990?language=en_US"
+      },
+      {
+        "url": "https://www.volvocars.com/static/support-content/pdfs/uk_en-GB_ec40_2025_UM_124aa17f96feb3ebbe15194944a1b2e6.pdf",
+        "title": "Volvo EC40 — Owner’s Manual: recirculation and condensation"
+      }
+    ],
+    "bodySha256": "b396769d344d12ed3ec96e562e713278263ce0c17405a64731f65c8d354e4db9"
+  }
+}

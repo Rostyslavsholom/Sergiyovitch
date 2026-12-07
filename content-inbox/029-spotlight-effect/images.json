@@ -1,0 +1,24 @@
+{
+  "cover": {
+    "file": "cover.webp",
+    "alt": "Людина з маленькою плямою на сорочці серед відвідувачів кафе.",
+    "width": 1600,
+    "height": 900,
+    "generated": true,
+    "generationTool": "built-in image_gen",
+    "rightsApproved": false,
+    "prompt": "Single standalone premium photorealistic editorial photograph, horizontal 16:9 target1600x900: a person with a tiny coffee stain on a shirt in a cafe while other guests attend their own activities. Realistic detail, natural colors and lighting, no text watermark collage website UI purple filter."
+  },
+  "explainers": [
+    {
+      "kind": "responsive-html",
+      "title": "Власне переживання й чужа увага",
+      "nodes": [
+        "Мій фокус|Я знаю, що саме мене бентежить",
+        "Фокус інших|У людей є власні задачі й відомості",
+        "Перевірка|Чужу увагу потрібно оцінювати окремо"
+      ],
+      "layout": "compare"
+    }
+  ]
+}

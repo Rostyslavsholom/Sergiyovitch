@@ -1,0 +1,40 @@
+{
+  "document": "Короткі відео_ тексти.docx",
+  "paragraphStart": 4177,
+  "paragraphEnd": 4186,
+  "originalSha256": "97cbee02b9849dbabe2cef23720a29f96e95fc8d0f600c3f021ad40a44e0bf04",
+  "reviewedOn": "2026-12-07",
+  "changeNote": "Порівняння обмежено Великою пірамідою й Клеопатрою; прибрано сторонні сюжети та бездоказове нейробіологічне пояснення «мозок не створений для часу».",
+  "ownerApprovalPending": true,
+  "sources": [
+    {
+      "title": "Harvard Digital Giza — People and Places of Giza",
+      "url": "https://giza.fas.harvard.edu/commontopics/"
+    },
+    {
+      "title": "Saint Louis Art Museum — Cleopatra VII of Egypt",
+      "url": "https://www.slam.org/collection/constituents/33528/"
+    }
+  ],
+  "revision2": {
+    "version": 2,
+    "reviewedOn": "2026-12-07",
+    "previousProseCharacters": 895,
+    "proseCharacters": 1868,
+    "proseWords": 273,
+    "readingMinutes": 2,
+    "ownerApprovalPending": true,
+    "changeNote": "Розкрито тему: Як порівнювати дуже давні дати. Додано тематичну схему та окремий рисунок. Текст і підписи перевіряються окремо; попередню редакцію збережено.",
+    "sources": [
+      {
+        "title": "Harvard Digital Giza — People and Places of Giza",
+        "url": "https://giza.fas.harvard.edu/commontopics/"
+      },
+      {
+        "title": "Saint Louis Art Museum — Cleopatra VII of Egypt",
+        "url": "https://www.slam.org/collection/constituents/33528/"
+      }
+    ],
+    "bodySha256": "5186fe05c9ee8387ac13fa9ceb644752aa3dd4c186fc55869515d47c0bfb712e"
+  }
+}

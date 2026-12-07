@@ -1,0 +1,36 @@
+{
+  "document": "Короткі відео_ тексти.docx",
+  "paragraphStart": 3842,
+  "paragraphEnd": 3849,
+  "originalSha256": "92b4bdf4d7b4716fd24bb8ac1fd6cdc47f26550a084a296ecd67275c4510a3b3",
+  "reviewedOn": "2026-12-07",
+  "changeNote": "Прибрано вигадані 90% асортименту, ціни та медичні страшилки; розділено кулінарні властивості й харчову цінність.",
+  "ownerApprovalPending": true,
+  "sources": [
+    {
+      "title": "World Sugar Research Organisation — Types of sugar from cane and beet",
+      "url": "https://wsro.org/about-sugar/what-sugar-is/types-sugar-cane-and-beet"
+    }
+  ],
+  "revision2": {
+    "version": 2,
+    "reviewedOn": "2026-12-07",
+    "previousProseCharacters": 888,
+    "proseCharacters": 1879,
+    "proseWords": 267,
+    "readingMinutes": 2,
+    "ownerApprovalPending": true,
+    "changeNote": "Розкрито тему: Чому заміна цукру змінює печиво. Додано тематичну схему. Текст і підписи перевіряються окремо; попередню редакцію збережено.",
+    "sources": [
+      {
+        "title": "World Sugar Research Organisation — Types of sugar from cane and beet",
+        "url": "https://wsro.org/about-sugar/what-sugar-is/types-sugar-cane-and-beet"
+      },
+      {
+        "url": "https://www.kingarthurbaking.com/recipes/soft-brown-sugar-cookies-recipe",
+        "title": "King Arthur Baking — Brown sugar, molasses and cookie texture"
+      }
+    ],
+    "bodySha256": "de7a435ef96855eee2c84f47d176a98546cd7e83a6252d4ceb6b00174ecfdfc6"
+  }
+}

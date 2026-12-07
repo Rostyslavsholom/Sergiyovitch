@@ -1,5 +1,20 @@
 [
-  { "bundle": "001-wd40", "slug": "wd40", "stableId": "article-wd40" },
-  { "bundle": "002-octopus", "slug": "octopus-hearts", "stableId": "article-octopus" },
-  { "bundle": "003-music-memory", "slug": "music-memories", "stableId": "article-music" }
+  {
+    "bundle": "001-wd40",
+    "stableId": "article-wd40",
+    "slug": "wd-40-how-it-works",
+    "legacySlug": "wd40"
+  },
+  {
+    "bundle": "002-octopus",
+    "stableId": "article-octopus",
+    "slug": "octopus-three-hearts-blue-blood",
+    "legacySlug": "octopus-hearts"
+  },
+  {
+    "bundle": "003-music-memory",
+    "stableId": "article-music",
+    "slug": "music-autobiographical-memory",
+    "legacySlug": "music-memories"
+  }
 ]

@@ -1,0 +1,40 @@
+{
+  "document": "К_Короткі відео.docx",
+  "paragraphStart": 1750,
+  "paragraphEnd": 1776,
+  "originalSha256": "5e96bb15387a777ff8519b5a37dbde27f3b23be0a4467868f45260ccaff11168",
+  "reviewedOn": "2026-12-07",
+  "changeNote": "Вилучено вигадані діалоги та оцінку преміальності; пояснено історичне призначення.",
+  "ownerApprovalPending": true,
+  "sources": [
+    {
+      "title": "Smithsonian National Postal Museum — American Express",
+      "url": "https://postalmuseum.si.edu/exhibition/america%E2%80%99s-mailing-industry-industry-segments-direct-marketing-advertising-agencies-and-6"
+    },
+    {
+      "title": "Smithsonian National Postal Museum — Credit cards and imprinters",
+      "url": "https://postalmuseum.si.edu/exhibition/america%E2%80%99s-mailing-industry-industry-segments-direct-marketing-advertising-agencies-and-6"
+    }
+  ],
+  "revision2": {
+    "version": 2,
+    "reviewedOn": "2026-12-07",
+    "previousProseCharacters": 877,
+    "proseCharacters": 1806,
+    "proseWords": 238,
+    "readingMinutes": 2,
+    "ownerApprovalPending": true,
+    "changeNote": "Розкрито тему: Як платили до повсюдних терміналів. Додано тематичну схему. Текст і підписи перевіряються окремо; попередню редакцію збережено.",
+    "sources": [
+      {
+        "title": "Smithsonian National Postal Museum — American Express",
+        "url": "https://postalmuseum.si.edu/exhibition/america%E2%80%99s-mailing-industry-industry-segments-direct-marketing-advertising-agencies-and-6"
+      },
+      {
+        "url": "https://americanhistory.si.edu/collections/object/nmah_1131680",
+        "title": "National Museum of American History — Credit Card Imprinter"
+      }
+    ],
+    "bodySha256": "85ca4cb54ce8b0a6dd5d45b60313a7ef8186dee3396e7aed610bd8461b03abc1"
+  }
+}

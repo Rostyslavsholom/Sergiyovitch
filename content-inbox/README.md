@@ -2,7 +2,7 @@
 
 Ця папка не є публічною частиною сайту. Файли самі собою не публікуються.
 
-Активні пакети після Sprint 2A вказані в pilots.json. Зображення згенеровано вбудованим image_gen, вони очікують редакційного погодження. Авторські тексти ще не передано.
+Активні пакети: pilots.json (3) та library.json (57). Актуальні результати перевірки, файли та порядок затвердження — ../LIBRARY.md. Нові перевірені редакції доступні локально через reviewReady: true, localPreview: true, verified і джерела; editorApproved залишається false до рішення власника. Це уточнює опис старого режиму трьох пілотів нижче. Усі draft і приватні медіа виключені з production. Публікацію й права на зображення власник ще має погодити.
 
 Початкові папки wd40/, octopus-hearts/, music-memories/ зберігають попередні порожні шаблони для сумісності; для нової передачі використовуйте номеровані папки нижче.
 
@@ -10,9 +10,9 @@
 
 | Папка | Тема | stableId | slug | Категорія |
 | --- | --- | --- | --- | --- |
-| 001-wd40 | WD-40: що це насправді і чому він працює? | article-wd40 | wd40 | everyday |
-| 002-octopus | Чому у восьминога три серця і синя кров? | article-octopus | octopus-hearts | science |
-| 003-music-memory | Чому знайома пісня миттєво повертає тебе в минуле? | article-music | music-memories | human |
+| 001-wd40 | WD-40: що це насправді і чому він працює? | article-wd40 | wd-40-how-it-works | technology |
+| 002-octopus | Чому у восьминога три серця і синя кров? | article-octopus | octopus-three-hearts-blue-blood | science |
+| 003-music-memory | Чому знайома пісня миттєво повертає тебе в минуле? | article-music | music-autobiographical-memory | human |
 
 Погоджені заголовки, короткі описи, категорії й теги можна уточнити до першої публікації. stableId і slug після публікації не змінювати.
 
@@ -48,7 +48,6 @@ content-inbox/
 | title | Погоджений заголовок |
 | description | Погоджений короткий опис, не порожній |
 | category | science / technology / human / transport / everyday / history / culture |
-| author | Реальне ім’я автора |
 | coverImage | /media/articles/СТАЛИЙ-ID/cover.webp; це майбутня адреса, файл передається в images/ |
 | coverAlt | Змістовний опис обкладинки |
 | status | draft або published |
@@ -107,11 +106,11 @@ Markdown підтримує підзаголовки, абзаци, списки
 
 ```text
 npm run content:status
-npm run content:check -- 001-wd40 --replace-demo
-npm run content:import -- 001-wd40 --replace-demo
+npm run content:check -- 001-wd40 --update
+npm run content:import -- 001-wd40 --update
 ```
 
-check не записує файлів. import — явний запис лише одного вказаного пакета. --replace-demo дозволяє замінити відповідний наявний демоматеріал. Без прапорця конфлікт блокується.
+check не записує файлів. import — явний запис лише одного вказаного пакета. Для трьох уже інтегрованих пілотів потрібен --update. Для першої заміни іншого наявного демоматеріалу використовується --replace-demo зі збереженням його slug. Без відповідного прапорця конфлікт блокується.
 
 Для наступної редакції або переведення вже імпортованого draft у published:
 
@@ -130,7 +129,10 @@ npm run content:import -- 001-wd40 --update
 - Попередня версія тексту й квитанція з SHA-256: work/content-import-backups/. Невдалий запис відкочується; паралельні імпорти блокує lock.
 - Вхідні article.md/article.mdx та попередній вкладений images/ ігноруються Git до імпорту. Згенеровані WebP у корені номерованих пакетів можна зберігати в локальному Git для рев’ю; вони не входять у public чи production до явного імпорту published. Inbox зберігається локально; для спільної редакційної роботи потрібна окрема погоджена резервна копія.
 
-Імпорт draft може замінити демо тільки за явним --replace-demo. Після заміни draft прихований навіть у деморежимі. Зняття published з публікації — окрема дія, автоматичне перетворення на draft блокується.
+Імпорт draft замінює демо лише за явним --replace-demo. Для локального перегляду потрібні localPreview: true та editorApproved: true або reviewReady: true з verified і джерелами. reviewReady — готовність до перегляду, не схвалення власником. Звичайний draft прихований; production виключає всі draft. Зняття published з публікації — окрема дія, автоматичне перетворення на draft блокується.
+
+author необов’язкове; ім’я, аватарку та підпис авторства статті не виводити. seoTitle необов’язкове. assetCredits.generated та generationTool зберігають AI-походження фото; програмні схеми мають generated: false. Бренд, «Про проєкт» і підтримка не змінюються.
+Наявні три матеріали оновлювати з --update, наприклад npm run content:check -- 001-wd40 --update. approved-text.md — еталон затвердженої прози, не переписувати. Для публікації localPreview: false, status: published, реальна publishedAt, factCheckStatus: verified та погоджені rightsApproved обов’язкові. Дату не вигадувати.
 
 ## Після публікації
 

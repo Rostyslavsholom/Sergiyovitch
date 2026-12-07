@@ -1,0 +1,36 @@
+{
+  "document": "Короткі відео_ тексти.docx",
+  "paragraphStart": 4880,
+  "paragraphEnd": 4886,
+  "originalSha256": "89b53b773231bbc253a28c05e103a5ef3106381c06097dec707680850bd75464",
+  "reviewedOn": "2026-12-07",
+  "changeNote": "Виправлено твердження, що диктофон ніколи не спотворює звук і всі чують його однаково; прибрано перебільшення про «єдину людину на планеті».",
+  "ownerApprovalPending": true,
+  "sources": [
+    {
+      "title": "University of Tokyo — Why do recordings of one’s own voice sound so strange?",
+      "url": "https://www.u-tokyo.ac.jp/focus/en/features/z1304_00237.html"
+    }
+  ],
+  "revision2": {
+    "version": 2,
+    "reviewedOn": "2026-12-07",
+    "previousProseCharacters": 858,
+    "proseCharacters": 1850,
+    "proseWords": 262,
+    "readingMinutes": 2,
+    "ownerApprovalPending": true,
+    "changeNote": "Розкрито тему: Чому мікрофон не є дзеркалом. Додано тематичну схему. Текст і підписи перевіряються окремо; попередню редакцію збережено.",
+    "sources": [
+      {
+        "title": "University of Tokyo — Why do recordings of one’s own voice sound so strange?",
+        "url": "https://www.u-tokyo.ac.jp/focus/en/features/z1304_00237.html"
+      },
+      {
+        "url": "https://kids.frontiersin.org/articles/10.3389/frym.2025.1480846",
+        "title": "Frontiers for Young Minds — How Air and Bones Can Help You to Hear"
+      }
+    ],
+    "bodySha256": "af72b5e98c845a6b43f8170da19fa7dde7a0e9ffef402b6c06d29444ba373175"
+  }
+}

@@ -1,19 +1,24 @@
 ---
 stableId: demo-004
 slug: bathroom-mold
-title: "Чому у ванній з’являється пліснява?"
-description: "Історія про середовище, вологість і звичні побутові запитання."
+title: Чому у ванній з’являється пліснява?
+description: Історія про середовище, вологість і звичні побутові запитання.
 category: everyday
-tags: [демо]
+tags:
+  - демо
 coverImage: /images/objects.svg
 coverAlt: "Графічна заглушка для теми: Чому у ванній з’являється пліснява?"
 author: Ростислав
-status: demo
+localPreview: false
+reviewReady: false
+status: draft
 factCheckStatus: pending
+editorApproved: false
 sourceReferences: []
 videoLinks: []
 featured: false
 editorRank: 87
+assetCredits: []
 ---
 
 Історія про середовище, вологість і звичні побутові запитання. Ця сторінка показує, як виглядатиме майбутня ілюстрована історія у бібліотеці «Сергійович знає».

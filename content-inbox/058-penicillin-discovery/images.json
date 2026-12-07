@@ -1,0 +1,24 @@
+{
+  "cover": {
+    "file": "cover.webp",
+    "alt": "Закрита лабораторна чашка з пліснявою; реконструкція, а не архівний знімок.",
+    "width": 1600,
+    "height": 900,
+    "generated": true,
+    "generationTool": "built-in image_gen",
+    "rightsApproved": false,
+    "prompt": "Single standalone premium photorealistic editorial photograph, horizontal 16:9 target1600x900: a closed petri dish with a mould colony in a historical laboratory setting, illustrative reconstruction, no labels. Accurate realistic materials and objects, natural colors and light, no text watermark collage website UI purple filter."
+  },
+  "explainers": [
+    {
+      "kind": "responsive-html",
+      "title": "Різні етапи створення препарату",
+      "nodes": [
+        "1928|Спостереження Флемінга та дослідження дії",
+        "Подальша робота|Очищення, перевірки й розвиток застосування",
+        "Масштабування|Виробництво придатної кількості препарату"
+      ],
+      "layout": "timeline"
+    }
+  ]
+}

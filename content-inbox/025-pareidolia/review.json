@@ -1,0 +1,32 @@
+{
+  "document": "Короткі відео_ тексти.docx",
+  "paragraphStart": 3127,
+  "paragraphEnd": 3137,
+  "originalSha256": "e97034f7cf84a93e1396ab3cd85485429f538cafd516cfcf01e60449d9fddb8b",
+  "reviewedOn": "2026-12-07",
+  "changeNote": "Прибрано еволюційну байку як доказ, діагностичні запевнення та неперевірені мілісекунди; відсічено початок сусіднього тексту про авокадо.",
+  "ownerApprovalPending": true,
+  "sources": [
+    {
+      "title": "UNSW — Why the brain is programmed to see faces in everyday objects",
+      "url": "https://www.unsw.edu.au/news/2020/08/why-the-brain-is-programmed-to-see-faces-in-everyday-objects"
+    }
+  ],
+  "revision2": {
+    "version": 2,
+    "reviewedOn": "2026-12-07",
+    "previousProseCharacters": 896,
+    "proseCharacters": 1951,
+    "proseWords": 267,
+    "readingMinutes": 2,
+    "ownerApprovalPending": true,
+    "changeNote": "Розкрито тему: Чому обличчя ніби має настрій. Додано тематичну схему. Текст і підписи перевіряються окремо; попередню редакцію збережено.",
+    "sources": [
+      {
+        "title": "UNSW — Why the brain is programmed to see faces in everyday objects",
+        "url": "https://www.unsw.edu.au/news/2020/08/why-the-brain-is-programmed-to-see-faces-in-everyday-objects"
+      }
+    ],
+    "bodySha256": "575a1c2edfe0fcc3011a2c896531dfbe477a3c59452a0482bfcf3503fb78f00b"
+  }
+}

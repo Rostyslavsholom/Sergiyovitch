@@ -1,0 +1,36 @@
+{
+  "document": "Короткі відео_ тексти.docx",
+  "paragraphStart": 3718,
+  "paragraphEnd": 3726,
+  "originalSha256": "1068278c908d6e007bd6e25f3dd9adde3ad0d3765f1b6c972dd59f5a0b164d11",
+  "reviewedOn": "2026-12-07",
+  "changeNote": "Виправлено категоричне «ніхто не дивиться» та образливий діагноз; не перенесено неточні відсотки й рік.",
+  "ownerApprovalPending": true,
+  "sources": [
+    {
+      "title": "Cornell Alumni Magazine — Things That Make You Go Hmm",
+      "url": "https://cornellalumnimagazine.com/things-that-make-you-go-hmm/"
+    }
+  ],
+  "revision2": {
+    "version": 2,
+    "reviewedOn": "2026-12-07",
+    "previousProseCharacters": 906,
+    "proseCharacters": 1862,
+    "proseWords": 273,
+    "readingMinutes": 2,
+    "ownerApprovalPending": true,
+    "changeNote": "Розкрито тему: Що показала незручна футболка. Додано тематичну схему. Текст і підписи перевіряються окремо; попередню редакцію збережено.",
+    "sources": [
+      {
+        "title": "Cornell Alumni Magazine — Things That Make You Go Hmm",
+        "url": "https://cornellalumnimagazine.com/things-that-make-you-go-hmm/"
+      },
+      {
+        "url": "https://www.psychologyib.com/uploads/1/1/7/5/11758934/the_spotlight_effect_-_ib_psychology.pdf",
+        "title": "Gilovich, Medvec & Savitsky — The Spotlight Effect in Social Judgment"
+      }
+    ],
+    "bodySha256": "6093ea0fbf495abbab3ffd0847bf9582e7675ab1368f8632ac947fe4d9148986"
+  }
+}

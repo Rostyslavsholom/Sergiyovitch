@@ -1,0 +1,40 @@
+{
+  "document": "Короткі відео_ тексти.docx",
+  "paragraphStart": 3170,
+  "paragraphEnd": 3176,
+  "originalSha256": "83d0705dc8016eeaa9f83077d8e16a46a184150e227d8bcbeb97dac795aa66f8",
+  "reviewedOn": "2026-12-07",
+  "changeNote": "Прибрано вигадані діалоги, неперевірені фінансові подробиці та твердження про доведену дофамінову терапію.",
+  "ownerApprovalPending": true,
+  "sources": [
+    {
+      "title": "Sealed Air — BUBBLE WRAP",
+      "url": "https://www.sealedair.com/products/brand/bubble-wrap"
+    },
+    {
+      "title": "Sealed Air — Our History",
+      "url": "https://jobs.sealedair.com/content/Our-History/?locale=en_US"
+    }
+  ],
+  "revision2": {
+    "version": 2,
+    "reviewedOn": "2026-12-07",
+    "previousProseCharacters": 945,
+    "proseCharacters": 1945,
+    "proseWords": 266,
+    "readingMinutes": 2,
+    "ownerApprovalPending": true,
+    "changeNote": "Розкрито тему: Упаковка має зупиняти удар поступово. Додано тематичну схему. Текст і підписи перевіряються окремо; попередню редакцію збережено.",
+    "sources": [
+      {
+        "title": "Sealed Air — BUBBLE WRAP",
+        "url": "https://www.sealedair.com/products/brand/bubble-wrap"
+      },
+      {
+        "title": "Sealed Air — Our History",
+        "url": "https://jobs.sealedair.com/content/Our-History/?locale=en_US"
+      }
+    ],
+    "bodySha256": "0d42c49314ac8401e7a8230c7a08e9ddd0056c5407d5ae5f8c041bebddbe255f"
+  }
+}

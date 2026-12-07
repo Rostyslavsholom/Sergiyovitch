@@ -1,0 +1,24 @@
+{
+  "cover": {
+    "file": "cover.webp",
+    "alt": "Два закриті акумуляторні блоки на лабораторному столі; вигляд ілюстративний.",
+    "width": 1600,
+    "height": 900,
+    "generated": true,
+    "generationTool": "built-in image_gen",
+    "rightsApproved": false,
+    "prompt": "Single standalone premium photorealistic editorial photograph, horizontal 16:9 target1600x900: two generic sealed battery units on a clean laboratory bench with cables disconnected, no labels. Accurate realistic objects, natural light and colors, no text watermark collage website UI purple filter."
+  },
+  "explainers": [
+    {
+      "kind": "responsive-html",
+      "title": "Що потрібно для оцінки резервного живлення",
+      "nodes": [
+        "Енергія|Ампер-години потрібно поєднати з напругою",
+        "Режим|Температура, струм і допустимий розряд",
+        "Сумісність|Батарея, зарядний пристрій, інвертор і захист"
+      ],
+      "layout": "compare"
+    }
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "document": "К_Короткі відео.docx",
+  "paragraphStart": 1560,
+  "paragraphEnd": 1565,
+  "originalSha256": "256b57ee7e81d0c197f382de644d0bf3351e74ab883ceb844aea46ca4a7881c8",
+  "reviewedOn": "2026-12-07",
+  "changeNote": "Прибрано вигадану мотивацію еліт і діагноз «синдром втраченої вигоди»; залишено інженерне пояснення.",
+  "ownerApprovalPending": true,
+  "sources": [
+    {
+      "title": "Comune di Pisa — La torre pendente",
+      "url": "https://www.turismo.pisa.it/en/culture/detail/Piazza-del-Duomo-La-torre-pendente?context=220"
+    }
+  ],
+  "revision2": {
+    "version": 2,
+    "reviewedOn": "2026-12-07",
+    "previousProseCharacters": 836,
+    "proseCharacters": 1842,
+    "proseWords": 250,
+    "readingMinutes": 2,
+    "ownerApprovalPending": true,
+    "changeNote": "Розкрито тему: Як нахил зменшували знизу. Додано тематичну схему. Текст і підписи перевіряються окремо; попередню редакцію збережено.",
+    "sources": [
+      {
+        "title": "Comune di Pisa — La torre pendente",
+        "url": "https://www.turismo.pisa.it/en/culture/detail/Piazza-del-Duomo-La-torre-pendente?context=220"
+      },
+      {
+        "url": "https://arpi.unipi.it/retrieve/0e1537a4-1780-41b5-a618-2a85db9b6c08/10.1201_9781003308867-49_chapterpdf.pdf",
+        "title": "University of Pisa repository — Stabilisation by underexcavation"
+      }
+    ],
+    "bodySha256": "956062bc5c90e00f49f5114d2f1970501781fb48d5c84778ca8be8a393c8053a"
+  }
+}

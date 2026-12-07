@@ -1,0 +1,24 @@
+{
+  "cover": {
+    "file": "cover.webp",
+    "alt": "Ілюстративний вигляд нахиленої Пізанської вежі та газону.",
+    "width": 1600,
+    "height": 900,
+    "generated": true,
+    "generationTool": "built-in image_gen",
+    "rightsApproved": false,
+    "prompt": "Single standalone photorealistic premium editorial photograph, horizontal 16:9, target 1600×900. Scene: photorealistic architectural view of the leaning tower of Pisa in daylight, surrounding green lawn, no people. Accurate realistic materials and objects, natural colors and lighting. No added text, watermark, collage, website interface or purple filter."
+  },
+  "explainers": [
+    {
+      "kind": "responsive-html",
+      "title": "Проблема та втручання під фундаментом",
+      "nodes": [
+        "Нерівномірне осідання|Один бік опускається більше",
+        "Контрольовані роботи|Невеликі зміни ґрунту з вищого боку",
+        "Вимірювання|Перевірка реакції споруди після кожного кроку"
+      ],
+      "layout": "flow"
+    }
+  ]
+}

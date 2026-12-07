@@ -1,0 +1,35 @@
+{
+  "revision2": {
+    "version": 2,
+    "reviewedOn": "2026-12-07",
+    "previousProseCharacters": 1337,
+    "proseCharacters": 2000,
+    "proseWords": 293,
+    "readingMinutes": 2,
+    "ownerApprovalPending": true,
+    "changeNote": "Розкрито тему: Спогад — не відтворення старого відео. Додано тематичну схему. Текст і підписи перевіряються окремо; попередню редакцію збережено.",
+    "sources": [
+      {
+        "title": "Дослідження автобіографічної пам’яті",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9059816/"
+      },
+      {
+        "title": "PubMed — дослідження музики та пам’яті",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/17965981/"
+      },
+      {
+        "title": "PubMed — дослідження музичної ностальгії",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/40083173/"
+      },
+      {
+        "title": "Belfi et al. (2022) — Involuntary retrieval in music-evoked autobiographical memories",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/35278896/"
+      },
+      {
+        "url": "https://pubmed.ncbi.nlm.nih.gov/19240137/",
+        "title": "Janata (2009) — The neural architecture of music-evoked autobiographical memories"
+      }
+    ],
+    "bodySha256": "41c77c672c40d68feed9d78a869735283ee42212bfbca5b9506c5dcdeafcf804"
+  }
+}

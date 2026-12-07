@@ -1,0 +1,24 @@
+{
+  "cover": {
+    "file": "cover.webp",
+    "alt": "Ілюстративна реконструкція механічного імпринтера та картки з рельєфними знаками.",
+    "width": 1600,
+    "height": 900,
+    "generated": true,
+    "generationTool": "built-in image_gen",
+    "rightsApproved": false,
+    "prompt": "Use case: photorealistic-natural. A single standalone premium editorial photograph for an educational article. Horizontal 16:9 target 1600x900. vintage mechanical credit card imprinter and a blank embossed card with no legible personal information. Realistic geometry and authentic materials, soft natural lighting, natural colors. No added text, captions, labels, watermark, collage, UI, purple filter or personal data."
+  },
+  "explainers": [
+    {
+      "kind": "responsive-html",
+      "title": "Випуклі знаки обслуговували паперовий процес",
+      "nodes": [
+        "Картка|Рельєфні реквізити",
+        "Імпринтер|Тиск переносить символи на бланк",
+        "Документ|Дані та підпис для подальшого обліку"
+      ],
+      "layout": "flow"
+    }
+  ]
+}

@@ -1,11 +1,10 @@
 ---
 stableId: article-music
-slug: music-memories
+slug: music-autobiographical-memory
 title: "Чому знайома пісня миттєво повертає тебе в минуле?"
 description: "" # Погоджений короткий опис
 category: human
 tags: []
-author: Ростислав
 coverImage: /media/articles/article-music/cover.webp
 coverAlt: "Навушники на дерев’яному столі поряд зі старими друкованими фотографіями й аудіокасетою у теплому сонячному світлі."
 coverWidth: 1600

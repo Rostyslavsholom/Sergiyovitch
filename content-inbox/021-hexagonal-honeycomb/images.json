@@ -1,0 +1,32 @@
+{
+  "cover": {
+    "file": "cover.webp",
+    "alt": "Воскові комірки стільника з бджолою крупним планом.",
+    "width": 1600,
+    "height": 900,
+    "generated": true,
+    "generationTool": "built-in image_gen",
+    "rightsApproved": false,
+    "prompt": "Single standalone premium photorealistic editorial photograph, horizontal 16:9 target1600x900: macro wildlife photograph of natural hexagonal beeswax honeycomb with a honeybee. Realistic detail and anatomy, natural colors, no text watermark collage website UI purple filter."
+  },
+  "explainers": [
+    {
+      "kind": "responsive-html",
+      "title": "Два різні запитання про стільник",
+      "nodes": [
+        "Геометрія|Скільки перегородок потрібно для однакових площ",
+        "Матеріал|Як віск змінює форму під час роботи",
+        "Поведінка|Як бджоли будують і перебудовують комірки"
+      ],
+      "layout": "compare"
+    },
+    {
+      "kind": "svg",
+      "file": "diagram-02.svg",
+      "alt": "Шестикутники мають спільні стінки й не залишають щілин",
+      "caption": "Ідеалізована геометрична сітка, а не точне відтворення природного стільника.",
+      "width": 800,
+      "height": 440
+    }
+  ]
+}

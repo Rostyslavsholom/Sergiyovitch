@@ -1,0 +1,36 @@
+{
+  "document": "Короткі відео_ тексти.docx",
+  "paragraphStart": 3926,
+  "paragraphEnd": 3933,
+  "originalSha256": "665a68565fe3039dc492ebed8f94824ca26f0c79e03bf8ec0fbc48e669420058",
+  "reviewedOn": "2026-12-07",
+  "changeNote": "Суттєво виправлено хибну заборону миття та твердження про стерильний субстрат; прибрано залякування й вигадану абсолютну температурну межу скоринки.",
+  "ownerApprovalPending": true,
+  "sources": [
+    {
+      "title": "Mushroom Council — Mushroom Preparation Tips & Tricks",
+      "url": "https://www.mushroomcouncil.org/all-about-mushrooms/tips-tricks/"
+    }
+  ],
+  "revision2": {
+    "version": 2,
+    "reviewedOn": "2026-12-07",
+    "previousProseCharacters": 941,
+    "proseCharacters": 1974,
+    "proseWords": 254,
+    "readingMinutes": 2,
+    "ownerApprovalPending": true,
+    "changeNote": "Розкрито тему: Сковорідка має впоратися з водою. Додано тематичну схему. Текст і підписи перевіряються окремо; попередню редакцію збережено.",
+    "sources": [
+      {
+        "title": "Mushroom Council — Mushroom Preparation Tips & Tricks",
+        "url": "https://www.mushroomcouncil.org/all-about-mushrooms/tips-tricks/"
+      },
+      {
+        "url": "https://www.mushroomcouncil.org/school-nutrition/storage/",
+        "title": "Mushroom Council — Storage and Handling"
+      }
+    ],
+    "bodySha256": "41f7e9b3d2edd20e7b31449d4bb37618ff548a94cbabb2e41cda950670e31df3"
+  }
+}

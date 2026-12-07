@@ -1,0 +1,36 @@
+{
+  "document": "Короткі відео_ тексти.docx",
+  "paragraphStart": 4527,
+  "paragraphEnd": 4533,
+  "originalSha256": "d71ea1b80a24fd806be5a4a018d42d6bcdb205d78408b794e5b3286cdf196d82",
+  "reviewedOn": "2026-12-07",
+  "changeNote": "Прибрано гарантовані 60% економії, окупність за рік, захист від застуди й універсальну температуру обігріву.",
+  "ownerApprovalPending": true,
+  "sources": [
+    {
+      "title": "Daikin — Inverter technology",
+      "url": "https://www.daikin.com/air/daikin_techknowledge/benefits/inverter"
+    }
+  ],
+  "revision2": {
+    "version": 2,
+    "reviewedOn": "2026-12-07",
+    "previousProseCharacters": 1030,
+    "proseCharacters": 2074,
+    "proseWords": 270,
+    "readingMinutes": 2,
+    "ownerApprovalPending": true,
+    "changeNote": "Розкрито тему: Звідки кондиціонер бере холод. Додано тематичну схему. Текст і підписи перевіряються окремо; попередню редакцію збережено.",
+    "sources": [
+      {
+        "title": "Daikin — Inverter technology",
+        "url": "https://www.daikin.com/air/daikin_techknowledge/benefits/inverter"
+      },
+      {
+        "url": "https://www.iea.org/reports/the-future-of-heat-pumps/how-a-heat-pump-works",
+        "title": "IEA — How a heat pump works"
+      }
+    ],
+    "bodySha256": "5c2d8a5377ea7a2832e4eca920463028e62130cde0dcf74da74e58eb464bb1f0"
+  }
+}

@@ -1,0 +1,36 @@
+{
+  "document": "Короткі відео_ тексти.docx",
+  "paragraphStart": 3904,
+  "paragraphEnd": 3910,
+  "originalSha256": "2e4f47b9ec8b443d718a397abd15fc2ea8eeb1c25385c8fbddcb991a17ae302a",
+  "reviewedOn": "2026-12-07",
+  "changeNote": "Прибрано універсальні 2,2–2,4, вигадане трикратне зменшення контакту й трактування максимального тиску як точки вибуху.",
+  "ownerApprovalPending": true,
+  "sources": [
+    {
+      "title": "NHTSA — Tire Safety: TireWise",
+      "url": "https://www.nhtsa.gov/vehicle-safety/tires"
+    }
+  ],
+  "revision2": {
+    "version": 2,
+    "reviewedOn": "2026-12-07",
+    "previousProseCharacters": 953,
+    "proseCharacters": 1922,
+    "proseWords": 267,
+    "readingMinutes": 2,
+    "ownerApprovalPending": true,
+    "changeNote": "Розкрито тему: Чому на вигляд колесо може бути нормальним. Додано тематичну схему. Текст і підписи перевіряються окремо; попередню редакцію збережено.",
+    "sources": [
+      {
+        "title": "NHTSA — Tire Safety: TireWise",
+        "url": "https://www.nhtsa.gov/vehicle-safety/tires"
+      },
+      {
+        "url": "https://www.michelinman.com/auto/assistance/michelin-faqs",
+        "title": "Michelin — Tire pressure and cold measurements"
+      }
+    ],
+    "bodySha256": "773d73553ab6651b04ae23afe3e23c79949e5e51ff7fb44b22da81e8715cbec9"
+  }
+}

@@ -3,6 +3,7 @@ import { Bookmark, Clock, MoveUpRight } from '@lucide/astro';
 import GlassCard from './glass/GlassCard.astro';
 import { topicFor } from '../data/topics';
 import { readingMinutes, type Article } from '../lib/articles';
+import { coverSrcset } from '../lib/article-media';
 interface Props { article: Article; featured?: boolean; eager?: boolean; }
 const { article, featured = false, eager = false } = Astro.props;
 const data = article.data;
@@ -10,11 +11,10 @@ const data = article.data;
 <GlassCard class={featured ? 'article-card featured-card' : 'article-card'}>
   <a class="card-hitbox" href={`/articles/${data.slug}/`} aria-label={`Читати: ${data.title}`} tabindex="-1" aria-hidden="true"></a>
   <div class="cover-wrap">
-    <img src={data.coverImage} alt={data.coverAlt} width={data.coverWidth ?? 1000} height={data.coverHeight ?? 700} loading={eager ? 'eager' : 'lazy'} fetchpriority={eager ? 'high' : 'auto'} />
-    {data.status === 'demo' && <span class="placeholder-label">Ілюстрація-заглушка</span>}
+    <img src={data.coverImage} srcset={coverSrcset(data)} sizes={featured ? '(max-width: 767px) 100vw, 56vw' : '(max-width: 767px) 100vw, 33vw'} alt={data.coverAlt} width={data.coverWidth ?? 1000} height={data.coverHeight ?? 700} loading={eager ? 'eager' : 'lazy'} fetchpriority={eager ? 'high' : 'auto'} />
   </div>
   <div class="card-copy">
-    <div class="card-meta"><span class="category-label">{topicFor(data.category).title}</span>{data.status === 'demo' && <span class="demo-label">ДЕМО</span>}</div>
+    <div class="card-meta"><span class="category-label">{topicFor(data.category).title}</span>{data.status !== 'published' && <span class="demo-label">{data.status === 'demo' ? 'ДЕМО' : 'ЧЕРНЕТКА'}</span>}</div>
     <h2><a href={`/articles/${data.slug}/`} class="card-link">{data.title}</a></h2>
     {featured && <p>{data.description}</p>}
     <div class="card-bottom"><span class="reading-time"><Clock size={15} />{readingMinutes(article)} хв читання{data.status === 'demo' ? ' макета' : ''}</span>

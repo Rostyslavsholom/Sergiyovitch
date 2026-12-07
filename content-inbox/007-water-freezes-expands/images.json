@@ -1,0 +1,32 @@
+{
+  "cover": {
+    "file": "cover.webp",
+    "alt": "Кубики прозорого льоду поряд зі склянкою води.",
+    "width": 1600,
+    "height": 900,
+    "generated": true,
+    "generationTool": "built-in image_gen",
+    "rightsApproved": false,
+    "prompt": "Use case: photorealistic-natural. Single standalone premium editorial cover photograph, horizontal 16:9 target 1600x900. Subject: clear ice cubes and a glass of water on a cool kitchen counter, detailed crystalline texture. Natural realistic colors, soft natural lighting, authentic materials, clear visual storytelling. No added text, captions, branding, watermark, collage, UI or purple filter. Safe plausible scene."
+  },
+  "explainers": [
+    {
+      "kind": "responsive-html",
+      "title": "Ті самі молекули — інший об’єм",
+      "nodes": [
+        "Рідка вода|Молекули можуть розміщуватися щільніше",
+        "Звичайний лід|Відкритіша структура з проміжками",
+        "Наслідок|Більший об’єм і менша густина"
+      ],
+      "layout": "flow"
+    },
+    {
+      "kind": "svg",
+      "file": "diagram-02.svg",
+      "alt": "Та сама кількість умовних молекул займає різний простір",
+      "caption": "Умовна двовимірна схема густини; не модель просторової кристалічної ґратки.",
+      "width": 800,
+      "height": 440
+    }
+  ]
+}

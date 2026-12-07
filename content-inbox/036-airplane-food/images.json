@@ -1,0 +1,24 @@
+{
+  "cover": {
+    "file": "cover.webp",
+    "alt": "Таця з їжею біля вікна пасажирського літака.",
+    "width": 1600,
+    "height": 900,
+    "generated": true,
+    "generationTool": "built-in image_gen",
+    "rightsApproved": false,
+    "prompt": "Single standalone premium photorealistic editorial photograph, horizontal 16:9 target1600x900: airline meal tray in front of an airplane window, realistic ordinary food, no people or branding. Realistic detail, natural colors and lighting, no text watermark collage website UI purple filter."
+  },
+  "explainers": [
+    {
+      "kind": "responsive-html",
+      "title": "Три складові враження від бортової їжі",
+      "nodes": [
+        "Страва|Рецепт, зберігання та повторне нагрівання",
+        "Органи чуття|Смак, аромат, температура й текстура",
+        "Обстановка|Зокрема шум, який змінює сприйняття"
+      ],
+      "layout": "compare"
+    }
+  ]
+}

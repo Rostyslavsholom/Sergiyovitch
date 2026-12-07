@@ -1,0 +1,36 @@
+{
+  "document": "Короткі відео_ тексти.docx",
+  "paragraphStart": 3850,
+  "paragraphEnd": 3856,
+  "originalSha256": "695cf054425891a5775b596dc0f716fbde495334552d8e933e0c9953f88861c6",
+  "reviewedOn": "2026-12-07",
+  "changeNote": "Виправлено «майже вся біла сіль йодована» й універсальні цифри складу; прибрано смертельні розрахунки та медичні гарантії.",
+  "ownerApprovalPending": true,
+  "sources": [
+    {
+      "title": "Fayet-Moore et al. — An Analysis of the Mineral Composition of Pink Salt Available in Australia",
+      "url": "https://research-management.mq.edu.au/ws/portalfiles/portal/164917103/164394399.pdf"
+    }
+  ],
+  "revision2": {
+    "version": 2,
+    "reviewedOn": "2026-12-07",
+    "previousProseCharacters": 917,
+    "proseCharacters": 1936,
+    "proseWords": 273,
+    "readingMinutes": 2,
+    "ownerApprovalPending": true,
+    "changeNote": "Розкрито тему: Кристал розповідає про походження, але не про порцію. Додано тематичну схему. Текст і підписи перевіряються окремо; попередню редакцію збережено.",
+    "sources": [
+      {
+        "title": "Fayet-Moore et al. — An Analysis of the Mineral Composition of Pink Salt Available in Australia",
+        "url": "https://research-management.mq.edu.au/ws/portalfiles/portal/164917103/164394399.pdf"
+      },
+      {
+        "url": "https://australian.museum/learn/minerals/geological-deposits/geological-ore-deposits/",
+        "title": "Australian Museum — Geological deposits: evaporites"
+      }
+    ],
+    "bodySha256": "eaab3403e32a6f6b0d86a3bca4739e64618a0f2393af0851b7e6025ecd48f503"
+  }
+}
