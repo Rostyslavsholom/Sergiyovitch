@@ -9,7 +9,7 @@
   "scripts": {
     "dev": "node scripts/astro.mjs dev",
     "dev:full": "node scripts/dev-full.mjs",
-    "start": "node --env-file-if-exists=.env server/app.mjs",
+    "start": "node --env-file-if-exists=.env server/start.cjs",
     "check": "node scripts/astro.mjs check",
     "build": "node scripts/astro.mjs build",
     "build:hosting": "node scripts/hosting-build.mjs",

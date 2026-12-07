@@ -4,14 +4,14 @@
 
 - Репозиторій: [Rostyslavsholom/Sergiyovitch](https://github.com/Rostyslavsholom/Sergiyovitch).
 - Публічний сайт: https://assured-coral-deer-16.hostingersite.com/.
-- Нові перемішування, логотип і спільний рейтинг підготовлено в `codex/cloud-ready`. Вони ще не розгорнуті на production. `main` підключений до автоматичного розгортання Hostinger; без підтвердження власника його не оновлювати.
+- Власник погодив перенесення перемішування, логотипів та рейтингу в main і на Hostinger. Поточний серверний випуск описано в PROJECT_STATUS.md. Нові непогоджені правки готувати в codex/*; main підключений до production.
 
 ## Встановлення
 
 Потрібні Git та **Node.js 24.16.0 або новіший 24.x** (`.nvmrc`, `.node-version`). Node 22 не підходить для нового серверного сховища. Платні API, OpenAI API-ключі й окремий сервер БД не потрібні.
 
 ```sh
-git clone --branch codex/cloud-ready https://github.com/Rostyslavsholom/Sergiyovitch.git
+git clone --branch main https://github.com/Rostyslavsholom/Sergiyovitch.git
 cd Sergiyovitch
 npm ci --include=dev
 npm run dev:full
@@ -55,7 +55,7 @@ CI виконує перевірки в Linux для `main`, гілок `codex/*
 - `public/brand/`, `design/brand/` — оптимізована лампочка та надані власником оригінали логотипів.
 - `src/data/site.ts` — лише погоджені соцмережі й адреси підтримки.
 
-Усі потрібні для збірки вихідні файли, шрифти, статті та активні зображення входять у Git. Особисті DOCX/XLSX, архіви первинних витягів, `work/`, `.env`, ключі, БД і резервні копії залишаються поза репозиторієм. Для роботи з чинним сайтом вони не потрібні. Реальні голоси при перенесенні сервера потребуватимуть окремої безпечної міграції; у цій гілці є тільки локальні тестові голоси.
+Усі потрібні для збірки вихідні файли, шрифти, статті та активні зображення входять у Git. Особисті DOCX/XLSX, архіви первинних витягів, `work/`, `.env`, ключі, БД і резервні копії залишаються поза репозиторієм. Для роботи з чинним сайтом вони не потрібні. Спільний production-рейтинг працює на Hostinger; його БД та ключ зберігаються окремо від Git і релізів. Локальні тестові голоси на хостинг не переносили.
 
 ## Наступні кроки
 
@@ -63,7 +63,7 @@ CI виконує перевірки в Linux для `main`, гілок `codex/*
 - [PROJECT_STATUS.md](PROJECT_STATUS.md) — поточний стан і невирішені питання.
 - [CLOUD_HANDOFF.md](CLOUD_HANDOFF.md) — робота в Codex Cloud без локального ПК.
 - [RATINGS.md](RATINGS.md) — API, сервер, резервування й обмеження анонімного рейтингу.
-- [DEPLOYMENT.md](DEPLOYMENT.md) — чинний Hostinger і умови майбутнього переходу на Node runtime.
+- [DEPLOYMENT.md](DEPLOYMENT.md) — чинний Node runtime Hostinger та програмне розгортання.
 - [content-inbox/README.md](content-inbox/README.md), [EDITORIAL.md](EDITORIAL.md) — контентний процес.
 
-Зміни готувати в окремих гілках. Production та перехід на серверний рейтинг — тільки після підтвердження власника й перевірки постійного диска на Hostinger.
+Зміни готувати в окремих гілках. Поточний серверний випуск погоджено та опубліковано. Для подальших випусків перевіряти diff, тести, новий build Hostinger і збереження БД.

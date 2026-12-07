@@ -1,8 +1,8 @@
 # Передача в Codex Cloud
 
-Підготовлено 7 грудня 2026 року. Репозиторій: Rostyslavsholom/Sergiyovitch, гілка `codex/cloud-ready`. Production main не оновлювати без підтвердження власника.
+Підготовлено 7 грудня 2026 року. Репозиторій: Rostyslavsholom/Sergiyovitch, гілка `main`. Production main не оновлювати без підтвердження власника.
 
-Гілка вже завантажена на GitHub. У поточному обліковому записі перевірено доступне Default environment зі статусом ready/runnable. Найкоротший шлях: новий чат → Work in → Cloud → Default environment; попросити клонувати https://github.com/Rostyslavsholom/Sergiyovitch.git, гілку codex/cloud-ready, прочитати AGENTS.md і PROJECT_STATUS.md та налаштувати залежності за README. Якщо буде запит доступу GitHub, підключити потрібний репозиторій. Іменоване середовище нижче — додатковий варіант для повторного використання налаштувань.
+Гілка вже завантажена на GitHub. У поточному обліковому записі перевірено доступне Default environment зі статусом ready/runnable. Найкоротший шлях: новий чат → Work in → Cloud → Default environment; попросити клонувати https://github.com/Rostyslavsholom/Sergiyovitch.git, гілку main, прочитати AGENTS.md і PROJECT_STATUS.md та налаштувати залежності за README. Якщо буде запит доступу GitHub, підключити потрібний репозиторій. Іменоване середовище нижче — додатковий варіант для повторного використання налаштувань.
 
 ## Що переноситься
 
@@ -14,7 +14,7 @@
 
 1. У Codex обрати **Work in → Cloud**, а не Remote/керування локальним ПК. На телефоні відкрити Codex і вибрати хмарне середовище. Доступне Default environment перевірено; авторизацію конкретного GitHub-репозиторію всередині хмарної задачі потрібно підтвердити під час її запуску.
 2. Settings → Codex Cloud → Environments → Create environment; підключити GitHub і вибрати Rostyslavsholom/Sergiyovitch. Надати доступ лише до потрібного репозиторію.
-3. Для першого завдання обрати гілку `codex/cloud-ready` (поки ці зміни не злиті в main). Перевірити фактичний checkout командою `git branch --show-current` та `git log -1 --oneline`.
+3. Для першого завдання обрати гілку `main` (підготовлені зміни вже перенесено в main). Перевірити фактичний checkout командою `git branch --show-current` та `git log -1 --oneline`.
 4. Обрати Node.js 24, перевірити `node --version` (мінімум 24.16.0) і виконати install-команду `npm ci --include=dev`. Зафіксовані lockfile та CI відтворюють залежності. Для npm install потрібен доступ до npm registry; не потрібні ключі OpenAI API.
 5. Дочекатися успішного звіту налаштування та зберегти/опублікувати саме конфігурацію середовища. Це не розгортання сайту. Запустити нову задачу в цьому середовищі.
 
@@ -22,7 +22,7 @@
 
 ## Перше повідомлення новому Codex
 
-> Продовжуємо «Сергійович знає», репозиторій Rostyslavsholom/Sergiyovitch, гілка codex/cloud-ready. Спочатку прочитай AGENTS.md, PROJECT_STATUS.md, README.md, RATINGS.md. Збережи Liquid Glass, контент і надані логотипи. Спільний анонімний рейтинг дозволений. Не пуш у main і не розгортай production без мого підтвердження. Перевір npm test, npm run check та обидві збірки. Усі подальші зміни — в окремій codex/* гілці. Потім виконай таку задачу: …
+> Продовжуємо «Сергійович знає», репозиторій Rostyslavsholom/Sergiyovitch, гілка main. Спочатку прочитай AGENTS.md, PROJECT_STATUS.md, README.md, RATINGS.md. Збережи Liquid Glass, контент і надані логотипи. Спільний анонімний рейтинг дозволений. Не пуш у main і не розгортай production без мого підтвердження. Перевір npm test, npm run check та обидві збірки. Усі подальші зміни — в окремій codex/* гілці. Потім виконай таку задачу: …
 
 ## Перегляд і збереження результатів
 
