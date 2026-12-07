@@ -1,6 +1,8 @@
 import {test} from 'node:test';
 import assert from 'node:assert/strict';
-import {mkdtemp,writeFile} from 'node:fs/promises';
+import {mkdtemp,writeFile,mkdir} from 'node:fs/promises';
+import {spawn} from 'node:child_process';
+import {createServer} from 'node:net';
 import {tmpdir} from 'node:os';
 import {join} from 'node:path';
 import {createApp} from '../server/app.mjs';
@@ -56,15 +58,15 @@ test('online backup preserves committed WAL votes and refuses to overwrite files
  try {
   await backupRatings(source,target);
   const restored=openRatingsStore(target);
-  try{assert.deepEqual(restored.read(['story-a'],'voter')['story-a'],{count:1,average:4,mine:4});}finally{restored.close();}
+  try{assert.deepEqual(restored.read(['story-a'],'voter')['story-a'],{count:1,average:4,mine:4});assert.equal(restored.instanceId,live.instanceId);}finally{restored.close();}
   await assert.rejects(backupRatings(source,target),{code:'EEXIST'});
   await assert.rejects(backupRatings(source,source),/separate backup/);
  } finally {live.close();}
 });
 test('ratings persist after the SQLite store is reopened',async()=>{
  const dir=await mkdtemp(join(tmpdir(),'sz-ratings-'));const file=join(dir,'test.sqlite');
- let store=openRatingsStore(file);store.vote('story-a','anonymous-hash',4);store.close();
- store=openRatingsStore(file);assert.deepEqual(store.read(['story-a'],'anonymous-hash')['story-a'],{count:1,average:4,mine:4});store.close();
+ let store=openRatingsStore(file);const instanceId=store.instanceId;store.vote('story-a','anonymous-hash',4);store.close();
+ store=openRatingsStore(file);assert.deepEqual(store.read(['story-a'],'anonymous-hash')['story-a'],{count:1,average:4,mine:4});assert.equal(store.instanceId,instanceId);store.close();
 });
 test('static server serves only build files, never private files outside the root',async t=>{
  const root=await mkdtemp(join(tmpdir(),'sz-static-'));await writeFile(join(root,'index.html'),'<h1>Site</h1>');
@@ -75,4 +77,20 @@ test('static server serves only build files, never private files outside the roo
  assert.equal(await(await fetch(base+'/')).text(),'<h1>Site</h1>');
  assert.equal((await fetch(base+'/%2e%2e%2fsecret.key')).status,403);
  assert.equal((await fetch(base+'/server/app.mjs')).status,404);
+});
+
+test('managed-host entry starts even when imported by a loader rather than executed as argv[1]',async t=>{
+ const dir=await mkdtemp(join(tmpdir(),'sz-startup-')),root=join(dir,'site');await mkdir(root);
+ await writeFile(join(root,'ratings-articles.json'),JSON.stringify({ids:['story-a']}));
+ await writeFile(join(root,'index.html'),'<h1>Managed host</h1>');
+ const reservation=createServer();await new Promise(resolve=>reservation.listen(0,'127.0.0.1',resolve));
+ const port=reservation.address().port;await new Promise(resolve=>reservation.close(resolve));
+ const child=spawn(process.execPath,['-e',"require('./server/start.cjs')"],{env:{...process.env,HOST:'127.0.0.1',PORT:String(port),NODE_ENV:'production',APP_ORIGIN:`http://127.0.0.1:${port}`,STATIC_ROOT:root,RATINGS_DATABASE_PATH:join(dir,'private','ratings.sqlite'),RATINGS_SECRET:''},stdio:['ignore','pipe','pipe']});
+ t.after(async()=>{if(child.exitCode===null){const ended=new Promise(resolve=>child.once('exit',resolve));child.kill();await ended;}});
+ await new Promise((resolve,reject)=>{const timeout=setTimeout(()=>reject(Error('Managed-host startup timed out')),8000);child.stdout.on('data',data=>{if(data.toString().includes('Site and shared ratings:')){clearTimeout(timeout);resolve();}});child.once('error',error=>{clearTimeout(timeout);reject(error);});child.once('exit',code=>{clearTimeout(timeout);reject(Error(`Startup exited: ${code}`));});});
+ const base=`http://127.0.0.1:${port}`;
+ assert.equal(await(await fetch(base+'/')).text(),'<h1>Managed host</h1>');
+ assert.equal((await(await fetch(base+'/api/ratings')).json()).ratings['story-a'].count,0);
+ const health=await(await fetch(base+'/api/health')).json();assert.equal(health.status,'ok');assert.equal(health.articles,1);assert.match(health.storageId,/^[a-f0-9]{32}$/);
+ assert.equal((await fetch(base+'/ratings-secret.key')).status,404);
 });

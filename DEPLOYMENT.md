@@ -1,10 +1,12 @@
 # GitHub → Hostinger
 
-## Поточне обмеження: codex/cloud-ready
+## Погоджений серверний випуск
 
-Власник попросив підготувати Cloud-перенесення без production deployment. Нові логотипи, перемішування й рейтинг перебувають у `codex/cloud-ready`. Не push/merge цієї роботи в main до підтвердження. Попередній дозвіл автоматично оновлювати main цим завданням призупинено.
+Власник підтвердив публікацію підготовлених логотипів, перемішування та спільного рейтингу. codex/cloud-ready перенесено в main. Налаштування виконується програмно офіційним Hostinger CLI/API; локальним браузером/комп'ютером власника не керувати. Подальші непогоджені зміни й нові матеріали готувати в окремих гілках.
 
-Наведені нижче static-параметри описують чинний сайт. Новий спільний рейтинг потребує Node runtime та постійного приватного сховища. Підготовлений сервер: `server/app.mjs`, запуск `npm start`; build залишається `npm run build:hosting`, Node >=24.16.0 <25. Параметри APP_ORIGIN, HOST, PORT і RATINGS_DATABASE_PATH та обов'язкова перевірка збереження даних описані в [RATINGS.md](RATINGS.md). Саме завантаження цієї гілки в GitHub не активує сервер на Hostinger.
+Static-параметри нижче — історична конфігурація до рейтингу. Серверна конфігурація: Other, Node 24, root `.`, output `.`, build script build:hosting, entry server/start.cjs, npm. Потрібні і dist/, і server/ у релізі. HOST=0.0.0.0, PORT=3000, NODE_ENV=production, NPM_CONFIG_INCLUDE=dev, APP_ORIGIN — публічний HTTPS origin, STATIC_ROOT=dist. RATINGS_DATABASE_PATH — абсолютний приватний шлях у ratings-data поза public_html та hbuilds. Секрет генерується безпосередньо на сервері поруч із БД. Подробиці — [RATINGS.md](RATINGS.md).
+
+Hostinger CLI: hosting nodejs update-build-settings з повним набором параметрів зберігає конфігурацію, але не запускає build. hosting nodejs start-build із source_type=git та чинними owner/repository/branch/installation_uuid запускає випуск. Перевіряти build state, API, HTML і медіа на реальному домені. Якщо після push немає нового build, не вважати код опублікованим: перевірити auto-deployment settings і запустити збірку через API. Конфігурація авторизації CLI приватна, не Git.
 
 ## Поточний стан
 

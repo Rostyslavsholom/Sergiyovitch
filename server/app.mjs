@@ -25,6 +25,10 @@ export function createApp({articleIds,dbPath,secret,origin='http://127.0.0.1:432
     const json=(status,data)=>{res.writeHead(status,{'Content-Type':'application/json; charset=utf-8','Cache-Control':'no-store'});res.end(JSON.stringify(data));};
     try {
       const url=new URL(req.url,'http://localhost');
+      if(url.pathname==='/api/health') {
+        if(req.method!=='GET')return json(405,{error:'Method not allowed'});
+        return json(200,{status:'ok',articles:allowed.size,storage:'sqlite',storageId:store.instanceId});
+      }
       if(url.pathname==='/api/ratings') {
         if(!['GET','POST'].includes(req.method)){res.setHeader('Allow','GET, POST');return json(405,{error:'Method not allowed'});}
         // Reject cross-site reads and all writes without an exact Origin match.
@@ -65,7 +69,7 @@ export function createApp({articleIds,dbPath,secret,origin='http://127.0.0.1:432
   return {server,store};
 }
 
-async function main(){
+export async function startSite(){
   const root=resolve(process.env.STATIC_ROOT??'dist');
   const manifest=JSON.parse(await readFile(resolve(root,'ratings-articles.json'),'utf8'));
   const dbPath=resolve(process.env.RATINGS_DATABASE_PATH??'var/ratings.sqlite');
@@ -76,4 +80,4 @@ async function main(){
   server.listen(port,process.env.HOST??'127.0.0.1',()=>console.log(`Site and shared ratings: ${origin}`));
   for(const signal of ['SIGINT','SIGTERM'])process.on(signal,()=>server.close(()=>{store.close();process.exit(0);}));
 }
-if(process.argv[1]&&import.meta.url===pathToFileURL(resolve(process.argv[1])).href)main().catch(error=>{console.error(error.message);process.exitCode=1;});
+if(process.argv[1]&&import.meta.url===pathToFileURL(resolve(process.argv[1])).href)startSite().catch(error=>{console.error(error.message);process.exitCode=1;});

@@ -107,6 +107,9 @@ service-account*.json
 .ssh/
 .aws/
 .codex/
+.hostinger/
+.hostinger.yaml
+.hostinger.yml
 
 # Server ratings data, secrets and portable backups stay out of Git.
 var/
