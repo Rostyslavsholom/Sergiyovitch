@@ -8,6 +8,10 @@ child.on('exit', code => {
   if (code || command !== 'build') process.exit(code ?? 1);
   else {
     const index = spawn(process.execPath, ['scripts/index-search.mjs', demo ? 'dist-demo' : 'dist'], { stdio: 'inherit' });
-    index.on('exit', result => process.exit(result ?? 1));
+    index.on('exit', result => {
+      if(result)process.exit(result);
+      const manifest=spawn(process.execPath,['scripts/ratings-manifest.mjs',demo?'dist-demo':'dist'],{stdio:'inherit'});
+      manifest.on('exit',result=>process.exit(result??1));
+    });
   }
 });

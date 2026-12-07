@@ -1,0 +1,16 @@
+---
+interface Props { articleId: string; }
+const { articleId } = Astro.props;
+---
+<section class="glass-panel article-rating" data-rating-poll={articleId} data-pagefind-ignore aria-labelledby="rating-question">
+  <p class="eyebrow">ТВОЯ ДУМКА МАЄ ЗНАЧЕННЯ</p>
+  <h2 id="rating-question">Як тобі ця історія?</h2>
+  <p class="muted">1 — не зачепило · 5 — дуже цікаво</p>
+  <div class="rating-stars" role="group" aria-label="Оцінка статті від 1 до 5">
+    {[1,2,3,4,5].map(score => <button class="rating-star" type="button" data-rating-score={score} aria-label={`${score} з 5`} aria-pressed="false" disabled><span aria-hidden="true">★</span><span class="rating-number">{score}</span></button>)}
+  </div>
+  <p data-rating-summary class="muted">Завантажуємо оцінки…</p>
+  <p data-rating-status role="status" aria-live="polite"></p>
+  <button class="glass-button" data-rating-retry hidden>Спробувати ще раз</button>
+  <noscript><p class="muted">Для оцінювання потрібен JavaScript.</p></noscript>
+</section>

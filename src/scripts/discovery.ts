@@ -1,9 +1,38 @@
-import { chooseRandom, validIds, rememberRead } from '../lib/discovery';
+import { chooseRandom, validIds, rememberRead, shuffleForVisit } from '../lib/discovery';
 import { track, type EventName } from '../lib/events';
-type Entry = { id: string; title: string; url: string; category: string; tags: string[]; rank: number; date: number; text: string };
+type Entry = { id: string; title: string; description: string; url: string; category: string; tags: string[]; rank: number; date: number; text: string };
 const index: Entry[] = JSON.parse(document.querySelector('#article-index')?.textContent ?? '[]');
 const available = new Map(index.map(a => [a.id, a]));
 const prefix = document.documentElement.dataset.demo === 'true' ? 'sz-demo-' : 'sz-';
+function visitOrder(ids: string[], key: string) {
+  let previous: string | undefined;
+  try { previous = sessionStorage.getItem(prefix + 'order-' + key) ?? undefined; } catch {}
+  const order = shuffleForVisit(ids, previous);
+  try { if(order[0]) sessionStorage.setItem(prefix + 'order-' + key,order[0]); } catch {}
+  return order;
+}
+const homePool = document.querySelector<HTMLTemplateElement>('#home-story-pool');
+if (homePool) {
+  const templates = new Map([...homePool.content.querySelectorAll<HTMLElement>('[data-home-id]')].map(node=>[node.dataset.homeId!,node]));
+  const order = visitOrder([...templates.keys()], 'home');
+  const clone = (id: string) => templates.get(id)!.querySelector<HTMLElement>('.article-card')!.cloneNode(true) as HTMLElement;
+  const hero = document.querySelector('[data-home-feature] .article-card');
+  if(hero && order[0]) {
+    const id=order[0], entry=available.get(id)!, card=clone(id);
+    card.classList.add('featured-card');
+    const image=card.querySelector('img')!;image.loading='eager';image.setAttribute('fetchpriority','high');image.sizes='(max-width: 767px) 100vw, 56vw';
+    const description=document.createElement('p');description.textContent=entry.description;
+    card.querySelector('.card-copy h2')!.after(description);
+    const action=hero.querySelector<HTMLAnchorElement>('.card-action')?.cloneNode(true) as HTMLAnchorElement | undefined;
+    if(action){action.href=entry.url;action.setAttribute('aria-label','Читати: '+entry.title);card.querySelector('.card-button-group')!.append(action);}
+    hero.replaceWith(card);
+  }
+  document.querySelectorAll<HTMLElement>('[data-home-grid]').forEach(grid=>{
+    const offset=1+Number(grid.dataset.homeGrid)*3;
+    grid.replaceChildren(...order.slice(offset,offset+3).map(clone));
+  });
+}
+
 const fallback = new Map<string, string[]>();
 const notice = document.querySelector<HTMLElement>('#site-notice');
 let noticeTimer: ReturnType<typeof setTimeout>;
@@ -86,6 +115,8 @@ document.querySelectorAll<HTMLElement>('[data-article-list]').forEach(list => {
   const sort = form?.querySelector<HTMLSelectElement>('[name=sort]');
   const grid = list.querySelector<HTMLElement>('.article-grid')!;
   const cards = [...grid.querySelectorAll<HTMLElement>('[data-article-id]')];
+  const order = visitOrder(cards.map(card=>card.dataset.articleId!),location.pathname);
+  const position = new Map(order.map((id,i)=>[id,i]));
   const more = list.querySelector<HTMLButtonElement>('[data-load-more]')!;
   let limit = 6;
   let version = 0;
@@ -106,7 +137,7 @@ document.querySelectorAll<HTMLElement>('[data-article-list]').forEach(list => {
       return entry && (!list.hasAttribute('data-saved-list') || saved.has(entry.id)) && (!category?.value || entry.category === category.value) && (!matchedUrls || matchedUrls.has(entry.url));
     }).sort((a, b) => {
       const first = available.get(a.dataset.articleId!)!, second = available.get(b.dataset.articleId!)!;
-      return sort?.value === 'new' ? second.date - first.date || second.rank - first.rank : second.rank - first.rank;
+      return sort?.value === 'new' ? second.date - first.date || second.rank - first.rank : sort?.value === 'rank' ? second.rank - first.rank : position.get(first.id)!-position.get(second.id)!;
     });
     grid.hidden = false;
     cards.forEach(card => { card.hidden = true; });
@@ -119,14 +150,14 @@ document.querySelectorAll<HTMLElement>('[data-article-list]').forEach(list => {
       const params = new URLSearchParams();
       if (q) params.set('q', q);
       if (category?.value) params.set('category', category.value);
-      if (sort?.value === 'new') params.set('sort', 'new');
+      if (sort && ['new','rank'].includes(sort.value)) params.set('sort',sort.value);
       history.replaceState(null, '', `${location.pathname}${params.size ? '?' + params : ''}`);
     }
   }
   const params = new URLSearchParams(location.search);
   if (query) query.value = params.get('q') ?? '';
   if (category) category.value = params.get('category') ?? '';
-  if (sort) sort.value = params.get('sort') ?? 'rank';
+  if (sort) sort.value = ['new','rank'].includes(params.get('sort') ?? '') ? params.get('sort')! : 'random';
   form?.addEventListener('submit', event => { event.preventDefault(); clearTimeout(timer); limit = 6; void update(); });
   form?.addEventListener('input', () => { clearTimeout(timer); timer = setTimeout(() => { limit = 6; void update(); }, 240); });
   form?.addEventListener('change', () => { clearTimeout(timer); limit = 6; void update(); });

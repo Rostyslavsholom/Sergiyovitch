@@ -3,18 +3,19 @@ import '@fontsource-variable/inter';
 import '@fontsource-variable/manrope';
 import '../styles/global.css';
 import '../styles/discovery.css';
-import { Sparkles, Search, Sun, Moon, Menu, House, Shapes, Shuffle, Bookmark, Heart, AudioLines, Library, Layers, Info } from '@lucide/astro';
+import { Sparkles, Search, Sun, Moon, Menu, House, Shapes, Shuffle, Bookmark, Heart, Library, Layers, Info } from '@lucide/astro';
 import GlassIconButton from '../components/glass/GlassIconButton.astro';
 import GlassNavigation from '../components/glass/GlassNavigation.astro';
 import { demoMode, getArticles } from '../lib/articles';
 import SocialLinks from '../components/SocialLinks.astro';
+import Brand from '../components/Brand.astro';
 import { mainNavigation } from '../data/navigation';
 interface Props { title: string; description?: string; seoTitle?: string; }
 const { title, description = 'Коротко, зрозуміло і по суті — про світ навколо нас.', seoTitle } = Astro.props;
 const pathname = Astro.url.pathname;
 const navigationIcons: Record<string, typeof House> = { '/':House, '/articles/':Library, '/topics/':Shapes, '/collections/':Layers, '/saved/':Bookmark, '/about/':Info };
 const isActive = (href: string) => href === '/' ? pathname === '/' : pathname.startsWith(href);
-const articleIndex = (await getArticles()).map(({data, body}) => ({id: data.stableId, title: data.title, url: `/articles/${data.slug}/`, category: data.category, tags: data.tags, rank: data.editorRank, date: data.publishedAt?.getTime() ?? 0, text: import.meta.env.DEV ? body ?? '' : ''}));
+const articleIndex = (await getArticles()).map(({data, body}) => ({id: data.stableId, title: data.title, description: data.description, url: `/articles/${data.slug}/`, category: data.category, tags: data.tags, rank: data.editorRank, date: data.publishedAt?.getTime() ?? 0, text: import.meta.env.DEV ? body ?? '' : ''}));
 ---
 <!doctype html>
 <html lang="uk" data-theme="dark" data-demo={String(demoMode)} data-search={import.meta.env.DEV ? 'local' : 'pagefind'}>
@@ -26,14 +27,14 @@ const articleIndex = (await getArticles()).map(({data, body}) => ({id: data.stab
     <meta property="og:title" content={title} /><meta property="og:description" content={description} />
     <meta property="og:type" content={pathname.startsWith('/articles/') && pathname !== '/articles/' ? 'article' : 'website'} /><meta property="og:locale" content="uk_UA" />
     <meta name="theme-color" content="#151121" />
-    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <link rel="icon" type="image/png" href="/brand/favicon.png" />
     <script is:inline>try { document.documentElement.dataset.theme = localStorage.getItem('sz-theme') === 'light' ? 'light' : 'dark'; } catch {}</script>
   </head>
   <body>
     <a class="skip-link" href="#main">До вмісту</a>
     <div class="site-shell">
       <header class="site-header glass-navigation">
-        <a href="/" class="brand" aria-label="Сергійович знає — головна"><span class="brand-mark"><AudioLines size={25} /></span><span>Сергійович <strong>знає</strong></span></a>
+        <Brand />
         <nav class="desktop-links" aria-label="Головне меню">
           {mainNavigation.map(item => { const Icon=navigationIcons[item.href] ?? Info; return <a class="nav-chip" href={item.href} aria-current={isActive(item.href) ? 'page' : undefined}><Icon size={16} aria-hidden="true" /><span>{item.title}</span></a>; })}
         </nav>
@@ -51,7 +52,7 @@ const articleIndex = (await getArticles()).map(({data, body}) => ({id: data.stab
       {demoMode && <div class="demo-notice"><Sparkles size={14} />Локальний перегляд · чернетки й демоматеріали</div>}
       <main id="main"><slot /></main>
       <footer class="site-footer">
-        <div><a class="brand footer-brand" href="/"><span>Сергійович <strong>знає</strong></span></a><p>Світ вартий твоєї цікавості.</p></div>
+        <div><Brand footer /><p>Світ вартий твоєї цікавості.</p></div>
         <nav aria-label="Меню внизу"><a href="/">Головна</a><a href="/articles/">Усі історії</a><a href="/about/">Про проєкт</a><a href="/support/">Підтримати</a><a href="/advertising/">Співпраця</a><a href="/privacy/">Конфіденційність</a></nav>
         <SocialLinks /><p class="footer-note">Короткі історії. Великий світ.</p>
       </footer>
@@ -64,7 +65,7 @@ const articleIndex = (await getArticles()).map(({data, body}) => ({id: data.stab
     </GlassNavigation>
     <div id="site-notice" class="site-notice glass-panel" role="status" hidden></div>
     <script id="article-index" type="application/json" set:html={JSON.stringify(articleIndex).replace(/</g, '\\u003c')} />
-    <script>import '../scripts/discovery';</script>
+    <script>import '../scripts/discovery'; import '../scripts/ratings';</script>
     <script>
       const themeButton = document.querySelector<HTMLButtonElement>('#theme-toggle');
       themeButton?.addEventListener('click', () => {

@@ -1,0 +1,78 @@
+import {test} from 'node:test';
+import assert from 'node:assert/strict';
+import {mkdtemp,writeFile} from 'node:fs/promises';
+import {tmpdir} from 'node:os';
+import {join} from 'node:path';
+import {createApp} from '../server/app.mjs';
+import {openRatingsStore} from '../server/ratings-store.mjs';
+import {backupRatings} from '../scripts/ratings-backup.mjs';
+
+async function fixture(t){
+ const app=createApp({articleIds:['story-a','story-b'],dbPath:':memory:',secret:'a'.repeat(48),origin:'http://rating.test'});
+ await new Promise(resolve=>app.server.listen(0,'127.0.0.1',resolve));
+ const url=`http://127.0.0.1:${app.server.address().port}/api/ratings`;
+ t.after(async()=>{await new Promise(resolve=>app.server.close(resolve));app.store.close();});
+ const visitor=async()=>{let r=await fetch(url);return{cookie:r.headers.get('set-cookie').split(';')[0],...(await r.json())};};
+ const vote=(v,score=5,articleId='story-a',extra={})=>fetch(url,{method:'POST',headers:{Origin:'http://rating.test',Cookie:v.cookie,'Content-Type':'application/json','X-CSRF-Token':v.csrfToken,...extra},body:JSON.stringify({articleId,score})});
+ return{url,visitor,vote};
+}
+test('ratings are shared, zero votes stay empty, and changing a vote never adds another vote',async t=>{
+ const {url,visitor,vote}=await fixture(t);const a=await visitor();
+ assert.deepEqual(a.ratings['story-a'],{count:0,average:null,mine:null});
+ assert.equal((await vote(a,5)).status,200);
+ assert.deepEqual((await (await vote(a,3)).json()).rating,{count:1,average:3,mine:3});
+ const b=await visitor();assert.deepEqual(b.ratings['story-a'],{count:1,average:3,mine:null});
+ assert.deepEqual((await (await vote(b,5)).json()).rating,{count:2,average:4,mine:5});
+ const r=await fetch(url,{headers:{Cookie:a.cookie}});assert.equal(r.headers.get('cache-control'),'no-store');
+ assert.deepEqual((await r.json()).ratings['story-a'],{count:2,average:4,mine:3});
+});
+test('voting checks signed sessions, Origin, CSRF, article allowlist and integer scores',async t=>{
+ const {url,visitor,vote}=await fixture(t);const a=await visitor();
+ assert.equal((await fetch(url,{method:'POST',body:'{}'})).status,403);
+ assert.equal((await vote(a,5,'story-a',{Origin:'https://other.test'})).status,403);
+ assert.equal((await vote(a,5,'story-a',{'X-CSRF-Token':'bad'})).status,403);
+ assert.equal((await vote(a,5,'story-a',{Cookie:'sz_rating_visitor=tampered'})).status,403);
+ for(const score of [0,6,2.5,'5',null])assert.equal((await vote(a,score)).status,400);
+ assert.equal((await vote(a,5,'private-draft')).status,400);
+ assert.equal((await vote(a,5,'story-a',{'Content-Type':'text/plain'})).status,415);
+ assert.equal((await fetch(url,{headers:{Origin:'https://other.test'}})).status,403);
+});
+test('anonymous repeat submissions are rate limited',async t=>{
+ const {visitor,vote}=await fixture(t);const a=await visitor();
+ for(let i=0;i<10;i++)assert.equal((await vote(a,1+i%5)).status,200);
+ const r=await vote(a);assert.equal(r.status,429);assert.equal(r.headers.get('retry-after'),'60');
+});
+
+test('oversized rating bodies are rejected without recording a vote',async t=>{
+ const {url,visitor}=await fixture(t);const a=await visitor();
+ const r=await fetch(url,{method:'POST',headers:{Origin:'http://rating.test',Cookie:a.cookie,'Content-Type':'application/json','X-CSRF-Token':a.csrfToken},body:JSON.stringify({articleId:'story-a',score:5,padding:'x'.repeat(2000)})});
+ assert.equal(r.status,413);assert.equal((await r.json()).error,'Body too large');
+ assert.equal((await visitor()).ratings['story-a'].count,0);
+});
+
+test('online backup preserves committed WAL votes and refuses to overwrite files',async()=>{
+ const dir=await mkdtemp(join(tmpdir(),'sz-backup-'));const source=join(dir,'live.sqlite'),target=join(dir,'backup.sqlite');
+ const live=openRatingsStore(source);live.vote('story-a','voter',4);
+ try {
+  await backupRatings(source,target);
+  const restored=openRatingsStore(target);
+  try{assert.deepEqual(restored.read(['story-a'],'voter')['story-a'],{count:1,average:4,mine:4});}finally{restored.close();}
+  await assert.rejects(backupRatings(source,target),{code:'EEXIST'});
+  await assert.rejects(backupRatings(source,source),/separate backup/);
+ } finally {live.close();}
+});
+test('ratings persist after the SQLite store is reopened',async()=>{
+ const dir=await mkdtemp(join(tmpdir(),'sz-ratings-'));const file=join(dir,'test.sqlite');
+ let store=openRatingsStore(file);store.vote('story-a','anonymous-hash',4);store.close();
+ store=openRatingsStore(file);assert.deepEqual(store.read(['story-a'],'anonymous-hash')['story-a'],{count:1,average:4,mine:4});store.close();
+});
+test('static server serves only build files, never private files outside the root',async t=>{
+ const root=await mkdtemp(join(tmpdir(),'sz-static-'));await writeFile(join(root,'index.html'),'<h1>Site</h1>');
+ const app=createApp({articleIds:[],dbPath:':memory:',secret:'b'.repeat(48),staticRoot:root});
+ await new Promise(resolve=>app.server.listen(0,'127.0.0.1',resolve));
+ t.after(async()=>{await new Promise(resolve=>app.server.close(resolve));app.store.close();});
+ const base=`http://127.0.0.1:${app.server.address().port}`;
+ assert.equal(await(await fetch(base+'/')).text(),'<h1>Site</h1>');
+ assert.equal((await fetch(base+'/%2e%2e%2fsecret.key')).status,403);
+ assert.equal((await fetch(base+'/server/app.mjs')).status,404);
+});

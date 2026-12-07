@@ -9,7 +9,7 @@ const { articles, controls = false, saved = false } = Astro.props;
   {controls && <form class="glass-panel catalog-toolbar" data-filter-form role="search">
     <input type="search" name="q" aria-label="Пошук історій" placeholder="Знайти щось цікаве…" />
     <select name="category" aria-label="Фільтр за темою"><option value="">Усі теми</option>{topics.map(t => <option value={t.slug}>{t.title}</option>)}</select>
-    <select name="sort" aria-label="Сортування"><option value="rank">Редакційна популярність</option><option value="new">Спочатку нові</option></select>
+    <select name="sort" aria-label="Сортування"><option value="random">Щоразу інакше</option><option value="rank">Редакційна добірка</option><option value="new">Спочатку нові</option></select>
   </form>}
   <p class="list-count muted" aria-live="polite"></p>
   <div class="article-grid" hidden={saved}>{articles.map(article => <div data-article-id={article.data.stableId}><ArticleCard article={article} /></div>)}</div>

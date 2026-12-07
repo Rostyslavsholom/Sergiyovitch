@@ -25,18 +25,19 @@ const featured = articles.find(a => a.data.featured) ?? articles[0];
       <div class="hero-buttons desktop-only"><button class="glass-button primary" data-random><Shuffle size={18} />Здивуй мене</button><GlassButton href="/articles/">Усі історії</GlassButton></div>
 
     </div>
-    <div class="feature-wrap">
+    <div class="feature-wrap" data-home-feature>
       {featured ? <><span class="feature-kicker"><Sparkles size={15} />{featured.data.status === 'demo' ? 'Рекомендована історія · макет' : 'Рекомендована історія'}</span><ArticleCard article={featured} featured eager /></> :
       <GlassPanel class="empty-state"><h2>Перші історії готуються</h2><p class="muted">Бібліотека з’явиться після редакційної перевірки.</p></GlassPanel>}
     </div>
   </section>
   <section class="topic-section"><div class="section-heading"><h2>Досліджуй теми</h2><a href="/topics/">Усі теми</a></div><div class="topic-strip">{topics.map(topic => <GlassCategory slug={topic.slug} />)}</div></section>
   <GlassPanel class="saved-promo"><Bookmark size={27} /><div><h2>Зберігай цікаве</h2><p>Додавай статті в збережені, щоб повернутися до них пізніше.</p><a href="/saved/" class="text-link">До збережених історій</a></div></GlassPanel>
-  <section class="content-section"><div class="section-heading"><h2>Нові історії</h2><a href="/articles/">Усі історії</a></div>{demoMode && <p class="section-note">Локальний редакційний перегляд — матеріали очікують затвердження.</p>}<div class="article-grid">{newest.slice(0,3).map(article => <ArticleCard article={article} />)}</div></section>
-  <section class="content-section"><div class="section-heading"><h2>Популярні історії</h2><a href="/articles/">До бібліотеки</a></div><p class="section-note">За редакційним вибором.</p><div class="article-grid">{articles.slice(0,3).map(article => <ArticleCard article={article} />)}</div></section>
+  <section class="content-section"><div class="section-heading"><h2>Історії для тебе</h2><a href="/articles/">Усі історії</a></div>{demoMode && <p class="section-note">Локальний редакційний перегляд — матеріали очікують затвердження.</p>}<div class="article-grid" data-home-grid="0">{newest.slice(0,3).map(article => <ArticleCard article={article} />)}</div></section>
+  <section class="content-section"><div class="section-heading"><h2>Варто прочитати</h2><a href="/articles/">До бібліотеки</a></div><p class="section-note">Ще кілька приводів здивуватися.</p><div class="article-grid" data-home-grid="1">{articles.slice(0,3).map(article => <ArticleCard article={article} />)}</div></section>
   <SupportPanel />
   <section class="content-section"><div class="section-heading"><h2>Тематичні добірки</h2><a href="/collections/">Усі добірки</a></div><div class="collection-grid">
     {collections.slice(0,2).map(collection => <CollectionTeaser collection={collection} />)}
   </div></section>
   <GlassPanel class="about-panel"><div class="about-intro"><AuthorPortrait /><div><p class="eyebrow">ТРОХИ ПРО ПРОЄКТ</p><h2>За кожною історією — цікавість</h2><p>Я Ростислав, автор «Сергійович знає». Створюю місце, де можна на кілька хвилин зупинитися й відкрити для себе щось цікаве.</p></div></div><div class="about-description"><p>Це бібліотека коротких ілюстрованих історій — про природу, технології, людину й повсякденні речі. Зрозумілою українською, з увагою до фактів і джерел.</p><p>Знаходь більше історій у моїх соцмережах:</p><SocialLinks /></div></GlassPanel>
+<template id="home-story-pool">{articles.map(article => <div data-home-id={article.data.stableId}><ArticleCard article={article} /></div>)}</template>
 </BaseLayout>

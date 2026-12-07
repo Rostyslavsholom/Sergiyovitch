@@ -11,6 +11,7 @@ const data = article.data;
 <GlassCard class={featured ? 'article-card featured-card' : 'article-card'}>
   <a class="card-hitbox" href={`/articles/${data.slug}/`} aria-label={`Читати: ${data.title}`} tabindex="-1" aria-hidden="true"></a>
   <div class="cover-wrap">
+    <span class="rating-badge" data-rating-badge={data.stableId} hidden></span>
     <img src={data.coverImage} srcset={coverSrcset(data)} sizes={featured ? '(max-width: 767px) 100vw, 56vw' : '(max-width: 767px) 100vw, 33vw'} alt={data.coverAlt} width={data.coverWidth ?? 1000} height={data.coverHeight ?? 700} loading={eager ? 'eager' : 'lazy'} fetchpriority={eager ? 'high' : 'auto'} />
   </div>
   <div class="card-copy">

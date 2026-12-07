@@ -7,5 +7,5 @@ export default defineConfig({
   outDir: process.env.DEMO_MODE === 'true' ? './dist-demo' : './dist',
   trailingSlash: 'always',
   devToolbar: { enabled: false },
-  vite: { server: { watch: { ignored: ['**/work/**', '**/outputs/**', '**/dist/**', '**/dist-demo/**'] } } },
+  vite: { server: { ...(process.env.RATINGS_DEV_API ? {proxy:{'/api/ratings':process.env.RATINGS_DEV_API}} : {}), watch: { ignored: ['**/work/**', '**/outputs/**', '**/dist/**', '**/dist-demo/**'] } } },
 });

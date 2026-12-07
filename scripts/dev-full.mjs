@@ -1,0 +1,12 @@
+import { spawn } from 'node:child_process';
+import { resolve } from 'node:path';
+import { articleInventory } from './content-import.mjs';
+import { isVisibleArticle } from '../src/lib/content-visibility.ts';
+import { createApp,persistentSecret } from '../server/app.mjs';
+const sitePort=Number(process.env.DEV_PORT??4323),apiPort=Number(process.env.RATINGS_DEV_PORT??4324);
+const dbPath=resolve('work/dev-ratings/ratings.sqlite');
+const {server,store}=createApp({articleIds:(await articleInventory(process.cwd())).filter(a=>isVisibleArticle(a.data,true)).map(a=>a.data.stableId),dbPath,secret:await persistentSecret(dbPath),origin:`http://127.0.0.1:${sitePort}`});
+await new Promise((resolve,reject)=>{server.once('error',reject);server.listen(apiPort,'127.0.0.1',resolve);});
+const child=spawn(process.execPath,['scripts/astro.mjs','dev','--host','127.0.0.1','--port',String(sitePort)],{stdio:'inherit',env:{...process.env,RATINGS_DEV_API:`http://127.0.0.1:${apiPort}`}});
+child.on('exit',code=>{server.close(()=>{store.close();process.exit(code??1);});});
+for(const signal of ['SIGINT','SIGTERM'])process.on(signal,()=>child.kill(signal));

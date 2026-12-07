@@ -107,3 +107,10 @@ service-account*.json
 .ssh/
 .aws/
 .codex/
+
+# Server ratings data, secrets and portable backups stay out of Git.
+var/
+*.sqlite
+*.sqlite-*
+*.db
+*.db-*

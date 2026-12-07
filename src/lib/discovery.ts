@@ -13,3 +13,14 @@ export function validIds(value: unknown): string[] {
 export function rememberRead(recent: string[], id: string): string[] {
   return validIds([...recent.filter(item => item !== id), id]);
 }
+
+// Fisher–Yates: copy the input, keep filtering/pagination stable during one visit.
+export function shuffleForVisit<T>(items: readonly T[], previousFirst?: T, random = Math.random): T[] {
+  const result = [...items];
+  for (let i = result.length - 1; i > 0; i--) {
+    const j = Math.min(i, Math.max(0, Math.floor(random() * (i + 1))));
+    [result[i], result[j]] = [result[j], result[i]];
+  }
+  if (result.length > 1 && result[0] === previousFirst) result.push(result.shift()!);
+  return result;
+}
