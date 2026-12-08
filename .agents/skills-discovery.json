@@ -1,0 +1,104 @@
+{
+  "verified_on": "2026-12-07",
+  "method": "Codex app-server skills/list, forceReload=true",
+  "skill_count": 16,
+  "errors": [],
+  "skills": [
+    {
+      "name": "ai-seo",
+      "path": ".agents/skills/ai-seo/SKILL.md",
+      "scope": "repo",
+      "enabled": true
+    },
+    {
+      "name": "content-research-writer",
+      "path": ".agents/skills/content-research-writer/SKILL.md",
+      "scope": "repo",
+      "enabled": true
+    },
+    {
+      "name": "content-strategy",
+      "path": ".agents/skills/content-strategy/SKILL.md",
+      "scope": "repo",
+      "enabled": true
+    },
+    {
+      "name": "copy-editing",
+      "path": ".agents/skills/copy-editing/SKILL.md",
+      "scope": "repo",
+      "enabled": true
+    },
+    {
+      "name": "copywriting",
+      "path": ".agents/skills/copywriting/SKILL.md",
+      "scope": "repo",
+      "enabled": true
+    },
+    {
+      "name": "cro",
+      "path": ".agents/skills/cro/SKILL.md",
+      "scope": "repo",
+      "enabled": true
+    },
+    {
+      "name": "frontend-design",
+      "path": ".agents/skills/frontend-design/SKILL.md",
+      "scope": "repo",
+      "enabled": true
+    },
+    {
+      "name": "humanizer",
+      "path": ".agents/skills/humanizer/SKILL.md",
+      "scope": "repo",
+      "enabled": true
+    },
+    {
+      "name": "impeccable",
+      "path": ".agents/skills/impeccable/SKILL.md",
+      "scope": "repo",
+      "enabled": true
+    },
+    {
+      "name": "marketing-psychology",
+      "path": ".agents/skills/marketing-psychology/SKILL.md",
+      "scope": "repo",
+      "enabled": true
+    },
+    {
+      "name": "product-marketing",
+      "path": ".agents/skills/product-marketing/SKILL.md",
+      "scope": "repo",
+      "enabled": true
+    },
+    {
+      "name": "schema",
+      "path": ".agents/skills/schema/SKILL.md",
+      "scope": "repo",
+      "enabled": true
+    },
+    {
+      "name": "seo-audit",
+      "path": ".agents/skills/seo-audit/SKILL.md",
+      "scope": "repo",
+      "enabled": true
+    },
+    {
+      "name": "site-architecture",
+      "path": ".agents/skills/site-architecture/SKILL.md",
+      "scope": "repo",
+      "enabled": true
+    },
+    {
+      "name": "ui-ux-pro-max",
+      "path": ".agents/skills/ui-ux-pro-max/SKILL.md",
+      "scope": "repo",
+      "enabled": true
+    },
+    {
+      "name": "web-design-guidelines",
+      "path": ".agents/skills/web-design-guidelines/SKILL.md",
+      "scope": "repo",
+      "enabled": true
+    }
+  ]
+}

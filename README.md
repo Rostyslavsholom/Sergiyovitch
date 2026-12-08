@@ -67,3 +67,13 @@ CI виконує перевірки в Linux для `main`, гілок `codex/*
 - [content-inbox/README.md](content-inbox/README.md), [EDITORIAL.md](EDITORIAL.md) — контентний процес.
 
 Зміни готувати в окремих гілках. Поточний серверний випуск погоджено та опубліковано. Для подальших випусків перевіряти diff, тести, новий build Hostinger і збереження БД.
+
+## Перегляд редакцій усіх 60 статей
+
+Редакції випуску 2026-12-08 та редакційний звіт: [docs/editorial-review-v3.md](docs/editorial-review-v3.md). Після звичайного `npm ci --include=dev` виконайте:
+
+```sh
+node scripts/build-editorial-preview.mjs
+```
+
+Команда виведе каталог окремої noindex-збірки та запише шлях у `work/editorial-v3/preview-path.json`. Для перегляду з API передайте цей абсолютний каталог у `STATIC_ROOT`, окремий тестовий `RATINGS_DATABASE_PATH` і запустіть `npm start`. Сторінки: `/review/` — старі й нові тексти, `/review/ui-audit/` — наочний аудит. Власник погодив випуск 2026-12-08; канонічна бібліотека оновлена. Порівняння використовує збережені previous.md і знімки нових рукописів. Ця команда лише відтворює редакційний перегляд і не виконує deployment.

@@ -96,6 +96,9 @@ content-inbox/**/images/*
 !content-inbox/059-great-stink-london/article.md
 !content-inbox/060-stonehenge-stones/article.md
 
+# Owner-requested revisions reviewed for upload; publication still needs approval.
+!content-inbox/revisions/2026-12-08/*/article.md
+
 # Credentials and machine-specific authentication files.
 .npmrc
 *.pem

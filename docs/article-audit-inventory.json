@@ -1,0 +1,697 @@
+{
+  "scope": "Structural review of 60 published articles; style flags require editorial judgment, not proof of authorship.",
+  "articles": [
+    {
+      "file": "air-recirculation.md",
+      "title": "Коли потрібна рециркуляція повітря в авто?",
+      "category": "transport",
+      "characters": 2001,
+      "sources": 2,
+      "figures": 2,
+      "headings": 3,
+      "flags": [
+        "не лише"
+      ]
+    },
+    {
+      "file": "airplane-food.md",
+      "title": "Чому їжа в літаку смакує інакше?",
+      "category": "human",
+      "characters": 1864,
+      "sources": 2,
+      "figures": 2,
+      "headings": 3,
+      "flags": [
+        "не лише"
+      ]
+    },
+    {
+      "file": "airplane-windows.md",
+      "title": "Чому в літаках заокруглені вікна?",
+      "category": "transport",
+      "characters": 1951,
+      "sources": 2,
+      "figures": 2,
+      "headings": 3,
+      "flags": [
+        "не лише",
+        "не просто"
+      ]
+    },
+    {
+      "file": "antifreeze-color.md",
+      "title": "Чи можна обирати антифриз за кольором?",
+      "category": "transport",
+      "characters": 2033,
+      "sources": 2,
+      "figures": 2,
+      "headings": 3,
+      "flags": []
+    },
+    {
+      "file": "barcode.md",
+      "title": "Що зчитує каса зі штрихкоду?",
+      "category": "technology",
+      "characters": 1854,
+      "sources": 2,
+      "figures": 2,
+      "headings": 3,
+      "flags": [
+        "не лише",
+        "не просто",
+        "Отже"
+      ]
+    },
+    {
+      "file": "barnum-effect.md",
+      "title": "Чому загальний опис здається написаним саме про тебе?",
+      "category": "human",
+      "characters": 1918,
+      "sources": 2,
+      "figures": 2,
+      "headings": 3,
+      "flags": []
+    },
+    {
+      "file": "black-hole-observation.md",
+      "title": "Як можна побачити чорну діру?",
+      "category": "science",
+      "characters": 1942,
+      "sources": 2,
+      "figures": 2,
+      "headings": 3,
+      "flags": []
+    },
+    {
+      "file": "bread-fridge.md",
+      "title": "Чому хліб у холодильнику швидше черствіє?",
+      "category": "everyday",
+      "characters": 1973,
+      "sources": 2,
+      "figures": 2,
+      "headings": 3,
+      "flags": [
+        "не просто"
+      ]
+    },
+    {
+      "file": "brown-white-sugar.md",
+      "title": "Чим коричневий цукор відрізняється від білого?",
+      "category": "everyday",
+      "characters": 1879,
+      "sources": 2,
+      "figures": 2,
+      "headings": 3,
+      "flags": [
+        "не лише"
+      ]
+    },
+    {
+      "file": "bubble-wrap-history.md",
+      "title": "Як бульбашкова плівка стала упаковкою?",
+      "category": "history",
+      "characters": 1945,
+      "sources": 2,
+      "figures": 2,
+      "headings": 3,
+      "flags": [
+        "не лише"
+      ]
+    },
+    {
+      "file": "cleopatra-pyramids.md",
+      "title": "Клеопатра й піраміди: наскільки великою є історія Єгипту?",
+      "category": "history",
+      "characters": 1868,
+      "sources": 2,
+      "figures": 2,
+      "headings": 3,
+      "flags": []
+    },
+    {
+      "file": "cocktail-party-effect.md",
+      "title": "Як ми чуємо своє ім’я серед шуму?",
+      "category": "human",
+      "characters": 1882,
+      "sources": 2,
+      "figures": 2,
+      "headings": 3,
+      "flags": []
+    },
+    {
+      "file": "confirmation-bias.md",
+      "title": "Чому ми охочіше помічаємо докази своєї правоти?",
+      "category": "human",
+      "characters": 1969,
+      "sources": 1,
+      "figures": 2,
+      "headings": 3,
+      "flags": [
+        "не лише"
+      ]
+    },
+    {
+      "file": "defrost-meat.md",
+      "title": "Як безпечно розморожувати м’ясо?",
+      "category": "everyday",
+      "characters": 1983,
+      "sources": 2,
+      "figures": 2,
+      "headings": 3,
+      "flags": [
+        "не лише"
+      ]
+    },
+    {
+      "file": "embossed-bank-cards.md",
+      "title": "Навіщо банківським карткам робили випуклі цифри?",
+      "category": "technology",
+      "characters": 1806,
+      "sources": 2,
+      "figures": 2,
+      "headings": 3,
+      "flags": [
+        "Отже",
+        "Насправді",
+        "Справжн"
+      ]
+    },
+    {
+      "file": "escalator-grooves.md",
+      "title": "Навіщо сходинкам ескалатора борозни?",
+      "category": "technology",
+      "characters": 1903,
+      "sources": 2,
+      "figures": 2,
+      "headings": 3,
+      "flags": [
+        "не лише"
+      ]
+    },
+    {
+      "file": "flavor-and-smell.md",
+      "title": "Чому запах є частиною смаку?",
+      "category": "science",
+      "characters": 1863,
+      "sources": 2,
+      "figures": 2,
+      "headings": 3,
+      "flags": []
+    },
+    {
+      "file": "flight-recorder.md",
+      "title": "Чому «чорна скринька» літака помаранчева?",
+      "category": "history",
+      "characters": 1916,
+      "sources": 2,
+      "figures": 2,
+      "headings": 3,
+      "flags": [
+        "не лише"
+      ]
+    },
+    {
+      "file": "food-canning-history.md",
+      "title": "Як консервування змінило зберігання їжі?",
+      "category": "history",
+      "characters": 1954,
+      "sources": 3,
+      "figures": 2,
+      "headings": 3,
+      "flags": [
+        "Це не просто",
+        "не лише",
+        "не просто",
+        "Секрет"
+      ]
+    },
+    {
+      "file": "fuel-nozzle-shutoff.md",
+      "title": "Як заправний пістолет розуміє, що бак повний?",
+      "category": "transport",
+      "characters": 1846,
+      "sources": 3,
+      "figures": 2,
+      "headings": 3,
+      "flags": []
+    },
+    {
+      "file": "great-stink-london.md",
+      "title": "Як Великий сморід змінив Лондон?",
+      "category": "history",
+      "characters": 1982,
+      "sources": 3,
+      "figures": 2,
+      "headings": 3,
+      "flags": []
+    },
+    {
+      "file": "hexagonal-honeycomb.md",
+      "title": "Чому бджолині стільники шестикутні?",
+      "category": "science",
+      "characters": 2030,
+      "sources": 2,
+      "figures": 2,
+      "headings": 3,
+      "flags": [
+        "не просто",
+        "Справжн"
+      ]
+    },
+    {
+      "file": "inattentional-blindness.md",
+      "title": "Як можна не помітити очевидного?",
+      "category": "human",
+      "characters": 1851,
+      "sources": 2,
+      "figures": 2,
+      "headings": 3,
+      "flags": [
+        "не лише",
+        "Секрет"
+      ]
+    },
+    {
+      "file": "instant-coffee.md",
+      "title": "Як роблять розчинну каву?",
+      "category": "everyday",
+      "characters": 1804,
+      "sources": 2,
+      "figures": 2,
+      "headings": 3,
+      "flags": []
+    },
+    {
+      "file": "inverter-air-conditioner.md",
+      "title": "Чим інверторний кондиціонер відрізняється від звичайного?",
+      "category": "technology",
+      "characters": 2074,
+      "sources": 2,
+      "figures": 2,
+      "headings": 3,
+      "flags": [
+        "не лише"
+      ]
+    },
+    {
+      "file": "leaning-tower-pisa.md",
+      "title": "Чому нахилилася Пізанська вежа?",
+      "category": "history",
+      "characters": 1842,
+      "sources": 2,
+      "figures": 2,
+      "headings": 3,
+      "flags": []
+    },
+    {
+      "file": "lifepo4-agm.md",
+      "title": "LiFePO4 та AGM: чим відрізняються акумулятори?",
+      "category": "technology",
+      "characters": 1954,
+      "sources": 2,
+      "figures": 2,
+      "headings": 3,
+      "flags": [
+        "Отже"
+      ]
+    },
+    {
+      "file": "living-soil.md",
+      "title": "Що означає «ґрунт живий»?",
+      "category": "science",
+      "characters": 1921,
+      "sources": 2,
+      "figures": 2,
+      "headings": 3,
+      "flags": [
+        "не лише"
+      ]
+    },
+    {
+      "file": "microwave-heating.md",
+      "title": "Як мікрохвильовка нагріває їжу?",
+      "category": "technology",
+      "characters": 1910,
+      "sources": 2,
+      "figures": 2,
+      "headings": 3,
+      "flags": [
+        "не лише"
+      ]
+    },
+    {
+      "file": "mushrooms.md",
+      "title": "Чи можна мити печериці перед смаженням?",
+      "category": "everyday",
+      "characters": 1974,
+      "sources": 2,
+      "figures": 2,
+      "headings": 3,
+      "flags": [
+        "Отже"
+      ]
+    },
+    {
+      "file": "music-memories.md",
+      "title": "Чому знайома пісня миттєво повертає тебе в минуле?",
+      "category": "human",
+      "characters": 2000,
+      "sources": 5,
+      "figures": 3,
+      "headings": 4,
+      "flags": [
+        "не лише"
+      ]
+    },
+    {
+      "file": "ocean-blue.md",
+      "title": "Чому море синє?",
+      "category": "science",
+      "characters": 1803,
+      "sources": 2,
+      "figures": 2,
+      "headings": 3,
+      "flags": []
+    },
+    {
+      "file": "octane-rating.md",
+      "title": "Що насправді означає октанове число?",
+      "category": "transport",
+      "characters": 1957,
+      "sources": 2,
+      "figures": 2,
+      "headings": 3,
+      "flags": [
+        "не просто"
+      ]
+    },
+    {
+      "file": "octopus-hearts.md",
+      "title": "Чому у восьминога три серця і синя кров?",
+      "category": "science",
+      "characters": 1987,
+      "sources": 4,
+      "figures": 3,
+      "headings": 4,
+      "flags": [
+        "не просто",
+        "Отже"
+      ]
+    },
+    {
+      "file": "orange-carrots.md",
+      "title": "Чому морква помаранчева?",
+      "category": "science",
+      "characters": 1929,
+      "sources": 2,
+      "figures": 2,
+      "headings": 3,
+      "flags": [
+        "не лише"
+      ]
+    },
+    {
+      "file": "overnight-phone-charging.md",
+      "title": "Що відбувається, коли телефон заряджається всю ніч?",
+      "category": "technology",
+      "characters": 1979,
+      "sources": 2,
+      "figures": 2,
+      "headings": 3,
+      "flags": []
+    },
+    {
+      "file": "pareidolia.md",
+      "title": "Чому ми бачимо обличчя у випадкових речах?",
+      "category": "human",
+      "characters": 1951,
+      "sources": 1,
+      "figures": 2,
+      "headings": 3,
+      "flags": [
+        "Справжн"
+      ]
+    },
+    {
+      "file": "penicillin-discovery.md",
+      "title": "Як відкрили пеніцилін?",
+      "category": "history",
+      "characters": 2017,
+      "sources": 3,
+      "figures": 2,
+      "headings": 3,
+      "flags": [
+        "Справжн"
+      ]
+    },
+    {
+      "file": "pink-salt.md",
+      "title": "Чому гімалайська сіль рожева?",
+      "category": "everyday",
+      "characters": 1936,
+      "sources": 2,
+      "figures": 2,
+      "headings": 3,
+      "flags": [
+        "не лише"
+      ]
+    },
+    {
+      "file": "powerbank-capacity.md",
+      "title": "Чому ємність павербанка не дорівнює заряду телефона?",
+      "category": "technology",
+      "characters": 1919,
+      "sources": 1,
+      "figures": 2,
+      "headings": 3,
+      "flags": []
+    },
+    {
+      "file": "qr-code.md",
+      "title": "Як QR-код знаходить сам себе на зображенні?",
+      "category": "technology",
+      "characters": 1824,
+      "sources": 3,
+      "figures": 2,
+      "headings": 3,
+      "flags": [
+        "не лише"
+      ]
+    },
+    {
+      "file": "qwerty-keyboard.md",
+      "title": "Звідки взялася розкладка QWERTY?",
+      "category": "culture",
+      "characters": 2031,
+      "sources": 2,
+      "figures": 2,
+      "headings": 3,
+      "flags": [
+        "не лише"
+      ]
+    },
+    {
+      "file": "raindrop-falling-speed.md",
+      "title": "Чому краплі дощу не розганяються безкінечно?",
+      "category": "science",
+      "characters": 1940,
+      "sources": 2,
+      "figures": 2,
+      "headings": 3,
+      "flags": [
+        "Отже"
+      ]
+    },
+    {
+      "file": "reboiling-water.md",
+      "title": "Що змінюється, коли воду кип’ятять повторно?",
+      "category": "science",
+      "characters": 1998,
+      "sources": 2,
+      "figures": 2,
+      "headings": 3,
+      "flags": [
+        "Отже"
+      ]
+    },
+    {
+      "file": "recorded-voice.md",
+      "title": "Чому власний голос на записі звучить незвично?",
+      "category": "human",
+      "characters": 1850,
+      "sources": 2,
+      "figures": 2,
+      "headings": 3,
+      "flags": []
+    },
+    {
+      "file": "round-manhole-covers.md",
+      "title": "Чому кришки люків круглі?",
+      "category": "technology",
+      "characters": 1805,
+      "sources": 1,
+      "figures": 2,
+      "headings": 3,
+      "flags": [
+        "Отже"
+      ]
+    },
+    {
+      "file": "seatbelt-locking.md",
+      "title": "Чому ремінь безпеки блокується від різкого руху?",
+      "category": "transport",
+      "characters": 1951,
+      "sources": 2,
+      "figures": 2,
+      "headings": 3,
+      "flags": []
+    },
+    {
+      "file": "soap-cleaning.md",
+      "title": "Як звичайне мило змиває жир?",
+      "category": "everyday",
+      "characters": 1870,
+      "sources": 2,
+      "figures": 2,
+      "headings": 3,
+      "flags": []
+    },
+    {
+      "file": "speed-of-light-limit.md",
+      "title": "Чому швидкість світла є межею?",
+      "category": "science",
+      "characters": 1896,
+      "sources": 2,
+      "figures": 2,
+      "headings": 3,
+      "flags": []
+    },
+    {
+      "file": "spotlight-effect.md",
+      "title": "Чому здається, що всі помітили твою помилку?",
+      "category": "human",
+      "characters": 1862,
+      "sources": 2,
+      "figures": 2,
+      "headings": 3,
+      "flags": [
+        "не просто"
+      ]
+    },
+    {
+      "file": "stonehenge-stones.md",
+      "title": "Як досліджують перевезення каменів Стоунхенджа?",
+      "category": "history",
+      "characters": 1933,
+      "sources": 2,
+      "figures": 2,
+      "headings": 3,
+      "flags": []
+    },
+    {
+      "file": "superglue.md",
+      "title": "Чому суперклей так швидко схоплюється?",
+      "category": "technology",
+      "characters": 1950,
+      "sources": 2,
+      "figures": 2,
+      "headings": 3,
+      "flags": [
+        "не просто"
+      ]
+    },
+    {
+      "file": "survivorship-bias.md",
+      "title": "Що приховують історії успіху?",
+      "category": "human",
+      "characters": 1848,
+      "sources": 1,
+      "figures": 2,
+      "headings": 3,
+      "flags": []
+    },
+    {
+      "file": "tire-pressure.md",
+      "title": "Де шукати правильний тиск у шинах?",
+      "category": "transport",
+      "characters": 1922,
+      "sources": 2,
+      "figures": 2,
+      "headings": 3,
+      "flags": [
+        "не лише"
+      ]
+    },
+    {
+      "file": "viking-helmets.md",
+      "title": "Чи носили вікінги рогаті шоломи?",
+      "category": "history",
+      "characters": 1976,
+      "sources": 2,
+      "figures": 2,
+      "headings": 3,
+      "flags": [
+        "не лише"
+      ]
+    },
+    {
+      "file": "washing-raw-chicken.md",
+      "title": "Чому сиру курку не радять мити?",
+      "category": "everyday",
+      "characters": 1865,
+      "sources": 2,
+      "figures": 2,
+      "headings": 3,
+      "flags": [
+        "не лише"
+      ]
+    },
+    {
+      "file": "water-freezes-expands.md",
+      "title": "Чому вода розширюється, коли замерзає?",
+      "category": "science",
+      "characters": 1923,
+      "sources": 2,
+      "figures": 2,
+      "headings": 3,
+      "flags": []
+    },
+    {
+      "file": "wd40.md",
+      "title": "WD-40: що це насправді і чому він працює?",
+      "category": "technology",
+      "characters": 2086,
+      "sources": 2,
+      "figures": 3,
+      "headings": 4,
+      "flags": [
+        "не лише"
+      ]
+    },
+    {
+      "file": "white-airplanes.md",
+      "title": "Чому пасажирські літаки часто білі?",
+      "category": "transport",
+      "characters": 1950,
+      "sources": 2,
+      "figures": 2,
+      "headings": 3,
+      "flags": [
+        "не лише"
+      ]
+    },
+    {
+      "file": "why-tires-black.md",
+      "title": "Чому автомобільні шини чорні?",
+      "category": "transport",
+      "characters": 1892,
+      "sources": 3,
+      "figures": 2,
+      "headings": 3,
+      "flags": [
+        "не лише",
+        "не просто"
+      ]
+    }
+  ]
+}

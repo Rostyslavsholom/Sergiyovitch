@@ -1,0 +1,430 @@
+{
+  "publishedOn": "2026-12-08",
+  "firstPublicationPreserved": true,
+  "site": "https://assured-coral-deer-16.hostingersite.com",
+  "ownerApproved": true,
+  "approvalInstruction": "Заливай на прод",
+  "revisionManifest": "content-inbox/revisions/2026-12-08/manifest.json",
+  "articles": [
+    {
+      "bundle": "001-wd40",
+      "stableId": "article-wd40",
+      "slug": "wd-40-how-it-works",
+      "characters": 1983,
+      "sha256": "38d93d24b42a54e3d2b7c53d6ec9a82b9c71d216e433dd276d478e8606a69f02"
+    },
+    {
+      "bundle": "002-octopus",
+      "stableId": "article-octopus",
+      "slug": "octopus-three-hearts-blue-blood",
+      "characters": 2327,
+      "sha256": "75a802ac3c6bf1869091d3a0097360fcc588447ccbce6300e391b613ce675617"
+    },
+    {
+      "bundle": "003-music-memory",
+      "stableId": "article-music",
+      "slug": "music-autobiographical-memory",
+      "characters": 2024,
+      "sha256": "a503aa43914af45a8401bb3abdbb0e7f2dc76b5fad71574c7e9ba062dde8765c"
+    },
+    {
+      "bundle": "004-instant-coffee",
+      "stableId": "article-instant-coffee",
+      "slug": "instant-coffee",
+      "characters": 2080,
+      "sha256": "c2f75996da27115fc0a6f4c564de3b0de399101d46510ed906b7d0d0274bd09a"
+    },
+    {
+      "bundle": "005-round-manhole-covers",
+      "stableId": "article-round-manhole-covers",
+      "slug": "round-manhole-covers",
+      "characters": 2047,
+      "sha256": "317f7a4346c568fcdb450aa074c320075071548a25d43c99a4883b9252ff50e5"
+    },
+    {
+      "bundle": "006-escalator-grooves",
+      "stableId": "article-escalator-grooves",
+      "slug": "escalator-grooves",
+      "characters": 2036,
+      "sha256": "6ac7a11de6dabfde6683bfef4af9eedc66090af65fee403339a915630d0ac184"
+    },
+    {
+      "bundle": "007-water-freezes-expands",
+      "stableId": "article-water-freezes-expands",
+      "slug": "water-freezes-expands",
+      "characters": 2033,
+      "sha256": "6dadabcca90156198b664038e12b851b0b4596e963d6cd28170cee80ac62202c"
+    },
+    {
+      "bundle": "008-fuel-nozzle-shutoff",
+      "stableId": "article-fuel-nozzle-shutoff",
+      "slug": "fuel-nozzle-shutoff",
+      "characters": 1988,
+      "sha256": "c0468e79820aa55f418b6c762de0f6390f19af7ee39aa699941b898a3967c3c8"
+    },
+    {
+      "bundle": "009-embossed-bank-cards",
+      "stableId": "article-embossed-bank-cards",
+      "slug": "embossed-bank-cards",
+      "characters": 2068,
+      "sha256": "b1db9213c4fc9e9f0bb571cc46347f4ab7768e335635a7c2ea794ec8b38d17e9"
+    },
+    {
+      "bundle": "010-why-tires-black",
+      "stableId": "article-why-tires-black",
+      "slug": "why-tires-black",
+      "characters": 2126,
+      "sha256": "2610ade51b3b33de19363c9bb28e7735314a363995665ed95b66b2dcb9d5a610"
+    },
+    {
+      "bundle": "011-seatbelt-locking",
+      "stableId": "article-seatbelt-locking",
+      "slug": "seatbelt-locking",
+      "characters": 1998,
+      "sha256": "43528e71a3fb0337d477ebd989456b1b4ca08f374d5e0db8be7067dbefb0cdf7"
+    },
+    {
+      "bundle": "012-ocean-blue",
+      "stableId": "article-ocean-blue",
+      "slug": "ocean-blue",
+      "characters": 1962,
+      "sha256": "b70fbf595f41672676722c0b9eeeed67c64d56805c4bc9c29098ea09b1ee7cf9"
+    },
+    {
+      "bundle": "013-raindrop-falling-speed",
+      "stableId": "article-raindrop-falling-speed",
+      "slug": "raindrop-falling-speed",
+      "characters": 2056,
+      "sha256": "58548e1b1e3f5c50b7022c11cfa612d1c996fa3662d0f474f5743fbbee5ed09c"
+    },
+    {
+      "bundle": "014-orange-carrots",
+      "stableId": "article-orange-carrots",
+      "slug": "orange-carrots",
+      "characters": 2177,
+      "sha256": "6b41836ff3a7fb28ac0d4217926f0e4e4a93618a03ebf04ce77fed7bcdd4d6a1"
+    },
+    {
+      "bundle": "015-leaning-tower-pisa",
+      "stableId": "article-leaning-tower-pisa",
+      "slug": "leaning-tower-pisa",
+      "characters": 2042,
+      "sha256": "347ddb0895b377385b48ed7d9e35c33fe53b54f0b0374847c3019a2ce67b589f"
+    },
+    {
+      "bundle": "016-microwave-heating",
+      "stableId": "article-microwave-heating",
+      "slug": "microwave-heating",
+      "characters": 2155,
+      "sha256": "76e9ee5d1deebc40334357b55d6c695dc49d37a3223556497423cf5529e81a08"
+    },
+    {
+      "bundle": "017-bubble-wrap-history",
+      "stableId": "article-bubble-wrap-history",
+      "slug": "bubble-wrap-history",
+      "characters": 2139,
+      "sha256": "ae303c503146db49718c361ba9285e2566914d9b7e814697b3039887dd382c70"
+    },
+    {
+      "bundle": "018-qr-code",
+      "stableId": "article-qr-code",
+      "slug": "qr-code",
+      "characters": 2102,
+      "sha256": "6690a4cbcfda364d27b4ba9109adaa139599a12f91c53581aeb14e3c57532cd7"
+    },
+    {
+      "bundle": "019-barcode",
+      "stableId": "article-barcode",
+      "slug": "barcode",
+      "characters": 2237,
+      "sha256": "c14cbff3f10aaca28998704b409af57e72a9a1c4155ad0910f010b40fca8fde2"
+    },
+    {
+      "bundle": "020-superglue",
+      "stableId": "article-superglue",
+      "slug": "superglue",
+      "characters": 2022,
+      "sha256": "5fd52ef9e2be00385abc313b7a0f446db76f0912ece75b229f41ade08d92df80"
+    },
+    {
+      "bundle": "021-hexagonal-honeycomb",
+      "stableId": "article-hexagonal-honeycomb",
+      "slug": "hexagonal-honeycomb",
+      "characters": 2083,
+      "sha256": "075d9905d2ace5a1cff3933251b728bc54b7a7080cf77274746138e906ee4bf6"
+    },
+    {
+      "bundle": "022-speed-of-light-limit",
+      "stableId": "article-speed-of-light-limit",
+      "slug": "speed-of-light-limit",
+      "characters": 1964,
+      "sha256": "e8b4314e27d8da02703bec0d2416a9b052e4801cb796b0293f9f17f16d03f45c"
+    },
+    {
+      "bundle": "023-black-hole-observation",
+      "stableId": "article-black-hole-observation",
+      "slug": "black-hole-observation",
+      "characters": 2193,
+      "sha256": "4b295ac3d74923f62a8728e0ab188d4a240fca81fb5bfb9e12fa7cf2630f8b11"
+    },
+    {
+      "bundle": "024-living-soil",
+      "stableId": "article-living-soil",
+      "slug": "living-soil",
+      "characters": 2140,
+      "sha256": "72afa021ffbee0f3db344e9c2a49f9bcbfed06e86ac303a00ee9e534555f47a6"
+    },
+    {
+      "bundle": "025-pareidolia",
+      "stableId": "article-pareidolia",
+      "slug": "pareidolia",
+      "characters": 2209,
+      "sha256": "baadc33ce17dec857d4bebf9fe8991aab8b3ec95dfbf4d914018bde83b82fb14"
+    },
+    {
+      "bundle": "026-inattentional-blindness",
+      "stableId": "article-inattentional-blindness",
+      "slug": "inattentional-blindness",
+      "characters": 2146,
+      "sha256": "e1cf516139cbfa6f2e61a85d98c6abbbb86fba9348a12922ccd659ca5d8e6e7e"
+    },
+    {
+      "bundle": "027-survivorship-bias",
+      "stableId": "article-survivorship-bias",
+      "slug": "survivorship-bias",
+      "characters": 2136,
+      "sha256": "d5a9dbe1192c533ae5342e7489e200383561e250cf44d625dc7aae978a45b077"
+    },
+    {
+      "bundle": "028-barnum-effect",
+      "stableId": "article-barnum-effect",
+      "slug": "barnum-effect",
+      "characters": 2225,
+      "sha256": "3c72746d8ad63bacf02db7044eed8d7d75335347370f75c529569b90f997afed"
+    },
+    {
+      "bundle": "029-spotlight-effect",
+      "stableId": "article-spotlight-effect",
+      "slug": "spotlight-effect",
+      "characters": 2059,
+      "sha256": "1cc7db05a6abdd32b98faa916d427fca94d58520428e41b63f6a66eb9c24fc27"
+    },
+    {
+      "bundle": "030-recorded-voice",
+      "stableId": "article-recorded-voice",
+      "slug": "recorded-voice",
+      "characters": 2123,
+      "sha256": "d571cb56d4d9a76e1f86bc2515a4b81e2a7b8e962e33a5699c93402d03b3a255"
+    },
+    {
+      "bundle": "031-cocktail-party-effect",
+      "stableId": "article-cocktail-party-effect",
+      "slug": "cocktail-party-effect",
+      "characters": 2382,
+      "sha256": "53db89848194a2233c0e4ee106ad76025f5e16bac13f8dd4f1a16cca74a1598f"
+    },
+    {
+      "bundle": "032-confirmation-bias",
+      "stableId": "article-confirmation-bias",
+      "slug": "confirmation-bias",
+      "characters": 1973,
+      "sha256": "0fb04c81ed7b1e6198fed3b7cdaefbc1960c12d9ea3401d45d41a00e1df10801"
+    },
+    {
+      "bundle": "033-qwerty-keyboard",
+      "stableId": "article-qwerty-keyboard",
+      "slug": "qwerty-keyboard",
+      "characters": 2321,
+      "sha256": "da2ab0f31da85b79601dbc36c6c6981ea9c71dacbb0c2af577fa3b8130a8022e"
+    },
+    {
+      "bundle": "034-airplane-windows",
+      "stableId": "article-airplane-windows",
+      "slug": "airplane-windows",
+      "characters": 2046,
+      "sha256": "4e2f802a3fdcbd8881ca443889ed07edeee35c22bd2c29bcf3751b576d8e6daf"
+    },
+    {
+      "bundle": "035-white-airplanes",
+      "stableId": "article-white-airplanes",
+      "slug": "white-airplanes",
+      "characters": 2048,
+      "sha256": "f525c004d3839c6dff57fa2a9609df58246e7d3db9a6b965451b99c2a6fc9454"
+    },
+    {
+      "bundle": "036-airplane-food",
+      "stableId": "article-airplane-food",
+      "slug": "airplane-food",
+      "characters": 2047,
+      "sha256": "22bed6ee8e0b04e76722c92bfb3972585783b511178a1b9efcffa6aecb439aae"
+    },
+    {
+      "bundle": "037-octane-rating",
+      "stableId": "article-octane-rating",
+      "slug": "octane-rating",
+      "characters": 2003,
+      "sha256": "722555116949114c6275dbf3acb651f397307bd6db82ef8591cb5f6d6a9ad09b"
+    },
+    {
+      "bundle": "038-tire-pressure",
+      "stableId": "article-tire-pressure",
+      "slug": "tire-pressure",
+      "characters": 2107,
+      "sha256": "1287d61c8e125905adc85c4e61b85f93a491e567fde0ff48ef905053ea01cd61"
+    },
+    {
+      "bundle": "039-antifreeze-color",
+      "stableId": "article-antifreeze-color",
+      "slug": "antifreeze-color",
+      "characters": 1999,
+      "sha256": "bad4028b387383350bdfa4e0f6619e32e2e6ab658dab37b114e6838928ce74c8"
+    },
+    {
+      "bundle": "040-air-recirculation",
+      "stableId": "article-air-recirculation",
+      "slug": "air-recirculation",
+      "characters": 1990,
+      "sha256": "7075edca4f9761bfa7c0a09109fd704be6c0243a9d55f669c4a735318746f384"
+    },
+    {
+      "bundle": "041-inverter-air-conditioner",
+      "stableId": "article-inverter-air-conditioner",
+      "slug": "inverter-air-conditioner",
+      "characters": 2187,
+      "sha256": "946f859793d450688b96c1bef6080ccf44da5e44ce417ea67e16764341cd0832"
+    },
+    {
+      "bundle": "042-powerbank-capacity",
+      "stableId": "article-powerbank-capacity",
+      "slug": "powerbank-capacity",
+      "characters": 2197,
+      "sha256": "6bc13fcc8739f153f2cefe7537f1df07ffc97b480bc937c4769d4649924f91ce"
+    },
+    {
+      "bundle": "043-overnight-phone-charging",
+      "stableId": "article-overnight-phone-charging",
+      "slug": "overnight-phone-charging",
+      "characters": 2171,
+      "sha256": "1868f9c812080002941b6499da27d5add0a88df3485f1fe214f4a1d4ec625d54"
+    },
+    {
+      "bundle": "044-lifepo4-agm",
+      "stableId": "article-lifepo4-agm",
+      "slug": "lifepo4-agm",
+      "characters": 2459,
+      "sha256": "ec315bbd35174eac3b8997e6bf35b0c9460ccfb5297cd0ed040c2610e313f14b"
+    },
+    {
+      "bundle": "045-flight-recorder",
+      "stableId": "article-flight-recorder",
+      "slug": "flight-recorder",
+      "characters": 2025,
+      "sha256": "b19c81049d2492b0ea5a723b7055a9c4224c16862f86f0541d9d8a3dfed2d4f0"
+    },
+    {
+      "bundle": "046-brown-white-sugar",
+      "stableId": "article-brown-white-sugar",
+      "slug": "brown-white-sugar",
+      "characters": 2138,
+      "sha256": "56ca3b5a9e2c101cf9b2101729e1616949641886fa9c04b570f9f1aba740d5cd"
+    },
+    {
+      "bundle": "047-pink-salt",
+      "stableId": "article-pink-salt",
+      "slug": "pink-salt",
+      "characters": 2100,
+      "sha256": "468ba44fe9d7710199c4aeaafa5731b2e82daf4847a5252755ab46c1f66206b1"
+    },
+    {
+      "bundle": "048-soap-cleaning",
+      "stableId": "article-soap-cleaning",
+      "slug": "soap-cleaning",
+      "characters": 2149,
+      "sha256": "bdd74a2b818b6df03b9d521e1715d565dc3e8c0cfd6549c40c97da4f6b30c56b"
+    },
+    {
+      "bundle": "049-bread-fridge",
+      "stableId": "article-bread-fridge",
+      "slug": "bread-fridge",
+      "characters": 2008,
+      "sha256": "c4ea2fa397628a9fd5a0f52d65913a1d627cdeef5b0f5b30d9f414ec9430808a"
+    },
+    {
+      "bundle": "050-mushrooms",
+      "stableId": "article-mushrooms",
+      "slug": "mushrooms",
+      "characters": 2164,
+      "sha256": "619bc7373c36db8c78c10e0614045eb83b04713074e553cec9564bec8a421f39"
+    },
+    {
+      "bundle": "051-defrost-meat",
+      "stableId": "article-defrost-meat",
+      "slug": "defrost-meat",
+      "characters": 2087,
+      "sha256": "ce67b7570a05f578c42264bd8f97258d276a7fd07640fa1ad1e48e7f89f94d70"
+    },
+    {
+      "bundle": "052-washing-raw-chicken",
+      "stableId": "article-washing-raw-chicken",
+      "slug": "washing-raw-chicken",
+      "characters": 2134,
+      "sha256": "80c20553e6b3ec7e3dfdf1430971465c60bb2585ade8181570ff5968ff770247"
+    },
+    {
+      "bundle": "053-reboiling-water",
+      "stableId": "article-reboiling-water",
+      "slug": "reboiling-water",
+      "characters": 2257,
+      "sha256": "333b62ce2be7c160165c1174315be77584df9158e399c5530e48a2717969aba5"
+    },
+    {
+      "bundle": "054-flavor-and-smell",
+      "stableId": "article-flavor-and-smell",
+      "slug": "flavor-and-smell",
+      "characters": 2232,
+      "sha256": "c8c8448a9f87f7033abca5314ac5c99fd536695519d81744c1ff835347802553"
+    },
+    {
+      "bundle": "055-food-canning-history",
+      "stableId": "article-food-canning-history",
+      "slug": "food-canning-history",
+      "characters": 1938,
+      "sha256": "2f79a4886de25db1c987d0902727b92e1f2bef0c3fd4c5302395f7caeee4e4a8"
+    },
+    {
+      "bundle": "056-viking-helmets",
+      "stableId": "article-viking-helmets",
+      "slug": "viking-helmets",
+      "characters": 2117,
+      "sha256": "89cf175c248543bc1d01f5f2dee4ea2dd8d76ea7ffd4acab7a63187288ce4831"
+    },
+    {
+      "bundle": "057-cleopatra-pyramids",
+      "stableId": "article-cleopatra-pyramids",
+      "slug": "cleopatra-pyramids",
+      "characters": 2077,
+      "sha256": "ca70a6df4ab450df433f70c88cc186716d30ad0ec5c7821c92acebb361deac50"
+    },
+    {
+      "bundle": "058-penicillin-discovery",
+      "stableId": "article-penicillin-discovery",
+      "slug": "penicillin-discovery",
+      "characters": 2067,
+      "sha256": "3df2e51428e7b5b10a83266a75c0da8fc7864f8867f4f58a60803f97c80567c0"
+    },
+    {
+      "bundle": "059-great-stink-london",
+      "stableId": "article-great-stink-london",
+      "slug": "great-stink-london",
+      "characters": 2114,
+      "sha256": "2c666ad1dd56044104730b1ab3caa5f1b30089d629b36b23cffa569ad81fbf61"
+    },
+    {
+      "bundle": "060-stonehenge-stones",
+      "stableId": "article-stonehenge-stones",
+      "slug": "stonehenge-stones",
+      "characters": 2038,
+      "sha256": "1f1c062b9dd997596ec3cb7a6555a680d8767630129e5f175366f45bfa092292"
+    }
+  ]
+}
