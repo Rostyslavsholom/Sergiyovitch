@@ -6,9 +6,9 @@
 
 ## Поточне продовження — 8 грудня 2026
 
-Для погодження нового випуску відкрити `codex/editorial-review-v3`, прочитати docs/editorial-review-v3.md та PROJECT_STATUS.md. У гілці збережені 60 нових редакцій у content-inbox/revisions/2026-12-08/, компактний рейтинг і наочний UI/UX-аудит. Нові рукописи ще не погоджені й не замінюють published-бібліотеку. Не переносити цей випуск у main/Hostinger без фактичного погодження власника.
+Для продовження випуску відкрити `codex/editorial-review-v3`, прочитати docs/editorial-review-v3.md та PROJECT_STATUS.md. У гілці збережені 60 нових редакцій у content-inbox/revisions/2026-12-08/, компактний рейтинг і наочний UI/UX-аудит. Власник погодив публікацію командою «Заливай на прод» 2026-12-08. Усі 60 редакцій перенесені в активні published-пакети та канонічну бібліотеку; для цього випуску merge PR #1 і deployment на чинний Hostinger дозволені. Реліз — content-inbox/releases/2026-12-08.json. Наступні нові зміни автоматично не погоджені.
 
-Окремий перегляд відтворюється командою `node scripts/build-editorial-preview.mjs`; абсолютний STATIC_ROOT записується в work/editorial-v3/preview-path.json. Сервер запускати з цим STATIC_ROOT, окремим тестовим RATINGS_DATABASE_PATH і фактичним APP_ORIGIN. Маршрути /review/ та /review/ui-audit/. У поточній Cloud-задачі сервер працює на 0.0.0.0:3000; точну адресу порталу отримувати зі стану середовища. Команда не публікує чернетки й не змінює production.
+Окремий перегляд відтворюється командою `node scripts/build-editorial-preview.mjs`; абсолютний STATIC_ROOT записується в work/editorial-v3/preview-path.json. Сервер запускати з цим STATIC_ROOT, окремим тестовим RATINGS_DATABASE_PATH і фактичним APP_ORIGIN. Маршрути /review/ та /review/ui-audit/. Для Cloud-перегляду використати 0.0.0.0:3000, перевіривши зайнятість порту; точну адресу порталу отримувати зі стану середовища. Команда не публікує чернетки й не змінює production.
 
 ## Що переноситься
 

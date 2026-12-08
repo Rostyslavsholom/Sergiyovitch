@@ -6,7 +6,7 @@ import {parse} from 'yaml';
 import {articleProse} from '../src/lib/article-prose.ts';
 const root=process.cwd(),revisionRoot=path.join(root,'content-inbox/revisions/2026-12-08');
 const manifest=JSON.parse(await fs.readFile(path.join(revisionRoot,'manifest.json'),'utf8'));
-if(manifest.ownerApprovalPending!==true||manifest.articles.length!==60)throw Error('Expected 60 pending manuscripts');
+if(manifest.articles.length!==60)throw Error('Expected 60 revision manuscripts');
 await fs.mkdir(path.join(root,'work/editorial-v3'),{recursive:true});
 const scratch=await fs.mkdtemp(path.join(root,'work/editorial-site-'));
 for(const name of ['src','public','scripts'])await fs.cp(path.join(root,name),path.join(scratch,name),{recursive:true});
@@ -27,7 +27,7 @@ for(const item of manifest.articles){
  const revised=await fs.readFile(path.join(revisionRoot,item.bundle,'article.md'),'utf8');
  const data=parse(revised.match(/^---\n([\s\S]*?)\n---/)[1]);
  if(data.editorApproved||!data.localPreview||data.status!=='draft')throw Error('Revision must remain a preview draft');
- const target=path.join(root,item.canonicalPath);
+ const target=path.join(root,item.previousPath??item.canonicalPath);
  const before=await fs.readFile(target,'utf8');
  await fs.writeFile(path.join(scratch,item.canonicalPath),revised);
  comparisons.push({...item,before:before.split('\n---\n')[1],after:revised.split('\n---\n')[1]});
