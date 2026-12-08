@@ -1,0 +1,64 @@
+{
+  "passed": true,
+  "heights": [
+    {
+      "width": 360,
+      "theme": "dark",
+      "height": 88.75
+    },
+    {
+      "width": 360,
+      "theme": "light",
+      "height": 88.75
+    },
+    {
+      "width": 390,
+      "theme": "dark",
+      "height": 88.75
+    },
+    {
+      "width": 390,
+      "theme": "light",
+      "height": 88.75
+    },
+    {
+      "width": 768,
+      "theme": "dark",
+      "height": 70
+    },
+    {
+      "width": 768,
+      "theme": "light",
+      "height": 70
+    },
+    {
+      "width": 1440,
+      "theme": "dark",
+      "height": 70
+    },
+    {
+      "width": 1440,
+      "theme": "light",
+      "height": 70
+    }
+  ],
+  "before": 326.015625,
+  "after": 88.75,
+  "reductionPercent": 73,
+  "checks": [
+    "8 viewport/theme combinations",
+    "44px touch targets",
+    "no overflow",
+    "keyboard vote",
+    "edit and reload without duplicate",
+    "two independent cookies",
+    "positive-only compact badges",
+    "support → next → random order",
+    "secondary random CTA",
+    "Pagefind",
+    "7 unique home stories",
+    "API failure/retry",
+    "429 feedback",
+    "no JavaScript errors"
+  ]
+}

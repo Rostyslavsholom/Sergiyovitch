@@ -1,5 +1,5 @@
 ---
-import { Bookmark, Clock, MoveUpRight } from '@lucide/astro';
+import { Bookmark, Clock, MoveUpRight, Star } from '@lucide/astro';
 import GlassCard from './glass/GlassCard.astro';
 import { topicFor } from '../data/topics';
 import { readingMinutes, type Article } from '../lib/articles';
@@ -11,7 +11,7 @@ const data = article.data;
 <GlassCard class={featured ? 'article-card featured-card' : 'article-card'}>
   <a class="card-hitbox" href={`/articles/${data.slug}/`} aria-label={`Читати: ${data.title}`} tabindex="-1" aria-hidden="true"></a>
   <div class="cover-wrap">
-    <span class="rating-badge" data-rating-badge={data.stableId} hidden></span>
+    <span class="rating-badge" data-rating-badge={data.stableId} role="img" hidden><Star size={12} fill="currentColor" aria-hidden="true" /><span data-rating-value></span></span>
     <img src={data.coverImage} srcset={coverSrcset(data)} sizes={featured ? '(max-width: 767px) 100vw, 56vw' : '(max-width: 767px) 100vw, 33vw'} alt={data.coverAlt} width={data.coverWidth ?? 1000} height={data.coverHeight ?? 700} loading={eager ? 'eager' : 'lazy'} fetchpriority={eager ? 'high' : 'auto'} />
   </div>
   <div class="card-copy">
