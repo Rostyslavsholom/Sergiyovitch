@@ -1,0 +1,2208 @@
+{
+  "engine": "4.14.1",
+  "routes": 12,
+  "combinations": 48,
+  "before": [
+    {
+      "route": "/",
+      "width": 390,
+      "theme": "dark",
+      "status": 200,
+      "overflow": false,
+      "h1": 1,
+      "missingAlt": 0,
+      "brokenImages": [],
+      "errors": [],
+      "violations": [],
+      "incomplete": [
+        {
+          "id": "aria-prohibited-attr",
+          "nodes": 2
+        },
+        {
+          "id": "color-contrast",
+          "nodes": 75
+        }
+      ]
+    },
+    {
+      "route": "/articles/",
+      "width": 390,
+      "theme": "dark",
+      "status": 200,
+      "overflow": false,
+      "h1": 1,
+      "missingAlt": 0,
+      "brokenImages": [],
+      "errors": [],
+      "violations": [],
+      "incomplete": [
+        {
+          "id": "aria-prohibited-attr",
+          "nodes": 1
+        },
+        {
+          "id": "color-contrast",
+          "nodes": 42
+        }
+      ]
+    },
+    {
+      "route": "/topics/",
+      "width": 390,
+      "theme": "dark",
+      "status": 200,
+      "overflow": false,
+      "h1": 1,
+      "missingAlt": 0,
+      "brokenImages": [],
+      "errors": [],
+      "violations": [],
+      "incomplete": [
+        {
+          "id": "aria-prohibited-attr",
+          "nodes": 1
+        },
+        {
+          "id": "color-contrast",
+          "nodes": 33
+        }
+      ]
+    },
+    {
+      "route": "/topics/science/",
+      "width": 390,
+      "theme": "dark",
+      "status": 200,
+      "overflow": false,
+      "h1": 1,
+      "missingAlt": 0,
+      "brokenImages": [],
+      "errors": [],
+      "violations": [],
+      "incomplete": [
+        {
+          "id": "aria-prohibited-attr",
+          "nodes": 1
+        },
+        {
+          "id": "color-contrast",
+          "nodes": 39
+        }
+      ]
+    },
+    {
+      "route": "/collections/",
+      "width": 390,
+      "theme": "dark",
+      "status": 200,
+      "overflow": false,
+      "h1": 1,
+      "missingAlt": 0,
+      "brokenImages": [],
+      "errors": [],
+      "violations": [],
+      "incomplete": [
+        {
+          "id": "aria-prohibited-attr",
+          "nodes": 1
+        },
+        {
+          "id": "color-contrast",
+          "nodes": 29
+        }
+      ]
+    },
+    {
+      "route": "/saved/",
+      "width": 390,
+      "theme": "dark",
+      "status": 200,
+      "overflow": false,
+      "h1": 1,
+      "missingAlt": 0,
+      "brokenImages": [],
+      "errors": [],
+      "violations": [],
+      "incomplete": [
+        {
+          "id": "aria-prohibited-attr",
+          "nodes": 1
+        },
+        {
+          "id": "color-contrast",
+          "nodes": 23
+        }
+      ]
+    },
+    {
+      "route": "/search/?q=%D0%B2%D0%BE%D1%81%D1%8C%D0%BC%D0%B8%D0%BD%D1%96%D0%B3",
+      "width": 390,
+      "theme": "dark",
+      "status": 200,
+      "overflow": false,
+      "h1": 1,
+      "missingAlt": 0,
+      "brokenImages": [],
+      "errors": [],
+      "violations": [],
+      "incomplete": [
+        {
+          "id": "aria-prohibited-attr",
+          "nodes": 1
+        },
+        {
+          "id": "color-contrast",
+          "nodes": 24
+        }
+      ]
+    },
+    {
+      "route": "/about/",
+      "width": 390,
+      "theme": "dark",
+      "status": 200,
+      "overflow": false,
+      "h1": 1,
+      "missingAlt": 0,
+      "brokenImages": [],
+      "errors": [],
+      "violations": [],
+      "incomplete": [
+        {
+          "id": "aria-prohibited-attr",
+          "nodes": 2
+        },
+        {
+          "id": "color-contrast",
+          "nodes": 28
+        }
+      ]
+    },
+    {
+      "route": "/support/",
+      "width": 390,
+      "theme": "dark",
+      "status": 200,
+      "overflow": false,
+      "h1": 1,
+      "missingAlt": 0,
+      "brokenImages": [],
+      "errors": [],
+      "violations": [],
+      "incomplete": [
+        {
+          "id": "aria-prohibited-attr",
+          "nodes": 1
+        },
+        {
+          "id": "color-contrast",
+          "nodes": 40
+        }
+      ]
+    },
+    {
+      "route": "/advertising/",
+      "width": 390,
+      "theme": "dark",
+      "status": 200,
+      "overflow": false,
+      "h1": 1,
+      "missingAlt": 0,
+      "brokenImages": [],
+      "errors": [],
+      "violations": [],
+      "incomplete": [
+        {
+          "id": "aria-prohibited-attr",
+          "nodes": 1
+        },
+        {
+          "id": "color-contrast",
+          "nodes": 22
+        }
+      ]
+    },
+    {
+      "route": "/privacy/",
+      "width": 390,
+      "theme": "dark",
+      "status": 200,
+      "overflow": false,
+      "h1": 1,
+      "missingAlt": 0,
+      "brokenImages": [],
+      "errors": [],
+      "violations": [],
+      "incomplete": [
+        {
+          "id": "aria-prohibited-attr",
+          "nodes": 1
+        },
+        {
+          "id": "color-contrast",
+          "nodes": 31
+        }
+      ]
+    },
+    {
+      "route": "/articles/wd-40-how-it-works/",
+      "width": 390,
+      "theme": "dark",
+      "status": 200,
+      "overflow": false,
+      "h1": 1,
+      "missingAlt": 0,
+      "brokenImages": [],
+      "errors": [],
+      "violations": [
+        {
+          "id": "target-size",
+          "impact": "serious",
+          "help": "All touch targets must be 24px large, or leave sufficient space",
+          "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/target-size?application=axeAPI",
+          "nodes": [
+            {
+              "target": [
+                "li:nth-child(1) > a[target=\"_blank\"][rel=\"noopener noreferrer\"]"
+              ],
+              "html": "<a href=\"https://wd40company.com/our-company/our-history/\" target=\"_blank\" rel=\"noopener noreferrer\">WD-40 Company — Our History</a>",
+              "summary": "Fix any of the following:\n  Target has insufficient size (243.4px by 20px, should be at least 24px by 24px)\n  Target has insufficient space to its closest neighbors. Safe clickable space has a diameter of 20px instead of at least 24px."
+            }
+          ]
+        }
+      ],
+      "incomplete": [
+        {
+          "id": "aria-prohibited-attr",
+          "nodes": 1
+        },
+        {
+          "id": "color-contrast",
+          "nodes": 78
+        }
+      ]
+    },
+    {
+      "route": "/",
+      "width": 390,
+      "theme": "light",
+      "status": 200,
+      "overflow": false,
+      "h1": 1,
+      "missingAlt": 0,
+      "brokenImages": [],
+      "errors": [],
+      "violations": [],
+      "incomplete": [
+        {
+          "id": "aria-prohibited-attr",
+          "nodes": 2
+        },
+        {
+          "id": "color-contrast",
+          "nodes": 75
+        }
+      ]
+    },
+    {
+      "route": "/articles/",
+      "width": 390,
+      "theme": "light",
+      "status": 200,
+      "overflow": false,
+      "h1": 1,
+      "missingAlt": 0,
+      "brokenImages": [],
+      "errors": [],
+      "violations": [],
+      "incomplete": [
+        {
+          "id": "aria-prohibited-attr",
+          "nodes": 1
+        },
+        {
+          "id": "color-contrast",
+          "nodes": 42
+        }
+      ]
+    },
+    {
+      "route": "/topics/",
+      "width": 390,
+      "theme": "light",
+      "status": 200,
+      "overflow": false,
+      "h1": 1,
+      "missingAlt": 0,
+      "brokenImages": [],
+      "errors": [],
+      "violations": [],
+      "incomplete": [
+        {
+          "id": "aria-prohibited-attr",
+          "nodes": 1
+        },
+        {
+          "id": "color-contrast",
+          "nodes": 33
+        }
+      ]
+    },
+    {
+      "route": "/topics/science/",
+      "width": 390,
+      "theme": "light",
+      "status": 200,
+      "overflow": false,
+      "h1": 1,
+      "missingAlt": 0,
+      "brokenImages": [],
+      "errors": [],
+      "violations": [],
+      "incomplete": [
+        {
+          "id": "aria-prohibited-attr",
+          "nodes": 1
+        },
+        {
+          "id": "color-contrast",
+          "nodes": 39
+        }
+      ]
+    },
+    {
+      "route": "/collections/",
+      "width": 390,
+      "theme": "light",
+      "status": 200,
+      "overflow": false,
+      "h1": 1,
+      "missingAlt": 0,
+      "brokenImages": [],
+      "errors": [],
+      "violations": [],
+      "incomplete": [
+        {
+          "id": "aria-prohibited-attr",
+          "nodes": 1
+        },
+        {
+          "id": "color-contrast",
+          "nodes": 29
+        }
+      ]
+    },
+    {
+      "route": "/saved/",
+      "width": 390,
+      "theme": "light",
+      "status": 200,
+      "overflow": false,
+      "h1": 1,
+      "missingAlt": 0,
+      "brokenImages": [],
+      "errors": [],
+      "violations": [],
+      "incomplete": [
+        {
+          "id": "aria-prohibited-attr",
+          "nodes": 1
+        },
+        {
+          "id": "color-contrast",
+          "nodes": 23
+        }
+      ]
+    },
+    {
+      "route": "/search/?q=%D0%B2%D0%BE%D1%81%D1%8C%D0%BC%D0%B8%D0%BD%D1%96%D0%B3",
+      "width": 390,
+      "theme": "light",
+      "status": 200,
+      "overflow": false,
+      "h1": 1,
+      "missingAlt": 0,
+      "brokenImages": [],
+      "errors": [],
+      "violations": [],
+      "incomplete": [
+        {
+          "id": "aria-prohibited-attr",
+          "nodes": 1
+        },
+        {
+          "id": "color-contrast",
+          "nodes": 24
+        }
+      ]
+    },
+    {
+      "route": "/about/",
+      "width": 390,
+      "theme": "light",
+      "status": 200,
+      "overflow": false,
+      "h1": 1,
+      "missingAlt": 0,
+      "brokenImages": [],
+      "errors": [],
+      "violations": [],
+      "incomplete": [
+        {
+          "id": "aria-prohibited-attr",
+          "nodes": 2
+        },
+        {
+          "id": "color-contrast",
+          "nodes": 28
+        }
+      ]
+    },
+    {
+      "route": "/support/",
+      "width": 390,
+      "theme": "light",
+      "status": 200,
+      "overflow": false,
+      "h1": 1,
+      "missingAlt": 0,
+      "brokenImages": [],
+      "errors": [],
+      "violations": [],
+      "incomplete": [
+        {
+          "id": "aria-prohibited-attr",
+          "nodes": 1
+        },
+        {
+          "id": "color-contrast",
+          "nodes": 40
+        }
+      ]
+    },
+    {
+      "route": "/advertising/",
+      "width": 390,
+      "theme": "light",
+      "status": 200,
+      "overflow": false,
+      "h1": 1,
+      "missingAlt": 0,
+      "brokenImages": [],
+      "errors": [],
+      "violations": [],
+      "incomplete": [
+        {
+          "id": "aria-prohibited-attr",
+          "nodes": 1
+        },
+        {
+          "id": "color-contrast",
+          "nodes": 22
+        }
+      ]
+    },
+    {
+      "route": "/privacy/",
+      "width": 390,
+      "theme": "light",
+      "status": 200,
+      "overflow": false,
+      "h1": 1,
+      "missingAlt": 0,
+      "brokenImages": [],
+      "errors": [],
+      "violations": [],
+      "incomplete": [
+        {
+          "id": "aria-prohibited-attr",
+          "nodes": 1
+        },
+        {
+          "id": "color-contrast",
+          "nodes": 31
+        }
+      ]
+    },
+    {
+      "route": "/articles/wd-40-how-it-works/",
+      "width": 390,
+      "theme": "light",
+      "status": 200,
+      "overflow": false,
+      "h1": 1,
+      "missingAlt": 0,
+      "brokenImages": [],
+      "errors": [],
+      "violations": [
+        {
+          "id": "target-size",
+          "impact": "serious",
+          "help": "All touch targets must be 24px large, or leave sufficient space",
+          "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/target-size?application=axeAPI",
+          "nodes": [
+            {
+              "target": [
+                "li:nth-child(1) > a[target=\"_blank\"][rel=\"noopener noreferrer\"]"
+              ],
+              "html": "<a href=\"https://wd40company.com/our-company/our-history/\" target=\"_blank\" rel=\"noopener noreferrer\">WD-40 Company — Our History</a>",
+              "summary": "Fix any of the following:\n  Target has insufficient size (243.4px by 20px, should be at least 24px by 24px)\n  Target has insufficient space to its closest neighbors. Safe clickable space has a diameter of 20px instead of at least 24px."
+            }
+          ]
+        }
+      ],
+      "incomplete": [
+        {
+          "id": "aria-prohibited-attr",
+          "nodes": 1
+        },
+        {
+          "id": "color-contrast",
+          "nodes": 78
+        }
+      ]
+    },
+    {
+      "route": "/",
+      "width": 1440,
+      "theme": "dark",
+      "status": 200,
+      "overflow": false,
+      "h1": 1,
+      "missingAlt": 0,
+      "brokenImages": [],
+      "errors": [],
+      "violations": [],
+      "incomplete": [
+        {
+          "id": "aria-prohibited-attr",
+          "nodes": 2
+        },
+        {
+          "id": "color-contrast",
+          "nodes": 78
+        }
+      ]
+    },
+    {
+      "route": "/articles/",
+      "width": 1440,
+      "theme": "dark",
+      "status": 200,
+      "overflow": false,
+      "h1": 1,
+      "missingAlt": 0,
+      "brokenImages": [],
+      "errors": [],
+      "violations": [],
+      "incomplete": [
+        {
+          "id": "aria-prohibited-attr",
+          "nodes": 1
+        },
+        {
+          "id": "color-contrast",
+          "nodes": 45
+        }
+      ]
+    },
+    {
+      "route": "/topics/",
+      "width": 1440,
+      "theme": "dark",
+      "status": 200,
+      "overflow": false,
+      "h1": 1,
+      "missingAlt": 0,
+      "brokenImages": [],
+      "errors": [],
+      "violations": [],
+      "incomplete": [
+        {
+          "id": "aria-prohibited-attr",
+          "nodes": 1
+        },
+        {
+          "id": "color-contrast",
+          "nodes": 36
+        }
+      ]
+    },
+    {
+      "route": "/topics/science/",
+      "width": 1440,
+      "theme": "dark",
+      "status": 200,
+      "overflow": false,
+      "h1": 1,
+      "missingAlt": 0,
+      "brokenImages": [],
+      "errors": [],
+      "violations": [],
+      "incomplete": [
+        {
+          "id": "aria-prohibited-attr",
+          "nodes": 1
+        },
+        {
+          "id": "color-contrast",
+          "nodes": 42
+        }
+      ]
+    },
+    {
+      "route": "/collections/",
+      "width": 1440,
+      "theme": "dark",
+      "status": 200,
+      "overflow": false,
+      "h1": 1,
+      "missingAlt": 0,
+      "brokenImages": [],
+      "errors": [],
+      "violations": [],
+      "incomplete": [
+        {
+          "id": "aria-prohibited-attr",
+          "nodes": 1
+        },
+        {
+          "id": "color-contrast",
+          "nodes": 32
+        }
+      ]
+    },
+    {
+      "route": "/saved/",
+      "width": 1440,
+      "theme": "dark",
+      "status": 200,
+      "overflow": false,
+      "h1": 1,
+      "missingAlt": 0,
+      "brokenImages": [],
+      "errors": [],
+      "violations": [],
+      "incomplete": [
+        {
+          "id": "aria-prohibited-attr",
+          "nodes": 1
+        },
+        {
+          "id": "color-contrast",
+          "nodes": 26
+        }
+      ]
+    },
+    {
+      "route": "/search/?q=%D0%B2%D0%BE%D1%81%D1%8C%D0%BC%D0%B8%D0%BD%D1%96%D0%B3",
+      "width": 1440,
+      "theme": "dark",
+      "status": 200,
+      "overflow": false,
+      "h1": 1,
+      "missingAlt": 0,
+      "brokenImages": [],
+      "errors": [],
+      "violations": [],
+      "incomplete": [
+        {
+          "id": "aria-prohibited-attr",
+          "nodes": 1
+        },
+        {
+          "id": "color-contrast",
+          "nodes": 27
+        }
+      ]
+    },
+    {
+      "route": "/about/",
+      "width": 1440,
+      "theme": "dark",
+      "status": 200,
+      "overflow": false,
+      "h1": 1,
+      "missingAlt": 0,
+      "brokenImages": [],
+      "errors": [],
+      "violations": [],
+      "incomplete": [
+        {
+          "id": "aria-prohibited-attr",
+          "nodes": 2
+        },
+        {
+          "id": "color-contrast",
+          "nodes": 31
+        }
+      ]
+    },
+    {
+      "route": "/support/",
+      "width": 1440,
+      "theme": "dark",
+      "status": 200,
+      "overflow": false,
+      "h1": 1,
+      "missingAlt": 0,
+      "brokenImages": [],
+      "errors": [],
+      "violations": [],
+      "incomplete": [
+        {
+          "id": "aria-prohibited-attr",
+          "nodes": 1
+        },
+        {
+          "id": "color-contrast",
+          "nodes": 43
+        }
+      ]
+    },
+    {
+      "route": "/advertising/",
+      "width": 1440,
+      "theme": "dark",
+      "status": 200,
+      "overflow": false,
+      "h1": 1,
+      "missingAlt": 0,
+      "brokenImages": [],
+      "errors": [],
+      "violations": [],
+      "incomplete": [
+        {
+          "id": "aria-prohibited-attr",
+          "nodes": 1
+        },
+        {
+          "id": "color-contrast",
+          "nodes": 25
+        }
+      ]
+    },
+    {
+      "route": "/privacy/",
+      "width": 1440,
+      "theme": "dark",
+      "status": 200,
+      "overflow": false,
+      "h1": 1,
+      "missingAlt": 0,
+      "brokenImages": [],
+      "errors": [],
+      "violations": [],
+      "incomplete": [
+        {
+          "id": "aria-prohibited-attr",
+          "nodes": 1
+        },
+        {
+          "id": "color-contrast",
+          "nodes": 34
+        }
+      ]
+    },
+    {
+      "route": "/articles/wd-40-how-it-works/",
+      "width": 1440,
+      "theme": "dark",
+      "status": 200,
+      "overflow": false,
+      "h1": 1,
+      "missingAlt": 0,
+      "brokenImages": [],
+      "errors": [],
+      "violations": [
+        {
+          "id": "target-size",
+          "impact": "serious",
+          "help": "All touch targets must be 24px large, or leave sufficient space",
+          "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/target-size?application=axeAPI",
+          "nodes": [
+            {
+              "target": [
+                "li:nth-child(1) > a[target=\"_blank\"][rel=\"noopener noreferrer\"]"
+              ],
+              "html": "<a href=\"https://wd40company.com/our-company/our-history/\" target=\"_blank\" rel=\"noopener noreferrer\">WD-40 Company — Our History</a>",
+              "summary": "Fix any of the following:\n  Target has insufficient size (243.4px by 20px, should be at least 24px by 24px)\n  Target has insufficient space to its closest neighbors. Safe clickable space has a diameter of 20px instead of at least 24px."
+            },
+            {
+              "target": [
+                "a[href$=\"faqs\"]"
+              ],
+              "html": "<a href=\"https://wd-40.ua/en/faqs\" target=\"_blank\" rel=\"noopener noreferrer\">WD-40 — Frequently Asked Questions</a>",
+              "summary": "Fix any of the following:\n  Target has insufficient size (292.5px by 20px, should be at least 24px by 24px)\n  Target has insufficient space to its closest neighbors. Safe clickable space has a diameter of 20px instead of at least 24px."
+            }
+          ]
+        }
+      ],
+      "incomplete": [
+        {
+          "id": "aria-prohibited-attr",
+          "nodes": 1
+        },
+        {
+          "id": "color-contrast",
+          "nodes": 81
+        }
+      ]
+    },
+    {
+      "route": "/",
+      "width": 1440,
+      "theme": "light",
+      "status": 200,
+      "overflow": false,
+      "h1": 1,
+      "missingAlt": 0,
+      "brokenImages": [],
+      "errors": [],
+      "violations": [],
+      "incomplete": [
+        {
+          "id": "aria-prohibited-attr",
+          "nodes": 2
+        },
+        {
+          "id": "color-contrast",
+          "nodes": 78
+        }
+      ]
+    },
+    {
+      "route": "/articles/",
+      "width": 1440,
+      "theme": "light",
+      "status": 200,
+      "overflow": false,
+      "h1": 1,
+      "missingAlt": 0,
+      "brokenImages": [],
+      "errors": [],
+      "violations": [],
+      "incomplete": [
+        {
+          "id": "aria-prohibited-attr",
+          "nodes": 1
+        },
+        {
+          "id": "color-contrast",
+          "nodes": 45
+        }
+      ]
+    },
+    {
+      "route": "/topics/",
+      "width": 1440,
+      "theme": "light",
+      "status": 200,
+      "overflow": false,
+      "h1": 1,
+      "missingAlt": 0,
+      "brokenImages": [],
+      "errors": [],
+      "violations": [],
+      "incomplete": [
+        {
+          "id": "aria-prohibited-attr",
+          "nodes": 1
+        },
+        {
+          "id": "color-contrast",
+          "nodes": 36
+        }
+      ]
+    },
+    {
+      "route": "/topics/science/",
+      "width": 1440,
+      "theme": "light",
+      "status": 200,
+      "overflow": false,
+      "h1": 1,
+      "missingAlt": 0,
+      "brokenImages": [],
+      "errors": [],
+      "violations": [],
+      "incomplete": [
+        {
+          "id": "aria-prohibited-attr",
+          "nodes": 1
+        },
+        {
+          "id": "color-contrast",
+          "nodes": 42
+        }
+      ]
+    },
+    {
+      "route": "/collections/",
+      "width": 1440,
+      "theme": "light",
+      "status": 200,
+      "overflow": false,
+      "h1": 1,
+      "missingAlt": 0,
+      "brokenImages": [],
+      "errors": [],
+      "violations": [],
+      "incomplete": [
+        {
+          "id": "aria-prohibited-attr",
+          "nodes": 1
+        },
+        {
+          "id": "color-contrast",
+          "nodes": 32
+        }
+      ]
+    },
+    {
+      "route": "/saved/",
+      "width": 1440,
+      "theme": "light",
+      "status": 200,
+      "overflow": false,
+      "h1": 1,
+      "missingAlt": 0,
+      "brokenImages": [],
+      "errors": [],
+      "violations": [],
+      "incomplete": [
+        {
+          "id": "aria-prohibited-attr",
+          "nodes": 1
+        },
+        {
+          "id": "color-contrast",
+          "nodes": 26
+        }
+      ]
+    },
+    {
+      "route": "/search/?q=%D0%B2%D0%BE%D1%81%D1%8C%D0%BC%D0%B8%D0%BD%D1%96%D0%B3",
+      "width": 1440,
+      "theme": "light",
+      "status": 200,
+      "overflow": false,
+      "h1": 1,
+      "missingAlt": 0,
+      "brokenImages": [],
+      "errors": [],
+      "violations": [],
+      "incomplete": [
+        {
+          "id": "aria-prohibited-attr",
+          "nodes": 1
+        },
+        {
+          "id": "color-contrast",
+          "nodes": 27
+        }
+      ]
+    },
+    {
+      "route": "/about/",
+      "width": 1440,
+      "theme": "light",
+      "status": 200,
+      "overflow": false,
+      "h1": 1,
+      "missingAlt": 0,
+      "brokenImages": [],
+      "errors": [],
+      "violations": [],
+      "incomplete": [
+        {
+          "id": "aria-prohibited-attr",
+          "nodes": 2
+        },
+        {
+          "id": "color-contrast",
+          "nodes": 31
+        }
+      ]
+    },
+    {
+      "route": "/support/",
+      "width": 1440,
+      "theme": "light",
+      "status": 200,
+      "overflow": false,
+      "h1": 1,
+      "missingAlt": 0,
+      "brokenImages": [],
+      "errors": [],
+      "violations": [],
+      "incomplete": [
+        {
+          "id": "aria-prohibited-attr",
+          "nodes": 1
+        },
+        {
+          "id": "color-contrast",
+          "nodes": 43
+        }
+      ]
+    },
+    {
+      "route": "/advertising/",
+      "width": 1440,
+      "theme": "light",
+      "status": 200,
+      "overflow": false,
+      "h1": 1,
+      "missingAlt": 0,
+      "brokenImages": [],
+      "errors": [],
+      "violations": [],
+      "incomplete": [
+        {
+          "id": "aria-prohibited-attr",
+          "nodes": 1
+        },
+        {
+          "id": "color-contrast",
+          "nodes": 25
+        }
+      ]
+    },
+    {
+      "route": "/privacy/",
+      "width": 1440,
+      "theme": "light",
+      "status": 200,
+      "overflow": false,
+      "h1": 1,
+      "missingAlt": 0,
+      "brokenImages": [],
+      "errors": [],
+      "violations": [],
+      "incomplete": [
+        {
+          "id": "aria-prohibited-attr",
+          "nodes": 1
+        },
+        {
+          "id": "color-contrast",
+          "nodes": 34
+        }
+      ]
+    },
+    {
+      "route": "/articles/wd-40-how-it-works/",
+      "width": 1440,
+      "theme": "light",
+      "status": 200,
+      "overflow": false,
+      "h1": 1,
+      "missingAlt": 0,
+      "brokenImages": [],
+      "errors": [],
+      "violations": [
+        {
+          "id": "target-size",
+          "impact": "serious",
+          "help": "All touch targets must be 24px large, or leave sufficient space",
+          "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/target-size?application=axeAPI",
+          "nodes": [
+            {
+              "target": [
+                "li:nth-child(1) > a[target=\"_blank\"][rel=\"noopener noreferrer\"]"
+              ],
+              "html": "<a href=\"https://wd40company.com/our-company/our-history/\" target=\"_blank\" rel=\"noopener noreferrer\">WD-40 Company — Our History</a>",
+              "summary": "Fix any of the following:\n  Target has insufficient size (243.4px by 20px, should be at least 24px by 24px)\n  Target has insufficient space to its closest neighbors. Safe clickable space has a diameter of 20px instead of at least 24px."
+            },
+            {
+              "target": [
+                "a[href$=\"faqs\"]"
+              ],
+              "html": "<a href=\"https://wd-40.ua/en/faqs\" target=\"_blank\" rel=\"noopener noreferrer\">WD-40 — Frequently Asked Questions</a>",
+              "summary": "Fix any of the following:\n  Target has insufficient size (292.5px by 20px, should be at least 24px by 24px)\n  Target has insufficient space to its closest neighbors. Safe clickable space has a diameter of 20px instead of at least 24px."
+            }
+          ]
+        }
+      ],
+      "incomplete": [
+        {
+          "id": "aria-prohibited-attr",
+          "nodes": 1
+        },
+        {
+          "id": "color-contrast",
+          "nodes": 81
+        }
+      ]
+    }
+  ],
+  "sourceLinkFix": "28px minimum target height, block padding, 8px between list items",
+  "after": [
+    {
+      "route": "/",
+      "width": 390,
+      "theme": "dark",
+      "status": 200,
+      "overflow": false,
+      "h1": 1,
+      "missingAlt": 0,
+      "brokenImages": [],
+      "errors": [],
+      "violations": [],
+      "incomplete": [
+        {
+          "id": "aria-prohibited-attr",
+          "nodes": 2
+        },
+        {
+          "id": "color-contrast",
+          "nodes": 84
+        }
+      ]
+    },
+    {
+      "route": "/articles/",
+      "width": 390,
+      "theme": "dark",
+      "status": 200,
+      "overflow": false,
+      "h1": 1,
+      "missingAlt": 0,
+      "brokenImages": [],
+      "errors": [],
+      "violations": [],
+      "incomplete": [
+        {
+          "id": "aria-prohibited-attr",
+          "nodes": 1
+        },
+        {
+          "id": "color-contrast",
+          "nodes": 49
+        }
+      ]
+    },
+    {
+      "route": "/topics/",
+      "width": 390,
+      "theme": "dark",
+      "status": 200,
+      "overflow": false,
+      "h1": 1,
+      "missingAlt": 0,
+      "brokenImages": [],
+      "errors": [],
+      "violations": [],
+      "incomplete": [
+        {
+          "id": "aria-prohibited-attr",
+          "nodes": 1
+        },
+        {
+          "id": "color-contrast",
+          "nodes": 34
+        }
+      ]
+    },
+    {
+      "route": "/topics/science/",
+      "width": 390,
+      "theme": "dark",
+      "status": 200,
+      "overflow": false,
+      "h1": 1,
+      "missingAlt": 0,
+      "brokenImages": [],
+      "errors": [],
+      "violations": [],
+      "incomplete": [
+        {
+          "id": "aria-prohibited-attr",
+          "nodes": 1
+        },
+        {
+          "id": "color-contrast",
+          "nodes": 46
+        }
+      ]
+    },
+    {
+      "route": "/collections/",
+      "width": 390,
+      "theme": "dark",
+      "status": 200,
+      "overflow": false,
+      "h1": 1,
+      "missingAlt": 0,
+      "brokenImages": [],
+      "errors": [],
+      "violations": [],
+      "incomplete": [
+        {
+          "id": "aria-prohibited-attr",
+          "nodes": 1
+        },
+        {
+          "id": "color-contrast",
+          "nodes": 30
+        }
+      ]
+    },
+    {
+      "route": "/saved/",
+      "width": 390,
+      "theme": "dark",
+      "status": 200,
+      "overflow": false,
+      "h1": 1,
+      "missingAlt": 0,
+      "brokenImages": [],
+      "errors": [],
+      "violations": [],
+      "incomplete": [
+        {
+          "id": "aria-prohibited-attr",
+          "nodes": 1
+        },
+        {
+          "id": "color-contrast",
+          "nodes": 24
+        }
+      ]
+    },
+    {
+      "route": "/search/?q=%D0%B2%D0%BE%D1%81%D1%8C%D0%BC%D0%B8%D0%BD%D1%96%D0%B3",
+      "width": 390,
+      "theme": "dark",
+      "status": 200,
+      "overflow": false,
+      "h1": 1,
+      "missingAlt": 0,
+      "brokenImages": [],
+      "errors": [],
+      "violations": [],
+      "incomplete": [
+        {
+          "id": "aria-prohibited-attr",
+          "nodes": 1
+        },
+        {
+          "id": "color-contrast",
+          "nodes": 25
+        }
+      ]
+    },
+    {
+      "route": "/about/",
+      "width": 390,
+      "theme": "dark",
+      "status": 200,
+      "overflow": false,
+      "h1": 1,
+      "missingAlt": 0,
+      "brokenImages": [],
+      "errors": [],
+      "violations": [],
+      "incomplete": [
+        {
+          "id": "aria-prohibited-attr",
+          "nodes": 2
+        },
+        {
+          "id": "color-contrast",
+          "nodes": 29
+        }
+      ]
+    },
+    {
+      "route": "/support/",
+      "width": 390,
+      "theme": "dark",
+      "status": 200,
+      "overflow": false,
+      "h1": 1,
+      "missingAlt": 0,
+      "brokenImages": [],
+      "errors": [],
+      "violations": [],
+      "incomplete": [
+        {
+          "id": "aria-prohibited-attr",
+          "nodes": 1
+        },
+        {
+          "id": "color-contrast",
+          "nodes": 41
+        }
+      ]
+    },
+    {
+      "route": "/advertising/",
+      "width": 390,
+      "theme": "dark",
+      "status": 200,
+      "overflow": false,
+      "h1": 1,
+      "missingAlt": 0,
+      "brokenImages": [],
+      "errors": [],
+      "violations": [],
+      "incomplete": [
+        {
+          "id": "aria-prohibited-attr",
+          "nodes": 1
+        },
+        {
+          "id": "color-contrast",
+          "nodes": 23
+        }
+      ]
+    },
+    {
+      "route": "/privacy/",
+      "width": 390,
+      "theme": "dark",
+      "status": 200,
+      "overflow": false,
+      "h1": 1,
+      "missingAlt": 0,
+      "brokenImages": [],
+      "errors": [],
+      "violations": [],
+      "incomplete": [
+        {
+          "id": "aria-prohibited-attr",
+          "nodes": 1
+        },
+        {
+          "id": "color-contrast",
+          "nodes": 32
+        }
+      ]
+    },
+    {
+      "route": "/articles/wd-40-how-it-works/",
+      "width": 390,
+      "theme": "dark",
+      "status": 200,
+      "overflow": false,
+      "h1": 1,
+      "missingAlt": 0,
+      "brokenImages": [],
+      "errors": [],
+      "violations": [],
+      "incomplete": [
+        {
+          "id": "aria-prohibited-attr",
+          "nodes": 1
+        },
+        {
+          "id": "color-contrast",
+          "nodes": 75
+        }
+      ]
+    },
+    {
+      "route": "/",
+      "width": 390,
+      "theme": "light",
+      "status": 200,
+      "overflow": false,
+      "h1": 1,
+      "missingAlt": 0,
+      "brokenImages": [],
+      "errors": [],
+      "violations": [],
+      "incomplete": [
+        {
+          "id": "aria-prohibited-attr",
+          "nodes": 2
+        },
+        {
+          "id": "color-contrast",
+          "nodes": 84
+        }
+      ]
+    },
+    {
+      "route": "/articles/",
+      "width": 390,
+      "theme": "light",
+      "status": 200,
+      "overflow": false,
+      "h1": 1,
+      "missingAlt": 0,
+      "brokenImages": [],
+      "errors": [],
+      "violations": [],
+      "incomplete": [
+        {
+          "id": "aria-prohibited-attr",
+          "nodes": 1
+        },
+        {
+          "id": "color-contrast",
+          "nodes": 49
+        }
+      ]
+    },
+    {
+      "route": "/topics/",
+      "width": 390,
+      "theme": "light",
+      "status": 200,
+      "overflow": false,
+      "h1": 1,
+      "missingAlt": 0,
+      "brokenImages": [],
+      "errors": [],
+      "violations": [],
+      "incomplete": [
+        {
+          "id": "aria-prohibited-attr",
+          "nodes": 1
+        },
+        {
+          "id": "color-contrast",
+          "nodes": 34
+        }
+      ]
+    },
+    {
+      "route": "/topics/science/",
+      "width": 390,
+      "theme": "light",
+      "status": 200,
+      "overflow": false,
+      "h1": 1,
+      "missingAlt": 0,
+      "brokenImages": [],
+      "errors": [],
+      "violations": [],
+      "incomplete": [
+        {
+          "id": "aria-prohibited-attr",
+          "nodes": 1
+        },
+        {
+          "id": "color-contrast",
+          "nodes": 46
+        }
+      ]
+    },
+    {
+      "route": "/collections/",
+      "width": 390,
+      "theme": "light",
+      "status": 200,
+      "overflow": false,
+      "h1": 1,
+      "missingAlt": 0,
+      "brokenImages": [],
+      "errors": [],
+      "violations": [],
+      "incomplete": [
+        {
+          "id": "aria-prohibited-attr",
+          "nodes": 1
+        },
+        {
+          "id": "color-contrast",
+          "nodes": 30
+        }
+      ]
+    },
+    {
+      "route": "/saved/",
+      "width": 390,
+      "theme": "light",
+      "status": 200,
+      "overflow": false,
+      "h1": 1,
+      "missingAlt": 0,
+      "brokenImages": [],
+      "errors": [],
+      "violations": [],
+      "incomplete": [
+        {
+          "id": "aria-prohibited-attr",
+          "nodes": 1
+        },
+        {
+          "id": "color-contrast",
+          "nodes": 24
+        }
+      ]
+    },
+    {
+      "route": "/search/?q=%D0%B2%D0%BE%D1%81%D1%8C%D0%BC%D0%B8%D0%BD%D1%96%D0%B3",
+      "width": 390,
+      "theme": "light",
+      "status": 200,
+      "overflow": false,
+      "h1": 1,
+      "missingAlt": 0,
+      "brokenImages": [],
+      "errors": [],
+      "violations": [],
+      "incomplete": [
+        {
+          "id": "aria-prohibited-attr",
+          "nodes": 1
+        },
+        {
+          "id": "color-contrast",
+          "nodes": 25
+        }
+      ]
+    },
+    {
+      "route": "/about/",
+      "width": 390,
+      "theme": "light",
+      "status": 200,
+      "overflow": false,
+      "h1": 1,
+      "missingAlt": 0,
+      "brokenImages": [],
+      "errors": [],
+      "violations": [],
+      "incomplete": [
+        {
+          "id": "aria-prohibited-attr",
+          "nodes": 2
+        },
+        {
+          "id": "color-contrast",
+          "nodes": 29
+        }
+      ]
+    },
+    {
+      "route": "/support/",
+      "width": 390,
+      "theme": "light",
+      "status": 200,
+      "overflow": false,
+      "h1": 1,
+      "missingAlt": 0,
+      "brokenImages": [],
+      "errors": [],
+      "violations": [],
+      "incomplete": [
+        {
+          "id": "aria-prohibited-attr",
+          "nodes": 1
+        },
+        {
+          "id": "color-contrast",
+          "nodes": 41
+        }
+      ]
+    },
+    {
+      "route": "/advertising/",
+      "width": 390,
+      "theme": "light",
+      "status": 200,
+      "overflow": false,
+      "h1": 1,
+      "missingAlt": 0,
+      "brokenImages": [],
+      "errors": [],
+      "violations": [],
+      "incomplete": [
+        {
+          "id": "aria-prohibited-attr",
+          "nodes": 1
+        },
+        {
+          "id": "color-contrast",
+          "nodes": 23
+        }
+      ]
+    },
+    {
+      "route": "/privacy/",
+      "width": 390,
+      "theme": "light",
+      "status": 200,
+      "overflow": false,
+      "h1": 1,
+      "missingAlt": 0,
+      "brokenImages": [],
+      "errors": [],
+      "violations": [],
+      "incomplete": [
+        {
+          "id": "aria-prohibited-attr",
+          "nodes": 1
+        },
+        {
+          "id": "color-contrast",
+          "nodes": 32
+        }
+      ]
+    },
+    {
+      "route": "/articles/wd-40-how-it-works/",
+      "width": 390,
+      "theme": "light",
+      "status": 200,
+      "overflow": false,
+      "h1": 1,
+      "missingAlt": 0,
+      "brokenImages": [],
+      "errors": [],
+      "violations": [],
+      "incomplete": [
+        {
+          "id": "aria-prohibited-attr",
+          "nodes": 1
+        },
+        {
+          "id": "color-contrast",
+          "nodes": 75
+        }
+      ]
+    },
+    {
+      "route": "/",
+      "width": 1440,
+      "theme": "dark",
+      "status": 200,
+      "overflow": false,
+      "h1": 1,
+      "missingAlt": 0,
+      "brokenImages": [],
+      "errors": [],
+      "violations": [],
+      "incomplete": [
+        {
+          "id": "aria-prohibited-attr",
+          "nodes": 2
+        },
+        {
+          "id": "color-contrast",
+          "nodes": 87
+        }
+      ]
+    },
+    {
+      "route": "/articles/",
+      "width": 1440,
+      "theme": "dark",
+      "status": 200,
+      "overflow": false,
+      "h1": 1,
+      "missingAlt": 0,
+      "brokenImages": [],
+      "errors": [],
+      "violations": [],
+      "incomplete": [
+        {
+          "id": "aria-prohibited-attr",
+          "nodes": 1
+        },
+        {
+          "id": "color-contrast",
+          "nodes": 52
+        }
+      ]
+    },
+    {
+      "route": "/topics/",
+      "width": 1440,
+      "theme": "dark",
+      "status": 200,
+      "overflow": false,
+      "h1": 1,
+      "missingAlt": 0,
+      "brokenImages": [],
+      "errors": [],
+      "violations": [],
+      "incomplete": [
+        {
+          "id": "aria-prohibited-attr",
+          "nodes": 1
+        },
+        {
+          "id": "color-contrast",
+          "nodes": 37
+        }
+      ]
+    },
+    {
+      "route": "/topics/science/",
+      "width": 1440,
+      "theme": "dark",
+      "status": 200,
+      "overflow": false,
+      "h1": 1,
+      "missingAlt": 0,
+      "brokenImages": [],
+      "errors": [],
+      "violations": [],
+      "incomplete": [
+        {
+          "id": "aria-prohibited-attr",
+          "nodes": 1
+        },
+        {
+          "id": "color-contrast",
+          "nodes": 49
+        }
+      ]
+    },
+    {
+      "route": "/collections/",
+      "width": 1440,
+      "theme": "dark",
+      "status": 200,
+      "overflow": false,
+      "h1": 1,
+      "missingAlt": 0,
+      "brokenImages": [],
+      "errors": [],
+      "violations": [],
+      "incomplete": [
+        {
+          "id": "aria-prohibited-attr",
+          "nodes": 1
+        },
+        {
+          "id": "color-contrast",
+          "nodes": 33
+        }
+      ]
+    },
+    {
+      "route": "/saved/",
+      "width": 1440,
+      "theme": "dark",
+      "status": 200,
+      "overflow": false,
+      "h1": 1,
+      "missingAlt": 0,
+      "brokenImages": [],
+      "errors": [],
+      "violations": [],
+      "incomplete": [
+        {
+          "id": "aria-prohibited-attr",
+          "nodes": 1
+        },
+        {
+          "id": "color-contrast",
+          "nodes": 27
+        }
+      ]
+    },
+    {
+      "route": "/search/?q=%D0%B2%D0%BE%D1%81%D1%8C%D0%BC%D0%B8%D0%BD%D1%96%D0%B3",
+      "width": 1440,
+      "theme": "dark",
+      "status": 200,
+      "overflow": false,
+      "h1": 1,
+      "missingAlt": 0,
+      "brokenImages": [],
+      "errors": [],
+      "violations": [],
+      "incomplete": [
+        {
+          "id": "aria-prohibited-attr",
+          "nodes": 1
+        },
+        {
+          "id": "color-contrast",
+          "nodes": 28
+        }
+      ]
+    },
+    {
+      "route": "/about/",
+      "width": 1440,
+      "theme": "dark",
+      "status": 200,
+      "overflow": false,
+      "h1": 1,
+      "missingAlt": 0,
+      "brokenImages": [],
+      "errors": [],
+      "violations": [],
+      "incomplete": [
+        {
+          "id": "aria-prohibited-attr",
+          "nodes": 2
+        },
+        {
+          "id": "color-contrast",
+          "nodes": 32
+        }
+      ]
+    },
+    {
+      "route": "/support/",
+      "width": 1440,
+      "theme": "dark",
+      "status": 200,
+      "overflow": false,
+      "h1": 1,
+      "missingAlt": 0,
+      "brokenImages": [],
+      "errors": [],
+      "violations": [],
+      "incomplete": [
+        {
+          "id": "aria-prohibited-attr",
+          "nodes": 1
+        },
+        {
+          "id": "color-contrast",
+          "nodes": 44
+        }
+      ]
+    },
+    {
+      "route": "/advertising/",
+      "width": 1440,
+      "theme": "dark",
+      "status": 200,
+      "overflow": false,
+      "h1": 1,
+      "missingAlt": 0,
+      "brokenImages": [],
+      "errors": [],
+      "violations": [],
+      "incomplete": [
+        {
+          "id": "aria-prohibited-attr",
+          "nodes": 1
+        },
+        {
+          "id": "color-contrast",
+          "nodes": 26
+        }
+      ]
+    },
+    {
+      "route": "/privacy/",
+      "width": 1440,
+      "theme": "dark",
+      "status": 200,
+      "overflow": false,
+      "h1": 1,
+      "missingAlt": 0,
+      "brokenImages": [],
+      "errors": [],
+      "violations": [],
+      "incomplete": [
+        {
+          "id": "aria-prohibited-attr",
+          "nodes": 1
+        },
+        {
+          "id": "color-contrast",
+          "nodes": 35
+        }
+      ]
+    },
+    {
+      "route": "/articles/wd-40-how-it-works/",
+      "width": 1440,
+      "theme": "dark",
+      "status": 200,
+      "overflow": false,
+      "h1": 1,
+      "missingAlt": 0,
+      "brokenImages": [],
+      "errors": [],
+      "violations": [],
+      "incomplete": [
+        {
+          "id": "aria-prohibited-attr",
+          "nodes": 1
+        },
+        {
+          "id": "color-contrast",
+          "nodes": 78
+        }
+      ]
+    },
+    {
+      "route": "/",
+      "width": 1440,
+      "theme": "light",
+      "status": 200,
+      "overflow": false,
+      "h1": 1,
+      "missingAlt": 0,
+      "brokenImages": [],
+      "errors": [],
+      "violations": [],
+      "incomplete": [
+        {
+          "id": "aria-prohibited-attr",
+          "nodes": 2
+        },
+        {
+          "id": "color-contrast",
+          "nodes": 87
+        }
+      ]
+    },
+    {
+      "route": "/articles/",
+      "width": 1440,
+      "theme": "light",
+      "status": 200,
+      "overflow": false,
+      "h1": 1,
+      "missingAlt": 0,
+      "brokenImages": [],
+      "errors": [],
+      "violations": [],
+      "incomplete": [
+        {
+          "id": "aria-prohibited-attr",
+          "nodes": 1
+        },
+        {
+          "id": "color-contrast",
+          "nodes": 52
+        }
+      ]
+    },
+    {
+      "route": "/topics/",
+      "width": 1440,
+      "theme": "light",
+      "status": 200,
+      "overflow": false,
+      "h1": 1,
+      "missingAlt": 0,
+      "brokenImages": [],
+      "errors": [],
+      "violations": [],
+      "incomplete": [
+        {
+          "id": "aria-prohibited-attr",
+          "nodes": 1
+        },
+        {
+          "id": "color-contrast",
+          "nodes": 37
+        }
+      ]
+    },
+    {
+      "route": "/topics/science/",
+      "width": 1440,
+      "theme": "light",
+      "status": 200,
+      "overflow": false,
+      "h1": 1,
+      "missingAlt": 0,
+      "brokenImages": [],
+      "errors": [],
+      "violations": [],
+      "incomplete": [
+        {
+          "id": "aria-prohibited-attr",
+          "nodes": 1
+        },
+        {
+          "id": "color-contrast",
+          "nodes": 49
+        }
+      ]
+    },
+    {
+      "route": "/collections/",
+      "width": 1440,
+      "theme": "light",
+      "status": 200,
+      "overflow": false,
+      "h1": 1,
+      "missingAlt": 0,
+      "brokenImages": [],
+      "errors": [],
+      "violations": [],
+      "incomplete": [
+        {
+          "id": "aria-prohibited-attr",
+          "nodes": 1
+        },
+        {
+          "id": "color-contrast",
+          "nodes": 33
+        }
+      ]
+    },
+    {
+      "route": "/saved/",
+      "width": 1440,
+      "theme": "light",
+      "status": 200,
+      "overflow": false,
+      "h1": 1,
+      "missingAlt": 0,
+      "brokenImages": [],
+      "errors": [],
+      "violations": [],
+      "incomplete": [
+        {
+          "id": "aria-prohibited-attr",
+          "nodes": 1
+        },
+        {
+          "id": "color-contrast",
+          "nodes": 27
+        }
+      ]
+    },
+    {
+      "route": "/search/?q=%D0%B2%D0%BE%D1%81%D1%8C%D0%BC%D0%B8%D0%BD%D1%96%D0%B3",
+      "width": 1440,
+      "theme": "light",
+      "status": 200,
+      "overflow": false,
+      "h1": 1,
+      "missingAlt": 0,
+      "brokenImages": [],
+      "errors": [],
+      "violations": [],
+      "incomplete": [
+        {
+          "id": "aria-prohibited-attr",
+          "nodes": 1
+        },
+        {
+          "id": "color-contrast",
+          "nodes": 28
+        }
+      ]
+    },
+    {
+      "route": "/about/",
+      "width": 1440,
+      "theme": "light",
+      "status": 200,
+      "overflow": false,
+      "h1": 1,
+      "missingAlt": 0,
+      "brokenImages": [],
+      "errors": [],
+      "violations": [],
+      "incomplete": [
+        {
+          "id": "aria-prohibited-attr",
+          "nodes": 2
+        },
+        {
+          "id": "color-contrast",
+          "nodes": 32
+        }
+      ]
+    },
+    {
+      "route": "/support/",
+      "width": 1440,
+      "theme": "light",
+      "status": 200,
+      "overflow": false,
+      "h1": 1,
+      "missingAlt": 0,
+      "brokenImages": [],
+      "errors": [],
+      "violations": [],
+      "incomplete": [
+        {
+          "id": "aria-prohibited-attr",
+          "nodes": 1
+        },
+        {
+          "id": "color-contrast",
+          "nodes": 44
+        }
+      ]
+    },
+    {
+      "route": "/advertising/",
+      "width": 1440,
+      "theme": "light",
+      "status": 200,
+      "overflow": false,
+      "h1": 1,
+      "missingAlt": 0,
+      "brokenImages": [],
+      "errors": [],
+      "violations": [],
+      "incomplete": [
+        {
+          "id": "aria-prohibited-attr",
+          "nodes": 1
+        },
+        {
+          "id": "color-contrast",
+          "nodes": 26
+        }
+      ]
+    },
+    {
+      "route": "/privacy/",
+      "width": 1440,
+      "theme": "light",
+      "status": 200,
+      "overflow": false,
+      "h1": 1,
+      "missingAlt": 0,
+      "brokenImages": [],
+      "errors": [],
+      "violations": [],
+      "incomplete": [
+        {
+          "id": "aria-prohibited-attr",
+          "nodes": 1
+        },
+        {
+          "id": "color-contrast",
+          "nodes": 35
+        }
+      ]
+    },
+    {
+      "route": "/articles/wd-40-how-it-works/",
+      "width": 1440,
+      "theme": "light",
+      "status": 200,
+      "overflow": false,
+      "h1": 1,
+      "missingAlt": 0,
+      "brokenImages": [],
+      "errors": [],
+      "violations": [],
+      "incomplete": [
+        {
+          "id": "aria-prohibited-attr",
+          "nodes": 1
+        },
+        {
+          "id": "color-contrast",
+          "nodes": 78
+        }
+      ]
+    }
+  ],
+  "checkedOn": "2026-12-08",
+  "afterSummary": {
+    "combinations": 48,
+    "violations": 0,
+    "horizontalOverflows": 0,
+    "javascriptErrors": 0,
+    "contrastNeedsManualReview": true
+  }
+}

@@ -94,6 +94,8 @@
 #reading-progress::-webkit-progress-value { background: var(--accent); }
 #reading-progress::-moz-progress-bar { background: var(--accent); }
 .reader-source a,.prose a { color: var(--accent-light); text-decoration: underline; text-underline-offset: 4px; overflow-wrap: anywhere; }
+.reader-source li + li { margin-top: 8px; }
+.reader-source li a { display: inline-block; min-height: 28px; padding-block: 4px; line-height: 1.5; }
 .article-grid > [data-article-id] { min-width: 0; }
 .article-grid > [data-article-id] .article-card { height: 100%; }
 .desktop-links { gap: 4px; }
