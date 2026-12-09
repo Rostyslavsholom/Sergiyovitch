@@ -1,0 +1,263 @@
+{
+  "version": 1,
+  "verifiedOn": "2026-12-09",
+  "purpose": "Editorial discovery and rights triage; this catalogue does not activate collectors or authorize automatic publication.",
+  "scope": {
+    "newArticles": true,
+    "existing60": "separate-later-phase",
+    "targetMainProseCharacters": 3500,
+    "additionalInternalIllustrations": 3
+  },
+  "sources": [
+    {
+      "id": "frontiers-young-minds",
+      "name": "Frontiers for Young Minds",
+      "home": "https://kids.frontiersin.org/",
+      "topics": [
+        "природа",
+        "мозок",
+        "космос",
+        "наука повсякденного життя"
+      ],
+      "discovery": [
+        {
+          "type": "catalogue",
+          "url": "https://kids.frontiersin.org/articles",
+          "status": "verified-readable"
+        },
+        {
+          "type": "sitemap",
+          "url": "https://kids.frontiersin.org/sitemap.xml",
+          "status": "advertised-in-robots-not-fetched"
+        }
+      ],
+      "reuseMode": "licensed-adaptation-after-item-check",
+      "rights": "У перевіреній статті зазначено CC BY. Для кожного матеріалу зберігати авторів, першоджерело, версію ліцензії та позначення перекладу/адаптації; права на сторонні ілюстрації перевіряти окремо.",
+      "evidence": [
+        "https://kids.frontiersin.org/articles/10.3389/frym.2026.1792620"
+      ],
+      "notes": "Загальна сторінка legal віддала оболонку без тексту умов; не позначена повністю перевіреною. Robots.txt містить sitemap; стабільного RSS під час цієї перевірки не встановлено."
+    },
+    {
+      "id": "nasa",
+      "name": "NASA",
+      "home": "https://www.nasa.gov/",
+      "topics": [
+        "космос",
+        "планети",
+        "спостереження Землі",
+        "технології"
+      ],
+      "discovery": [
+        {
+          "type": "rss",
+          "url": "https://www.nasa.gov/feed/",
+          "status": "verified-xml-with-items"
+        }
+      ],
+      "reuseMode": "original-explainer-from-facts",
+      "rights": "Рекомендовано власний український виклад за першоджерелами. Медіаправила NASA дозволяють інформаційне/редакційне використання за умовами; сторонні роботи, зокрема окремі APOD-зображення, не стають вільними від появи на nasa.gov. Не представляти це як ліцензію на весь сайт або будь-який повний переклад.",
+      "evidence": [
+        "https://www.nasa.gov/nasa-brand-center/images-and-media/"
+      ]
+    },
+    {
+      "id": "plos",
+      "name": "PLOS",
+      "home": "https://journals.plos.org/plosbiology/",
+      "topics": [
+        "тварини",
+        "біологія",
+        "поведінка",
+        "дослідження"
+      ],
+      "discovery": [
+        {
+          "type": "atom",
+          "url": "https://journals.plos.org/plosbiology/feed/atom",
+          "status": "verified-xml-with-items"
+        },
+        {
+          "type": "search-api",
+          "url": "https://api.plos.org/search",
+          "status": "verified-json-query",
+          "exampleQuery": "q=title:(cat AND box)&fl=id,title,abstract,publication_date,journal,article_type&rows=3&wt=json"
+        }
+      ],
+      "reuseMode": "licensed-adaptation-or-original-explainer",
+      "rights": "PLOS застосовує CC BY 4.0 або зіставні/більш дозвільні умови, якщо не зазначено іншого. Дозволені адаптації з атрибуцією; винятки стороннього контенту перевіряти окремо.",
+      "evidence": [
+        "https://journals.plos.org/plosone/s/licenses-and-copyright",
+        "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0223492"
+      ],
+      "notes": "Відбирати зрозумілі читачеві теми; тип публікації й обмеження дослідження зберігати. Дослід із котами у притулку не доводить поведінку всіх домашніх котів."
+    },
+    {
+      "id": "science-in-school",
+      "name": "Science in School",
+      "home": "https://scienceinschool.org/",
+      "topics": [
+        "фізика",
+        "хімія",
+        "біологія",
+        "пояснення явищ"
+      ],
+      "discovery": [
+        {
+          "type": "rss",
+          "url": "https://scienceinschool.org/feed/",
+          "status": "valid-xml-empty-at-check"
+        },
+        {
+          "type": "catalogue",
+          "url": "https://scienceinschool.org/",
+          "status": "manual-selection-proposed"
+        }
+      ],
+      "reuseMode": "per-item-cc-by-or-cc-by-sa",
+      "rights": "Правила описують CC BY і CC BY-SA для текстів із винятками; конкретну ліцензію перевіряти у статті. Умови тексту не поширюються автоматично на фотографії.",
+      "evidence": [
+        "https://scienceinschool.org/copyright/"
+      ],
+      "notes": "RSS на дату перевірки не містив записів; WordPress REST types повернув 401. Це не готовий автоматичний канал поповнення."
+    },
+    {
+      "id": "elife",
+      "name": "eLife",
+      "home": "https://elifesciences.org/",
+      "topics": [
+        "біологія",
+        "нейронаука",
+        "поведінка",
+        "дослідження"
+      ],
+      "discovery": [
+        {
+          "type": "rss",
+          "url": "https://elifesciences.org/rss/recent.xml",
+          "status": "verified-xml-with-items"
+        }
+      ],
+      "reuseMode": "primary-research-context-and-per-item-adaptation",
+      "rights": "У footer eLife зазначено Creative Commons Attribution, крім окремо позначених винятків; для обраної роботи перевірити її ліцензію та версію.",
+      "evidence": [
+        "https://elifesciences.org/about/"
+      ],
+      "notes": "Розрізняти Reviewed Preprint і Version of Record. Старий endpoint /rss/current.xml повернув 404; використовувати перевірений /rss/recent.xml."
+    },
+    {
+      "id": "world-history",
+      "name": "World History Encyclopedia",
+      "home": "https://www.worldhistory.org/",
+      "topics": [
+        "історія",
+        "культура",
+        "історичні предмети"
+      ],
+      "discovery": [
+        {
+          "type": "catalogue",
+          "url": "https://www.worldhistory.org/",
+          "status": "candidate-not-ingestion-tested"
+        }
+      ],
+      "reuseMode": "topic-and-fact-discovery",
+      "rights": "На перевіреній сторінці зазначено CC BY-NC-SA, якщо не вказано іншого. Не включати повні переклади до стандартного пулу CC BY/CC0 для майбутнього монетизованого використання; потрібна окрема перевірка умов або дозвіл.",
+      "evidence": [
+        "https://www.worldhistory.org/static/terms_of_use/"
+      ]
+    },
+    {
+      "id": "wikimedia-commons",
+      "name": "Wikimedia Commons",
+      "home": "https://commons.wikimedia.org/",
+      "topics": [
+        "фотографії",
+        "природа",
+        "історія",
+        "предмети"
+      ],
+      "discovery": [
+        {
+          "type": "file-pages",
+          "url": "https://commons.wikimedia.org/",
+          "status": "per-file-selection-proposed"
+        }
+      ],
+      "reuseMode": "licensed-visual-assets",
+      "rights": "Перевіряти сторінку конкретного файла: автор, джерело, CC BY/CC BY-SA/public domain, версія ліцензії та інші права. Загальна сторінка пошуку не є доказом прав на кожен результат.",
+      "evidence": [
+        "https://commons.wikimedia.org/wiki/Commons:Licensing"
+      ]
+    },
+    {
+      "id": "met-open-access",
+      "name": "The Met Open Access",
+      "home": "https://www.metmuseum.org/hubs/open-access",
+      "topics": [
+        "мистецтво",
+        "історичні предмети",
+        "музейні зображення"
+      ],
+      "discovery": [
+        {
+          "type": "api-documentation",
+          "url": "https://metmuseum.github.io/",
+          "status": "documentation-verified-endpoints-not-called"
+        }
+      ],
+      "reuseMode": "cc0-designated-collection-assets",
+      "rights": "Open Access охоплює зображення суспільного надбання й визначені дані колекції під CC0. Перевіряти isPublicDomain та права конкретного об’єкта; музейні есе не оголошувати автоматично CC0.",
+      "evidence": [
+        "https://www.metmuseum.org/hubs/open-access",
+        "https://metmuseum.github.io/"
+      ]
+    },
+    {
+      "id": "smithsonian-open-access",
+      "name": "Smithsonian Open Access",
+      "home": "https://www.si.edu/openaccess",
+      "topics": [
+        "музейні предмети",
+        "природнича історія",
+        "культура",
+        "авіація"
+      ],
+      "discovery": [
+        {
+          "type": "open-dataset",
+          "url": "https://registry.opendata.aws/smithsonian-open-access/",
+          "status": "registry-verified-bulk-not-downloaded"
+        },
+        {
+          "type": "api-documentation",
+          "url": "https://edan.si.edu/openaccess/docs/",
+          "status": "documentation-reachable-auth-not-configured"
+        }
+      ],
+      "reuseMode": "cc0-designated-collection-assets",
+      "rights": "Використовувати лише ресурси, для яких явно надано CC0. Це не загальна ліцензія на статті Smithsonian Magazine.",
+      "evidence": [
+        "https://registry.opendata.aws/smithsonian-open-access/",
+        "https://raw.githubusercontent.com/Smithsonian/OpenAccess/master/README.md"
+      ],
+      "notes": "FAQ si.edu повернув 403; умови звірено за реєстром відкритого набору й офіційним репозиторієм. За потреби API окремо перевірити умови ключа."
+    },
+    {
+      "id": "conversation",
+      "name": "The Conversation",
+      "home": "https://theconversation.com/",
+      "topics": [
+        "наукові пояснення",
+        "суспільство",
+        "історія"
+      ],
+      "discovery": [],
+      "reuseMode": "topic-discovery-or-explicitly-permitted-translation",
+      "rights": "CC Attribution/No Derivatives: для перекладу офіційні правила вимагають схвалення автора. Для передруку є додаткові умови авторства, зображень і page counter. Не вмикати автоматичні переклади за загальним правилом передруку.",
+      "evidence": [
+        "https://theconversation.com/europe/republishing-guidelines"
+      ]
+    }
+  ]
+}

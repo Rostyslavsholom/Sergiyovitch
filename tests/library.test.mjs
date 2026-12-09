@@ -17,12 +17,12 @@ test('fact-checked drafts can be reviewed locally without claiming owner approva
  assert.throws(()=>articleSchema.parse({...data,status:'published',localPreview:false}));
  assert(!isVisibleArticle({...parsed,factCheckStatus:'pending'},true));
 });
-test('library has 60 different published stories, complete media and reproducible intake',async()=>{
+test('library has 63 different published stories, complete media and reproducible intake',async()=>{
  const manifest=[...JSON.parse(await readFile('content-inbox/pilots.json','utf8')),...JSON.parse(await readFile('content-inbox/library.json','utf8'))];
  const inventory=await articleInventory(process.cwd());
  const visible=inventory.filter(a=>isVisibleArticle(a.data,true));
- assert.equal(manifest.length,60);assert.equal(visible.length,60);
- assert.equal(inventory.filter(a=>isVisibleArticle(a.data,false)).length,60);
+ assert.equal(manifest.length,63);assert.equal(visible.length,63);
+ assert.equal(inventory.filter(a=>isVisibleArticle(a.data,false)).length,63);
  const bodies=new Set();const titles=new Set();let totalWords=0;
  for(const m of manifest){
   const source=await readFile(`content-inbox/${m.bundle}/article.md`);const article=parseArticle(source);
@@ -38,8 +38,8 @@ test('library has 60 different published stories, complete media and reproducibl
   bodies.add(article.body.trim());titles.add(article.data.title);
   const cover=await readFile(`content-inbox/${m.bundle}/cover.webp`);const meta=await sharp(cover).metadata();
   assert.equal(meta.width,1600);assert.equal(meta.height,900);assert.equal(meta.format,'webp');assert(cover.length<300000);
-  assert(article.data.coverAlt.length>25);assert(article.data.assetCredits.find(a=>a.file==='cover.webp')?.generated);
+  assert(article.data.coverAlt.length>25);assert(article.data.assetCredits.find(a=>a.file==='cover.webp')?.rightsApproved);
   const plan=await planImport({bundle:m.bundle,update:true});assert(plan.assets.length>=3);
  }
- assert.equal(bodies.size,60);assert.equal(titles.size,60);assert(totalWords>=6000);
+ assert.equal(bodies.size,63);assert.equal(titles.size,63);assert(totalWords>=6000);
 });

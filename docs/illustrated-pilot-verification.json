@@ -1,0 +1,191 @@
+{
+  "passed": true,
+  "combinations": 12,
+  "pilots": 3,
+  "coverAndIllustrations": 15,
+  "newManuscriptsRemainDraft": true,
+  "search": true,
+  "javascriptErrors": [],
+  "checks": [
+    {
+      "slug": "cats-hiding-boxes",
+      "width": 390,
+      "theme": "dark",
+      "figures": 4,
+      "imagesLoaded": true,
+      "overflow": false,
+      "axe": {
+        "violations": [],
+        "incomplete": [
+          "aria-prohibited-attr",
+          "color-contrast"
+        ]
+      }
+    },
+    {
+      "slug": "hidden-amazon-fires",
+      "width": 390,
+      "theme": "dark",
+      "figures": 4,
+      "imagesLoaded": true,
+      "overflow": false,
+      "axe": {
+        "violations": [],
+        "incomplete": [
+          "aria-prohibited-attr",
+          "color-contrast"
+        ]
+      }
+    },
+    {
+      "slug": "ice-sheet-clues",
+      "width": 390,
+      "theme": "dark",
+      "figures": 4,
+      "imagesLoaded": true,
+      "overflow": false,
+      "axe": {
+        "violations": [],
+        "incomplete": [
+          "aria-prohibited-attr",
+          "color-contrast"
+        ]
+      }
+    },
+    {
+      "slug": "cats-hiding-boxes",
+      "width": 390,
+      "theme": "light",
+      "figures": 4,
+      "imagesLoaded": true,
+      "overflow": false,
+      "axe": {
+        "violations": [],
+        "incomplete": [
+          "aria-prohibited-attr",
+          "color-contrast"
+        ]
+      }
+    },
+    {
+      "slug": "hidden-amazon-fires",
+      "width": 390,
+      "theme": "light",
+      "figures": 4,
+      "imagesLoaded": true,
+      "overflow": false,
+      "axe": {
+        "violations": [],
+        "incomplete": [
+          "aria-prohibited-attr",
+          "color-contrast"
+        ]
+      }
+    },
+    {
+      "slug": "ice-sheet-clues",
+      "width": 390,
+      "theme": "light",
+      "figures": 4,
+      "imagesLoaded": true,
+      "overflow": false,
+      "axe": {
+        "violations": [],
+        "incomplete": [
+          "aria-prohibited-attr",
+          "color-contrast"
+        ]
+      }
+    },
+    {
+      "slug": "cats-hiding-boxes",
+      "width": 1440,
+      "theme": "dark",
+      "figures": 4,
+      "imagesLoaded": true,
+      "overflow": false,
+      "axe": {
+        "violations": [],
+        "incomplete": [
+          "aria-prohibited-attr",
+          "color-contrast"
+        ]
+      }
+    },
+    {
+      "slug": "hidden-amazon-fires",
+      "width": 1440,
+      "theme": "dark",
+      "figures": 4,
+      "imagesLoaded": true,
+      "overflow": false,
+      "axe": {
+        "violations": [],
+        "incomplete": [
+          "aria-prohibited-attr",
+          "color-contrast"
+        ]
+      }
+    },
+    {
+      "slug": "ice-sheet-clues",
+      "width": 1440,
+      "theme": "dark",
+      "figures": 4,
+      "imagesLoaded": true,
+      "overflow": false,
+      "axe": {
+        "violations": [],
+        "incomplete": [
+          "aria-prohibited-attr",
+          "color-contrast"
+        ]
+      }
+    },
+    {
+      "slug": "cats-hiding-boxes",
+      "width": 1440,
+      "theme": "light",
+      "figures": 4,
+      "imagesLoaded": true,
+      "overflow": false,
+      "axe": {
+        "violations": [],
+        "incomplete": [
+          "aria-prohibited-attr",
+          "color-contrast"
+        ]
+      }
+    },
+    {
+      "slug": "hidden-amazon-fires",
+      "width": 1440,
+      "theme": "light",
+      "figures": 4,
+      "imagesLoaded": true,
+      "overflow": false,
+      "axe": {
+        "violations": [],
+        "incomplete": [
+          "aria-prohibited-attr",
+          "color-contrast"
+        ]
+      }
+    },
+    {
+      "slug": "ice-sheet-clues",
+      "width": 1440,
+      "theme": "light",
+      "figures": 4,
+      "imagesLoaded": true,
+      "overflow": false,
+      "axe": {
+        "violations": [],
+        "incomplete": [
+          "aria-prohibited-attr",
+          "color-contrast"
+        ]
+      }
+    }
+  ]
+}

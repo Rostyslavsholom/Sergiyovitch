@@ -1,0 +1,28 @@
+{
+  "preparedOn": "2026-12-09",
+  "mode": "original-ukrainian-explainer-based-on-credited-sources",
+  "sourceAuthors": [
+    "Alexis P. Belko",
+    "Myriam Thériault",
+    "Kerstin Brembach",
+    "Pierre-Olivier Couette",
+    "Patrick Lajeunesse"
+  ],
+  "sources": [
+    {
+      "id": "ice-frontiers",
+      "title": "Belko, Thériault, Brembach, Couette, Lajeunesse — Giant Ice Blankets (2026), CC BY",
+      "url": "https://kids.frontiersin.org/articles/10.3389/frym.2026.1792620"
+    }
+  ],
+  "sourceLicense": "CC BY 4.0 / source-specific CC BY",
+  "changes": "Власна українська структура й виклад; скорочено технічні деталі, додано пояснення та дев’ять власних схем у партії. Цифри й межі висновків збережені.",
+  "allowedChannels": [
+    "web",
+    "app"
+  ],
+  "ownerApprovalPending": false,
+  "assetRightsFile": "images.json",
+  "ownerApproved": true,
+  "approvedOn": "2026-12-09"
+}

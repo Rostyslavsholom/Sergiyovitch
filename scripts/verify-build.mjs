@@ -19,8 +19,8 @@ const inventory = await articleInventory(process.cwd());
 const published = inventory.filter(entry => entry.data.status === 'published');
 const visibleDemo = inventory.filter(entry => isVisibleArticle(entry.data,true));
 const pilots = [...JSON.parse(await readFile('content-inbox/pilots.json','utf8')), ...JSON.parse(await readFile('content-inbox/library.json','utf8'))];
-assert.equal(pilots.length,60);
-assert.equal(visibleDemo.length,60);
+assert.equal(pilots.length,63);
+assert.equal(visibleDemo.length,63);
 assert(!(await readdir('dist')).includes('demo-media'), 'Preview media must not be included in production');
 for (const {bundle,stableId,slug} of pilots) {
   for (const file of await readdir(join('content-inbox',bundle))) {

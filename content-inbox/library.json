@@ -283,5 +283,20 @@
     "bundle": "060-stonehenge-stones",
     "stableId": "article-stonehenge-stones",
     "slug": "stonehenge-stones"
+  },
+  {
+    "bundle": "061-cats-hiding-boxes",
+    "stableId": "article-cats-hiding-boxes",
+    "slug": "cats-hiding-boxes"
+  },
+  {
+    "bundle": "062-hidden-amazon-fires",
+    "stableId": "article-hidden-amazon-fires",
+    "slug": "hidden-amazon-fires"
+  },
+  {
+    "bundle": "063-ice-sheet-clues",
+    "stableId": "article-ice-sheet-clues",
+    "slug": "ice-sheet-clues"
   }
 ]
