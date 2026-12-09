@@ -21,6 +21,8 @@
     "web",
     "app"
   ],
-  "ownerApprovalPending": true,
-  "assetRightsFile": "images.json"
+  "ownerApprovalPending": false,
+  "assetRightsFile": "images.json",
+  "ownerApproved": true,
+  "approvedOn": "2026-12-09"
 }

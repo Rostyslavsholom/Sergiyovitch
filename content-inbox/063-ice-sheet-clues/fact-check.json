@@ -60,5 +60,7 @@
       "status": "verified-against-source"
     }
   ],
-  "ownerApprovalPending": true
+  "ownerApprovalPending": false,
+  "ownerApproved": true,
+  "approvedOn": "2026-12-09"
 }

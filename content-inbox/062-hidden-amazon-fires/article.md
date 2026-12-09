@@ -17,11 +17,11 @@ coverWidth: 1600
 coverHeight: 900
 coverCaption: Landsat 9, 7 жовтня 2026 року; умовні кольори. NASA Earth
   Observatory / Lauren Dauphin, дані USGS. Кадровано.
-status: draft
-localPreview: true
-reviewReady: true
+localPreview: false
+reviewReady: false
+status: published
 factCheckStatus: verified
-editorApproved: false
+editorApproved: true
 sourceReferences:
   - title: Adam Voiland / NASA Earth Observatory — Hunting for Hidden Fires in the
       Amazon
@@ -74,6 +74,7 @@ assetCredits:
     credit: Сергійович знає — власна навчальна схема за джерелами статті.
     rightsApproved: true
     generated: false
+publishedAt: 2026-12-09
 ---
 
 На супутниковому зображенні Амазонії ліс схожий на зелене полотно з прямокутниками вирубок. Десь видно дим, десь лишилися темні сліди горіння. Але пожежа може повзти й під кронами, майже не показуючи себе згори. Відсутність яскравої позначки на карті ще не означає, що під деревами нічого не відбувається.

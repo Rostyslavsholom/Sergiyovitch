@@ -16,11 +16,11 @@ coverWidth: 1600
 coverHeight: 900
 coverCaption: Льодовиковий колодязь на льодовику Райдер, 6 травня 2015 року.
   NASA Earth Observatory / Operation IceBridge. Кадровано.
-status: draft
-localPreview: true
-reviewReady: true
+localPreview: false
+reviewReady: false
+status: published
 factCheckStatus: verified
-editorApproved: false
+editorApproved: true
 sourceReferences:
   - title: Belko, Thériault, Brembach, Couette, Lajeunesse — Giant Ice Blankets
       (2026), CC BY
@@ -69,6 +69,7 @@ assetCredits:
     credit: Сергійович знає — власна навчальна схема за джерелами статті.
     rightsApproved: true
     generated: false
+publishedAt: 2026-12-09
 ---
 
 Корабель проходить над фіордом, а прилад під ним збирає відлуння морського дна. На отриманій карті проступають гряди осаду. На березі дослідники придивляються до валуна, який колись приніс лід. Ці підказки дозволяють вивчати крижаний щит навіть тоді, коли сам він уже давно відступив.

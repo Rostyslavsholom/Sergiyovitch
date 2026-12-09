@@ -15,11 +15,11 @@ coverAlt: Коти лежать у відкритій картонній кор�
 coverWidth: 1600
 coverHeight: 900
 coverCaption: "Ілюстративне фото: FBenjr123 / Wikimedia Commons, CC BY-SA 4.0. Кадровано."
-status: draft
-localPreview: true
-reviewReady: true
+localPreview: false
+reviewReady: false
+status: published
 factCheckStatus: verified
-editorApproved: false
+editorApproved: true
 sourceReferences:
   - title: van der Leij, Selman, Vernooij, Vinke — PLOS ONE (2019), CC BY 4.0
     url: https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0223492
@@ -63,6 +63,7 @@ assetCredits:
     credit: Сергійович знає — власна навчальна схема за джерелами статті.
     rightsApproved: true
     generated: false
+publishedAt: 2026-12-09
 ---
 
 Нова лежанка стоїть поруч, а кіт уже вмостився в коробці від неї. Знайома сцена часто закінчується жартом про дивні котячі смаки. Та в незнайомому місці проста схованка може мати цілком практичне значення: дати тварині змогу самій вирішувати, коли показуватися назовні.
