@@ -1,0 +1,29 @@
+{
+  "preparedOn": "2026-12-09",
+  "mode": "original-ukrainian-explainer-from-verified-facts",
+  "sourceAuthors": [
+    "British Museum, музейний виклад і каталог EA24"
+  ],
+  "sources": [
+    {
+      "title": "British Museum: Everything you ever wanted to know about the Rosetta Stone",
+      "url": "https://www.britishmuseum.org/blog/everything-you-ever-wanted-know-about-rosetta-stone"
+    },
+    {
+      "title": "British Museum, EA24: Rosetta Stone, каталог предмета",
+      "url": "https://www.britishmuseum.org/collection/object/Y_EA24"
+    }
+  ],
+  "textRights": "Original Ukrainian explanation of facts, not a full translation or republication. No blanket reuse licence claimed for source website.",
+  "allowedChannels": [
+    "web",
+    "app"
+  ],
+  "ownerApprovalPending": true,
+  "ownerApproved": false,
+  "assetRightsFile": "images.json",
+  "duplicateReview": {
+    "checkedAgainstPublished": 63,
+    "result": "Читання письма за паралельними написами не повторює хронологію Клеопатри/пірамід або історію каміння Стоунгенджа."
+  }
+}

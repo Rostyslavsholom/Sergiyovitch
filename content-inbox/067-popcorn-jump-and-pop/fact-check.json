@@ -1,0 +1,61 @@
+{
+  "checkedOn": "2026-12-09",
+  "method": "Editorial reading and comparison with accessible primary/institutional sources; not external expert review.",
+  "ownerApprovalPending": true,
+  "checks": [
+    {
+      "claim": "Волога та міцна оболонка дозволяють накопичити тиск, після розриву крохмаль утворює пористий пластівець.",
+      "sourceUrl": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4345489/",
+      "sourceLocation": "Introduction; section 2",
+      "interpretationLimit": "Власний виклад фактів, без копіювання захищеного тексту.",
+      "status": "verified-against-source",
+      "sourceSnapshotSha256": "c12a9738b1acfb974ae9a5400bda7d00687fa1cd7cf75126c6b1216ffbce4da4"
+    },
+    {
+      "claim": "170 °C: 17/50, 180 °C: 48/50, нагрівання в печі по п’ять хвилин.",
+      "sourceUrl": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4345489/",
+      "sourceLocation": "Section 2, Warm-up: the critical temperature",
+      "interpretationLimit": "Чітко обмежено дослідженою партією; не кухонна інструкція.",
+      "status": "verified-against-source",
+      "sourceSnapshotSha256": "c12a9738b1acfb974ae9a5400bda7d00687fa1cd7cf75126c6b1216ffbce4da4"
+    },
+    {
+      "claim": "Стрибок у швидкісній зйомці виникав після контакту крохмальної ніжки з поверхнею.",
+      "sourceUrl": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4345489/",
+      "sourceLocation": "Section 3; Fig 3",
+      "interpretationLimit": "Не наведено вигаданих висот, траєкторій чи псевдографіка.",
+      "status": "verified-against-source",
+      "sourceSnapshotSha256": "c12a9738b1acfb974ae9a5400bda7d00687fa1cd7cf75126c6b1216ffbce4da4"
+    },
+    {
+      "claim": "У записаному прикладі не спостерігали руху під час виходу пари, тобто реактивного підйому.",
+      "sourceUrl": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4345489/",
+      "sourceLocation": "Section 3, no rocket effect",
+      "interpretationLimit": "Збережено межу спостереження в досліді.",
+      "status": "verified-against-source",
+      "sourceSnapshotSha256": "c12a9738b1acfb974ae9a5400bda7d00687fa1cd7cf75126c6b1216ffbce4da4"
+    },
+    {
+      "claim": "Початок характерного звуку був після розриву, але до стрибка; автори запропонували вивільнення пари як пояснення.",
+      "sourceUrl": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4345489/",
+      "sourceLocation": "Section 4; Fig 6; Conclusion",
+      "interpretationLimit": "Позначено як узгоджений зі спостереженнями механізм, не остаточне доведення кожного звуку.",
+      "status": "verified-against-source",
+      "sourceSnapshotSha256": "c12a9738b1acfb974ae9a5400bda7d00687fa1cd7cf75126c6b1216ffbce4da4"
+    },
+    {
+      "claim": "cover.webp: автор, ліцензія, кадрування й зміст зображення перевірені.",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Popcorn_6.jpg",
+      "sourceLocation": "Wikimedia Commons file description / extmetadata; visual inspection",
+      "interpretationLimit": "Кадрування до 16:9, масштабування, WebP; без домальовування.",
+      "status": "verified-against-source"
+    },
+    {
+      "claim": "source-photo.webp: автор, ліцензія, кадрування й зміст зображення перевірені.",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kernels_(3670752202).jpg",
+      "sourceLocation": "Wikimedia Commons file description / extmetadata; visual inspection",
+      "interpretationLimit": "Масштабування й WebP; без домальовування.",
+      "status": "verified-against-source"
+    }
+  ]
+}

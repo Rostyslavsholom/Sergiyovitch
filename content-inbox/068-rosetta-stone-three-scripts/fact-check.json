@@ -1,0 +1,69 @@
+{
+  "checkedOn": "2026-12-09",
+  "method": "Editorial reading and comparison with accessible primary/institutional sources; not external expert review.",
+  "ownerApprovalPending": true,
+  "checks": [
+    {
+      "claim": "Указ 196 року до н. е. стосується Птолемея V; дві мови, три системи письма.",
+      "sourceUrl": "https://www.britishmuseum.org/blog/everything-you-ever-wanted-know-about-rosetta-stone",
+      "sourceLocation": "How old; What languages; What does it say",
+      "interpretationLimit": "Демотика та ієрогліфи передають єгипетську, не дві різні мови.",
+      "status": "verified-against-source",
+      "sourceSnapshotSha256": "1012c68de1a053ab6b5a9504a9bb611304e3f1d5f0fc45e5a553d493c980de52"
+    },
+    {
+      "claim": "У збереженій частині 14/32/54 рядків.",
+      "sourceUrl": "https://www.britishmuseum.org/blog/everything-you-ever-wanted-know-about-rosetta-stone",
+      "sourceLocation": "What languages are on the Rosetta Stone",
+      "interpretationLimit": "Лише збережена частина, не реконструкція повної стели.",
+      "status": "verified-against-source",
+      "sourceSnapshotSha256": "1012c68de1a053ab6b5a9504a9bb611304e3f1d5f0fc45e5a553d493c980de52"
+    },
+    {
+      "claim": "Зрозумілий грецький текст, царські імена та інші написи допомагали зіставленню.",
+      "sourceUrl": "https://www.britishmuseum.org/blog/everything-you-ever-wanted-know-about-rosetta-stone",
+      "sourceLocation": "Why is it important; Who cracked the code",
+      "interpretationLimit": "Схема не видається за точне суміщення рядків або переклад знаків.",
+      "status": "verified-against-source",
+      "sourceSnapshotSha256": "1012c68de1a053ab6b5a9504a9bb611304e3f1d5f0fc45e5a553d493c980de52"
+    },
+    {
+      "claim": "Юнг показав звуковий запис царського імені; Шампольйон розширив читання на єгипетські імена зі знанням коптської.",
+      "sourceUrl": "https://www.britishmuseum.org/blog/everything-you-ever-wanted-know-about-rosetta-stone",
+      "sourceLocation": "Who cracked the code",
+      "interpretationLimit": "Не приписано всю роботу одній людині.",
+      "status": "verified-against-source",
+      "sourceSnapshotSha256": "1012c68de1a053ab6b5a9504a9bb611304e3f1d5f0fc45e5a553d493c980de52"
+    },
+    {
+      "claim": "Шампольйон повідомив про результати 27 вересня 1822 року в Парижі.",
+      "sourceUrl": "https://www.britishmuseum.org/blog/everything-you-ever-wanted-know-about-rosetta-stone",
+      "sourceLocation": "Who cracked the code",
+      "interpretationLimit": "Не названо датою одноразового миттєвого прочитання всього.",
+      "status": "verified-against-source",
+      "sourceSnapshotSha256": "1012c68de1a053ab6b5a9504a9bb611304e3f1d5f0fc45e5a553d493c980de52"
+    },
+    {
+      "claim": "Знахідка 1799 біля Рашида; версія про використання в мурі; існують інші примірники й споріднені укази.",
+      "sourceUrl": "https://www.britishmuseum.org/blog/everything-you-ever-wanted-know-about-rosetta-stone",
+      "sourceLocation": "When and where found; How old; object EA24",
+      "interpretationLimit": "Історію знахідки подано як найпоширенішу версію, не безсумнівний протокол.",
+      "status": "verified-against-source",
+      "sourceSnapshotSha256": "1012c68de1a053ab6b5a9504a9bb611304e3f1d5f0fc45e5a553d493c980de52"
+    },
+    {
+      "claim": "cover.webp: автор, ліцензія, кадрування й зміст зображення перевірені.",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Rosetta_Stone.JPG",
+      "sourceLocation": "Wikimedia Commons file description / extmetadata; visual inspection",
+      "interpretationLimit": "Вписано без обрізання у тло 16:9; масштабування, WebP.",
+      "status": "verified-against-source"
+    },
+    {
+      "claim": "source-photo.webp: автор, ліцензія, кадрування й зміст зображення перевірені.",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Rosetta_Stone.JPG",
+      "sourceLocation": "Wikimedia Commons file description / extmetadata; visual inspection",
+      "interpretationLimit": "Кадровано нижню частину з грецьким написом; масштабування й WebP; без домальовування.",
+      "status": "verified-against-source"
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "preparedOn": "2026-12-09",
+  "mode": "original-ukrainian-explainer-from-verified-facts",
+  "sourceAuthors": [
+    "Alyssa Y. Stark",
+    "Amanda M. Palecek",
+    "Clayton W. Argenbright",
+    "Craig Bernard",
+    "Anthony B. Brennan",
+    "Peter H. Niewiarowski",
+    "Ali Dhinojwala"
+  ],
+  "sources": [
+    {
+      "title": "Stark та співавтори: Gecko Adhesion on Wet and Dry Patterned Substrates, PLOS ONE (2015)",
+      "url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0145756"
+    },
+    {
+      "title": "Gamble та співавтори: Repeated Origin and Loss of Adhesive Toepads in Geckos, PLOS ONE (2012)",
+      "url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0039429"
+    }
+  ],
+  "textRights": "Original Ukrainian structure and explanations; PLOS sources acknowledge CC BY. All third-party photographs have separate licences.",
+  "allowedChannels": [
+    "web",
+    "app"
+  ],
+  "ownerApprovalPending": true,
+  "ownerApproved": false,
+  "assetRightsFile": "images.json",
+  "duplicateReview": {
+    "checkedAgainstPublished": 63,
+    "result": "Головне запитання про контакт лапки з поверхнею відсутнє серед 63 опублікованих; не повторює історію про коробки й котів."
+  }
+}

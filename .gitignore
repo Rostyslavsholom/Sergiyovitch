@@ -125,3 +125,10 @@ var/
 *.sqlite-*
 *.db
 *.db-*
+
+# Five owner-requested review-only manuscripts; publication pending.
+!content-inbox/064-gecko-grip/article.md
+!content-inbox/065-eye-blind-spot/article.md
+!content-inbox/066-electronic-paper-memory/article.md
+!content-inbox/067-popcorn-jump-and-pop/article.md
+!content-inbox/068-rosetta-stone-three-scripts/article.md
