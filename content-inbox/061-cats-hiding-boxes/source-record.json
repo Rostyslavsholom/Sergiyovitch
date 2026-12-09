@@ -1,0 +1,25 @@
+{
+  "preparedOn": "2026-12-09",
+  "mode": "original-ukrainian-explainer-based-on-credited-sources",
+  "sourceAuthors": [
+    "W. J. R. van der Leij",
+    "L. D. A. M. Selman",
+    "J. C. M. Vernooij",
+    "C. M. Vinke"
+  ],
+  "sources": [
+    {
+      "id": "cats-paper",
+      "title": "van der Leij, Selman, Vernooij, Vinke — PLOS ONE (2019), CC BY 4.0",
+      "url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0223492"
+    }
+  ],
+  "sourceLicense": "CC BY 4.0 / source-specific CC BY",
+  "changes": "Власна українська структура й виклад; скорочено технічні деталі, додано пояснення та дев’ять власних схем у партії. Цифри й межі висновків збережені.",
+  "allowedChannels": [
+    "web",
+    "app"
+  ],
+  "ownerApprovalPending": true,
+  "assetRightsFile": "images.json"
+}

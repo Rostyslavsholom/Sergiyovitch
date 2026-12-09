@@ -77,3 +77,7 @@ node scripts/build-editorial-preview.mjs
 ```
 
 Команда виведе каталог окремої noindex-збірки та запише шлях у `work/editorial-v3/preview-path.json`. Для перегляду з API передайте цей абсолютний каталог у `STATIC_ROOT`, окремий тестовий `RATINGS_DATABASE_PATH` і запустіть `npm start`. Сторінки: `/review/` — старі й нові тексти, `/review/ui-audit/` — наочний аудит. Власник погодив випуск 2026-12-08; канонічна бібліотека оновлена. Порівняння використовує збережені previous.md і знімки нових рукописів. Ця команда лише відтворює редакційний перегляд і не виконує deployment.
+
+## Три нові ілюстровані пілоти
+
+Після встановлення залежностей: `node scripts/build-pilot-preview.mjs`. Команда створить окрему noindex-збірку з 63 статтями й запише її STATIC_ROOT у work/pilot-articles/preview-path.json. `/pilot/` показує три нові історії. Основна production-бібліотека залишається на 60 погоджених статтях. Пакети, джерела, права й перевірки описані у [docs/illustrated-pilots-2026-12-09.md](docs/illustrated-pilots-2026-12-09.md).

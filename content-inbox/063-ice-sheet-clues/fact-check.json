@@ -1,0 +1,64 @@
+{
+  "checkedOn": "2026-12-09",
+  "reviewScope": "Editorial reading of the cited public source and matching of factual claims, methods, limits and image credits; not a new experiment or external expert review.",
+  "primarySource": "https://kids.frontiersin.org/articles/10.3389/frym.2026.1792620",
+  "checks": [
+    {
+      "claim": "Крижані щити утворюються за тривалого накопичення й ущільнення снігу та повільно рухаються.",
+      "sourceUrl": "https://kids.frontiersin.org/articles/10.3389/frym.2026.1792620",
+      "sourceLocation": "Arctic Ice Sheets Through The Ages",
+      "interpretationLimit": "Без вигаданих швидкостей чи товщин.",
+      "status": "verified-against-source"
+    },
+    {
+      "claim": "Методи описуються для слідів Іннуїтського щита Канадської Арктики.",
+      "sourceUrl": "https://kids.frontiersin.org/articles/10.3389/frym.2026.1792620",
+      "sourceLocation": "Methods sections on Ellesmere and Devon Island",
+      "interpretationLimit": "Фото Ґренландії ілюстративні; не названі місцем саме цього досліду.",
+      "status": "verified-against-source"
+    },
+    {
+      "claim": "Морени й валуни є підказками про колишній рух і положення льоду.",
+      "sourceUrl": "https://kids.frontiersin.org/articles/10.3389/frym.2026.1792620",
+      "sourceLocation": "Seafloor and land traces sections",
+      "interpretationLimit": "Морена сама по собі не містить точної дати.",
+      "status": "verified-against-source"
+    },
+    {
+      "claim": "Ехолот використовує час повернення звуку для визначення глибини та картування.",
+      "sourceUrl": "https://kids.frontiersin.org/articles/10.3389/frym.2026.1792620",
+      "sourceLocation": "Multibeam echosounder explanation",
+      "interpretationLimit": "Зображення — навчальна схема, не нова батиметрія.",
+      "status": "verified-against-source"
+    },
+    {
+      "claim": "Космогенні нукліди дозволяють оцінювати час відкритої експозиції поверхні.",
+      "sourceUrl": "https://kids.frontiersin.org/articles/10.3389/frym.2026.1792620",
+      "sourceLocation": "Land traces and cosmogenic exposure dating sections",
+      "interpretationLimit": "Це не вік породи; слово «точно» з популярного пояснення не перенесене як гарантія.",
+      "status": "verified-against-source"
+    },
+    {
+      "claim": "Поєднання просторових і часових свідчень допомагає реконструювати відступ.",
+      "sourceUrl": "https://kids.frontiersin.org/articles/10.3389/frym.2026.1792620",
+      "sourceLocation": "Combined methods and retreat reconstruction sections",
+      "interpretationLimit": "Не дано конкретного прогнозу майбутнього або вигаданої швидкості.",
+      "status": "verified-against-source"
+    },
+    {
+      "claim": "Ґренландський щит займає значну частину острова.",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:August_in_Greenland_(MODIS_2021-08-19).jpg",
+      "sourceLocation": "Source article context plus MODIS/NASA image description",
+      "interpretationLimit": "Узагальнення «entire island» не перенесено: підпис залишає відкриті ділянки узбережжя.",
+      "status": "verified-against-source"
+    },
+    {
+      "claim": "Фото колодязя на льодовику Райдер зроблене 6 травня 2015 року.",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Chutes_and_Fissures_in_Greenland_(17572779961).jpg",
+      "sourceLocation": "NASA image description in Wikimedia Commons metadata",
+      "interpretationLimit": "Це льодовиковий колодязь, не кратер і не знімок 2026 року.",
+      "status": "verified-against-source"
+    }
+  ],
+  "ownerApprovalPending": true
+}

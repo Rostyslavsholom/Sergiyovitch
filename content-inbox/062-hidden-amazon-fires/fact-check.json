@@ -1,0 +1,57 @@
+{
+  "checkedOn": "2026-12-09",
+  "reviewScope": "Editorial reading of the cited public source and matching of factual claims, methods, limits and image credits; not a new experiment or external expert review.",
+  "primarySource": "https://science.nasa.gov/earth/earth-observatory/hunting-for-hidden-fires-in-the-amazon/",
+  "checks": [
+    {
+      "claim": "Крони, дим і хмари можуть послаблювати/закривати тепловий сигнал.",
+      "sourceUrl": "https://science.nasa.gov/earth/earth-observatory/hunting-for-hidden-fires-in-the-amazon/",
+      "sourceLocation": "Section — finding hidden fires",
+      "interpretationLimit": "Не стверджується, що сенсор гарантовано бачить крізь крони.",
+      "status": "verified-against-source"
+    },
+    {
+      "claim": "Автоматичні алгоритми консервативні; слабке горіння може не пройти поріг.",
+      "sourceUrl": "https://science.nasa.gov/earth/earth-observatory/hunting-for-hidden-fires-in-the-amazon/",
+      "sourceLocation": "Section — automated detection thresholds",
+      "interpretationLimit": "Не кожна теплова аномалія дорівнює пожежі.",
+      "status": "verified-against-source"
+    },
+    {
+      "claim": "Дослідники повторно аналізують VIIRS та зіставляють кандидатів із покриттям і відомими осередками.",
+      "sourceUrl": "https://science.nasa.gov/earth/earth-observatory/hunting-for-hidden-fires-in-the-amazon/",
+      "sourceLocation": "Shane Coffield method description",
+      "interpretationLimit": "Кандидат не позначений автоматично підтвердженою пожежею.",
+      "status": "verified-against-source"
+    },
+    {
+      "claim": "У матеріалі порівнюються знімки за 7 і 23 жовтня 2026 року.",
+      "sourceUrl": "https://science.nasa.gov/earth/earth-observatory/hunting-for-hidden-fires-in-the-amazon/",
+      "sourceLocation": "Landsat image dates, captions and alt",
+      "interpretationLimit": "Умовні кольори не названі звичайним природним кольором.",
+      "status": "verified-against-source"
+    },
+    {
+      "claim": "HLS/Landsat/Sentinel-2 дають більше просторових деталей, але рідші спостереження, ніж VIIRS у цьому завданні.",
+      "sourceUrl": "https://science.nasa.gov/earth/earth-observatory/hunting-for-hidden-fires-in-the-amazon/",
+      "sourceLocation": "Shi Jun Wee method description",
+      "interpretationLimit": "Квадрати на схемі умовні, без вигаданих розмірів пікселя чи інтервалів.",
+      "status": "verified-against-source"
+    },
+    {
+      "claim": "Кількість активних позначок не є прямою площею горіння.",
+      "sourceUrl": "https://science.nasa.gov/earth/earth-observatory/hunting-for-hidden-fires-in-the-amazon/",
+      "sourceLocation": "Description of detections and warning on raw hotspot counts",
+      "interpretationLimit": "Власне пояснення типу даних; не новий числовий результат.",
+      "status": "verified-against-source"
+    },
+    {
+      "claim": "Кредити зображень: Lauren Dauphin/NASA Earth Observatory, USGS, FIRMS, Shane Coffield, Shi Jun Wee.",
+      "sourceUrl": "https://science.nasa.gov/earth/earth-observatory/hunting-for-hidden-fires-in-the-amazon/",
+      "sourceLocation": "Image credit paragraph",
+      "interpretationLimit": "Файли зберігають прив’язку до конкретного джерела й правил NASA.",
+      "status": "verified-against-source"
+    }
+  ],
+  "ownerApprovalPending": true
+}

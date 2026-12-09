@@ -1,0 +1,60 @@
+{
+  "checkedOn": "2026-12-09",
+  "reviewScope": "Editorial reading of the cited public source and matching of factual claims, methods, limits and image credits; not a new experiment or external expert review.",
+  "primarySource": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0223492",
+  "checks": [
+    {
+      "claim": "Випадково розподілено 23 котів: 12 зі схованками, 11 без них.",
+      "sourceUrl": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0223492",
+      "sourceLocation": "Methods — animals and housing; Results — population",
+      "interpretationLimit": "Це вибірка одного притулку, не всіх котів.",
+      "status": "verified-against-source"
+    },
+    {
+      "claim": "Коробки мали два входи та розміри 44 × 31 × 26 см; не використовувалися повторно.",
+      "sourceUrl": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0223492",
+      "sourceLocation": "Methods — housing",
+      "interpretationLimit": "Схема показує принцип, не точне креслення коробки.",
+      "status": "verified-against-source"
+    },
+    {
+      "claim": "Поведінкові оцінки збирали у дні 1,2,3,5,7,9,12; масу — у дні 0,7,12.",
+      "sourceUrl": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0223492",
+      "sourceLocation": "Methods — behavioural assessment and body weight",
+      "interpretationLimit": "Схема протоколу не є графіком результатів.",
+      "status": "verified-against-source"
+    },
+    {
+      "claim": "Модель CSS показала досягнення сталого рівня раніше: день 2 проти дня 9.",
+      "sourceUrl": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0223492",
+      "sourceLocation": "Results — Cat-Stress-Score",
+      "interpretationLimit": "Не стверджується, що кожен окремий кіт заспокоївся на другий день.",
+      "status": "verified-against-source"
+    },
+    {
+      "claim": "За втратою маси, частотою прилаштування та LOS не виявили статистично значущої різниці.",
+      "sourceUrl": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0223492",
+      "sourceLocation": "Results and Discussion",
+      "interpretationLimit": "Відсутність значущої різниці не доводить нульового ефекту.",
+      "status": "verified-against-source"
+    },
+    {
+      "claim": "Частину даних учасників виключали; набори даних для показників відрізнялися.",
+      "sourceUrl": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0223492",
+      "sourceLocation": "Methods — animals, exclusions and LOS",
+      "interpretationLimit": "Стаття не приховує межі невеликої вибірки.",
+      "status": "verified-against-source"
+    },
+    {
+      "claim": "Фотографії є ілюстративними, не з цього досліду.",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Cats_in_cardboard_boxes_Philippines.jpg",
+      "sourceLocation": "Wikimedia Commons file metadata",
+      "interpretationLimit": "Це прямо зазначено в alt/підписі.",
+      "status": "verified-against-source",
+      "additionalSourceUrls": [
+        "https://commons.wikimedia.org/wiki/File:Two_Cats_in_a_Box_-_Mid-City_New_Orleans_April_2021.jpg"
+      ]
+    }
+  ],
+  "ownerApprovalPending": true
+}

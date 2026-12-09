@@ -99,6 +99,11 @@ content-inbox/**/images/*
 # Owner-requested revisions reviewed for upload; publication still needs approval.
 !content-inbox/revisions/2026-12-08/*/article.md
 
+# Three owner-requested illustrated pilots, retained as pending drafts.
+!content-inbox/061-cats-hiding-boxes/article.md
+!content-inbox/062-hidden-amazon-fires/article.md
+!content-inbox/063-ice-sheet-clues/article.md
+
 # Credentials and machine-specific authentication files.
 .npmrc
 *.pem

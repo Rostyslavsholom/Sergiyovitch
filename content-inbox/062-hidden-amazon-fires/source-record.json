@@ -1,0 +1,22 @@
+{
+  "preparedOn": "2026-12-09",
+  "mode": "original-ukrainian-explainer-based-on-credited-sources",
+  "sourceAuthors": [
+    "Adam Voiland"
+  ],
+  "sources": [
+    {
+      "id": "nasa-fires",
+      "title": "Adam Voiland / NASA Earth Observatory — Hunting for Hidden Fires in the Amazon",
+      "url": "https://science.nasa.gov/earth/earth-observatory/hunting-for-hidden-fires-in-the-amazon/"
+    }
+  ],
+  "sourceLicense": "NASA informational/editorial content; media under separate credits",
+  "changes": "Власна українська структура й виклад; скорочено технічні деталі, додано пояснення та дев’ять власних схем у партії. Цифри й межі висновків збережені.",
+  "allowedChannels": [
+    "web",
+    "app"
+  ],
+  "ownerApprovalPending": true,
+  "assetRightsFile": "images.json"
+}

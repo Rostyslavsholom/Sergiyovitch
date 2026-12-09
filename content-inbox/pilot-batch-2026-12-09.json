@@ -1,0 +1,47 @@
+{
+  "version": 1,
+  "preparedOn": "2026-12-09",
+  "ownerApprovalPending": true,
+  "scope": "Three new illustrated pilot articles; existing 60 manuscripts unchanged.",
+  "articles": [
+    {
+      "number": 61,
+      "bundle": "061-cats-hiding-boxes",
+      "stableId": "article-cats-hiding-boxes",
+      "slug": "cats-hiding-boxes",
+      "title": "Навіщо котові коробка: що показав експеримент у притулку",
+      "characters": 3389,
+      "words": 559,
+      "minutes": 4,
+      "illustrations": 4,
+      "cover": true,
+      "manuscriptSha256": "f66c8d40067d7059378301d53046e860e10db0f412deb0d25fcd9124dd10eb2e"
+    },
+    {
+      "number": 62,
+      "bundle": "062-hidden-amazon-fires",
+      "stableId": "article-hidden-amazon-fires",
+      "slug": "hidden-amazon-fires",
+      "title": "Як супутники знаходять пожежі, приховані під лісом",
+      "characters": 3434,
+      "words": 578,
+      "minutes": 4,
+      "illustrations": 4,
+      "cover": true,
+      "manuscriptSha256": "0dde36b1403512fb8fea85ef26b42d5c4f71995e00f361fe8009ccf7b01b274d"
+    },
+    {
+      "number": 63,
+      "bundle": "063-ice-sheet-clues",
+      "stableId": "article-ice-sheet-clues",
+      "slug": "ice-sheet-clues",
+      "title": "Крижані щити: як прочитати сліди льоду, що зник",
+      "characters": 3508,
+      "words": 563,
+      "minutes": 4,
+      "illustrations": 4,
+      "cover": true,
+      "manuscriptSha256": "612616fab065ef7989f2483e1003c5b79ea7d0bc17642550391dd60cca119758"
+    }
+  ]
+}
