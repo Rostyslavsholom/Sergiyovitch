@@ -1,0 +1,73 @@
+{
+  "version": 1,
+  "preparedOn": "2026-12-09",
+  "ownerApprovalPending": true,
+  "scope": "Five new review-only articles; published 63 remain unchanged.",
+  "articles": [
+    {
+      "number": 64,
+      "bundle": "064-gecko-grip",
+      "stableId": "article-gecko-grip",
+      "slug": "gecko-grip",
+      "title": "Як гекон тримається на склі й чому вода змінює правила",
+      "characters": 3414,
+      "words": 570,
+      "minutes": 4,
+      "illustrations": 4,
+      "cover": true,
+      "manuscriptSha256": "050d1154871ea6c2bf4a09d4bcf60c79d77232e4c9a0da4af9d9df8af8c833af"
+    },
+    {
+      "number": 65,
+      "bundle": "065-eye-blind-spot",
+      "stableId": "article-eye-blind-spot",
+      "slug": "eye-blind-spot",
+      "title": "Куди зникає крапка: сліпа пляма, якої ми не помічаємо",
+      "characters": 3395,
+      "words": 585,
+      "minutes": 4,
+      "illustrations": 4,
+      "cover": true,
+      "manuscriptSha256": "c4b5c7551fafa859d276daed1144c315c79dd03985fafa603710decf1b8e61bd"
+    },
+    {
+      "number": 66,
+      "bundle": "066-electronic-paper-memory",
+      "stableId": "article-electronic-paper-memory",
+      "slug": "electronic-paper-memory",
+      "title": "Чому електронна книжка пам’ятає сторінку без живлення",
+      "characters": 3558,
+      "words": 559,
+      "minutes": 4,
+      "illustrations": 4,
+      "cover": true,
+      "manuscriptSha256": "596635c1e5edbfcae4b9ea33277b797593f2a19bf7456310b7eeef653aa713c3"
+    },
+    {
+      "number": 67,
+      "bundle": "067-popcorn-jump-and-pop",
+      "stableId": "article-popcorn-jump-and-pop",
+      "slug": "popcorn-jump-and-pop",
+      "title": "Що підкидає попкорн і звідки береться його «поп»",
+      "characters": 3368,
+      "words": 560,
+      "minutes": 4,
+      "illustrations": 4,
+      "cover": true,
+      "manuscriptSha256": "075f83f03933797866b3b2e7bd880c0bd1e2db5c381681e3277f4ee31b032951"
+    },
+    {
+      "number": 68,
+      "bundle": "068-rosetta-stone-three-scripts",
+      "stableId": "article-rosetta-stone-three-scripts",
+      "slug": "rosetta-stone-three-scripts",
+      "title": "Дві мови, три письма: як читали Розетський камінь",
+      "characters": 3516,
+      "words": 592,
+      "minutes": 4,
+      "illustrations": 4,
+      "cover": true,
+      "manuscriptSha256": "9a271bcd11a3a6cbc293520e5b1ef4d7056161912842d24e6e785a3808b6e2fc"
+    }
+  ]
+}

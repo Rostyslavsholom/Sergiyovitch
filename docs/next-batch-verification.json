@@ -1,0 +1,311 @@
+{
+  "passed": true,
+  "combinations": 20,
+  "drafts": 5,
+  "coverAndIllustrations": 25,
+  "newManuscriptsRemainDraft": true,
+  "search": true,
+  "javascriptErrors": [],
+  "checks": [
+    {
+      "slug": "gecko-grip",
+      "width": 390,
+      "theme": "dark",
+      "figures": 4,
+      "imagesLoaded": true,
+      "overflow": false,
+      "axe": {
+        "violations": [],
+        "incomplete": [
+          "aria-prohibited-attr",
+          "color-contrast"
+        ]
+      }
+    },
+    {
+      "slug": "eye-blind-spot",
+      "width": 390,
+      "theme": "dark",
+      "figures": 4,
+      "imagesLoaded": true,
+      "overflow": false,
+      "axe": {
+        "violations": [],
+        "incomplete": [
+          "aria-prohibited-attr",
+          "color-contrast"
+        ]
+      }
+    },
+    {
+      "slug": "electronic-paper-memory",
+      "width": 390,
+      "theme": "dark",
+      "figures": 4,
+      "imagesLoaded": true,
+      "overflow": false,
+      "axe": {
+        "violations": [],
+        "incomplete": [
+          "aria-prohibited-attr",
+          "color-contrast"
+        ]
+      }
+    },
+    {
+      "slug": "popcorn-jump-and-pop",
+      "width": 390,
+      "theme": "dark",
+      "figures": 4,
+      "imagesLoaded": true,
+      "overflow": false,
+      "axe": {
+        "violations": [],
+        "incomplete": [
+          "aria-prohibited-attr",
+          "color-contrast"
+        ]
+      }
+    },
+    {
+      "slug": "rosetta-stone-three-scripts",
+      "width": 390,
+      "theme": "dark",
+      "figures": 4,
+      "imagesLoaded": true,
+      "overflow": false,
+      "axe": {
+        "violations": [],
+        "incomplete": [
+          "aria-prohibited-attr",
+          "color-contrast"
+        ]
+      }
+    },
+    {
+      "slug": "gecko-grip",
+      "width": 390,
+      "theme": "light",
+      "figures": 4,
+      "imagesLoaded": true,
+      "overflow": false,
+      "axe": {
+        "violations": [],
+        "incomplete": [
+          "aria-prohibited-attr",
+          "color-contrast"
+        ]
+      }
+    },
+    {
+      "slug": "eye-blind-spot",
+      "width": 390,
+      "theme": "light",
+      "figures": 4,
+      "imagesLoaded": true,
+      "overflow": false,
+      "axe": {
+        "violations": [],
+        "incomplete": [
+          "aria-prohibited-attr",
+          "color-contrast"
+        ]
+      }
+    },
+    {
+      "slug": "electronic-paper-memory",
+      "width": 390,
+      "theme": "light",
+      "figures": 4,
+      "imagesLoaded": true,
+      "overflow": false,
+      "axe": {
+        "violations": [],
+        "incomplete": [
+          "aria-prohibited-attr",
+          "color-contrast"
+        ]
+      }
+    },
+    {
+      "slug": "popcorn-jump-and-pop",
+      "width": 390,
+      "theme": "light",
+      "figures": 4,
+      "imagesLoaded": true,
+      "overflow": false,
+      "axe": {
+        "violations": [],
+        "incomplete": [
+          "aria-prohibited-attr",
+          "color-contrast"
+        ]
+      }
+    },
+    {
+      "slug": "rosetta-stone-three-scripts",
+      "width": 390,
+      "theme": "light",
+      "figures": 4,
+      "imagesLoaded": true,
+      "overflow": false,
+      "axe": {
+        "violations": [],
+        "incomplete": [
+          "aria-prohibited-attr",
+          "color-contrast"
+        ]
+      }
+    },
+    {
+      "slug": "gecko-grip",
+      "width": 1440,
+      "theme": "dark",
+      "figures": 4,
+      "imagesLoaded": true,
+      "overflow": false,
+      "axe": {
+        "violations": [],
+        "incomplete": [
+          "aria-prohibited-attr",
+          "color-contrast"
+        ]
+      }
+    },
+    {
+      "slug": "eye-blind-spot",
+      "width": 1440,
+      "theme": "dark",
+      "figures": 4,
+      "imagesLoaded": true,
+      "overflow": false,
+      "axe": {
+        "violations": [],
+        "incomplete": [
+          "aria-prohibited-attr",
+          "color-contrast"
+        ]
+      }
+    },
+    {
+      "slug": "electronic-paper-memory",
+      "width": 1440,
+      "theme": "dark",
+      "figures": 4,
+      "imagesLoaded": true,
+      "overflow": false,
+      "axe": {
+        "violations": [],
+        "incomplete": [
+          "aria-prohibited-attr",
+          "color-contrast"
+        ]
+      }
+    },
+    {
+      "slug": "popcorn-jump-and-pop",
+      "width": 1440,
+      "theme": "dark",
+      "figures": 4,
+      "imagesLoaded": true,
+      "overflow": false,
+      "axe": {
+        "violations": [],
+        "incomplete": [
+          "aria-prohibited-attr",
+          "color-contrast"
+        ]
+      }
+    },
+    {
+      "slug": "rosetta-stone-three-scripts",
+      "width": 1440,
+      "theme": "dark",
+      "figures": 4,
+      "imagesLoaded": true,
+      "overflow": false,
+      "axe": {
+        "violations": [],
+        "incomplete": [
+          "aria-prohibited-attr",
+          "color-contrast"
+        ]
+      }
+    },
+    {
+      "slug": "gecko-grip",
+      "width": 1440,
+      "theme": "light",
+      "figures": 4,
+      "imagesLoaded": true,
+      "overflow": false,
+      "axe": {
+        "violations": [],
+        "incomplete": [
+          "aria-prohibited-attr",
+          "color-contrast"
+        ]
+      }
+    },
+    {
+      "slug": "eye-blind-spot",
+      "width": 1440,
+      "theme": "light",
+      "figures": 4,
+      "imagesLoaded": true,
+      "overflow": false,
+      "axe": {
+        "violations": [],
+        "incomplete": [
+          "aria-prohibited-attr",
+          "color-contrast"
+        ]
+      }
+    },
+    {
+      "slug": "electronic-paper-memory",
+      "width": 1440,
+      "theme": "light",
+      "figures": 4,
+      "imagesLoaded": true,
+      "overflow": false,
+      "axe": {
+        "violations": [],
+        "incomplete": [
+          "aria-prohibited-attr",
+          "color-contrast"
+        ]
+      }
+    },
+    {
+      "slug": "popcorn-jump-and-pop",
+      "width": 1440,
+      "theme": "light",
+      "figures": 4,
+      "imagesLoaded": true,
+      "overflow": false,
+      "axe": {
+        "violations": [],
+        "incomplete": [
+          "aria-prohibited-attr",
+          "color-contrast"
+        ]
+      }
+    },
+    {
+      "slug": "rosetta-stone-three-scripts",
+      "width": 1440,
+      "theme": "light",
+      "figures": 4,
+      "imagesLoaded": true,
+      "overflow": false,
+      "axe": {
+        "violations": [],
+        "incomplete": [
+          "aria-prohibited-attr",
+          "color-contrast"
+        ]
+      }
+    }
+  ]
+}

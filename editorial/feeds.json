@@ -1,0 +1,8 @@
+{
+  "version": 1,
+  "feeds": [
+    {"id":"nasa","name":"NASA","url":"https://www.nasa.gov/feed/","format":"rss","rightsPolicy":"original-explainer-from-facts; check each image and third-party exception"},
+    {"id":"plos-biology","name":"PLOS Biology","url":"https://journals.plos.org/plosbiology/feed/atom","format":"atom","rightsPolicy":"verify article CC BY version and third-party figure credits"},
+    {"id":"elife","name":"eLife","url":"https://elifesciences.org/rss/recent.xml","format":"rss","rightsPolicy":"verify article licence and publication status (reviewed preprint/version of record)"}
+  ]
+}

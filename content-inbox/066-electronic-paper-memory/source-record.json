@@ -1,0 +1,29 @@
+{
+  "preparedOn": "2026-12-09",
+  "mode": "original-ukrainian-explainer-from-verified-facts",
+  "sourceAuthors": [
+    "E Ink, технічні матеріали виробника"
+  ],
+  "sources": [
+    {
+      "title": "E Ink: How It Works, будова електрофоретичного дисплея",
+      "url": "https://www.eink.com/tech/detail/How_it_works"
+    },
+    {
+      "title": "E Ink: Benefits, бістабільність і відбиття світла",
+      "url": "https://www.eink.com/tech/detail/Benefits"
+    }
+  ],
+  "textRights": "Original Ukrainian explanation of facts, not a full translation or republication. No blanket reuse licence claimed for source website.",
+  "allowedChannels": [
+    "web",
+    "app"
+  ],
+  "ownerApprovalPending": true,
+  "ownerApproved": false,
+  "assetRightsFile": "images.json",
+  "duplicateReview": {
+    "checkedAgainstPublished": 63,
+    "result": "Механізм відбивного бістабільного дисплея відрізняється від статей про місткість павербанків і заряджання телефона."
+  }
+}

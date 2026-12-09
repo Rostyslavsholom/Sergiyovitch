@@ -1,5 +1,12 @@
 # Передача в Codex Cloud
 
+## Актуальний стан — 9 грудня 2026
+
+Три пілоти 061–063 погоджені й опубліковані через PR #2, main 870294e68c5c4d510dc41e65e9315c7476cc9fb9. На живому Hostinger перевірено 63 статті, новий пошуковий індекс і збереження БД/сесії рейтингу. Наступна гілка — `codex/editorial-queue-and-batch`: ручний колектор NASA/PLOS/eLife та PLOS Search API, черга 98 тем, п’ять пакетів 064–068 приблизно по 3500 знаків із обкладинкою та чотирма внутрішніми ілюстраціями. Вони залишаються draft/editorApproved=false, у production їх немає. Не публікувати їх без перегляду власником, не вмикати розклад.
+
+Прочитати `docs/content-flow-2026-12-09.md`, `editorial/README.md` та `PROJECT_STATUS.md`. `node scripts/build-next-batch-preview.mjs` відтворює noindex-перегляд: `/batch/` і `/batch/queue/`. Готовий STATIC_ROOT зберігається в `work/next-batch/preview-path.json`; для npm start дати окрему тестову БД у work/next-batch/, фактичний APP_ORIGIN і 0.0.0.0:3000, перевіривши чинний портал Cloud. Історичні інструкції нижче не замінюють цього стану.
+
+
 Підготовлено 7 грудня 2026 року. Репозиторій: Rostyslavsholom/Sergiyovitch, гілка `main`. Production main не оновлювати без підтвердження власника.
 
 Гілка вже завантажена на GitHub. У поточному обліковому записі перевірено доступне Default environment зі статусом ready/runnable. Найкоротший шлях: новий чат → Work in → Cloud → Default environment; попросити клонувати https://github.com/Rostyslavsholom/Sergiyovitch.git, гілку main, прочитати AGENTS.md і PROJECT_STATUS.md та налаштувати залежності за README. Якщо буде запит доступу GitHub, підключити потрібний репозиторій. Іменоване середовище нижче — додатковий варіант для повторного використання налаштувань.

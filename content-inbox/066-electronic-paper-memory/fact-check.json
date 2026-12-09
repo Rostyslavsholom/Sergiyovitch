@@ -1,0 +1,61 @@
+{
+  "checkedOn": "2026-12-09",
+  "method": "Editorial reading and comparison with accessible primary/institutional sources; not external expert review.",
+  "ownerApprovalPending": true,
+  "checks": [
+    {
+      "claim": "Чорно-білі електрофоретичні капсули містять заряджені частинки пігменту в рідині, поле змінює їхнє положення.",
+      "sourceUrl": "https://www.eink.com/tech/detail/How_it_works",
+      "sourceLocation": "Two Particle Ink System; Frequently Asked Questions",
+      "interpretationLimit": "У сторінці є суперечність знаків заряду білих/чорних частинок; знаки навмисно не перенесено.",
+      "status": "verified-against-source",
+      "sourceSnapshotSha256": "6f8de07f59709ff750c810cc02da435269cde4b8fd278f7a2c9b315fc16bbc2e"
+    },
+    {
+      "claim": "Бістабільне зображення зберігається після від’єднання джерел живлення.",
+      "sourceUrl": "https://www.eink.com/tech/detail/Benefits",
+      "sourceLocation": "No power is needed to hold an image",
+      "interpretationLimit": "Нульове підтримувальне споживання віднесено до зображення, не всього пристрою.",
+      "status": "verified-against-source",
+      "sourceSnapshotSha256": "88d497204775c2879be403425456e23bdcc2ab0fd9c097ada976229c164b90db"
+    },
+    {
+      "claim": "Часті зміни зображення знижують енергетичну перевагу нерухомого екрана.",
+      "sourceUrl": "https://www.eink.com/tech/detail/How_it_works",
+      "sourceLocation": "FAQ on video updates",
+      "interpretationLimit": "Без обіцянок конкретного часу роботи акумулятора.",
+      "status": "verified-against-source",
+      "sourceSnapshotSha256": "6f8de07f59709ff750c810cc02da435269cde4b8fd278f7a2c9b315fc16bbc2e"
+    },
+    {
+      "claim": "Відбивний дисплей потребує зовнішнього світла; окреме освітлення споживає енергію.",
+      "sourceUrl": "https://www.eink.com/tech/detail/Benefits",
+      "sourceLocation": "No backlight is used; reflective display explanation",
+      "interpretationLimit": "Звичайна темрява не описана як видима без освітлення.",
+      "status": "verified-against-source",
+      "sourceSnapshotSha256": "88d497204775c2879be403425456e23bdcc2ab0fd9c097ada976229c164b90db"
+    },
+    {
+      "claim": "Існують мікрокапсули, мікрокомірки та багатопігментні кольорові системи.",
+      "sourceUrl": "https://www.eink.com/tech/detail/How_it_works",
+      "sourceLocation": "Three Particle Ink System; ACeP/Gallery sections",
+      "interpretationLimit": "Двочастинкова схема не названа будовою кожної моделі.",
+      "status": "verified-against-source",
+      "sourceSnapshotSha256": "6f8de07f59709ff750c810cc02da435269cde4b8fd278f7a2c9b315fc16bbc2e"
+    },
+    {
+      "claim": "cover.webp: автор, ліцензія, кадрування й зміст зображення перевірені.",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:E-paper_display_at_bus_stop_(Church,_Petworth)_2026-03-03.jpg",
+      "sourceLocation": "Wikimedia Commons file description / extmetadata; visual inspection",
+      "interpretationLimit": "Кадрування до 16:9, масштабування й WebP; без домальовування.",
+      "status": "verified-against-source"
+    },
+    {
+      "claim": "source-photo.webp: автор, ліцензія, кадрування й зміст зображення перевірені.",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Electronic_paper_display_of_a_Hanshow_Nebular_Pro_437Q-N.jpg",
+      "sourceLocation": "Wikimedia Commons file description / extmetadata; visual inspection",
+      "interpretationLimit": "Масштабування й WebP; без домальовування.",
+      "status": "verified-against-source"
+    }
+  ]
+}

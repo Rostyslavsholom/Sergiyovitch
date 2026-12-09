@@ -1,0 +1,3106 @@
+{
+  "version": 1,
+  "updatedAt": "2026-12-09T11:24:09.339Z",
+  "publicationMode": "manual-owner-review",
+  "items": [
+    {
+      "id": "topic-5965e403f868c8555a6c",
+      "url": "https://science.nasa.gov/image-article/apod-2026-december-9-gaia-discovers-thousands-of-potential-exoplanets",
+      "originalUrl": "https://science.nasa.gov/image-article/apod-2026-december-9-gaia-discovers-thousands-of-potential-exoplanets/",
+      "doi": null,
+      "title": "APOD: 2026 December 9 – Gaia Discovers Thousands of Potential Exoplanets",
+      "authors": [],
+      "discoveredVia": [
+        "nasa"
+      ],
+      "sourceName": "NASA",
+      "rightsPolicy": "original-explainer-from-facts; check each image and third-party exception",
+      "sourcePublishedAt": "2026-12-09T05:05:00.000Z",
+      "firstSeenAt": "2026-12-09T11:02:31.200Z",
+      "lastSeenAt": "2026-12-09T11:24:09.339Z",
+      "status": "candidate",
+      "editorNotes": "",
+      "checks": {
+        "rights": "per-item-review-required",
+        "facts": "pending",
+        "theme": "manual-review-required"
+      },
+      "duplicateOf": null
+    },
+    {
+      "id": "topic-3a97acb050286afa3579",
+      "url": "https://science.nasa.gov/earth/earth-observatory/hunting-for-hidden-fires-in-the-amazon",
+      "originalUrl": "https://science.nasa.gov/earth/earth-observatory/hunting-for-hidden-fires-in-the-amazon/",
+      "doi": null,
+      "title": "Hunting for Hidden Fires in the Amazon",
+      "authors": [],
+      "discoveredVia": [
+        "nasa"
+      ],
+      "sourceName": "NASA",
+      "rightsPolicy": "original-explainer-from-facts; check each image and third-party exception",
+      "sourcePublishedAt": "2026-12-09T05:01:00.000Z",
+      "firstSeenAt": "2026-12-09T11:02:31.200Z",
+      "lastSeenAt": "2026-12-09T11:24:09.339Z",
+      "status": "published",
+      "editorNotes": "Джерело вже використане в опублікованій історії; не дублювати без іншого погодженого ракурсу.",
+      "checks": {
+        "rights": "per-item-review-required",
+        "facts": "pending",
+        "theme": "manual-review-required"
+      },
+      "duplicateOf": {
+        "type": "published",
+        "id": "article-hidden-amazon-fires",
+        "reason": "same-source-or-doi"
+      }
+    },
+    {
+      "id": "topic-e4c0dffd1b89b9df29d8",
+      "url": "https://science.nasa.gov/blog/perseverance-update-when-hearing-hoofbeats-think-zebras",
+      "originalUrl": "https://science.nasa.gov/blog/perseverance-update-when-hearing-hoofbeats-think-zebras/",
+      "doi": null,
+      "title": "Perseverance Update: When Hearing Hoofbeats, Think… Zebras",
+      "authors": [],
+      "discoveredVia": [
+        "nasa"
+      ],
+      "sourceName": "NASA",
+      "rightsPolicy": "original-explainer-from-facts; check each image and third-party exception",
+      "sourcePublishedAt": "2026-12-09T02:03:37.000Z",
+      "firstSeenAt": "2026-12-09T11:02:31.200Z",
+      "lastSeenAt": "2026-12-09T11:24:09.339Z",
+      "status": "candidate",
+      "editorNotes": "",
+      "checks": {
+        "rights": "per-item-review-required",
+        "facts": "pending",
+        "theme": "manual-review-required"
+      },
+      "duplicateOf": null
+    },
+    {
+      "id": "topic-b7d8e3ee9daa276f51fd",
+      "url": "https://www.nasa.gov/news-release/nasa-italian-space-agency-partner-to-build-launch-moon-base-habitat",
+      "originalUrl": "https://www.nasa.gov/news-release/nasa-italian-space-agency-partner-to-build-launch-moon-base-habitat/",
+      "doi": null,
+      "title": "NASA, Italian Space Agency Partner to Build, Launch Moon Base Habitat",
+      "authors": [
+        "Gerelle Q. Dodson"
+      ],
+      "discoveredVia": [
+        "nasa"
+      ],
+      "sourceName": "NASA",
+      "rightsPolicy": "original-explainer-from-facts; check each image and third-party exception",
+      "sourcePublishedAt": "2026-12-08T22:09:10.000Z",
+      "firstSeenAt": "2026-12-09T11:02:31.200Z",
+      "lastSeenAt": "2026-12-09T11:24:09.339Z",
+      "status": "candidate",
+      "editorNotes": "",
+      "checks": {
+        "rights": "per-item-review-required",
+        "facts": "pending",
+        "theme": "manual-review-required"
+      },
+      "duplicateOf": null
+    },
+    {
+      "id": "topic-ebfdb1970f1c5a01b365",
+      "url": "https://science.nasa.gov/earth/earth-observatory/december-2026-satellite-puzzler",
+      "originalUrl": "https://science.nasa.gov/earth/earth-observatory/december-2026-satellite-puzzler/",
+      "doi": null,
+      "title": "December 2026 Satellite Puzzler",
+      "authors": [],
+      "discoveredVia": [
+        "nasa"
+      ],
+      "sourceName": "NASA",
+      "rightsPolicy": "original-explainer-from-facts; check each image and third-party exception",
+      "sourcePublishedAt": "2026-12-08T22:08:54.000Z",
+      "firstSeenAt": "2026-12-09T11:02:31.200Z",
+      "lastSeenAt": "2026-12-09T11:24:09.339Z",
+      "status": "candidate",
+      "editorNotes": "",
+      "checks": {
+        "rights": "per-item-review-required",
+        "facts": "pending",
+        "theme": "manual-review-required"
+      },
+      "duplicateOf": null
+    },
+    {
+      "id": "topic-ef2f12e31fbdb8c210c3",
+      "url": "https://www.nasa.gov/news-release/nasa-selects-first-vendors-for-space-weather-constellation",
+      "originalUrl": "https://www.nasa.gov/news-release/nasa-selects-first-vendors-for-space-weather-constellation/",
+      "doi": null,
+      "title": "NASA Selects First Vendors for Space Weather Constellation",
+      "authors": [
+        "Jennifer M. Dooren"
+      ],
+      "discoveredVia": [
+        "nasa"
+      ],
+      "sourceName": "NASA",
+      "rightsPolicy": "original-explainer-from-facts; check each image and third-party exception",
+      "sourcePublishedAt": "2026-12-08T21:00:31.000Z",
+      "firstSeenAt": "2026-12-09T11:02:31.200Z",
+      "lastSeenAt": "2026-12-09T11:24:09.339Z",
+      "status": "candidate",
+      "editorNotes": "",
+      "checks": {
+        "rights": "per-item-review-required",
+        "facts": "pending",
+        "theme": "manual-review-required"
+      },
+      "duplicateOf": null
+    },
+    {
+      "id": "topic-ee8e612ef3d56f937530",
+      "url": "https://science.nasa.gov/photojournal/nasas-perseverance-views-layered-slopes-of-singing-canyon",
+      "originalUrl": "https://science.nasa.gov/photojournal/nasas-perseverance-views-layered-slopes-of-singing-canyon/",
+      "doi": null,
+      "title": "NASA’s Perseverance Views Layered Slopes of ‘Singing Canyon’",
+      "authors": [],
+      "discoveredVia": [
+        "nasa"
+      ],
+      "sourceName": "NASA",
+      "rightsPolicy": "original-explainer-from-facts; check each image and third-party exception",
+      "sourcePublishedAt": "2026-12-08T18:04:11.000Z",
+      "firstSeenAt": "2026-12-09T11:02:31.200Z",
+      "lastSeenAt": "2026-12-09T11:24:09.339Z",
+      "status": "candidate",
+      "editorNotes": "",
+      "checks": {
+        "rights": "per-item-review-required",
+        "facts": "pending",
+        "theme": "manual-review-required"
+      },
+      "duplicateOf": null
+    },
+    {
+      "id": "topic-91be3fcdaf7f5cbd987f",
+      "url": "https://science.nasa.gov/science-research/heliophysics/nasas-imap-reveals-new-structures-at-solar-systems-edge",
+      "originalUrl": "https://science.nasa.gov/science-research/heliophysics/nasas-imap-reveals-new-structures-at-solar-systems-edge/",
+      "doi": null,
+      "title": "NASA’s IMAP Reveals New Structures at Solar System’s Edge",
+      "authors": [],
+      "discoveredVia": [
+        "nasa"
+      ],
+      "sourceName": "NASA",
+      "rightsPolicy": "original-explainer-from-facts; check each image and third-party exception",
+      "sourcePublishedAt": "2026-12-08T18:00:51.000Z",
+      "firstSeenAt": "2026-12-09T11:02:31.200Z",
+      "lastSeenAt": "2026-12-09T11:24:09.339Z",
+      "status": "candidate",
+      "editorNotes": "",
+      "checks": {
+        "rights": "per-item-review-required",
+        "facts": "pending",
+        "theme": "manual-review-required"
+      },
+      "duplicateOf": null
+    },
+    {
+      "id": "topic-311ad396583ee6a418dd",
+      "url": "https://science.nasa.gov/photojournal/nasas-perseverance-views-boulder-strewn-idubi-region",
+      "originalUrl": "https://science.nasa.gov/photojournal/nasas-perseverance-views-boulder-strewn-idubi-region/",
+      "doi": null,
+      "title": "NASA’s Perseverance Views Boulder-Strewn ‘Idubi’ Region",
+      "authors": [],
+      "discoveredVia": [
+        "nasa"
+      ],
+      "sourceName": "NASA",
+      "rightsPolicy": "original-explainer-from-facts; check each image and third-party exception",
+      "sourcePublishedAt": "2026-12-08T17:50:34.000Z",
+      "firstSeenAt": "2026-12-09T11:02:31.200Z",
+      "lastSeenAt": "2026-12-09T11:24:09.339Z",
+      "status": "candidate",
+      "editorNotes": "",
+      "checks": {
+        "rights": "per-item-review-required",
+        "facts": "pending",
+        "theme": "manual-review-required"
+      },
+      "duplicateOf": null
+    },
+    {
+      "id": "topic-c8140b462c53b77ed6ca",
+      "url": "https://science.nasa.gov/photojournal/perseverance-captures-close-up-of-mafotini-impact-breccia",
+      "originalUrl": "https://science.nasa.gov/photojournal/perseverance-captures-close-up-of-mafotini-impact-breccia/",
+      "doi": null,
+      "title": "Perseverance Captures Close-Up of ‘Mafotini’ Impact Breccia",
+      "authors": [],
+      "discoveredVia": [
+        "nasa"
+      ],
+      "sourceName": "NASA",
+      "rightsPolicy": "original-explainer-from-facts; check each image and third-party exception",
+      "sourcePublishedAt": "2026-12-08T17:49:50.000Z",
+      "firstSeenAt": "2026-12-09T11:02:31.200Z",
+      "lastSeenAt": "2026-12-09T11:24:09.339Z",
+      "status": "candidate",
+      "editorNotes": "",
+      "checks": {
+        "rights": "per-item-review-required",
+        "facts": "pending",
+        "theme": "manual-review-required"
+      },
+      "duplicateOf": null
+    },
+    {
+      "id": "topic-b522c677dea684b26966",
+      "url": "https://doi.org/10.1371/journal.pbio.3004143",
+      "originalUrl": "https://journals.plos.org/plosbiology/article?id=10.1371/journal.pbio.3004143",
+      "doi": "10.1371/journal.pbio.3004143",
+      "title": "HIV persistence and antiretroviral therapy are associated with distinct immune aging trajectories",
+      "authors": [
+        "Yubo Zhang",
+        "Vasiliki Matzaraki",
+        "Adriana Navas",
+        "Nadira Vadaq",
+        "Marc Blaauw",
+        "Wilhelm A. J. W. Vos",
+        "Albert L. Groenendijk",
+        "Louise van Eekeren",
+        "Janneke E. Stalenhoef",
+        "Anca-Lelia Riza",
+        "Ioana Streata",
+        "Vinod Kumar",
+        "Collins K. Boahen",
+        "Marvin A. H. Berrevoets",
+        "Casper Rokx",
+        "Mareva Delporte",
+        "Leo A. B. Joosten",
+        "Cheng-Jian Xu",
+        "Yang Li",
+        "Linos Vandekerckhove",
+        "André van der Ven",
+        "Mihai G. Netea"
+      ],
+      "discoveredVia": [
+        "plos-biology"
+      ],
+      "sourceName": "PLOS Biology",
+      "rightsPolicy": "verify article CC BY version and third-party figure credits",
+      "sourcePublishedAt": "2026-12-08T14:00:00.000Z",
+      "firstSeenAt": "2026-12-09T11:02:31.200Z",
+      "lastSeenAt": "2026-12-09T11:24:09.339Z",
+      "status": "candidate",
+      "editorNotes": "",
+      "checks": {
+        "rights": "per-item-review-required",
+        "facts": "pending",
+        "theme": "manual-review-required"
+      },
+      "duplicateOf": null
+    },
+    {
+      "id": "topic-942ad5145e959ae0f6f4",
+      "url": "https://doi.org/10.1371/journal.pbio.3004142",
+      "originalUrl": "https://journals.plos.org/plosbiology/article?id=10.1371/journal.pbio.3004142",
+      "doi": "10.1371/journal.pbio.3004142",
+      "title": "RealTrace uncovers biological dynamics hidden under measurement noise in time-lapse microscopy data",
+      "authors": [
+        "Bjoern Kscheschinski",
+        "Athos Fiori",
+        "Dany Chauvin",
+        "Benjamin Martin",
+        "David M. Suter",
+        "Benjamin D. Towbin",
+        "Thomas Julou",
+        "Erik van Nimwegen"
+      ],
+      "discoveredVia": [
+        "plos-biology"
+      ],
+      "sourceName": "PLOS Biology",
+      "rightsPolicy": "verify article CC BY version and third-party figure credits",
+      "sourcePublishedAt": "2026-12-08T14:00:00.000Z",
+      "firstSeenAt": "2026-12-09T11:02:31.200Z",
+      "lastSeenAt": "2026-12-09T11:24:09.339Z",
+      "status": "candidate",
+      "editorNotes": "",
+      "checks": {
+        "rights": "per-item-review-required",
+        "facts": "pending",
+        "theme": "manual-review-required"
+      },
+      "duplicateOf": null
+    },
+    {
+      "id": "topic-0a77799676704044d893",
+      "url": "https://doi.org/10.1371/journal.pbio.3004109",
+      "originalUrl": "https://journals.plos.org/plosbiology/article?id=10.1371/journal.pbio.3004109",
+      "doi": "10.1371/journal.pbio.3004109",
+      "title": "Efficacy testing in animals continues long after drugs have received regulatory approval across therapeutic areas",
+      "authors": [
+        "Benjamin V. Ineichen",
+        "Pia Härvelid",
+        "Mia Schuster",
+        "Camille Glaus",
+        "Kerstin N. Vokinger",
+        "Malcolm R. Macleod"
+      ],
+      "discoveredVia": [
+        "plos-biology"
+      ],
+      "sourceName": "PLOS Biology",
+      "rightsPolicy": "verify article CC BY version and third-party figure credits",
+      "sourcePublishedAt": "2026-12-08T14:00:00.000Z",
+      "firstSeenAt": "2026-12-09T11:02:31.200Z",
+      "lastSeenAt": "2026-12-09T11:24:09.339Z",
+      "status": "candidate",
+      "editorNotes": "",
+      "checks": {
+        "rights": "per-item-review-required",
+        "facts": "pending",
+        "theme": "manual-review-required"
+      },
+      "duplicateOf": null
+    },
+    {
+      "id": "topic-2a4223dc5cbe21173006",
+      "url": "https://doi.org/10.1371/journal.pbio.3004106",
+      "originalUrl": "https://journals.plos.org/plosbiology/article?id=10.1371/journal.pbio.3004106",
+      "doi": "10.1371/journal.pbio.3004106",
+      "title": "Pigeons rapidly transmit information about predator location through gaze-following",
+      "authors": [
+        "Mathilde Delacoux",
+        "Michael Chimento",
+        "Fumihiro Kano"
+      ],
+      "discoveredVia": [
+        "plos-biology"
+      ],
+      "sourceName": "PLOS Biology",
+      "rightsPolicy": "verify article CC BY version and third-party figure credits",
+      "sourcePublishedAt": "2026-12-08T14:00:00.000Z",
+      "firstSeenAt": "2026-12-09T11:02:31.200Z",
+      "lastSeenAt": "2026-12-09T11:24:09.339Z",
+      "status": "candidate",
+      "editorNotes": "",
+      "checks": {
+        "rights": "per-item-review-required",
+        "facts": "pending",
+        "theme": "manual-review-required"
+      },
+      "duplicateOf": null
+    },
+    {
+      "id": "topic-692f77807cc75ef41988",
+      "url": "https://doi.org/10.1371/journal.pbio.3003720",
+      "originalUrl": "https://journals.plos.org/plosbiology/article?id=10.1371/journal.pbio.3003720",
+      "doi": "10.1371/journal.pbio.3003720",
+      "title": "A novel widespread pathway for disulfide bond formation in bacteria involves the methylamine utilization protein MauE",
+      "authors": [
+        "Cassandra P. Gonzalez",
+        "Antti Moilanen",
+        "Kati Korhonen",
+        "Nguyen Pham Anh Thu",
+        "Joonatan Hiltunen",
+        "Feras Hatahet",
+        "Mirva J. Saaranen",
+        "Lloyd W. Ruddock"
+      ],
+      "discoveredVia": [
+        "plos-biology"
+      ],
+      "sourceName": "PLOS Biology",
+      "rightsPolicy": "verify article CC BY version and third-party figure credits",
+      "sourcePublishedAt": "2026-12-08T14:00:00.000Z",
+      "firstSeenAt": "2026-12-09T11:02:31.200Z",
+      "lastSeenAt": "2026-12-09T11:24:09.339Z",
+      "status": "candidate",
+      "editorNotes": "",
+      "checks": {
+        "rights": "per-item-review-required",
+        "facts": "pending",
+        "theme": "manual-review-required"
+      },
+      "duplicateOf": null
+    },
+    {
+      "id": "topic-3d87c57fd9b30c06dae0",
+      "url": "https://doi.org/10.1371/journal.pbio.3004139",
+      "originalUrl": "https://journals.plos.org/plosbiology/article?id=10.1371/journal.pbio.3004139",
+      "doi": "10.1371/journal.pbio.3004139",
+      "title": "Itaconate restrains microgliosis to limit neuropathology across multiple mouse models of brain injury and neurodegeneration",
+      "authors": [
+        "Lin-Xing Wei",
+        "Hai-Ning Wang",
+        "Meng-Nan Hu",
+        "Fang Yuan",
+        "Shuang-Yi Hu",
+        "Ru-Fei Lin",
+        "Yu-Xuan Li",
+        "Simin Bi",
+        "Cheng Zhang",
+        "Jinye Zhang",
+        "Yiping Sun",
+        "Qing Li",
+        "Minbiao Ji",
+        "Pu Wang",
+        "Wei Hua",
+        "Kun-Liang Guan",
+        "Yue Xiong",
+        "Dan Ye",
+        "Lei-Lei Chen"
+      ],
+      "discoveredVia": [
+        "plos-biology"
+      ],
+      "sourceName": "PLOS Biology",
+      "rightsPolicy": "verify article CC BY version and third-party figure credits",
+      "sourcePublishedAt": "2026-12-04T14:00:00.000Z",
+      "firstSeenAt": "2026-12-09T11:02:31.200Z",
+      "lastSeenAt": "2026-12-09T11:24:09.339Z",
+      "status": "candidate",
+      "editorNotes": "",
+      "checks": {
+        "rights": "per-item-review-required",
+        "facts": "pending",
+        "theme": "manual-review-required"
+      },
+      "duplicateOf": null
+    },
+    {
+      "id": "topic-9a3acdcd57892e2bc2c8",
+      "url": "https://doi.org/10.1371/journal.pbio.3004137",
+      "originalUrl": "https://journals.plos.org/plosbiology/article?id=10.1371/journal.pbio.3004137",
+      "doi": "10.1371/journal.pbio.3004137",
+      "title": "Single-cell atlases of the midgut of four mosquito species reveal novel dengue virus pro-viral host factors in Aedes aegypti",
+      "authors": [
+        "Shunlong Wang",
+        "Ying Huang",
+        "Xiaoyu Wang",
+        "Qun Wu",
+        "Wahid Zaman",
+        "Nanjie Ren",
+        "Fei Wang",
+        "Qian Han",
+        "Qiyong Liu",
+        "Xiaotian Tang",
+        "Yingjun Cui",
+        "Zhiming Yuan",
+        "Han Xia"
+      ],
+      "discoveredVia": [
+        "plos-biology"
+      ],
+      "sourceName": "PLOS Biology",
+      "rightsPolicy": "verify article CC BY version and third-party figure credits",
+      "sourcePublishedAt": "2026-12-04T14:00:00.000Z",
+      "firstSeenAt": "2026-12-09T11:02:31.200Z",
+      "lastSeenAt": "2026-12-09T11:24:09.339Z",
+      "status": "candidate",
+      "editorNotes": "",
+      "checks": {
+        "rights": "per-item-review-required",
+        "facts": "pending",
+        "theme": "manual-review-required"
+      },
+      "duplicateOf": null
+    },
+    {
+      "id": "topic-0c59c4411737507794b2",
+      "url": "https://doi.org/10.1371/journal.pbio.3004126",
+      "originalUrl": "https://journals.plos.org/plosbiology/article?id=10.1371/journal.pbio.3004126",
+      "doi": "10.1371/journal.pbio.3004126",
+      "title": "Ankyrin repeat domain dynamics in the SKD3 disaggregase coordinate substrate engagement and refolding",
+      "authors": [
+        "Seowhang Lee",
+        "Dongyoung Kim",
+        "Hyunwoo Kim",
+        "Hyun Kyu Song",
+        "Youngsoo Jun",
+        "Hyun-Woo Rhee",
+        "Eunhee Kim",
+        "Changwook Lee"
+      ],
+      "discoveredVia": [
+        "plos-biology"
+      ],
+      "sourceName": "PLOS Biology",
+      "rightsPolicy": "verify article CC BY version and third-party figure credits",
+      "sourcePublishedAt": "2026-12-04T14:00:00.000Z",
+      "firstSeenAt": "2026-12-09T11:02:31.200Z",
+      "lastSeenAt": "2026-12-09T11:24:09.339Z",
+      "status": "candidate",
+      "editorNotes": "",
+      "checks": {
+        "rights": "per-item-review-required",
+        "facts": "pending",
+        "theme": "manual-review-required"
+      },
+      "duplicateOf": null
+    },
+    {
+      "id": "topic-89a35b53ee2f2f229890",
+      "url": "https://doi.org/10.1371/journal.pbio.3004118",
+      "originalUrl": "https://journals.plos.org/plosbiology/article?id=10.1371/journal.pbio.3004118",
+      "doi": "10.1371/journal.pbio.3004118",
+      "title": "Immune protection comes from the brain borders when the periphery fails",
+      "authors": [
+        "Antoine Louveau"
+      ],
+      "discoveredVia": [
+        "plos-biology"
+      ],
+      "sourceName": "PLOS Biology",
+      "rightsPolicy": "verify article CC BY version and third-party figure credits",
+      "sourcePublishedAt": "2026-12-04T14:00:00.000Z",
+      "firstSeenAt": "2026-12-09T11:02:31.200Z",
+      "lastSeenAt": "2026-12-09T11:24:09.339Z",
+      "status": "candidate",
+      "editorNotes": "",
+      "checks": {
+        "rights": "per-item-review-required",
+        "facts": "pending",
+        "theme": "manual-review-required"
+      },
+      "duplicateOf": null
+    },
+    {
+      "id": "topic-7fa6220a3402551058ea",
+      "url": "https://doi.org/10.1371/journal.pbio.3004140",
+      "originalUrl": "https://journals.plos.org/plosbiology/article?id=10.1371/journal.pbio.3004140",
+      "doi": "10.1371/journal.pbio.3004140",
+      "title": "Aeromonas adhesins facilitate kin and non-kin attachment to enable T6SS-mediated antagonism in liquid environments",
+      "authors": [
+        "Chaya Mushka Fridman",
+        "Hadar Cohen",
+        "Kinga Keppel",
+        "Alejandro Tejada-Arranz",
+        "Marek Basler",
+        "Motti Gerlic",
+        "Dor Salomon"
+      ],
+      "discoveredVia": [
+        "plos-biology"
+      ],
+      "sourceName": "PLOS Biology",
+      "rightsPolicy": "verify article CC BY version and third-party figure credits",
+      "sourcePublishedAt": "2026-12-03T14:00:00.000Z",
+      "firstSeenAt": "2026-12-09T11:02:31.200Z",
+      "lastSeenAt": "2026-12-09T11:24:09.339Z",
+      "status": "candidate",
+      "editorNotes": "",
+      "checks": {
+        "rights": "per-item-review-required",
+        "facts": "pending",
+        "theme": "manual-review-required"
+      },
+      "duplicateOf": null
+    },
+    {
+      "id": "topic-798a92d66c1ae01523d9",
+      "url": "https://doi.org/10.1371/journal.pbio.3004132",
+      "originalUrl": "https://journals.plos.org/plosbiology/article?id=10.1371/journal.pbio.3004132",
+      "doi": "10.1371/journal.pbio.3004132",
+      "title": "Structural basis of substrate recognition and transport in bacterial anion:cation symporter proteins",
+      "authors": [
+        "Kim Bartels",
+        "Katharina E. J. Jungnickel",
+        "Josi Steinke",
+        "Shindhuja Joel",
+        "Christian Löw"
+      ],
+      "discoveredVia": [
+        "plos-biology"
+      ],
+      "sourceName": "PLOS Biology",
+      "rightsPolicy": "verify article CC BY version and third-party figure credits",
+      "sourcePublishedAt": "2026-12-03T14:00:00.000Z",
+      "firstSeenAt": "2026-12-09T11:02:31.200Z",
+      "lastSeenAt": "2026-12-09T11:24:09.339Z",
+      "status": "candidate",
+      "editorNotes": "",
+      "checks": {
+        "rights": "per-item-review-required",
+        "facts": "pending",
+        "theme": "manual-review-required"
+      },
+      "duplicateOf": null
+    },
+    {
+      "id": "topic-5cfe304a1e3f36b9fcbf",
+      "url": "https://doi.org/10.1371/journal.pbio.3004131",
+      "originalUrl": "https://journals.plos.org/plosbiology/article?id=10.1371/journal.pbio.3004131",
+      "doi": "10.1371/journal.pbio.3004131",
+      "title": "AI-assisted research needs a decision record, not just a disclosure",
+      "authors": [
+        "Christoph Trattner"
+      ],
+      "discoveredVia": [
+        "plos-biology"
+      ],
+      "sourceName": "PLOS Biology",
+      "rightsPolicy": "verify article CC BY version and third-party figure credits",
+      "sourcePublishedAt": "2026-12-03T14:00:00.000Z",
+      "firstSeenAt": "2026-12-09T11:02:31.200Z",
+      "lastSeenAt": "2026-12-09T11:24:09.339Z",
+      "status": "candidate",
+      "editorNotes": "",
+      "checks": {
+        "rights": "per-item-review-required",
+        "facts": "pending",
+        "theme": "manual-review-required"
+      },
+      "duplicateOf": null
+    },
+    {
+      "id": "topic-00b4fc486500257a3183",
+      "url": "https://doi.org/10.1371/journal.pbio.3004040",
+      "originalUrl": "https://journals.plos.org/plosbiology/article?id=10.1371/journal.pbio.3004040",
+      "doi": "10.1371/journal.pbio.3004040",
+      "title": "The dura mater maintains autonomous B cell lymphopoiesis and antibody diversification during chronic Trypanosoma brucei infection",
+      "authors": [
+        "Matthew C. Sinton",
+        "Alice H. Costain",
+        "Chloe Barnes",
+        "Olivia Shorthouse",
+        "Syed Murtuza Baker",
+        "Jose Carlos P. Franco",
+        "Katrine Wonsbek",
+        "Anmoyul Mohon",
+        "Jessica Costa",
+        "Sam Worboys",
+        "Álvaro Acosta-Serrano",
+        "Cécile Bénézech",
+        "Neil A. Mabbott",
+        "Juan F. Quintana"
+      ],
+      "discoveredVia": [
+        "plos-biology"
+      ],
+      "sourceName": "PLOS Biology",
+      "rightsPolicy": "verify article CC BY version and third-party figure credits",
+      "sourcePublishedAt": "2026-12-03T14:00:00.000Z",
+      "firstSeenAt": "2026-12-09T11:02:31.200Z",
+      "lastSeenAt": "2026-12-09T11:24:09.339Z",
+      "status": "candidate",
+      "editorNotes": "",
+      "checks": {
+        "rights": "per-item-review-required",
+        "facts": "pending",
+        "theme": "manual-review-required"
+      },
+      "duplicateOf": null
+    },
+    {
+      "id": "topic-527db030ae233db4924c",
+      "url": "https://doi.org/10.1371/journal.pbio.3004120",
+      "originalUrl": "https://journals.plos.org/plosbiology/article?id=10.1371/journal.pbio.3004120",
+      "doi": "10.1371/journal.pbio.3004120",
+      "title": "The ferret higher visual cortex encodes different features of naturalistic motion in a temporally ordered sequence",
+      "authors": [
+        "Thomas Schaffhauser",
+        "Pascal Mamassian",
+        "Yves Boubenec"
+      ],
+      "discoveredVia": [
+        "plos-biology"
+      ],
+      "sourceName": "PLOS Biology",
+      "rightsPolicy": "verify article CC BY version and third-party figure credits",
+      "sourcePublishedAt": "2026-12-02T14:00:00.000Z",
+      "firstSeenAt": "2026-12-09T11:02:31.200Z",
+      "lastSeenAt": "2026-12-09T11:24:09.339Z",
+      "status": "candidate",
+      "editorNotes": "",
+      "checks": {
+        "rights": "per-item-review-required",
+        "facts": "pending",
+        "theme": "manual-review-required"
+      },
+      "duplicateOf": null
+    },
+    {
+      "id": "topic-ed5c620270e8fec005ac",
+      "url": "https://doi.org/10.1371/journal.pbio.3004111",
+      "originalUrl": "https://journals.plos.org/plosbiology/article?id=10.1371/journal.pbio.3004111",
+      "doi": "10.1371/journal.pbio.3004111",
+      "title": "High-frequency broadband activity in a distributed set of regions encodes subjective value and decision difficulty in the human brain",
+      "authors": [
+        "Xiaoyu Zeng",
+        "Fangang Meng",
+        "Jiaxin Yang",
+        "Jun Ni",
+        "Huixin Tan",
+        "Nikolai Axmacher",
+        "Cuiping Xu",
+        "Yina Ma"
+      ],
+      "discoveredVia": [
+        "plos-biology"
+      ],
+      "sourceName": "PLOS Biology",
+      "rightsPolicy": "verify article CC BY version and third-party figure credits",
+      "sourcePublishedAt": "2026-12-02T14:00:00.000Z",
+      "firstSeenAt": "2026-12-09T11:02:31.200Z",
+      "lastSeenAt": "2026-12-09T11:24:09.339Z",
+      "status": "candidate",
+      "editorNotes": "",
+      "checks": {
+        "rights": "per-item-review-required",
+        "facts": "pending",
+        "theme": "manual-review-required"
+      },
+      "duplicateOf": null
+    },
+    {
+      "id": "topic-7d07ffb16921e4e607c4",
+      "url": "https://doi.org/10.1371/journal.pbio.3003844",
+      "originalUrl": "https://journals.plos.org/plosbiology/article?id=10.1371/journal.pbio.3003844",
+      "doi": "10.1371/journal.pbio.3003844",
+      "title": "DNA-damaging bacteriocins from human gut Escherichia coli trigger prophage induction and promote lysogeny",
+      "authors": [
+        "Caroline Henrot",
+        "Laurent Debarbieux",
+        "Marie-Agnès Petit"
+      ],
+      "discoveredVia": [
+        "plos-biology"
+      ],
+      "sourceName": "PLOS Biology",
+      "rightsPolicy": "verify article CC BY version and third-party figure credits",
+      "sourcePublishedAt": "2026-12-02T14:00:00.000Z",
+      "firstSeenAt": "2026-12-09T11:02:31.200Z",
+      "lastSeenAt": "2026-12-09T11:24:09.339Z",
+      "status": "candidate",
+      "editorNotes": "",
+      "checks": {
+        "rights": "per-item-review-required",
+        "facts": "pending",
+        "theme": "manual-review-required"
+      },
+      "duplicateOf": null
+    },
+    {
+      "id": "topic-d01c9789ce2c3ff6ad18",
+      "url": "https://doi.org/10.1371/journal.pbio.3004134",
+      "originalUrl": "https://journals.plos.org/plosbiology/article?id=10.1371/journal.pbio.3004134",
+      "doi": "10.1371/journal.pbio.3004134",
+      "title": "Social structure may shape fine-scale genetic structure and genetic variance in fitness in spotted hyenas",
+      "authors": [
+        "Kasha Strickland",
+        "Oliver P. Höner",
+        "Larissa S. Arantes",
+        "Joel L. Pick",
+        "Kenneth Aase",
+        "Loeske E. B. Kruuk",
+        "Eve Davidian"
+      ],
+      "discoveredVia": [
+        "plos-biology"
+      ],
+      "sourceName": "PLOS Biology",
+      "rightsPolicy": "verify article CC BY version and third-party figure credits",
+      "sourcePublishedAt": "2026-12-01T14:00:00.000Z",
+      "firstSeenAt": "2026-12-09T11:02:31.200Z",
+      "lastSeenAt": "2026-12-09T11:24:09.339Z",
+      "status": "candidate",
+      "editorNotes": "",
+      "checks": {
+        "rights": "per-item-review-required",
+        "facts": "pending",
+        "theme": "manual-review-required"
+      },
+      "duplicateOf": null
+    },
+    {
+      "id": "topic-145001f2fa3c0b897a4b",
+      "url": "https://doi.org/10.1371/journal.pbio.3004133",
+      "originalUrl": "https://journals.plos.org/plosbiology/article?id=10.1371/journal.pbio.3004133",
+      "doi": "10.1371/journal.pbio.3004133",
+      "title": "Regulation of FGF/MAPK signaling at the primary cilium base controls the proliferation-neurogenesis balance in human cerebellar organoids",
+      "authors": [
+        "Ludovica Brunetti",
+        "Antonia Wiegering",
+        "Isabelle Anselme",
+        "Minh Ngoc Vu",
+        "Lidia Pollara",
+        "Marie Grappin",
+        "Martin Catala",
+        "Olivier Saulnier",
+        "Christophe Antoniewski",
+        "Enza Maria Valente",
+        "Sylvie Schneider-Maunoury",
+        "Christine Vesque"
+      ],
+      "discoveredVia": [
+        "plos-biology"
+      ],
+      "sourceName": "PLOS Biology",
+      "rightsPolicy": "verify article CC BY version and third-party figure credits",
+      "sourcePublishedAt": "2026-12-01T14:00:00.000Z",
+      "firstSeenAt": "2026-12-09T11:02:31.200Z",
+      "lastSeenAt": "2026-12-09T11:24:09.339Z",
+      "status": "candidate",
+      "editorNotes": "",
+      "checks": {
+        "rights": "per-item-review-required",
+        "facts": "pending",
+        "theme": "manual-review-required"
+      },
+      "duplicateOf": null
+    },
+    {
+      "id": "topic-29377aad464419bbd2fa",
+      "url": "https://doi.org/10.1371/journal.pbio.3004130",
+      "originalUrl": "https://journals.plos.org/plosbiology/article?id=10.1371/journal.pbio.3004130",
+      "doi": "10.1371/journal.pbio.3004130",
+      "title": "Evolutionary parallelism of clinal divergence between native and introduced ranges of plant species suggests a two-phased process of invasion and adaptation",
+      "authors": [
+        "Romane Normand",
+        "Alexis Heckley",
+        "Kathryn Hodgins",
+        "Samantha Grover",
+        "Tim Connallon",
+        "Akane Uesugi"
+      ],
+      "discoveredVia": [
+        "plos-biology"
+      ],
+      "sourceName": "PLOS Biology",
+      "rightsPolicy": "verify article CC BY version and third-party figure credits",
+      "sourcePublishedAt": "2026-12-01T14:00:00.000Z",
+      "firstSeenAt": "2026-12-09T11:02:31.200Z",
+      "lastSeenAt": "2026-12-09T11:24:09.339Z",
+      "status": "candidate",
+      "editorNotes": "",
+      "checks": {
+        "rights": "per-item-review-required",
+        "facts": "pending",
+        "theme": "manual-review-required"
+      },
+      "duplicateOf": null
+    },
+    {
+      "id": "topic-b8f456153718499aea1a",
+      "url": "https://doi.org/10.1371/journal.pbio.3004128",
+      "originalUrl": "https://journals.plos.org/plosbiology/article?id=10.1371/journal.pbio.3004128",
+      "doi": "10.1371/journal.pbio.3004128",
+      "title": "Divergence of Toxoplasma nuclear pore complex components reveals lineage specificity of mRNA export machinery",
+      "authors": [
+        "Pravin S. Dewangan",
+        "Shannon R. Dohr",
+        "Jackson T. Trotter",
+        "Bailey Nichols",
+        "Michael L. Reese"
+      ],
+      "discoveredVia": [
+        "plos-biology"
+      ],
+      "sourceName": "PLOS Biology",
+      "rightsPolicy": "verify article CC BY version and third-party figure credits",
+      "sourcePublishedAt": "2026-11-30T14:00:00.000Z",
+      "firstSeenAt": "2026-12-09T11:02:31.200Z",
+      "lastSeenAt": "2026-12-09T11:24:09.339Z",
+      "status": "candidate",
+      "editorNotes": "",
+      "checks": {
+        "rights": "per-item-review-required",
+        "facts": "pending",
+        "theme": "manual-review-required"
+      },
+      "duplicateOf": null
+    },
+    {
+      "id": "topic-889a1787acd73bccdd32",
+      "url": "https://doi.org/10.1371/journal.pbio.3004121",
+      "originalUrl": "https://journals.plos.org/plosbiology/article?id=10.1371/journal.pbio.3004121",
+      "doi": "10.1371/journal.pbio.3004121",
+      "title": "Overcoming barriers to CAR T cell therapy in solid tumors through cytokine engineering",
+      "authors": [
+        "Zhijie Chen",
+        "Shima Shabani",
+        "Jun Huang",
+        "Juan L. Mendoza"
+      ],
+      "discoveredVia": [
+        "plos-biology"
+      ],
+      "sourceName": "PLOS Biology",
+      "rightsPolicy": "verify article CC BY version and third-party figure credits",
+      "sourcePublishedAt": "2026-11-30T14:00:00.000Z",
+      "firstSeenAt": "2026-12-09T11:02:31.200Z",
+      "lastSeenAt": "2026-12-09T11:24:09.339Z",
+      "status": "candidate",
+      "editorNotes": "",
+      "checks": {
+        "rights": "per-item-review-required",
+        "facts": "pending",
+        "theme": "manual-review-required"
+      },
+      "duplicateOf": null
+    },
+    {
+      "id": "topic-05dff8b19796f832730a",
+      "url": "https://doi.org/10.1371/journal.pbio.3004116",
+      "originalUrl": "https://journals.plos.org/plosbiology/article?id=10.1371/journal.pbio.3004116",
+      "doi": "10.1371/journal.pbio.3004116",
+      "title": "Recommended biological spectral sensitivity functions for measuring and managing light at night",
+      "authors": [
+        "Robert J. Lucas",
+        "Timothy M. Brown",
+        "George Brainard",
+        "Altug Didikoglu",
+        "Davide M. Dominoni",
+        "Keara A. Franklin",
+        "Kevin J. Gaston",
+        "Peter Hegemann",
+        "Franz Hölker",
+        "Andreas Jechow",
+        "Eva Knop",
+        "Christopher C. M. Kyba",
+        "Travis Longcore",
+        "Elena Maggi",
+        "Dan-Eric Nilsson",
+        "Gael Obein",
+        "Nicholas W. Roberts",
+        "Brett Seymoure",
+        "Kamiel Spoelstra",
+        "Peter Thorns",
+        "Roelof A. Hut"
+      ],
+      "discoveredVia": [
+        "plos-biology"
+      ],
+      "sourceName": "PLOS Biology",
+      "rightsPolicy": "verify article CC BY version and third-party figure credits",
+      "sourcePublishedAt": "2026-11-30T14:00:00.000Z",
+      "firstSeenAt": "2026-12-09T11:02:31.200Z",
+      "lastSeenAt": "2026-12-09T11:24:09.339Z",
+      "status": "candidate",
+      "editorNotes": "",
+      "checks": {
+        "rights": "per-item-review-required",
+        "facts": "pending",
+        "theme": "manual-review-required"
+      },
+      "duplicateOf": null
+    },
+    {
+      "id": "topic-fd0f8e4ebf92548d9f56",
+      "url": "https://doi.org/10.1371/journal.pbio.3003721",
+      "originalUrl": "https://journals.plos.org/plosbiology/article?id=10.1371/journal.pbio.3003721",
+      "doi": "10.1371/journal.pbio.3003721",
+      "title": "Interhost gut microbiome connectivity drives mass host colonization and buffers against antibiotic-induced collapse",
+      "authors": [
+        "Maria S. Bañuelos",
+        "Bryan K. Lynn",
+        "Mirjam Zünd",
+        "Rose Faucher",
+        "Calvin Trinh",
+        "Michael J. Parsons",
+        "Maria Rebolleda-Gómez",
+        "Travis J. Wiles"
+      ],
+      "discoveredVia": [
+        "plos-biology"
+      ],
+      "sourceName": "PLOS Biology",
+      "rightsPolicy": "verify article CC BY version and third-party figure credits",
+      "sourcePublishedAt": "2026-11-30T14:00:00.000Z",
+      "firstSeenAt": "2026-12-09T11:02:31.200Z",
+      "lastSeenAt": "2026-12-09T11:24:09.339Z",
+      "status": "candidate",
+      "editorNotes": "",
+      "checks": {
+        "rights": "per-item-review-required",
+        "facts": "pending",
+        "theme": "manual-review-required"
+      },
+      "duplicateOf": null
+    },
+    {
+      "id": "topic-d793d2714f1a8f2276cb",
+      "url": "https://doi.org/10.1371/journal.pbio.3004107",
+      "originalUrl": "https://journals.plos.org/plosbiology/article?id=10.1371/journal.pbio.3004107",
+      "doi": "10.1371/journal.pbio.3004107",
+      "title": "Social predictability increases with age in dolphins: A marker of longevity?",
+      "authors": [
+        "Erin R. Siracusa"
+      ],
+      "discoveredVia": [
+        "plos-biology"
+      ],
+      "sourceName": "PLOS Biology",
+      "rightsPolicy": "verify article CC BY version and third-party figure credits",
+      "sourcePublishedAt": "2026-11-25T14:00:00.000Z",
+      "firstSeenAt": "2026-12-09T11:02:31.200Z",
+      "lastSeenAt": "2026-12-09T11:24:09.339Z",
+      "status": "candidate",
+      "editorNotes": "",
+      "checks": {
+        "rights": "per-item-review-required",
+        "facts": "pending",
+        "theme": "manual-review-required"
+      },
+      "duplicateOf": null
+    },
+    {
+      "id": "topic-b7df3cc1796a24ebdff8",
+      "url": "https://doi.org/10.1371/journal.pbio.3004125",
+      "originalUrl": "https://journals.plos.org/plosbiology/article?id=10.1371/journal.pbio.3004125",
+      "doi": "10.1371/journal.pbio.3004125",
+      "title": "Correction: Single-nucleus transcriptomics of wing sexual dimorphism and scale cell specialization in sulphur butterflies",
+      "authors": [
+        "Ling S. Loh",
+        "Joseph J. Hanly",
+        "Alexander Carter",
+        "Martik Chatterjee",
+        "Martina Tsimba",
+        "Donya N. Shodja",
+        "Luca Livraghi",
+        "Christopher R. Day",
+        "Robert D. Reed",
+        "W. Owen McMillan",
+        "Gregory A. Wray",
+        "Arnaud Martin"
+      ],
+      "discoveredVia": [
+        "plos-biology"
+      ],
+      "sourceName": "PLOS Biology",
+      "rightsPolicy": "verify article CC BY version and third-party figure credits",
+      "sourcePublishedAt": "2026-11-24T14:00:00.000Z",
+      "firstSeenAt": "2026-12-09T11:02:31.200Z",
+      "lastSeenAt": "2026-12-09T11:24:09.339Z",
+      "status": "candidate",
+      "editorNotes": "",
+      "checks": {
+        "rights": "per-item-review-required",
+        "facts": "pending",
+        "theme": "manual-review-required"
+      },
+      "duplicateOf": null
+    },
+    {
+      "id": "topic-66a64a4d9fe6f18d2a8b",
+      "url": "https://doi.org/10.1371/journal.pbio.3004022",
+      "originalUrl": "https://journals.plos.org/plosbiology/article?id=10.1371/journal.pbio.3004022",
+      "doi": "10.1371/journal.pbio.3004022",
+      "title": "Distinct trajectories and predictability of individual grouping patterns in dolphins link social ageing to longevity",
+      "authors": [
+        "Kelley C. Meehan",
+        "Barbara Class",
+        "Shinichi Nakagawa",
+        "Meredith MacQueeney",
+        "Vivienne Foroughirad",
+        "Janet Mann",
+        "Celine H. Frère"
+      ],
+      "discoveredVia": [
+        "plos-biology"
+      ],
+      "sourceName": "PLOS Biology",
+      "rightsPolicy": "verify article CC BY version and third-party figure credits",
+      "sourcePublishedAt": "2026-11-24T14:00:00.000Z",
+      "firstSeenAt": "2026-12-09T11:02:31.200Z",
+      "lastSeenAt": "2026-12-09T11:24:09.339Z",
+      "status": "candidate",
+      "editorNotes": "",
+      "checks": {
+        "rights": "per-item-review-required",
+        "facts": "pending",
+        "theme": "manual-review-required"
+      },
+      "duplicateOf": null
+    },
+    {
+      "id": "topic-e989b1c6d3b2a14c2e13",
+      "url": "https://doi.org/10.1371/journal.pbio.3003805",
+      "originalUrl": "https://journals.plos.org/plosbiology/article?id=10.1371/journal.pbio.3003805",
+      "doi": "10.1371/journal.pbio.3003805",
+      "title": "Species diversity increases information flow about predation in bird communities",
+      "authors": [
+        "Agnishikhe Kumar",
+        "Jiahao Wu",
+        "Ping Ding",
+        "Jakob Bro-Jørgensen",
+        "Mylène Dutour",
+        "Ari E. Martínez",
+        "Xingfeng Si",
+        "Qiang Zhang",
+        "Eben Goodale"
+      ],
+      "discoveredVia": [
+        "plos-biology"
+      ],
+      "sourceName": "PLOS Biology",
+      "rightsPolicy": "verify article CC BY version and third-party figure credits",
+      "sourcePublishedAt": "2026-11-24T14:00:00.000Z",
+      "firstSeenAt": "2026-12-09T11:02:31.200Z",
+      "lastSeenAt": "2026-12-09T11:24:09.339Z",
+      "status": "candidate",
+      "editorNotes": "",
+      "checks": {
+        "rights": "per-item-review-required",
+        "facts": "pending",
+        "theme": "manual-review-required"
+      },
+      "duplicateOf": null
+    },
+    {
+      "id": "topic-f7c0ee79055b0b4d9ea7",
+      "url": "https://doi.org/10.1371/journal.pbio.3004119",
+      "originalUrl": "https://journals.plos.org/plosbiology/article?id=10.1371/journal.pbio.3004119",
+      "doi": "10.1371/journal.pbio.3004119",
+      "title": "When should adaptation arise from a polygenic response versus few large-effect changes?",
+      "authors": [
+        "William R. Milligan",
+        "Laura K. Hayward",
+        "Guy Sella"
+      ],
+      "discoveredVia": [
+        "plos-biology"
+      ],
+      "sourceName": "PLOS Biology",
+      "rightsPolicy": "verify article CC BY version and third-party figure credits",
+      "sourcePublishedAt": "2026-11-23T14:00:00.000Z",
+      "firstSeenAt": "2026-12-09T11:02:31.200Z",
+      "lastSeenAt": "2026-12-09T11:24:09.339Z",
+      "status": "candidate",
+      "editorNotes": "",
+      "checks": {
+        "rights": "per-item-review-required",
+        "facts": "pending",
+        "theme": "manual-review-required"
+      },
+      "duplicateOf": null
+    },
+    {
+      "id": "topic-62b0dac3fc009d04b4bd",
+      "url": "https://doi.org/10.1371/journal.pbio.3004129",
+      "originalUrl": "https://journals.plos.org/plosbiology/article?id=10.1371/journal.pbio.3004129",
+      "doi": "10.1371/journal.pbio.3004129",
+      "title": "When and how is preregistration in experimental biology worth the effort?",
+      "authors": [
+        "Olavo B. Amaral",
+        "Clarissa F. D. Carneiro",
+        "Bruna Valério-Gomes",
+        "Kleber Neves",
+        "Mariana B. Abreu"
+      ],
+      "discoveredVia": [
+        "plos-biology"
+      ],
+      "sourceName": "PLOS Biology",
+      "rightsPolicy": "verify article CC BY version and third-party figure credits",
+      "sourcePublishedAt": "2026-11-20T14:00:00.000Z",
+      "firstSeenAt": "2026-12-09T11:02:31.200Z",
+      "lastSeenAt": "2026-12-09T11:24:09.339Z",
+      "status": "candidate",
+      "editorNotes": "",
+      "checks": {
+        "rights": "per-item-review-required",
+        "facts": "pending",
+        "theme": "manual-review-required"
+      },
+      "duplicateOf": null
+    },
+    {
+      "id": "topic-76218377dd59a5efee85",
+      "url": "https://doi.org/10.1371/journal.pbio.3004123",
+      "originalUrl": "https://journals.plos.org/plosbiology/article?id=10.1371/journal.pbio.3004123",
+      "doi": "10.1371/journal.pbio.3004123",
+      "title": "GEI-17-mediated SUMOylation of GDP dissociation inhibitor GDI-1 regulates apoptotic cell clearance",
+      "authors": [
+        "Lei Yuan",
+        "Peiyao Li",
+        "Aiying Ma",
+        "Chao Li",
+        "Fuqiao Liu",
+        "Yunmin Xie",
+        "Qian Zheng",
+        "Hui Wang",
+        "Hui Xiao"
+      ],
+      "discoveredVia": [
+        "plos-biology"
+      ],
+      "sourceName": "PLOS Biology",
+      "rightsPolicy": "verify article CC BY version and third-party figure credits",
+      "sourcePublishedAt": "2026-11-19T14:00:00.000Z",
+      "firstSeenAt": "2026-12-09T11:02:31.200Z",
+      "lastSeenAt": "2026-12-09T11:24:09.339Z",
+      "status": "candidate",
+      "editorNotes": "",
+      "checks": {
+        "rights": "per-item-review-required",
+        "facts": "pending",
+        "theme": "manual-review-required"
+      },
+      "duplicateOf": null
+    },
+    {
+      "id": "topic-7001da7ddccbe7875e58",
+      "url": "https://elifesciences.org/articles/112314",
+      "originalUrl": "https://elifesciences.org/articles/112314",
+      "doi": null,
+      "title": "A quantitative portrait of habituation in Stentor coeruleus",
+      "authors": [
+        "Austen Theroux",
+        "Nhi Doan",
+        "Samuel J Gershman",
+        "Tejas Ramdas"
+      ],
+      "discoveredVia": [
+        "elife"
+      ],
+      "sourceName": "eLife",
+      "rightsPolicy": "verify article licence and publication status (reviewed preprint/version of record)",
+      "sourcePublishedAt": "2026-12-09T00:00:00.000Z",
+      "firstSeenAt": "2026-12-09T11:02:31.200Z",
+      "lastSeenAt": "2026-12-09T11:24:09.339Z",
+      "status": "candidate",
+      "editorNotes": "",
+      "checks": {
+        "rights": "per-item-review-required",
+        "facts": "pending",
+        "theme": "manual-review-required"
+      },
+      "duplicateOf": null
+    },
+    {
+      "id": "topic-d11224bc6d63f193eb3a",
+      "url": "https://elifesciences.org/articles/109128",
+      "originalUrl": "https://elifesciences.org/articles/109128",
+      "doi": null,
+      "title": "Evolutionary remodeling of non-canonical ORF translation in mammals",
+      "authors": [
+        "Feng Zhou",
+        "Hong Zhang",
+        "Jiawen Jiang",
+        "Tianyu Lei",
+        "Yue Chang",
+        "Yu Huang",
+        "Ziyang Zhu"
+      ],
+      "discoveredVia": [
+        "elife"
+      ],
+      "sourceName": "eLife",
+      "rightsPolicy": "verify article licence and publication status (reviewed preprint/version of record)",
+      "sourcePublishedAt": "2026-12-08T00:00:00.000Z",
+      "firstSeenAt": "2026-12-09T11:02:31.200Z",
+      "lastSeenAt": "2026-12-09T11:24:09.339Z",
+      "status": "candidate",
+      "editorNotes": "",
+      "checks": {
+        "rights": "per-item-review-required",
+        "facts": "pending",
+        "theme": "manual-review-required"
+      },
+      "duplicateOf": null
+    },
+    {
+      "id": "topic-cc1cae538eef243279a8",
+      "url": "https://elifesciences.org/articles/110844",
+      "originalUrl": "https://elifesciences.org/articles/110844",
+      "doi": null,
+      "title": "A stress-responsive morphogenetic program coordinates uterine luminal remodeling during early pregnancy",
+      "authors": [
+        "Chihiro Ishizawa",
+        "Daiki Hiratsuka",
+        "Mitsunori Matsuo",
+        "Ryoko Shimizu-Hirota",
+        "Shizu Aikawa",
+        "Takehiro Hiraoka",
+        "Xueting He",
+        "Yamato Fukui",
+        "Yasushi Hirota"
+      ],
+      "discoveredVia": [
+        "elife"
+      ],
+      "sourceName": "eLife",
+      "rightsPolicy": "verify article licence and publication status (reviewed preprint/version of record)",
+      "sourcePublishedAt": "2026-12-08T00:00:00.000Z",
+      "firstSeenAt": "2026-12-09T11:02:31.200Z",
+      "lastSeenAt": "2026-12-09T11:24:09.339Z",
+      "status": "candidate",
+      "editorNotes": "",
+      "checks": {
+        "rights": "per-item-review-required",
+        "facts": "pending",
+        "theme": "manual-review-required"
+      },
+      "duplicateOf": null
+    },
+    {
+      "id": "topic-e3d70518f1ed5ba6a6f3",
+      "url": "https://elifesciences.org/articles/112129",
+      "originalUrl": "https://elifesciences.org/articles/112129",
+      "doi": null,
+      "title": "Phylogenetic mosaic of an arms race with asymmetrical sexual conflict and its macroevolutionary consequences in a lineage of small water striders",
+      "authors": [
+        "Boxiong Guo",
+        "Chen Liu",
+        "Christine Hecher",
+        "Hendrik Freitag",
+        "Herbert Zettel",
+        "Huanyu Chen",
+        "Mu Qiao",
+        "Siying Fu",
+        "Wenjun Bu",
+        "Zezhong Jin",
+        "Zhen Ye",
+        "Zihe Li"
+      ],
+      "discoveredVia": [
+        "elife"
+      ],
+      "sourceName": "eLife",
+      "rightsPolicy": "verify article licence and publication status (reviewed preprint/version of record)",
+      "sourcePublishedAt": "2026-12-08T00:00:00.000Z",
+      "firstSeenAt": "2026-12-09T11:02:31.200Z",
+      "lastSeenAt": "2026-12-09T11:24:09.339Z",
+      "status": "candidate",
+      "editorNotes": "",
+      "checks": {
+        "rights": "per-item-review-required",
+        "facts": "pending",
+        "theme": "manual-review-required"
+      },
+      "duplicateOf": null
+    },
+    {
+      "id": "topic-dd6baffd7b4e2a79a465",
+      "url": "https://elifesciences.org/articles/110836",
+      "originalUrl": "https://elifesciences.org/articles/110836",
+      "doi": null,
+      "title": "Macrophages drive inguinal fat pad and lymph node remodelling in response to peripheral inflammation",
+      "authors": [
+        "Deepika Sharma",
+        "Gerard J Graham",
+        "Gillian Dunphy",
+        "Gillian J Wilson",
+        "Heba A Halawa",
+        "Jennifer A Barrie",
+        "John Cole",
+        "Jonathan Cavanagh",
+        "Kirstyn Gardner-Stephen",
+        "Robin Bartolini",
+        "Stefan Weidt"
+      ],
+      "discoveredVia": [
+        "elife"
+      ],
+      "sourceName": "eLife",
+      "rightsPolicy": "verify article licence and publication status (reviewed preprint/version of record)",
+      "sourcePublishedAt": "2026-12-08T00:00:00.000Z",
+      "firstSeenAt": "2026-12-09T11:02:31.200Z",
+      "lastSeenAt": "2026-12-09T11:24:09.339Z",
+      "status": "candidate",
+      "editorNotes": "",
+      "checks": {
+        "rights": "per-item-review-required",
+        "facts": "pending",
+        "theme": "manual-review-required"
+      },
+      "duplicateOf": null
+    },
+    {
+      "id": "topic-2366bb36d1d62e0a48b2",
+      "url": "https://elifesciences.org/articles/110055",
+      "originalUrl": "https://elifesciences.org/articles/110055",
+      "doi": null,
+      "title": "Working memory guides perceptual decisions through fast capture and slow drift",
+      "authors": [
+        "Hyung-Bum Park",
+        "Weiwei Zhang"
+      ],
+      "discoveredVia": [
+        "elife"
+      ],
+      "sourceName": "eLife",
+      "rightsPolicy": "verify article licence and publication status (reviewed preprint/version of record)",
+      "sourcePublishedAt": "2026-12-08T00:00:00.000Z",
+      "firstSeenAt": "2026-12-09T11:02:31.200Z",
+      "lastSeenAt": "2026-12-09T11:24:09.339Z",
+      "status": "candidate",
+      "editorNotes": "",
+      "checks": {
+        "rights": "per-item-review-required",
+        "facts": "pending",
+        "theme": "manual-review-required"
+      },
+      "duplicateOf": null
+    },
+    {
+      "id": "topic-bf56b152b5167ccec9b0",
+      "url": "https://elifesciences.org/articles/110620",
+      "originalUrl": "https://elifesciences.org/articles/110620",
+      "doi": null,
+      "title": "Effects of knockdown of autophagy pathway genes on Caenorhabditis elegans longevity are highly condition-dependent",
+      "authors": [
+        "David Gems",
+        "Hannah Chapman",
+        "Isadora Rawlinson",
+        "Kuei Ching Hsiung",
+        "Xiaoya Wei",
+        "Xiaoyu Sun"
+      ],
+      "discoveredVia": [
+        "elife"
+      ],
+      "sourceName": "eLife",
+      "rightsPolicy": "verify article licence and publication status (reviewed preprint/version of record)",
+      "sourcePublishedAt": "2026-12-08T00:00:00.000Z",
+      "firstSeenAt": "2026-12-09T11:02:31.200Z",
+      "lastSeenAt": "2026-12-09T11:24:09.339Z",
+      "status": "candidate",
+      "editorNotes": "",
+      "checks": {
+        "rights": "per-item-review-required",
+        "facts": "pending",
+        "theme": "manual-review-required"
+      },
+      "duplicateOf": null
+    },
+    {
+      "id": "topic-83f7ea7864373f62325f",
+      "url": "https://elifesciences.org/articles/110199",
+      "originalUrl": "https://elifesciences.org/articles/110199",
+      "doi": null,
+      "title": "Neural mechanisms of willed attention control",
+      "authors": [
+        "Changhao Xiong",
+        "George R Mangun",
+        "Jesse Bengson",
+        "Mingzhou Ding",
+        "Qiang Yang",
+        "Sreenivasan Meyyappan",
+        "Sungkean Kim",
+        "Yujun Chen"
+      ],
+      "discoveredVia": [
+        "elife"
+      ],
+      "sourceName": "eLife",
+      "rightsPolicy": "verify article licence and publication status (reviewed preprint/version of record)",
+      "sourcePublishedAt": "2026-12-07T00:00:00.000Z",
+      "firstSeenAt": "2026-12-09T11:02:31.200Z",
+      "lastSeenAt": "2026-12-09T11:24:09.339Z",
+      "status": "candidate",
+      "editorNotes": "",
+      "checks": {
+        "rights": "per-item-review-required",
+        "facts": "pending",
+        "theme": "manual-review-required"
+      },
+      "duplicateOf": null
+    },
+    {
+      "id": "topic-1e0e7f6ddd1aee62807b",
+      "url": "https://elifesciences.org/articles/106497",
+      "originalUrl": "https://elifesciences.org/articles/106497",
+      "doi": null,
+      "title": "Designing biochemical circuits with tree search",
+      "authors": [
+        "Matt Thomson",
+        "Pranav S Bhamidipati"
+      ],
+      "discoveredVia": [
+        "elife"
+      ],
+      "sourceName": "eLife",
+      "rightsPolicy": "verify article licence and publication status (reviewed preprint/version of record)",
+      "sourcePublishedAt": "2026-12-07T00:00:00.000Z",
+      "firstSeenAt": "2026-12-09T11:02:31.200Z",
+      "lastSeenAt": "2026-12-09T11:24:09.339Z",
+      "status": "candidate",
+      "editorNotes": "",
+      "checks": {
+        "rights": "per-item-review-required",
+        "facts": "pending",
+        "theme": "manual-review-required"
+      },
+      "duplicateOf": null
+    },
+    {
+      "id": "topic-01c596fbc50e7b8f283b",
+      "url": "https://elifesciences.org/articles/112306",
+      "originalUrl": "https://elifesciences.org/articles/112306",
+      "doi": null,
+      "title": "Cryo-electron microscopy reveals the dynamic conformational landscapes that underlie RNA function",
+      "authors": [
+        "Marco Marcia",
+        "Qingbin Shang",
+        "Shekhar Jadhav",
+        "Spandan Saha"
+      ],
+      "discoveredVia": [
+        "elife"
+      ],
+      "sourceName": "eLife",
+      "rightsPolicy": "verify article licence and publication status (reviewed preprint/version of record)",
+      "sourcePublishedAt": "2026-12-07T00:00:00.000Z",
+      "firstSeenAt": "2026-12-09T11:02:31.200Z",
+      "lastSeenAt": "2026-12-09T11:24:09.339Z",
+      "status": "candidate",
+      "editorNotes": "",
+      "checks": {
+        "rights": "per-item-review-required",
+        "facts": "pending",
+        "theme": "manual-review-required"
+      },
+      "duplicateOf": null
+    },
+    {
+      "id": "topic-492c69b1e58f41179249",
+      "url": "https://elifesciences.org/articles/113750",
+      "originalUrl": "https://elifesciences.org/articles/113750",
+      "doi": null,
+      "title": "What is the future of UK research culture?",
+      "authors": [
+        "Emma R Francis",
+        "Lara Abel"
+      ],
+      "discoveredVia": [
+        "elife"
+      ],
+      "sourceName": "eLife",
+      "rightsPolicy": "verify article licence and publication status (reviewed preprint/version of record)",
+      "sourcePublishedAt": "2026-12-07T00:00:00.000Z",
+      "firstSeenAt": "2026-12-09T11:02:31.200Z",
+      "lastSeenAt": "2026-12-09T11:24:09.339Z",
+      "status": "candidate",
+      "editorNotes": "",
+      "checks": {
+        "rights": "per-item-review-required",
+        "facts": "pending",
+        "theme": "manual-review-required"
+      },
+      "duplicateOf": null
+    },
+    {
+      "id": "topic-3ea24bb9ff3f956559dc",
+      "url": "https://elifesciences.org/articles/108685",
+      "originalUrl": "https://elifesciences.org/articles/108685",
+      "doi": null,
+      "title": "Tracking maternal proteins reveals organelle recycling through the residual body in Toxoplasma gondii",
+      "authors": [
+        "Javier Periz",
+        "Julia von Knoerzer-Suckow",
+        "Markus Meissner",
+        "Parnian Sazegar",
+        "Simon Gras"
+      ],
+      "discoveredVia": [
+        "elife"
+      ],
+      "sourceName": "eLife",
+      "rightsPolicy": "verify article licence and publication status (reviewed preprint/version of record)",
+      "sourcePublishedAt": "2026-12-07T00:00:00.000Z",
+      "firstSeenAt": "2026-12-09T11:02:31.200Z",
+      "lastSeenAt": "2026-12-09T11:24:09.339Z",
+      "status": "candidate",
+      "editorNotes": "",
+      "checks": {
+        "rights": "per-item-review-required",
+        "facts": "pending",
+        "theme": "manual-review-required"
+      },
+      "duplicateOf": null
+    },
+    {
+      "id": "topic-8b2318dea4e4f1a20e43",
+      "url": "https://elifesciences.org/articles/103586",
+      "originalUrl": "https://elifesciences.org/articles/103586",
+      "doi": null,
+      "title": "Automated behavioral profiling reveals baseline phenotypes in marmosets",
+      "authors": [
+        "Erin Corbett",
+        "Guoping Feng",
+        "Haoran Xu",
+        "Kimberly Beliard",
+        "Robert Desimone",
+        "Shivangi Parmar",
+        "William Menegas"
+      ],
+      "discoveredVia": [
+        "elife"
+      ],
+      "sourceName": "eLife",
+      "rightsPolicy": "verify article licence and publication status (reviewed preprint/version of record)",
+      "sourcePublishedAt": "2026-12-07T00:00:00.000Z",
+      "firstSeenAt": "2026-12-09T11:02:31.200Z",
+      "lastSeenAt": "2026-12-09T11:24:09.339Z",
+      "status": "candidate",
+      "editorNotes": "",
+      "checks": {
+        "rights": "per-item-review-required",
+        "facts": "pending",
+        "theme": "manual-review-required"
+      },
+      "duplicateOf": null
+    },
+    {
+      "id": "topic-d8ed7b1596170bc80ee5",
+      "url": "https://elifesciences.org/articles/98814",
+      "originalUrl": "https://elifesciences.org/articles/98814",
+      "doi": null,
+      "title": "Massively parallel polyribosome profiling reveals translation defects of human disease-relevant UTR mutations",
+      "authors": [
+        "Ang-Chu Huang",
+        "Bing-Jen Chiang",
+        "Cheng-Han Yang",
+        "Chien-Ling Lin",
+        "Hung-Lun Chiang",
+        "Jia-Ying Su",
+        "Mijin Kim",
+        "Wei-Ping Li",
+        "Yen-Ling Ko",
+        "Yen-Tsung Huang",
+        "Yi-Hsuan Chiang",
+        "Yu-Chi Chang",
+        "Yun-Lin Wang",
+        "Yu-Tung Hsieh"
+      ],
+      "discoveredVia": [
+        "elife"
+      ],
+      "sourceName": "eLife",
+      "rightsPolicy": "verify article licence and publication status (reviewed preprint/version of record)",
+      "sourcePublishedAt": "2026-12-04T00:00:00.000Z",
+      "firstSeenAt": "2026-12-09T11:02:31.200Z",
+      "lastSeenAt": "2026-12-09T11:24:09.339Z",
+      "status": "candidate",
+      "editorNotes": "",
+      "checks": {
+        "rights": "per-item-review-required",
+        "facts": "pending",
+        "theme": "manual-review-required"
+      },
+      "duplicateOf": null
+    },
+    {
+      "id": "topic-5b2a5cd0c1d3d862bf19",
+      "url": "https://elifesciences.org/articles/111056",
+      "originalUrl": "https://elifesciences.org/articles/111056",
+      "doi": null,
+      "title": "TBRS-associated DNMT3A mutations de-repress cortical interneuron differentiation to disrupt neuronal network function",
+      "authors": [
+        "Faiza Batool",
+        "Gareth Chapman",
+        "Haley Jetter",
+        "Harrison W Gabel",
+        "James Huettner",
+        "John R Edwards",
+        "Julianna J Determan",
+        "Kristen L Kroll",
+        "Ramachandran Prakasam",
+        "Sofia Malik",
+        "Sydney R Crump",
+        "Travis E Law",
+        "Yasmin Razia"
+      ],
+      "discoveredVia": [
+        "elife"
+      ],
+      "sourceName": "eLife",
+      "rightsPolicy": "verify article licence and publication status (reviewed preprint/version of record)",
+      "sourcePublishedAt": "2026-12-04T00:00:00.000Z",
+      "firstSeenAt": "2026-12-09T11:02:31.200Z",
+      "lastSeenAt": "2026-12-09T11:24:09.339Z",
+      "status": "candidate",
+      "editorNotes": "",
+      "checks": {
+        "rights": "per-item-review-required",
+        "facts": "pending",
+        "theme": "manual-review-required"
+      },
+      "duplicateOf": null
+    },
+    {
+      "id": "topic-e7133e3accc2af0bd8ab",
+      "url": "https://elifesciences.org/articles/106322",
+      "originalUrl": "https://elifesciences.org/articles/106322",
+      "doi": null,
+      "title": "Multi-nodal regulation of olfactory dishabituation in Drosophila",
+      "authors": [
+        "Alexandros G Charonitakis",
+        "Efthimios MC Skoulakis",
+        "Eirini-Maria Georganta",
+        "Kyriaki Foka",
+        "Ourania Semelidou",
+        "Sofia Pasadaki"
+      ],
+      "discoveredVia": [
+        "elife"
+      ],
+      "sourceName": "eLife",
+      "rightsPolicy": "verify article licence and publication status (reviewed preprint/version of record)",
+      "sourcePublishedAt": "2026-12-04T00:00:00.000Z",
+      "firstSeenAt": "2026-12-09T11:02:31.200Z",
+      "lastSeenAt": "2026-12-09T11:24:09.339Z",
+      "status": "candidate",
+      "editorNotes": "",
+      "checks": {
+        "rights": "per-item-review-required",
+        "facts": "pending",
+        "theme": "manual-review-required"
+      },
+      "duplicateOf": null
+    },
+    {
+      "id": "topic-8bfbf81aeffbda95f875",
+      "url": "https://elifesciences.org/articles/111816",
+      "originalUrl": "https://elifesciences.org/articles/111816",
+      "doi": null,
+      "title": "A genetic toolkit for stable transgenesis in the anaerobic gut parasite Blastocystis ST7-B",
+      "authors": [
+        "Kevin SW Tan",
+        "Mark van der Giezen",
+        "M Rey Toleco"
+      ],
+      "discoveredVia": [
+        "elife"
+      ],
+      "sourceName": "eLife",
+      "rightsPolicy": "verify article licence and publication status (reviewed preprint/version of record)",
+      "sourcePublishedAt": "2026-12-04T00:00:00.000Z",
+      "firstSeenAt": "2026-12-09T11:02:31.200Z",
+      "lastSeenAt": "2026-12-09T11:24:09.339Z",
+      "status": "candidate",
+      "editorNotes": "",
+      "checks": {
+        "rights": "per-item-review-required",
+        "facts": "pending",
+        "theme": "manual-review-required"
+      },
+      "duplicateOf": null
+    },
+    {
+      "id": "topic-d365f4fff9043e3e3581",
+      "url": "https://elifesciences.org/articles/111607",
+      "originalUrl": "https://elifesciences.org/articles/111607",
+      "doi": null,
+      "title": "Coordinated beak–tongue mechanics enable dexterous seed manipulation in songbirds",
+      "authors": [
+        "Anthony Herrel",
+        "Coen PH Elemans",
+        "Dan A Tatulescu",
+        "Falk Mielke",
+        "Maja Mielke",
+        "Nicholas W Gladman",
+        "Sam Van Wassenbergh"
+      ],
+      "discoveredVia": [
+        "elife"
+      ],
+      "sourceName": "eLife",
+      "rightsPolicy": "verify article licence and publication status (reviewed preprint/version of record)",
+      "sourcePublishedAt": "2026-12-03T00:00:00.000Z",
+      "firstSeenAt": "2026-12-09T11:02:31.200Z",
+      "lastSeenAt": "2026-12-09T11:24:09.339Z",
+      "status": "candidate",
+      "editorNotes": "",
+      "checks": {
+        "rights": "per-item-review-required",
+        "facts": "pending",
+        "theme": "manual-review-required"
+      },
+      "duplicateOf": null
+    },
+    {
+      "id": "topic-d526faa231824eabef7d",
+      "url": "https://elifesciences.org/articles/106494",
+      "originalUrl": "https://elifesciences.org/articles/106494",
+      "doi": null,
+      "title": "Targeted and random mutagenesis of cassava brown streak disease susceptibility factors reveal molecular determinants of disease severity",
+      "authors": [
+        "Anna Meirink",
+        "Elizabeth Jeanine De Meyer",
+        "Emerald Hood",
+        "Gabriela L Hernandez",
+        "Greg Jensen",
+        "Helene Tiley",
+        "James Carrington",
+        "Katherine Benza",
+        "Kerrigan B Gilbert",
+        "Myia K Stanton",
+        "Rebecca Bart",
+        "Zachary von Behren",
+        "Zuh-Jyh Daniel Lin"
+      ],
+      "discoveredVia": [
+        "elife"
+      ],
+      "sourceName": "eLife",
+      "rightsPolicy": "verify article licence and publication status (reviewed preprint/version of record)",
+      "sourcePublishedAt": "2026-12-03T00:00:00.000Z",
+      "firstSeenAt": "2026-12-09T11:02:31.200Z",
+      "lastSeenAt": "2026-12-09T11:24:09.339Z",
+      "status": "candidate",
+      "editorNotes": "",
+      "checks": {
+        "rights": "per-item-review-required",
+        "facts": "pending",
+        "theme": "manual-review-required"
+      },
+      "duplicateOf": null
+    },
+    {
+      "id": "topic-4187ab2eaf8a68e45405",
+      "url": "https://elifesciences.org/articles/100097",
+      "originalUrl": "https://elifesciences.org/articles/100097",
+      "doi": null,
+      "title": "WNKs regulate mouse behavior and alter central nervous system glucose uptake and insulin signaling",
+      "authors": [
+        "Ankita B Jaykumar",
+        "Anthony Anselmo",
+        "Clinton A Taylor",
+        "Derk Binns",
+        "Kimberly M Huber",
+        "Melanie H Cobb",
+        "Sachith Gallolu Kankanamalage",
+        "Shari G Birnbaum"
+      ],
+      "discoveredVia": [
+        "elife"
+      ],
+      "sourceName": "eLife",
+      "rightsPolicy": "verify article licence and publication status (reviewed preprint/version of record)",
+      "sourcePublishedAt": "2026-12-03T00:00:00.000Z",
+      "firstSeenAt": "2026-12-09T11:02:31.200Z",
+      "lastSeenAt": "2026-12-09T11:24:09.339Z",
+      "status": "candidate",
+      "editorNotes": "",
+      "checks": {
+        "rights": "per-item-review-required",
+        "facts": "pending",
+        "theme": "manual-review-required"
+      },
+      "duplicateOf": null
+    },
+    {
+      "id": "topic-4e730e1fccc34c659160",
+      "url": "https://elifesciences.org/articles/106896",
+      "originalUrl": "https://elifesciences.org/articles/106896",
+      "doi": null,
+      "title": "Human giant GTPase GVIN1 forms an antimicrobial coatomer around the intracellular bacterial pathogen Burkholderia thailandensis",
+      "authors": [
+        "Jorn Coers",
+        "Mary S Dickinson",
+        "Miriam Kutsch",
+        "Shruti S Apte",
+        "So Young Kim",
+        "Weilun Guo"
+      ],
+      "discoveredVia": [
+        "elife"
+      ],
+      "sourceName": "eLife",
+      "rightsPolicy": "verify article licence and publication status (reviewed preprint/version of record)",
+      "sourcePublishedAt": "2026-12-03T00:00:00.000Z",
+      "firstSeenAt": "2026-12-09T11:02:31.200Z",
+      "lastSeenAt": "2026-12-09T11:24:09.339Z",
+      "status": "candidate",
+      "editorNotes": "",
+      "checks": {
+        "rights": "per-item-review-required",
+        "facts": "pending",
+        "theme": "manual-review-required"
+      },
+      "duplicateOf": null
+    },
+    {
+      "id": "topic-9aeda3b2f8b0110ed3e7",
+      "url": "https://elifesciences.org/articles/112654",
+      "originalUrl": "https://elifesciences.org/articles/112654",
+      "doi": null,
+      "title": "A targeted bispecific TGFBR2 antagonist antibody demonstrates cell selectivity and enhanced potency on human fibroblasts",
+      "authors": [
+        "Chenggang Lu",
+        "Hui Chen",
+        "Jay Ye",
+        "Jonathan Karr",
+        "Molly Smith",
+        "Mridula K Ray",
+        "Navrose Dhaliwal",
+        "Nicholas Suen",
+        "Nick Downs",
+        "Russell B Fletcher",
+        "Sarah G Hymowitz",
+        "Sungjin Lee",
+        "Trevor Fisher",
+        "Yang Li",
+        "Yiran Yang",
+        "Yongfeng Fan",
+        "Yorick Post"
+      ],
+      "discoveredVia": [
+        "elife"
+      ],
+      "sourceName": "eLife",
+      "rightsPolicy": "verify article licence and publication status (reviewed preprint/version of record)",
+      "sourcePublishedAt": "2026-12-03T00:00:00.000Z",
+      "firstSeenAt": "2026-12-09T11:02:31.200Z",
+      "lastSeenAt": "2026-12-09T11:24:09.339Z",
+      "status": "candidate",
+      "editorNotes": "",
+      "checks": {
+        "rights": "per-item-review-required",
+        "facts": "pending",
+        "theme": "manual-review-required"
+      },
+      "duplicateOf": null
+    },
+    {
+      "id": "topic-9dadbcb84c88424ed0b4",
+      "url": "https://elifesciences.org/articles/91769",
+      "originalUrl": "https://elifesciences.org/articles/91769",
+      "doi": null,
+      "title": "Auditory cortical feedback signals are modulated during songbird courtship",
+      "authors": [
+        "Caleb Jones",
+        "Jesse H Goldberg"
+      ],
+      "discoveredVia": [
+        "elife"
+      ],
+      "sourceName": "eLife",
+      "rightsPolicy": "verify article licence and publication status (reviewed preprint/version of record)",
+      "sourcePublishedAt": "2026-12-03T00:00:00.000Z",
+      "firstSeenAt": "2026-12-09T11:02:31.200Z",
+      "lastSeenAt": "2026-12-09T11:24:09.339Z",
+      "status": "candidate",
+      "editorNotes": "",
+      "checks": {
+        "rights": "per-item-review-required",
+        "facts": "pending",
+        "theme": "manual-review-required"
+      },
+      "duplicateOf": null
+    },
+    {
+      "id": "topic-7f3ca933e8181fdc3913",
+      "url": "https://elifesciences.org/articles/108043",
+      "originalUrl": "https://elifesciences.org/articles/108043",
+      "doi": null,
+      "title": "Neural representation of associative threat learning in pulvinar divisions, lateral geniculate nucleus, and mediodorsal thalamus in humans",
+      "authors": [
+        "B Isabel Moallem",
+        "Mohammed R Milad",
+        "Muhammad Badarnee",
+        "Stephen Maren",
+        "Zhenfu Wen"
+      ],
+      "discoveredVia": [
+        "elife"
+      ],
+      "sourceName": "eLife",
+      "rightsPolicy": "verify article licence and publication status (reviewed preprint/version of record)",
+      "sourcePublishedAt": "2026-12-02T00:00:00.000Z",
+      "firstSeenAt": "2026-12-09T11:02:31.200Z",
+      "lastSeenAt": "2026-12-09T11:24:09.339Z",
+      "status": "candidate",
+      "editorNotes": "",
+      "checks": {
+        "rights": "per-item-review-required",
+        "facts": "pending",
+        "theme": "manual-review-required"
+      },
+      "duplicateOf": null
+    },
+    {
+      "id": "topic-2d90e5b8155983c0da92",
+      "url": "https://elifesciences.org/articles/112072",
+      "originalUrl": "https://elifesciences.org/articles/112072",
+      "doi": null,
+      "title": "Super compensatory substitutions restore protein function and confer mutational robustness",
+      "authors": [
+        "Hengchuang Yin",
+        "Lucas B Carey",
+        "Saad S Khan",
+        "Wenhong Jiang",
+        "Yiparemu Abuduhaibaier"
+      ],
+      "discoveredVia": [
+        "elife"
+      ],
+      "sourceName": "eLife",
+      "rightsPolicy": "verify article licence and publication status (reviewed preprint/version of record)",
+      "sourcePublishedAt": "2026-12-02T00:00:00.000Z",
+      "firstSeenAt": "2026-12-09T11:02:31.200Z",
+      "lastSeenAt": "2026-12-09T11:24:09.339Z",
+      "status": "candidate",
+      "editorNotes": "",
+      "checks": {
+        "rights": "per-item-review-required",
+        "facts": "pending",
+        "theme": "manual-review-required"
+      },
+      "duplicateOf": null
+    },
+    {
+      "id": "topic-7160e1dd9012e658f841",
+      "url": "https://elifesciences.org/articles/112252",
+      "originalUrl": "https://elifesciences.org/articles/112252",
+      "doi": null,
+      "title": "A nanoscale atlas of extracellular vesicles and particles in Drosophila olfactory sensilla",
+      "authors": [
+        "Chih-Ying Su",
+        "Jonathan Choy",
+        "Kalyani Cauwenberghs",
+        "Muskaan Garg",
+        "Pawel Vijayakumar",
+        "Quintyn McKaughan",
+        "Shadi Charara"
+      ],
+      "discoveredVia": [
+        "elife"
+      ],
+      "sourceName": "eLife",
+      "rightsPolicy": "verify article licence and publication status (reviewed preprint/version of record)",
+      "sourcePublishedAt": "2026-12-02T00:00:00.000Z",
+      "firstSeenAt": "2026-12-09T11:02:31.200Z",
+      "lastSeenAt": "2026-12-09T11:24:09.339Z",
+      "status": "candidate",
+      "editorNotes": "",
+      "checks": {
+        "rights": "per-item-review-required",
+        "facts": "pending",
+        "theme": "manual-review-required"
+      },
+      "duplicateOf": null
+    },
+    {
+      "id": "topic-3a284a1b02785396c36c",
+      "url": "https://elifesciences.org/articles/109913",
+      "originalUrl": "https://elifesciences.org/articles/109913",
+      "doi": null,
+      "title": "The time course of neural activity predictive of self-initiated movement",
+      "authors": [
+        "Aaron Schurger",
+        "Lucas Jeay-Bizot",
+        "Mehmet Basbug",
+        "Robert Schapire",
+        "Uri Maoz"
+      ],
+      "discoveredVia": [
+        "elife"
+      ],
+      "sourceName": "eLife",
+      "rightsPolicy": "verify article licence and publication status (reviewed preprint/version of record)",
+      "sourcePublishedAt": "2026-12-02T00:00:00.000Z",
+      "firstSeenAt": "2026-12-09T11:02:31.200Z",
+      "lastSeenAt": "2026-12-09T11:24:09.339Z",
+      "status": "candidate",
+      "editorNotes": "",
+      "checks": {
+        "rights": "per-item-review-required",
+        "facts": "pending",
+        "theme": "manual-review-required"
+      },
+      "duplicateOf": null
+    },
+    {
+      "id": "topic-cd3487c03b1259988f19",
+      "url": "https://elifesciences.org/articles/87211",
+      "originalUrl": "https://elifesciences.org/articles/87211",
+      "doi": null,
+      "title": "Analysis of RNA processing directly from spatial transcriptomics data reveals previously unknown regulation",
+      "authors": [
+        "Julia Eve Olivieri",
+        "Julia Salzman"
+      ],
+      "discoveredVia": [
+        "elife"
+      ],
+      "sourceName": "eLife",
+      "rightsPolicy": "verify article licence and publication status (reviewed preprint/version of record)",
+      "sourcePublishedAt": "2026-12-02T00:00:00.000Z",
+      "firstSeenAt": "2026-12-09T11:02:31.200Z",
+      "lastSeenAt": "2026-12-09T11:24:09.339Z",
+      "status": "candidate",
+      "editorNotes": "",
+      "checks": {
+        "rights": "per-item-review-required",
+        "facts": "pending",
+        "theme": "manual-review-required"
+      },
+      "duplicateOf": null
+    },
+    {
+      "id": "topic-5ed40a68a4b88b911e7d",
+      "url": "https://elifesciences.org/articles/108798",
+      "originalUrl": "https://elifesciences.org/articles/108798",
+      "doi": null,
+      "title": "Microsaccades track shifting but not necessarily maintaining covert visual-spatial attention",
+      "authors": [
+        "Anna M van Harmelen",
+        "Freek van Ede"
+      ],
+      "discoveredVia": [
+        "elife"
+      ],
+      "sourceName": "eLife",
+      "rightsPolicy": "verify article licence and publication status (reviewed preprint/version of record)",
+      "sourcePublishedAt": "2026-12-02T00:00:00.000Z",
+      "firstSeenAt": "2026-12-09T11:02:31.200Z",
+      "lastSeenAt": "2026-12-09T11:24:09.339Z",
+      "status": "candidate",
+      "editorNotes": "",
+      "checks": {
+        "rights": "per-item-review-required",
+        "facts": "pending",
+        "theme": "manual-review-required"
+      },
+      "duplicateOf": null
+    },
+    {
+      "id": "topic-fbf3eaf6ea1edd820dcb",
+      "url": "https://elifesciences.org/articles/110155",
+      "originalUrl": "https://elifesciences.org/articles/110155",
+      "doi": null,
+      "title": "Individual taste preferences predict cortical taste dynamics but are modified by experience",
+      "authors": [
+        "Ainsley E Craddock",
+        "Bradly Stone",
+        "Donald B Katz",
+        "Ethan Crouse",
+        "Jian-You Lin",
+        "Kathleen C Maigler"
+      ],
+      "discoveredVia": [
+        "elife"
+      ],
+      "sourceName": "eLife",
+      "rightsPolicy": "verify article licence and publication status (reviewed preprint/version of record)",
+      "sourcePublishedAt": "2026-12-02T00:00:00.000Z",
+      "firstSeenAt": "2026-12-09T11:02:31.200Z",
+      "lastSeenAt": "2026-12-09T11:24:09.339Z",
+      "status": "candidate",
+      "editorNotes": "",
+      "checks": {
+        "rights": "per-item-review-required",
+        "facts": "pending",
+        "theme": "manual-review-required"
+      },
+      "duplicateOf": null
+    },
+    {
+      "id": "topic-5d5ab7e1c02918448021",
+      "url": "https://elifesciences.org/articles/110827",
+      "originalUrl": "https://elifesciences.org/articles/110827",
+      "doi": null,
+      "title": "A functional influence based circuit motif that constrains the set of plausible algorithms of cortical function",
+      "authors": [
+        "Anna Vasilevskaya",
+        "Georg B Keller"
+      ],
+      "discoveredVia": [
+        "elife"
+      ],
+      "sourceName": "eLife",
+      "rightsPolicy": "verify article licence and publication status (reviewed preprint/version of record)",
+      "sourcePublishedAt": "2026-12-01T00:00:00.000Z",
+      "firstSeenAt": "2026-12-09T11:02:31.200Z",
+      "lastSeenAt": "2026-12-09T11:24:09.339Z",
+      "status": "candidate",
+      "editorNotes": "",
+      "checks": {
+        "rights": "per-item-review-required",
+        "facts": "pending",
+        "theme": "manual-review-required"
+      },
+      "duplicateOf": null
+    },
+    {
+      "id": "topic-96a71c2742f2d93eb0b3",
+      "url": "https://elifesciences.org/articles/95389",
+      "originalUrl": "https://elifesciences.org/articles/95389",
+      "doi": null,
+      "title": "Staphylococcus aureus counters organic acid anion-mediated inhibition of peptidoglycan cross-linking through robust alanine racemase activity",
+      "authors": [
+        "Amanda Stastny",
+        "Blake P Bertrand",
+        "Dhananjay D Shinde",
+        "Donald R Ronning",
+        "Emilio Bueno",
+        "Felipe Cava",
+        "Sasmita Panda",
+        "Sujata S Chaudhari",
+        "Tammy Kielian",
+        "Vinai C Thomas",
+        "Yahani P Jayasinghe"
+      ],
+      "discoveredVia": [
+        "elife"
+      ],
+      "sourceName": "eLife",
+      "rightsPolicy": "verify article licence and publication status (reviewed preprint/version of record)",
+      "sourcePublishedAt": "2026-11-30T00:00:00.000Z",
+      "firstSeenAt": "2026-12-09T11:02:31.200Z",
+      "lastSeenAt": "2026-12-09T11:24:09.339Z",
+      "status": "candidate",
+      "editorNotes": "",
+      "checks": {
+        "rights": "per-item-review-required",
+        "facts": "pending",
+        "theme": "manual-review-required"
+      },
+      "duplicateOf": null
+    },
+    {
+      "id": "topic-c202421ad72e1fecc835",
+      "url": "https://elifesciences.org/articles/111303",
+      "originalUrl": "https://elifesciences.org/articles/111303",
+      "doi": null,
+      "title": "Autonomic reflex plasticity associates with SUDEP susceptibility in a murine model with hyperreactive stress circuits",
+      "authors": [
+        "Carie R Boychuk",
+        "Grace E Bostic",
+        "Jamie L Maguire",
+        "Jeffery A Boychuk",
+        "Kaylie E Dow",
+        "Sandy E Saunders"
+      ],
+      "discoveredVia": [
+        "elife"
+      ],
+      "sourceName": "eLife",
+      "rightsPolicy": "verify article licence and publication status (reviewed preprint/version of record)",
+      "sourcePublishedAt": "2026-11-30T00:00:00.000Z",
+      "firstSeenAt": "2026-12-09T11:02:31.200Z",
+      "lastSeenAt": "2026-12-09T11:24:09.339Z",
+      "status": "candidate",
+      "editorNotes": "",
+      "checks": {
+        "rights": "per-item-review-required",
+        "facts": "pending",
+        "theme": "manual-review-required"
+      },
+      "duplicateOf": null
+    },
+    {
+      "id": "topic-803a4bffd1d42b610c92",
+      "url": "https://elifesciences.org/articles/107993",
+      "originalUrl": "https://elifesciences.org/articles/107993",
+      "doi": null,
+      "title": "Asymmetric neural entrainment at resonance frequencies underlies unilateral spatial neglect",
+      "authors": [
+        "Ichiro Miyai",
+        "Keiichi Kitajo",
+        "Megumi Hatakenaka",
+        "Noriaki Hattori",
+        "Teiji Kawano",
+        "Yuka O Okazaki"
+      ],
+      "discoveredVia": [
+        "elife"
+      ],
+      "sourceName": "eLife",
+      "rightsPolicy": "verify article licence and publication status (reviewed preprint/version of record)",
+      "sourcePublishedAt": "2026-11-30T00:00:00.000Z",
+      "firstSeenAt": "2026-12-09T11:02:31.200Z",
+      "lastSeenAt": "2026-12-09T11:24:09.339Z",
+      "status": "candidate",
+      "editorNotes": "",
+      "checks": {
+        "rights": "per-item-review-required",
+        "facts": "pending",
+        "theme": "manual-review-required"
+      },
+      "duplicateOf": null
+    },
+    {
+      "id": "topic-bf875051c2e39c9be862",
+      "url": "https://elifesciences.org/articles/111731",
+      "originalUrl": "https://elifesciences.org/articles/111731",
+      "doi": null,
+      "title": "Identifying novel estrogenic mitochondrial targets in hypothalamic proopiomelanocortin neurons by chemoproteomics",
+      "authors": [
+        "Aurélien Laguerre",
+        "Carsten Schultz",
+        "Frank Stein",
+        "Jian Qiu",
+        "Ksenija Korac",
+        "Martha A Bosch",
+        "Martin J Kelly",
+        "Megha Rajendran",
+        "Mya S Wolfe",
+        "Oline K Rønnekleiv",
+        "Philip F Copenhaver",
+        "Scotland E Farley",
+        "Sean M Ronnekleiv-Kelly",
+        "Sergey M Bezrukov",
+        "Stefano Rizzo",
+        "Tatiana K Rostovtseva",
+        "Todd L Stincic",
+        "Wendy Fitzgerald"
+      ],
+      "discoveredVia": [
+        "elife"
+      ],
+      "sourceName": "eLife",
+      "rightsPolicy": "verify article licence and publication status (reviewed preprint/version of record)",
+      "sourcePublishedAt": "2026-11-30T00:00:00.000Z",
+      "firstSeenAt": "2026-12-09T11:02:31.200Z",
+      "lastSeenAt": "2026-12-09T11:24:09.339Z",
+      "status": "candidate",
+      "editorNotes": "",
+      "checks": {
+        "rights": "per-item-review-required",
+        "facts": "pending",
+        "theme": "manual-review-required"
+      },
+      "duplicateOf": null
+    },
+    {
+      "id": "topic-150f441e171e747923be",
+      "url": "https://elifesciences.org/articles/98632",
+      "originalUrl": "https://elifesciences.org/articles/98632",
+      "doi": null,
+      "title": "Direct lineage conversion of postnatal mouse cortical astrocytes to oligodendrocyte lineage cells",
+      "authors": [
+        "Ann Derham",
+        "Arman Olfat",
+        "Daniela Lozano Casasbuenas",
+        "Erica Y Scott",
+        "Gary D Bader",
+        "Hiba T Taha",
+        "Justine Bajohr",
+        "Kevin Lee",
+        "Maria Fahim",
+        "Maryam Faiz",
+        "Mehrshad Sadria",
+        "Scott A Yuzwa"
+      ],
+      "discoveredVia": [
+        "elife"
+      ],
+      "sourceName": "eLife",
+      "rightsPolicy": "verify article licence and publication status (reviewed preprint/version of record)",
+      "sourcePublishedAt": "2026-11-27T00:00:00.000Z",
+      "firstSeenAt": "2026-12-09T11:02:31.200Z",
+      "lastSeenAt": "2026-12-09T11:24:09.339Z",
+      "status": "candidate",
+      "editorNotes": "",
+      "checks": {
+        "rights": "per-item-review-required",
+        "facts": "pending",
+        "theme": "manual-review-required"
+      },
+      "duplicateOf": null
+    },
+    {
+      "id": "topic-a3a855c6429e1136adf7",
+      "url": "https://elifesciences.org/articles/109043",
+      "originalUrl": "https://elifesciences.org/articles/109043",
+      "doi": null,
+      "title": "Investigation of disease-relevant lysine acetylation sites in α-synuclein enabled by non-canonical amino acid mutagenesis",
+      "authors": [
+        "Benjamin A Garcia",
+        "Chao Peng",
+        "David Eliezer",
+        "David W Christianson",
+        "E James Petersson",
+        "Elizabeth Rhoades",
+        "Grace Shin Hye Park",
+        "Hudson S Lee",
+        "Jennifer Ramirez",
+        "Marie Shimogawa",
+        "Ming-Hao Li",
+        "Paris Watson",
+        "Swati Sharma",
+        "Virginia Man-yee Lee",
+        "Zongtao Lin"
+      ],
+      "discoveredVia": [
+        "elife"
+      ],
+      "sourceName": "eLife",
+      "rightsPolicy": "verify article licence and publication status (reviewed preprint/version of record)",
+      "sourcePublishedAt": "2026-11-27T00:00:00.000Z",
+      "firstSeenAt": "2026-12-09T11:02:31.200Z",
+      "lastSeenAt": "2026-12-09T11:24:09.339Z",
+      "status": "candidate",
+      "editorNotes": "",
+      "checks": {
+        "rights": "per-item-review-required",
+        "facts": "pending",
+        "theme": "manual-review-required"
+      },
+      "duplicateOf": null
+    },
+    {
+      "id": "topic-d044d83ba7640e897358",
+      "url": "https://elifesciences.org/articles/105580",
+      "originalUrl": "https://elifesciences.org/articles/105580",
+      "doi": null,
+      "title": "Temperature-based MHC class I multimer peptide exchange for human HLA-A, -B, and -C",
+      "authors": [
+        "Angela el Hebieshy",
+        "Anneloes van der Plas-van Duijn",
+        "Cilia R Pothast",
+        "Ferenc A Scheeren",
+        "Ian Derksen",
+        "Jacques Neefjes",
+        "Jolien J Luimstra",
+        "Kees LMC Franken",
+        "Maarten H Vermeer",
+        "Marcus Ostholm",
+        "Marieke Griffioen",
+        "Michel GD Kester",
+        "Mirjam HM Heemskerk",
+        "Sine Reker Hadrup",
+        "Wesley Huisman"
+      ],
+      "discoveredVia": [
+        "elife"
+      ],
+      "sourceName": "eLife",
+      "rightsPolicy": "verify article licence and publication status (reviewed preprint/version of record)",
+      "sourcePublishedAt": "2026-11-26T00:00:00.000Z",
+      "firstSeenAt": "2026-12-09T11:02:31.200Z",
+      "lastSeenAt": "2026-12-09T11:24:09.339Z",
+      "status": "candidate",
+      "editorNotes": "",
+      "checks": {
+        "rights": "per-item-review-required",
+        "facts": "pending",
+        "theme": "manual-review-required"
+      },
+      "duplicateOf": null
+    },
+    {
+      "id": "topic-76058e66a326a5c5dab1",
+      "url": "https://elifesciences.org/articles/111393",
+      "originalUrl": "https://elifesciences.org/articles/111393",
+      "doi": null,
+      "title": "SPEx enables compartment-resolved proteomics via expansion microscopy–guided microdissection",
+      "authors": [
+        "Alexander Schmidt",
+        "Alexia Ferrand",
+        "Anne Spang",
+        "Curdin A Franziscus",
+        "Oliver Biehlmaier"
+      ],
+      "discoveredVia": [
+        "elife"
+      ],
+      "sourceName": "eLife",
+      "rightsPolicy": "verify article licence and publication status (reviewed preprint/version of record)",
+      "sourcePublishedAt": "2026-11-26T00:00:00.000Z",
+      "firstSeenAt": "2026-12-09T11:02:31.200Z",
+      "lastSeenAt": "2026-12-09T11:24:09.339Z",
+      "status": "candidate",
+      "editorNotes": "",
+      "checks": {
+        "rights": "per-item-review-required",
+        "facts": "pending",
+        "theme": "manual-review-required"
+      },
+      "duplicateOf": null
+    },
+    {
+      "id": "topic-bbe89b8f3d86a1243106",
+      "url": "https://elifesciences.org/articles/111762",
+      "originalUrl": "https://elifesciences.org/articles/111762",
+      "doi": null,
+      "title": "Hippocampal representations differentiate reactive and anticipatory responses during foraging under threat",
+      "authors": [
+        "A David Redish",
+        "Chelsey C Damphousse",
+        "Olivia L Calvin"
+      ],
+      "discoveredVia": [
+        "elife"
+      ],
+      "sourceName": "eLife",
+      "rightsPolicy": "verify article licence and publication status (reviewed preprint/version of record)",
+      "sourcePublishedAt": "2026-11-26T00:00:00.000Z",
+      "firstSeenAt": "2026-12-09T11:02:31.200Z",
+      "lastSeenAt": "2026-12-09T11:24:09.339Z",
+      "status": "candidate",
+      "editorNotes": "",
+      "checks": {
+        "rights": "per-item-review-required",
+        "facts": "pending",
+        "theme": "manual-review-required"
+      },
+      "duplicateOf": null
+    },
+    {
+      "id": "topic-828bbfae09e1343a86f5",
+      "url": "https://elifesciences.org/articles/111912",
+      "originalUrl": "https://elifesciences.org/articles/111912",
+      "doi": null,
+      "title": "Yoda molecules agonize PIEZO2",
+      "authors": [
+        "Aashish Bhatt",
+        "Aneesh Chandrasekharan",
+        "Jerome Jacques Lacroix",
+        "Tharaka D Wijerathne",
+        "Yun Lyna Luo"
+      ],
+      "discoveredVia": [
+        "elife"
+      ],
+      "sourceName": "eLife",
+      "rightsPolicy": "verify article licence and publication status (reviewed preprint/version of record)",
+      "sourcePublishedAt": "2026-11-25T00:00:00.000Z",
+      "firstSeenAt": "2026-12-09T11:02:31.200Z",
+      "lastSeenAt": "2026-12-09T11:24:09.339Z",
+      "status": "candidate",
+      "editorNotes": "",
+      "checks": {
+        "rights": "per-item-review-required",
+        "facts": "pending",
+        "theme": "manual-review-required"
+      },
+      "duplicateOf": null
+    },
+    {
+      "id": "topic-9a6e61b75d33218407c5",
+      "url": "https://elifesciences.org/articles/110905",
+      "originalUrl": "https://elifesciences.org/articles/110905",
+      "doi": null,
+      "title": "Male chickadees with better spatial cognition sire more extra-pair young",
+      "authors": [
+        "Angela M Pitera",
+        "Benjamin R Sonnenberg",
+        "Bronwyn G Butcher",
+        "Carrie L Branch",
+        "Eli Bridge",
+        "Irby Lovette",
+        "Joseph F Welklin",
+        "Lauren Benedict",
+        "Michael S Webster",
+        "Virginia K Heinen",
+        "Vladimir Pravosudov"
+      ],
+      "discoveredVia": [
+        "elife"
+      ],
+      "sourceName": "eLife",
+      "rightsPolicy": "verify article licence and publication status (reviewed preprint/version of record)",
+      "sourcePublishedAt": "2026-11-25T00:00:00.000Z",
+      "firstSeenAt": "2026-12-09T11:02:31.200Z",
+      "lastSeenAt": "2026-12-09T11:24:09.339Z",
+      "status": "candidate",
+      "editorNotes": "",
+      "checks": {
+        "rights": "per-item-review-required",
+        "facts": "pending",
+        "theme": "manual-review-required"
+      },
+      "duplicateOf": null
+    },
+    {
+      "id": "topic-2379fb972b43fd908da9",
+      "url": "https://elifesciences.org/articles/113814",
+      "originalUrl": "https://elifesciences.org/articles/113814",
+      "doi": null,
+      "title": "Correction: Tissue-specific O -GlcNAcylation profiling identifies substrates in translational machinery in Drosophila mushroom body contributing to olfactory learning",
+      "authors": [],
+      "discoveredVia": [
+        "elife"
+      ],
+      "sourceName": "eLife",
+      "rightsPolicy": "verify article licence and publication status (reviewed preprint/version of record)",
+      "sourcePublishedAt": "2026-11-25T00:00:00.000Z",
+      "firstSeenAt": "2026-12-09T11:02:31.200Z",
+      "lastSeenAt": "2026-12-09T11:24:09.339Z",
+      "status": "candidate",
+      "editorNotes": "",
+      "checks": {
+        "rights": "per-item-review-required",
+        "facts": "pending",
+        "theme": "manual-review-required"
+      },
+      "duplicateOf": null
+    },
+    {
+      "id": "topic-8f8751c36f81f10cf04f",
+      "url": "https://elifesciences.org/articles/106732",
+      "originalUrl": "https://elifesciences.org/articles/106732",
+      "doi": null,
+      "title": "Krüppel regulates cell cycle exit and limits adult neurogenesis of mushroom body neural progenitors in Drosophila",
+      "authors": [
+        "Dongni Chen",
+        "Haoer Shi",
+        "Jin Man",
+        "Xian Shu",
+        "Xue Xia",
+        "Yusanjiang Abula",
+        "Yuu Kimata"
+      ],
+      "discoveredVia": [
+        "elife"
+      ],
+      "sourceName": "eLife",
+      "rightsPolicy": "verify article licence and publication status (reviewed preprint/version of record)",
+      "sourcePublishedAt": "2026-11-24T00:00:00.000Z",
+      "firstSeenAt": "2026-12-09T11:02:31.200Z",
+      "lastSeenAt": "2026-12-09T11:24:09.339Z",
+      "status": "candidate",
+      "editorNotes": "",
+      "checks": {
+        "rights": "per-item-review-required",
+        "facts": "pending",
+        "theme": "manual-review-required"
+      },
+      "duplicateOf": null
+    },
+    {
+      "id": "topic-322d68f90f10159d1af3",
+      "url": "https://elifesciences.org/articles/91258",
+      "originalUrl": "https://elifesciences.org/articles/91258",
+      "doi": null,
+      "title": "Nitric oxide feedback to ciliary photoreceptor cells gates a UV avoidance circuit",
+      "authors": [
+        "Emily Savage",
+        "Gáspár Jékely",
+        "Kei Jokura",
+        "Kyle CA Wedgwood",
+        "Luis A Yañez Guerra",
+        "Martin Gühmann",
+        "Nobuo Ueda",
+        "Piotr Slowinski"
+      ],
+      "discoveredVia": [
+        "elife"
+      ],
+      "sourceName": "eLife",
+      "rightsPolicy": "verify article licence and publication status (reviewed preprint/version of record)",
+      "sourcePublishedAt": "2026-11-24T00:00:00.000Z",
+      "firstSeenAt": "2026-12-09T11:02:31.200Z",
+      "lastSeenAt": "2026-12-09T11:24:09.339Z",
+      "status": "candidate",
+      "editorNotes": "",
+      "checks": {
+        "rights": "per-item-review-required",
+        "facts": "pending",
+        "theme": "manual-review-required"
+      },
+      "duplicateOf": null
+    },
+    {
+      "id": "topic-137065c1ab32306671b7",
+      "url": "https://elifesciences.org/articles/110692",
+      "originalUrl": "https://elifesciences.org/articles/110692",
+      "doi": null,
+      "title": "Developmental bias explains the evolutionary trend towards simple leaf shapes",
+      "authors": [
+        "Ard A Louis",
+        "James S Malone",
+        "Liliana M Dávalos",
+        "Nora S Martin",
+        "Samuel HA von der Dunk"
+      ],
+      "discoveredVia": [
+        "elife"
+      ],
+      "sourceName": "eLife",
+      "rightsPolicy": "verify article licence and publication status (reviewed preprint/version of record)",
+      "sourcePublishedAt": "2026-11-24T00:00:00.000Z",
+      "firstSeenAt": "2026-12-09T11:02:31.200Z",
+      "lastSeenAt": "2026-12-09T11:24:09.339Z",
+      "status": "candidate",
+      "editorNotes": "",
+      "checks": {
+        "rights": "per-item-review-required",
+        "facts": "pending",
+        "theme": "manual-review-required"
+      },
+      "duplicateOf": null
+    },
+    {
+      "id": "topic-b07b21ec0d3c4ac59a6a",
+      "url": "https://elifesciences.org/articles/111190",
+      "originalUrl": "https://elifesciences.org/articles/111190",
+      "doi": null,
+      "title": "Selective suppression and biasing of chemokine receptors CCR9 and ACKR4 through targeting CCL25 with de novo miniproteins",
+      "authors": [
+        "Bas de Boer",
+        "Christopher T Schafer",
+        "Csonger G Németh",
+        "Elisabeth M Elfrink",
+        "Iwan JP de Esch",
+        "Karlijn Verdwaald",
+        "Martine Smit",
+        "Sara Santamaria Medina",
+        "Thomas D Lamme"
+      ],
+      "discoveredVia": [
+        "elife"
+      ],
+      "sourceName": "eLife",
+      "rightsPolicy": "verify article licence and publication status (reviewed preprint/version of record)",
+      "sourcePublishedAt": "2026-11-24T00:00:00.000Z",
+      "firstSeenAt": "2026-12-09T11:02:31.200Z",
+      "lastSeenAt": "2026-12-09T11:24:09.339Z",
+      "status": "candidate",
+      "editorNotes": "",
+      "checks": {
+        "rights": "per-item-review-required",
+        "facts": "pending",
+        "theme": "manual-review-required"
+      },
+      "duplicateOf": null
+    },
+    {
+      "id": "topic-fedd692887b36c019363",
+      "url": "https://elifesciences.org/articles/107990",
+      "originalUrl": "https://elifesciences.org/articles/107990",
+      "doi": null,
+      "title": "Applying functional MRI analysis techniques to whole-brain calcium-imaging data to investigate structural and functional relationships in Drosophila melanogaster",
+      "authors": [
+        "Alexander Woodward",
+        "Hideyuki Okano",
+        "Junichi Hata",
+        "Takuto Okuno"
+      ],
+      "discoveredVia": [
+        "elife"
+      ],
+      "sourceName": "eLife",
+      "rightsPolicy": "verify article licence and publication status (reviewed preprint/version of record)",
+      "sourcePublishedAt": "2026-11-24T00:00:00.000Z",
+      "firstSeenAt": "2026-12-09T11:02:31.200Z",
+      "lastSeenAt": "2026-12-09T11:24:09.339Z",
+      "status": "candidate",
+      "editorNotes": "",
+      "checks": {
+        "rights": "per-item-review-required",
+        "facts": "pending",
+        "theme": "manual-review-required"
+      },
+      "duplicateOf": null
+    },
+    {
+      "id": "topic-95b98dcb2f0d8fd189d8",
+      "url": "https://elifesciences.org/articles/110466",
+      "originalUrl": "https://elifesciences.org/articles/110466",
+      "doi": null,
+      "title": "ATP8B1–TMEM30B flippase activity maintains stereocilia lipid asymmetry required for hearing",
+      "authors": [
+        "Alyssa Luz-Ricca",
+        "Betsy Szeto",
+        "Emma Kim",
+        "Henry Newkirk De Hoyos",
+        "Jung-Bum Shin",
+        "Jun-Sub Im",
+        "Nikhil Amin",
+        "Rachel Jonas",
+        "Sihan Li",
+        "Takesha Foster"
+      ],
+      "discoveredVia": [
+        "elife"
+      ],
+      "sourceName": "eLife",
+      "rightsPolicy": "verify article licence and publication status (reviewed preprint/version of record)",
+      "sourcePublishedAt": "2026-11-23T00:00:00.000Z",
+      "firstSeenAt": "2026-12-09T11:02:31.200Z",
+      "lastSeenAt": "2026-12-09T11:02:31.200Z",
+      "status": "candidate",
+      "editorNotes": "",
+      "checks": {
+        "rights": "per-item-review-required",
+        "facts": "pending",
+        "theme": "manual-review-required"
+      },
+      "duplicateOf": null
+    },
+    {
+      "id": "topic-cff71a75b9a9a20a2a31",
+      "url": "https://elifesciences.org/articles/105333",
+      "originalUrl": "https://elifesciences.org/articles/105333",
+      "doi": null,
+      "title": "SATAY-based chemogenomic screening uncovers antifungal resistance mechanisms and key determinants of ATI-2307 and chitosan sensitivity",
+      "authors": [
+        "Agnès H Michel",
+        "Andreas Mosbach",
+        "Benoit Kornmann",
+        "Gabriel Scalliet",
+        "George Giannakopoulos",
+        "Matthew T Karadzas",
+        "Ruairi McGettigan"
+      ],
+      "discoveredVia": [
+        "elife"
+      ],
+      "sourceName": "eLife",
+      "rightsPolicy": "verify article licence and publication status (reviewed preprint/version of record)",
+      "sourcePublishedAt": "2026-11-23T00:00:00.000Z",
+      "firstSeenAt": "2026-12-09T11:02:31.200Z",
+      "lastSeenAt": "2026-12-09T11:24:09.339Z",
+      "status": "candidate",
+      "editorNotes": "",
+      "checks": {
+        "rights": "per-item-review-required",
+        "facts": "pending",
+        "theme": "manual-review-required"
+      },
+      "duplicateOf": null
+    },
+    {
+      "id": "topic-338e84575962d4824b99",
+      "url": "https://doi.org/10.1371/journal.pone.0039429",
+      "originalUrl": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0039429",
+      "doi": "10.1371/journal.pone.0039429",
+      "title": "Repeated Origin and Loss of Adhesive Toepads in Geckos",
+      "authors": [
+        "Tony Gamble",
+        "Eli Greenbaum",
+        "Todd R Jackman",
+        "Anthony P Russell",
+        "Aaron M Bauer"
+      ],
+      "discoveredVia": [
+        "plos-search"
+      ],
+      "sourceName": "PLoS ONE",
+      "rightsPolicy": "verify article CC BY version and third-party figure credits",
+      "sourcePublishedAt": "2012-06-27T00:00:00Z",
+      "firstSeenAt": "2026-12-09T11:05:28.270Z",
+      "lastSeenAt": "2026-12-09T11:05:28.270Z",
+      "status": "candidate",
+      "editorNotes": "",
+      "checks": {
+        "rights": "per-item-review-required",
+        "facts": "pending",
+        "theme": "manual-review-required"
+      },
+      "duplicateOf": null
+    },
+    {
+      "id": "topic-5445659197219f4f5d21",
+      "url": "https://doi.org/10.1371/journal.pone.0145756",
+      "originalUrl": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0145756",
+      "doi": "10.1371/journal.pone.0145756",
+      "title": "Як гекон тримається на склі й чому вода змінює правила",
+      "authors": [
+        "Alyssa Y. Stark",
+        "Amanda M. Palecek",
+        "Clayton W. Argenbright",
+        "Craig Bernard",
+        "Anthony B. Brennan",
+        "Peter H. Niewiarowski",
+        "Ali Dhinojwala"
+      ],
+      "discoveredVia": [
+        "plos-search"
+      ],
+      "sourceName": "PLOS ONE",
+      "rightsPolicy": "verify article CC BY version and third-party figure credits",
+      "firstSeenAt": "2026-12-09T11:05:28.270Z",
+      "lastSeenAt": "2026-12-09T11:17:34.931Z",
+      "status": "drafted",
+      "editorNotes": "Чернетка з обкладинкою та 4 внутрішніми ілюстраціями. Чекає перегляду власника.",
+      "checks": {
+        "rights": "verified-per-asset-in-images.json",
+        "facts": "verified-in-fact-check.json",
+        "theme": "reviewed-against-63-published"
+      },
+      "duplicateOf": null,
+      "proposedTitle": "Як гекон тримається на склі й чому вода змінює правила",
+      "bundle": "064-gecko-grip",
+      "category": "science",
+      "ownerApproved": false
+    },
+    {
+      "id": "topic-a5e24ff4b60448576636",
+      "url": "https://doi.org/10.1371/journal.pone.0134604",
+      "originalUrl": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0134604",
+      "doi": "10.1371/journal.pone.0134604",
+      "title": "Geckos as Springs: Mechanics Explain Across-Species Scaling of Adhesion",
+      "authors": [
+        "Casey A Gilman",
+        "Michael J Imburgia",
+        "Michael D Bartlett",
+        "Daniel R King",
+        "Alfred J Crosby",
+        "Duncan J Irschick"
+      ],
+      "discoveredVia": [
+        "plos-search"
+      ],
+      "sourceName": "PLOS ONE",
+      "rightsPolicy": "verify article CC BY version and third-party figure credits",
+      "sourcePublishedAt": "2015-09-02T00:00:00Z",
+      "firstSeenAt": "2026-12-09T11:05:28.270Z",
+      "lastSeenAt": "2026-12-09T11:05:28.270Z",
+      "status": "candidate",
+      "editorNotes": "",
+      "checks": {
+        "rights": "per-item-review-required",
+        "facts": "pending",
+        "theme": "manual-review-required"
+      },
+      "duplicateOf": null
+    },
+    {
+      "id": "topic-ebaf93406a403b85c49c",
+      "url": "https://elifesciences.org/articles/113568",
+      "originalUrl": "https://elifesciences.org/articles/113568",
+      "doi": null,
+      "title": "A step towards modelling amyotrophic lateral sclerosis in primates",
+      "authors": [
+        "Albert C Ludolph",
+        "Liubov Novikova"
+      ],
+      "discoveredVia": [
+        "elife"
+      ],
+      "sourceName": "eLife",
+      "rightsPolicy": "verify article licence and publication status (reviewed preprint/version of record)",
+      "sourcePublishedAt": "2026-11-23T00:00:00.000Z",
+      "firstSeenAt": "2026-12-09T11:05:31.034Z",
+      "lastSeenAt": "2026-12-09T11:24:09.339Z",
+      "status": "candidate",
+      "editorNotes": "",
+      "checks": {
+        "rights": "per-item-review-required",
+        "facts": "pending",
+        "theme": "manual-review-required"
+      },
+      "duplicateOf": null
+    },
+    {
+      "id": "topic-2d78afaf77626ed2a43c",
+      "url": "https://doi.org/10.1371/journal.pone.0254195",
+      "originalUrl": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0254195",
+      "title": "Куди зникає крапка: сліпа пляма, якої ми не помічаємо",
+      "authors": [
+        "Xiao Ling",
+        "Edward H. Silson",
+        "Robert D. McIntosh"
+      ],
+      "discoveredVia": [
+        "editorial-research"
+      ],
+      "sourceName": "PLOS ONE",
+      "rightsPolicy": "original-explainer-from-facts; images separately licensed",
+      "firstSeenAt": "2026-12-09T11:17:34.931Z",
+      "lastSeenAt": "2026-12-09T11:17:34.931Z",
+      "status": "drafted",
+      "editorNotes": "Чернетка з обкладинкою та 4 внутрішніми ілюстраціями. Чекає перегляду власника.",
+      "checks": {
+        "rights": "verified-per-asset-in-images.json",
+        "facts": "verified-in-fact-check.json",
+        "theme": "reviewed-against-63-published"
+      },
+      "duplicateOf": null,
+      "proposedTitle": "Куди зникає крапка: сліпа пляма, якої ми не помічаємо",
+      "bundle": "065-eye-blind-spot",
+      "category": "human",
+      "ownerApproved": false
+    },
+    {
+      "id": "topic-e3644869867224d15870",
+      "url": "https://www.eink.com/tech/detail/How_it_works",
+      "originalUrl": "https://www.eink.com/tech/detail/How_it_works",
+      "title": "Чому електронна книжка пам’ятає сторінку без живлення",
+      "authors": [
+        "E Ink, технічні матеріали виробника"
+      ],
+      "discoveredVia": [
+        "editorial-research"
+      ],
+      "sourceName": "E Ink technical documentation",
+      "rightsPolicy": "original-explainer-from-facts; images separately licensed",
+      "firstSeenAt": "2026-12-09T11:17:34.931Z",
+      "lastSeenAt": "2026-12-09T11:17:34.931Z",
+      "status": "drafted",
+      "editorNotes": "Чернетка з обкладинкою та 4 внутрішніми ілюстраціями. Чекає перегляду власника.",
+      "checks": {
+        "rights": "verified-per-asset-in-images.json",
+        "facts": "verified-in-fact-check.json",
+        "theme": "reviewed-against-63-published"
+      },
+      "duplicateOf": null,
+      "proposedTitle": "Чому електронна книжка пам’ятає сторінку без живлення",
+      "bundle": "066-electronic-paper-memory",
+      "category": "technology",
+      "ownerApproved": false
+    },
+    {
+      "id": "topic-9338a1529571f8240e21",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4345489",
+      "originalUrl": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4345489/",
+      "title": "Що підкидає попкорн і звідки береться його «поп»",
+      "authors": [
+        "Emmanuel Virot",
+        "Alexandre Ponomarenko"
+      ],
+      "discoveredVia": [
+        "editorial-research"
+      ],
+      "sourceName": "Journal of the Royal Society Interface",
+      "rightsPolicy": "original-explainer-from-facts; images separately licensed",
+      "firstSeenAt": "2026-12-09T11:17:34.931Z",
+      "lastSeenAt": "2026-12-09T11:17:34.931Z",
+      "status": "drafted",
+      "editorNotes": "Чернетка з обкладинкою та 4 внутрішніми ілюстраціями. Чекає перегляду власника.",
+      "checks": {
+        "rights": "verified-per-asset-in-images.json",
+        "facts": "verified-in-fact-check.json",
+        "theme": "reviewed-against-63-published"
+      },
+      "duplicateOf": null,
+      "proposedTitle": "Що підкидає попкорн і звідки береться його «поп»",
+      "bundle": "067-popcorn-jump-and-pop",
+      "category": "everyday",
+      "ownerApproved": false
+    },
+    {
+      "id": "topic-cc65c3b83a9685fe85d3",
+      "url": "https://www.britishmuseum.org/blog/everything-you-ever-wanted-know-about-rosetta-stone",
+      "originalUrl": "https://www.britishmuseum.org/blog/everything-you-ever-wanted-know-about-rosetta-stone",
+      "title": "Дві мови, три письма: як читали Розетський камінь",
+      "authors": [
+        "British Museum, музейний виклад і каталог EA24"
+      ],
+      "discoveredVia": [
+        "editorial-research"
+      ],
+      "sourceName": "British Museum",
+      "rightsPolicy": "original-explainer-from-facts; images separately licensed",
+      "firstSeenAt": "2026-12-09T11:17:34.931Z",
+      "lastSeenAt": "2026-12-09T11:17:34.931Z",
+      "status": "drafted",
+      "editorNotes": "Чернетка з обкладинкою та 4 внутрішніми ілюстраціями. Чекає перегляду власника.",
+      "checks": {
+        "rights": "verified-per-asset-in-images.json",
+        "facts": "verified-in-fact-check.json",
+        "theme": "reviewed-against-63-published"
+      },
+      "duplicateOf": null,
+      "proposedTitle": "Дві мови, три письма: як читали Розетський камінь",
+      "bundle": "068-rosetta-stone-three-scripts",
+      "category": "history",
+      "ownerApproved": false
+    }
+  ],
+  "lastCollection": [
+    {
+      "id": "nasa",
+      "status": "not-modified",
+      "items": 10
+    },
+    {
+      "id": "plos-biology",
+      "status": "updated",
+      "items": 30
+    },
+    {
+      "id": "elife",
+      "status": "updated",
+      "items": 50
+    }
+  ]
+}
