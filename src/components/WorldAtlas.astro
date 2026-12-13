@@ -1,5 +1,5 @@
 ---
-import PixelIcon from './PixelIcon.astro';
+import SiteIcon from './SiteIcon.astro';
 import { topicFor } from '../data/topics';
 interface Props { headingLevel?: 2|3; }
 const Heading = Astro.props.headingLevel===2?'h2':'h3';
@@ -11,5 +11,5 @@ const worlds = [
 ---
 <div class="world-atlas">
   <picture class="atlas-map"><source srcset="/atlas/worlds-480.webp 480w, /atlas/worlds-768.webp 768w, /atlas/worlds.webp 1152w" sizes="(max-width: 767px) 100vw, 52vw" /><img src="/atlas/worlds.webp" alt="Піксельна карта з обсерваторією, майстернею та бібліотекою, з’єднаними стежками." width="1152" height="768" loading="lazy" decoding="async" /></picture>
-  <div class="world-directions">{worlds.map(world => { return <section class="world-direction"><div class="world-title"><PixelIcon name={world.icon} size={22} /><Heading>{world.name}</Heading></div><p>{world.description}</p><div class="world-topics">{world.topics.map(slug=><a href={`/topics/${slug}/`} data-track="category_click">{topicFor(slug).short}</a>)}</div></section>; })}</div>
+  <div class="world-directions">{worlds.map(world => { return <section class="world-direction"><div class="world-title"><SiteIcon name={world.icon} size={22} /><Heading>{world.name}</Heading></div><p>{world.description}</p><div class="world-topics">{world.topics.map(slug=><a href={`/topics/${slug}/`} data-track="category_click">{topicFor(slug).short}</a>)}</div></section>; })}</div>
 </div>

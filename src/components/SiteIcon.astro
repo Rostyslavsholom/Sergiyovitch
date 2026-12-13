@@ -1,0 +1,8 @@
+---
+import { Bookmark, Star, Search, ArrowRight, MoveUpRight, ChevronLeft, Shuffle, Heart, Sun, Moon, Menu, X, Clock, Share2, Telescope, BookOpen, Cog, House, Shapes, Library, Layers, Info, Sparkles, Copy, Wallet, Repeat2, PiggyBank, Brain, Hourglass, Atom, Cpu, Car, Coffee, Landmark, EighthNotes, Lightbulb } from '@lucide/astro';
+interface Props { name:string; size?:number; class?:string; }
+const {name,size=20,class:className=''}=Astro.props;
+const icons:Record<string,typeof Bookmark>={bookmark:Bookmark,star:Star,search:Search,arrowRight:ArrowRight,arrowUpRight:MoveUpRight,chevronLeft:ChevronLeft,shuffle:Shuffle,heart:Heart,sun:Sun,moon:Moon,menu:Menu,close:X,clock:Clock,share:Share2,telescope:Telescope,book:BookOpen,gear:Cog,home:House,topics:Shapes,library:Library,layers:Layers,info:Info,sparkles:Sparkles,copy:Copy,wallet:Wallet,repeat:Repeat2,piggy:PiggyBank,brain:Brain,hourglass:Hourglass,atom:Atom,chip:Cpu,car:Car,cup:Coffee,landmark:Landmark,music:EighthNotes,lightbulb:Lightbulb};
+const Icon=icons[name]??Sparkles;
+---
+<Icon size={size} class:list={['site-icon',className]} aria-hidden="true" focusable="false" />

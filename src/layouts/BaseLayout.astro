@@ -1,5 +1,5 @@
 ---
-import PixelIcon from '../components/PixelIcon.astro';
+import SiteIcon from '../components/SiteIcon.astro';
 import { siteConfig } from '../lib/site-config.mjs';
 import { seoForPage, jsonLd } from '../lib/seo.mjs';
 import AnalyticsConsent from '../components/AnalyticsConsent.astro';
@@ -8,7 +8,7 @@ import '@fontsource-variable/inter';
 import '@fontsource-variable/manrope';
 import '../styles/discovery.css';
 import '../styles/global.css';
-import '../styles/pixel-details.css';
+import '../styles/lantern-guide.css';
 import GlassIconButton from '../components/glass/GlassIconButton.astro';
 
 import { demoMode, getArticles } from '../lib/articles';
@@ -27,7 +27,7 @@ const isActive = (href: string) => href === '/' ? pathname === '/' : pathname.st
 const articleIndex = (await getArticles()).map(({data, body}) => ({id: data.stableId, title: data.title, description: data.description, url: `/articles/${data.slug}/`, category: data.category, tags: data.tags, rank: data.editorRank, date: data.publishedAt?.getTime() ?? 0, text: import.meta.env.DEV ? body ?? '' : ''}));
 ---
 <!doctype html>
-<html lang="uk" data-pixel-ui="on" data-theme="dark" data-demo={String(demoMode)} data-search={import.meta.env.DEV ? 'local' : 'pagefind'}>
+<html lang="uk" data-ui="standard" data-theme="dark" data-demo={String(demoMode)} data-search={import.meta.env.DEV ? 'local' : 'pagefind'}>
   <head>
     <meta charset="utf-8" /><meta name="viewport" content="width=device-width, initial-scale=1" />
     <title>{seo.title}</title>
@@ -57,20 +57,20 @@ const articleIndex = (await getArticles()).map(({data, body}) => ({id: data.stab
       <header class="site-header glass-navigation">
         <Brand />
         <nav class="desktop-links" aria-label="Головне меню">
-          {mainNavigation.map(item => { return <a class="nav-chip" href={item.href} aria-current={isActive(item.href) ? 'page' : undefined}><PixelIcon name={navigationIcons[item.href]??'info'} size={16} /><span>{item.title}</span></a>; })}
+          {mainNavigation.map(item => { return <a class="nav-chip" href={item.href} aria-current={isActive(item.href) ? 'page' : undefined}><SiteIcon name={navigationIcons[item.href]??'info'} size={16} /><span>{item.title}</span></a>; })}
         </nav>
         <div class="header-actions">
-          <GlassIconButton href="/search/" label="Пошук історій"><PixelIcon name="search" size={20} /></GlassIconButton>
-          <GlassIconButton id="theme-toggle" label="Перемкнути світлу або темну тему"><PixelIcon name="sun" class="sun-icon" size={20} /><PixelIcon name="moon" class="moon-icon" size={20} /></GlassIconButton>
-          <a href="/support/" class="glass-button primary support-header" data-track="support_cta_click"><PixelIcon name="heart" size={17} />Підтримати</a>
-          <button class="glass-icon-button menu-toggle" aria-label="Відкрити меню" aria-expanded="false" aria-controls="mobile-menu"><PixelIcon name="menu" size={21} /></button>
+          <GlassIconButton href="/search/" label="Пошук історій"><SiteIcon name="search" size={20} /></GlassIconButton>
+          <GlassIconButton id="theme-toggle" label="Перемкнути світлу або темну тему"><SiteIcon name="sun" class="sun-icon" size={20} /><SiteIcon name="moon" class="moon-icon" size={20} /></GlassIconButton>
+          <a href="/support/" class="glass-button primary support-header" data-track="support_cta_click"><SiteIcon name="heart" size={17} />Підтримати</a>
+          <button class="glass-icon-button menu-toggle" aria-label="Відкрити меню" aria-expanded="false" aria-controls="mobile-menu"><SiteIcon name="menu" size={21} /></button>
         </div>
         <nav id="mobile-menu" class="mobile-menu glass-panel" aria-label="Мобільне меню" hidden>
-          {mainNavigation.map(item => { return <a class="nav-chip" href={item.href} aria-current={isActive(item.href) ? 'page' : undefined}><PixelIcon name={navigationIcons[item.href]??'info'} size={18} /><span>{item.title}</span></a>; })}
+          {mainNavigation.map(item => { return <a class="nav-chip" href={item.href} aria-current={isActive(item.href) ? 'page' : undefined}><SiteIcon name={navigationIcons[item.href]??'info'} size={18} /><span>{item.title}</span></a>; })}
           <a href="/support/" aria-current={isActive('/support/') ? 'page' : undefined}>Підтримати</a>
         </nav>
       </header>
-      {demoMode && <div class="demo-notice"><PixelIcon name="sparkles" size={14} />Перегляд · не публічний випуск</div>}
+      {demoMode && <div class="demo-notice"><SiteIcon name="sparkles" size={14} />Перегляд · не публічний випуск</div>}
       <main id="main" tabindex="-1"><slot /></main>
       <footer class="site-footer">
         <div><Brand footer /><p>Світ вартий твоєї цікавості.</p><span class="footer-atlas">Піксельний атлас</span></div>
