@@ -2,7 +2,7 @@
   "date": "2026-12-13",
   "productionUpdated": false,
   "designCheckpointsPushed": true,
-  "publicationBlockedByAutomaticReview": true,
+  "publicationBlockedByAutomaticReview": false,
   "unitTests": 39,
   "astroDiagnostics": {
     "errors": 0,
@@ -125,5 +125,6 @@
     "search rankings/CTR",
     "field Core Web Vitals",
     "Google Rich Results Test on the final domain"
-  ]
+  ],
+  "ownerExplicitReleaseApprovalReceived": true
 }

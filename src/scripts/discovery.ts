@@ -88,7 +88,7 @@ document.querySelectorAll<HTMLButtonElement>('[data-random]').forEach(button => 
     const article = chooseRandom(index, read('recent'), current);
     track('random_article_click');
     if (article) location.assign(article.url);
-    else announce('Перевірені історії ще готуються.');
+    else announce('Нові історії ще готуються.');
   });
 });
 document.querySelectorAll<HTMLElement>('[data-track]').forEach(element => element.addEventListener('click', event => {

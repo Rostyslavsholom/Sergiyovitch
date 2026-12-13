@@ -13,7 +13,7 @@ export function seoForPage({pathname, title, description, seoTitle, article, con
   const meta = article ? articleSeo[article.stableId] : pageSeo[path];
   const shortTitle = (meta?.[0] ?? seoTitle ?? title).replace(/\s*[|—]\s*Сергійович знає\s*$/, '');
   const fullTitle = shortTitle.includes(siteName) || shortTitle.length + siteName.length + 3 > 65 ? shortTitle : `${shortTitle} — ${siteName}`;
-  const summary = meta?.[1] ?? description ?? 'Ілюстровані пізнавальні історії українською про світ навколо нас, природні явища, технології та людське сприйняття з поясненнями й джерелами.';
+  const summary = meta?.[1] ?? description ?? 'Ілюстровані історії про світ навколо нас: природні явища, технології, людське сприйняття та несподівані пояснення звичних речей.';
   const canonical = path === '/404/' ? null : new URL(path, config.origin).href;
   const image = new URL(article?.coverImage ?? '/atlas/observatory.webp', config.origin).href;
   const indexable = config.indexing && !preview && !utilityPaths.has(path);
