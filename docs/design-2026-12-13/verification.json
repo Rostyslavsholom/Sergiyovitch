@@ -1,0 +1,1573 @@
+{
+  "checkedAt": "2026-12-13T10:33:55.681Z",
+  "combinations": 168,
+  "checks": [
+    {
+      "route": "/",
+      "width": 320,
+      "theme": "dark",
+      "status": 200,
+      "noOverflow": true
+    },
+    {
+      "route": "/articles/",
+      "width": 320,
+      "theme": "dark",
+      "status": 200,
+      "noOverflow": true
+    },
+    {
+      "route": "/topics/",
+      "width": 320,
+      "theme": "dark",
+      "status": 200,
+      "noOverflow": true
+    },
+    {
+      "route": "/topics/science/",
+      "width": 320,
+      "theme": "dark",
+      "status": 200,
+      "noOverflow": true
+    },
+    {
+      "route": "/collections/",
+      "width": 320,
+      "theme": "dark",
+      "status": 200,
+      "noOverflow": true
+    },
+    {
+      "route": "/collections/how-it-works/",
+      "width": 320,
+      "theme": "dark",
+      "status": 200,
+      "noOverflow": true
+    },
+    {
+      "route": "/articles/cats-hiding-boxes/",
+      "width": 320,
+      "theme": "dark",
+      "status": 200,
+      "noOverflow": true
+    },
+    {
+      "route": "/search/?q=%D0%BA%D0%BE%D1%80%D0%BE%D0%B1%D0%BA%D0%B0",
+      "width": 320,
+      "theme": "dark",
+      "status": 200,
+      "noOverflow": true
+    },
+    {
+      "route": "/saved/",
+      "width": 320,
+      "theme": "dark",
+      "status": 200,
+      "noOverflow": true
+    },
+    {
+      "route": "/about/",
+      "width": 320,
+      "theme": "dark",
+      "status": 200,
+      "noOverflow": true
+    },
+    {
+      "route": "/support/",
+      "width": 320,
+      "theme": "dark",
+      "status": 200,
+      "noOverflow": true
+    },
+    {
+      "route": "/advertising/",
+      "width": 320,
+      "theme": "dark",
+      "status": 200,
+      "noOverflow": true
+    },
+    {
+      "route": "/privacy/",
+      "width": 320,
+      "theme": "dark",
+      "status": 200,
+      "noOverflow": true
+    },
+    {
+      "route": "/a-missing-atlas-path/",
+      "width": 320,
+      "theme": "dark",
+      "status": 404,
+      "noOverflow": true
+    },
+    {
+      "route": "/",
+      "width": 320,
+      "theme": "light",
+      "status": 200,
+      "noOverflow": true
+    },
+    {
+      "route": "/articles/",
+      "width": 320,
+      "theme": "light",
+      "status": 200,
+      "noOverflow": true
+    },
+    {
+      "route": "/topics/",
+      "width": 320,
+      "theme": "light",
+      "status": 200,
+      "noOverflow": true
+    },
+    {
+      "route": "/topics/science/",
+      "width": 320,
+      "theme": "light",
+      "status": 200,
+      "noOverflow": true
+    },
+    {
+      "route": "/collections/",
+      "width": 320,
+      "theme": "light",
+      "status": 200,
+      "noOverflow": true
+    },
+    {
+      "route": "/collections/how-it-works/",
+      "width": 320,
+      "theme": "light",
+      "status": 200,
+      "noOverflow": true
+    },
+    {
+      "route": "/articles/cats-hiding-boxes/",
+      "width": 320,
+      "theme": "light",
+      "status": 200,
+      "noOverflow": true
+    },
+    {
+      "route": "/search/?q=%D0%BA%D0%BE%D1%80%D0%BE%D0%B1%D0%BA%D0%B0",
+      "width": 320,
+      "theme": "light",
+      "status": 200,
+      "noOverflow": true
+    },
+    {
+      "route": "/saved/",
+      "width": 320,
+      "theme": "light",
+      "status": 200,
+      "noOverflow": true
+    },
+    {
+      "route": "/about/",
+      "width": 320,
+      "theme": "light",
+      "status": 200,
+      "noOverflow": true
+    },
+    {
+      "route": "/support/",
+      "width": 320,
+      "theme": "light",
+      "status": 200,
+      "noOverflow": true
+    },
+    {
+      "route": "/advertising/",
+      "width": 320,
+      "theme": "light",
+      "status": 200,
+      "noOverflow": true
+    },
+    {
+      "route": "/privacy/",
+      "width": 320,
+      "theme": "light",
+      "status": 200,
+      "noOverflow": true
+    },
+    {
+      "route": "/a-missing-atlas-path/",
+      "width": 320,
+      "theme": "light",
+      "status": 404,
+      "noOverflow": true
+    },
+    {
+      "route": "/",
+      "width": 360,
+      "theme": "dark",
+      "status": 200,
+      "noOverflow": true
+    },
+    {
+      "route": "/articles/",
+      "width": 360,
+      "theme": "dark",
+      "status": 200,
+      "noOverflow": true
+    },
+    {
+      "route": "/topics/",
+      "width": 360,
+      "theme": "dark",
+      "status": 200,
+      "noOverflow": true
+    },
+    {
+      "route": "/topics/science/",
+      "width": 360,
+      "theme": "dark",
+      "status": 200,
+      "noOverflow": true
+    },
+    {
+      "route": "/collections/",
+      "width": 360,
+      "theme": "dark",
+      "status": 200,
+      "noOverflow": true
+    },
+    {
+      "route": "/collections/how-it-works/",
+      "width": 360,
+      "theme": "dark",
+      "status": 200,
+      "noOverflow": true
+    },
+    {
+      "route": "/articles/cats-hiding-boxes/",
+      "width": 360,
+      "theme": "dark",
+      "status": 200,
+      "noOverflow": true
+    },
+    {
+      "route": "/search/?q=%D0%BA%D0%BE%D1%80%D0%BE%D0%B1%D0%BA%D0%B0",
+      "width": 360,
+      "theme": "dark",
+      "status": 200,
+      "noOverflow": true
+    },
+    {
+      "route": "/saved/",
+      "width": 360,
+      "theme": "dark",
+      "status": 200,
+      "noOverflow": true
+    },
+    {
+      "route": "/about/",
+      "width": 360,
+      "theme": "dark",
+      "status": 200,
+      "noOverflow": true
+    },
+    {
+      "route": "/support/",
+      "width": 360,
+      "theme": "dark",
+      "status": 200,
+      "noOverflow": true
+    },
+    {
+      "route": "/advertising/",
+      "width": 360,
+      "theme": "dark",
+      "status": 200,
+      "noOverflow": true
+    },
+    {
+      "route": "/privacy/",
+      "width": 360,
+      "theme": "dark",
+      "status": 200,
+      "noOverflow": true
+    },
+    {
+      "route": "/a-missing-atlas-path/",
+      "width": 360,
+      "theme": "dark",
+      "status": 404,
+      "noOverflow": true
+    },
+    {
+      "route": "/",
+      "width": 360,
+      "theme": "light",
+      "status": 200,
+      "noOverflow": true
+    },
+    {
+      "route": "/articles/",
+      "width": 360,
+      "theme": "light",
+      "status": 200,
+      "noOverflow": true
+    },
+    {
+      "route": "/topics/",
+      "width": 360,
+      "theme": "light",
+      "status": 200,
+      "noOverflow": true
+    },
+    {
+      "route": "/topics/science/",
+      "width": 360,
+      "theme": "light",
+      "status": 200,
+      "noOverflow": true
+    },
+    {
+      "route": "/collections/",
+      "width": 360,
+      "theme": "light",
+      "status": 200,
+      "noOverflow": true
+    },
+    {
+      "route": "/collections/how-it-works/",
+      "width": 360,
+      "theme": "light",
+      "status": 200,
+      "noOverflow": true
+    },
+    {
+      "route": "/articles/cats-hiding-boxes/",
+      "width": 360,
+      "theme": "light",
+      "status": 200,
+      "noOverflow": true
+    },
+    {
+      "route": "/search/?q=%D0%BA%D0%BE%D1%80%D0%BE%D0%B1%D0%BA%D0%B0",
+      "width": 360,
+      "theme": "light",
+      "status": 200,
+      "noOverflow": true
+    },
+    {
+      "route": "/saved/",
+      "width": 360,
+      "theme": "light",
+      "status": 200,
+      "noOverflow": true
+    },
+    {
+      "route": "/about/",
+      "width": 360,
+      "theme": "light",
+      "status": 200,
+      "noOverflow": true
+    },
+    {
+      "route": "/support/",
+      "width": 360,
+      "theme": "light",
+      "status": 200,
+      "noOverflow": true
+    },
+    {
+      "route": "/advertising/",
+      "width": 360,
+      "theme": "light",
+      "status": 200,
+      "noOverflow": true
+    },
+    {
+      "route": "/privacy/",
+      "width": 360,
+      "theme": "light",
+      "status": 200,
+      "noOverflow": true
+    },
+    {
+      "route": "/a-missing-atlas-path/",
+      "width": 360,
+      "theme": "light",
+      "status": 404,
+      "noOverflow": true
+    },
+    {
+      "route": "/",
+      "width": 390,
+      "theme": "dark",
+      "status": 200,
+      "noOverflow": true
+    },
+    {
+      "route": "/articles/",
+      "width": 390,
+      "theme": "dark",
+      "status": 200,
+      "noOverflow": true
+    },
+    {
+      "route": "/topics/",
+      "width": 390,
+      "theme": "dark",
+      "status": 200,
+      "noOverflow": true
+    },
+    {
+      "route": "/topics/science/",
+      "width": 390,
+      "theme": "dark",
+      "status": 200,
+      "noOverflow": true
+    },
+    {
+      "route": "/collections/",
+      "width": 390,
+      "theme": "dark",
+      "status": 200,
+      "noOverflow": true
+    },
+    {
+      "route": "/collections/how-it-works/",
+      "width": 390,
+      "theme": "dark",
+      "status": 200,
+      "noOverflow": true
+    },
+    {
+      "route": "/articles/cats-hiding-boxes/",
+      "width": 390,
+      "theme": "dark",
+      "status": 200,
+      "noOverflow": true
+    },
+    {
+      "route": "/search/?q=%D0%BA%D0%BE%D1%80%D0%BE%D0%B1%D0%BA%D0%B0",
+      "width": 390,
+      "theme": "dark",
+      "status": 200,
+      "noOverflow": true
+    },
+    {
+      "route": "/saved/",
+      "width": 390,
+      "theme": "dark",
+      "status": 200,
+      "noOverflow": true
+    },
+    {
+      "route": "/about/",
+      "width": 390,
+      "theme": "dark",
+      "status": 200,
+      "noOverflow": true
+    },
+    {
+      "route": "/support/",
+      "width": 390,
+      "theme": "dark",
+      "status": 200,
+      "noOverflow": true
+    },
+    {
+      "route": "/advertising/",
+      "width": 390,
+      "theme": "dark",
+      "status": 200,
+      "noOverflow": true
+    },
+    {
+      "route": "/privacy/",
+      "width": 390,
+      "theme": "dark",
+      "status": 200,
+      "noOverflow": true
+    },
+    {
+      "route": "/a-missing-atlas-path/",
+      "width": 390,
+      "theme": "dark",
+      "status": 404,
+      "noOverflow": true
+    },
+    {
+      "route": "/",
+      "width": 390,
+      "theme": "light",
+      "status": 200,
+      "noOverflow": true
+    },
+    {
+      "route": "/articles/",
+      "width": 390,
+      "theme": "light",
+      "status": 200,
+      "noOverflow": true
+    },
+    {
+      "route": "/topics/",
+      "width": 390,
+      "theme": "light",
+      "status": 200,
+      "noOverflow": true
+    },
+    {
+      "route": "/topics/science/",
+      "width": 390,
+      "theme": "light",
+      "status": 200,
+      "noOverflow": true
+    },
+    {
+      "route": "/collections/",
+      "width": 390,
+      "theme": "light",
+      "status": 200,
+      "noOverflow": true
+    },
+    {
+      "route": "/collections/how-it-works/",
+      "width": 390,
+      "theme": "light",
+      "status": 200,
+      "noOverflow": true
+    },
+    {
+      "route": "/articles/cats-hiding-boxes/",
+      "width": 390,
+      "theme": "light",
+      "status": 200,
+      "noOverflow": true
+    },
+    {
+      "route": "/search/?q=%D0%BA%D0%BE%D1%80%D0%BE%D0%B1%D0%BA%D0%B0",
+      "width": 390,
+      "theme": "light",
+      "status": 200,
+      "noOverflow": true
+    },
+    {
+      "route": "/saved/",
+      "width": 390,
+      "theme": "light",
+      "status": 200,
+      "noOverflow": true
+    },
+    {
+      "route": "/about/",
+      "width": 390,
+      "theme": "light",
+      "status": 200,
+      "noOverflow": true
+    },
+    {
+      "route": "/support/",
+      "width": 390,
+      "theme": "light",
+      "status": 200,
+      "noOverflow": true
+    },
+    {
+      "route": "/advertising/",
+      "width": 390,
+      "theme": "light",
+      "status": 200,
+      "noOverflow": true
+    },
+    {
+      "route": "/privacy/",
+      "width": 390,
+      "theme": "light",
+      "status": 200,
+      "noOverflow": true
+    },
+    {
+      "route": "/a-missing-atlas-path/",
+      "width": 390,
+      "theme": "light",
+      "status": 404,
+      "noOverflow": true
+    },
+    {
+      "route": "/",
+      "width": 768,
+      "theme": "dark",
+      "status": 200,
+      "noOverflow": true
+    },
+    {
+      "route": "/articles/",
+      "width": 768,
+      "theme": "dark",
+      "status": 200,
+      "noOverflow": true
+    },
+    {
+      "route": "/topics/",
+      "width": 768,
+      "theme": "dark",
+      "status": 200,
+      "noOverflow": true
+    },
+    {
+      "route": "/topics/science/",
+      "width": 768,
+      "theme": "dark",
+      "status": 200,
+      "noOverflow": true
+    },
+    {
+      "route": "/collections/",
+      "width": 768,
+      "theme": "dark",
+      "status": 200,
+      "noOverflow": true
+    },
+    {
+      "route": "/collections/how-it-works/",
+      "width": 768,
+      "theme": "dark",
+      "status": 200,
+      "noOverflow": true
+    },
+    {
+      "route": "/articles/cats-hiding-boxes/",
+      "width": 768,
+      "theme": "dark",
+      "status": 200,
+      "noOverflow": true
+    },
+    {
+      "route": "/search/?q=%D0%BA%D0%BE%D1%80%D0%BE%D0%B1%D0%BA%D0%B0",
+      "width": 768,
+      "theme": "dark",
+      "status": 200,
+      "noOverflow": true
+    },
+    {
+      "route": "/saved/",
+      "width": 768,
+      "theme": "dark",
+      "status": 200,
+      "noOverflow": true
+    },
+    {
+      "route": "/about/",
+      "width": 768,
+      "theme": "dark",
+      "status": 200,
+      "noOverflow": true
+    },
+    {
+      "route": "/support/",
+      "width": 768,
+      "theme": "dark",
+      "status": 200,
+      "noOverflow": true
+    },
+    {
+      "route": "/advertising/",
+      "width": 768,
+      "theme": "dark",
+      "status": 200,
+      "noOverflow": true
+    },
+    {
+      "route": "/privacy/",
+      "width": 768,
+      "theme": "dark",
+      "status": 200,
+      "noOverflow": true
+    },
+    {
+      "route": "/a-missing-atlas-path/",
+      "width": 768,
+      "theme": "dark",
+      "status": 404,
+      "noOverflow": true
+    },
+    {
+      "route": "/",
+      "width": 768,
+      "theme": "light",
+      "status": 200,
+      "noOverflow": true
+    },
+    {
+      "route": "/articles/",
+      "width": 768,
+      "theme": "light",
+      "status": 200,
+      "noOverflow": true
+    },
+    {
+      "route": "/topics/",
+      "width": 768,
+      "theme": "light",
+      "status": 200,
+      "noOverflow": true
+    },
+    {
+      "route": "/topics/science/",
+      "width": 768,
+      "theme": "light",
+      "status": 200,
+      "noOverflow": true
+    },
+    {
+      "route": "/collections/",
+      "width": 768,
+      "theme": "light",
+      "status": 200,
+      "noOverflow": true
+    },
+    {
+      "route": "/collections/how-it-works/",
+      "width": 768,
+      "theme": "light",
+      "status": 200,
+      "noOverflow": true
+    },
+    {
+      "route": "/articles/cats-hiding-boxes/",
+      "width": 768,
+      "theme": "light",
+      "status": 200,
+      "noOverflow": true
+    },
+    {
+      "route": "/search/?q=%D0%BA%D0%BE%D1%80%D0%BE%D0%B1%D0%BA%D0%B0",
+      "width": 768,
+      "theme": "light",
+      "status": 200,
+      "noOverflow": true
+    },
+    {
+      "route": "/saved/",
+      "width": 768,
+      "theme": "light",
+      "status": 200,
+      "noOverflow": true
+    },
+    {
+      "route": "/about/",
+      "width": 768,
+      "theme": "light",
+      "status": 200,
+      "noOverflow": true
+    },
+    {
+      "route": "/support/",
+      "width": 768,
+      "theme": "light",
+      "status": 200,
+      "noOverflow": true
+    },
+    {
+      "route": "/advertising/",
+      "width": 768,
+      "theme": "light",
+      "status": 200,
+      "noOverflow": true
+    },
+    {
+      "route": "/privacy/",
+      "width": 768,
+      "theme": "light",
+      "status": 200,
+      "noOverflow": true
+    },
+    {
+      "route": "/a-missing-atlas-path/",
+      "width": 768,
+      "theme": "light",
+      "status": 404,
+      "noOverflow": true
+    },
+    {
+      "route": "/",
+      "width": 1024,
+      "theme": "dark",
+      "status": 200,
+      "noOverflow": true
+    },
+    {
+      "route": "/articles/",
+      "width": 1024,
+      "theme": "dark",
+      "status": 200,
+      "noOverflow": true
+    },
+    {
+      "route": "/topics/",
+      "width": 1024,
+      "theme": "dark",
+      "status": 200,
+      "noOverflow": true
+    },
+    {
+      "route": "/topics/science/",
+      "width": 1024,
+      "theme": "dark",
+      "status": 200,
+      "noOverflow": true
+    },
+    {
+      "route": "/collections/",
+      "width": 1024,
+      "theme": "dark",
+      "status": 200,
+      "noOverflow": true
+    },
+    {
+      "route": "/collections/how-it-works/",
+      "width": 1024,
+      "theme": "dark",
+      "status": 200,
+      "noOverflow": true
+    },
+    {
+      "route": "/articles/cats-hiding-boxes/",
+      "width": 1024,
+      "theme": "dark",
+      "status": 200,
+      "noOverflow": true
+    },
+    {
+      "route": "/search/?q=%D0%BA%D0%BE%D1%80%D0%BE%D0%B1%D0%BA%D0%B0",
+      "width": 1024,
+      "theme": "dark",
+      "status": 200,
+      "noOverflow": true
+    },
+    {
+      "route": "/saved/",
+      "width": 1024,
+      "theme": "dark",
+      "status": 200,
+      "noOverflow": true
+    },
+    {
+      "route": "/about/",
+      "width": 1024,
+      "theme": "dark",
+      "status": 200,
+      "noOverflow": true
+    },
+    {
+      "route": "/support/",
+      "width": 1024,
+      "theme": "dark",
+      "status": 200,
+      "noOverflow": true
+    },
+    {
+      "route": "/advertising/",
+      "width": 1024,
+      "theme": "dark",
+      "status": 200,
+      "noOverflow": true
+    },
+    {
+      "route": "/privacy/",
+      "width": 1024,
+      "theme": "dark",
+      "status": 200,
+      "noOverflow": true
+    },
+    {
+      "route": "/a-missing-atlas-path/",
+      "width": 1024,
+      "theme": "dark",
+      "status": 404,
+      "noOverflow": true
+    },
+    {
+      "route": "/",
+      "width": 1024,
+      "theme": "light",
+      "status": 200,
+      "noOverflow": true
+    },
+    {
+      "route": "/articles/",
+      "width": 1024,
+      "theme": "light",
+      "status": 200,
+      "noOverflow": true
+    },
+    {
+      "route": "/topics/",
+      "width": 1024,
+      "theme": "light",
+      "status": 200,
+      "noOverflow": true
+    },
+    {
+      "route": "/topics/science/",
+      "width": 1024,
+      "theme": "light",
+      "status": 200,
+      "noOverflow": true
+    },
+    {
+      "route": "/collections/",
+      "width": 1024,
+      "theme": "light",
+      "status": 200,
+      "noOverflow": true
+    },
+    {
+      "route": "/collections/how-it-works/",
+      "width": 1024,
+      "theme": "light",
+      "status": 200,
+      "noOverflow": true
+    },
+    {
+      "route": "/articles/cats-hiding-boxes/",
+      "width": 1024,
+      "theme": "light",
+      "status": 200,
+      "noOverflow": true
+    },
+    {
+      "route": "/search/?q=%D0%BA%D0%BE%D1%80%D0%BE%D0%B1%D0%BA%D0%B0",
+      "width": 1024,
+      "theme": "light",
+      "status": 200,
+      "noOverflow": true
+    },
+    {
+      "route": "/saved/",
+      "width": 1024,
+      "theme": "light",
+      "status": 200,
+      "noOverflow": true
+    },
+    {
+      "route": "/about/",
+      "width": 1024,
+      "theme": "light",
+      "status": 200,
+      "noOverflow": true
+    },
+    {
+      "route": "/support/",
+      "width": 1024,
+      "theme": "light",
+      "status": 200,
+      "noOverflow": true
+    },
+    {
+      "route": "/advertising/",
+      "width": 1024,
+      "theme": "light",
+      "status": 200,
+      "noOverflow": true
+    },
+    {
+      "route": "/privacy/",
+      "width": 1024,
+      "theme": "light",
+      "status": 200,
+      "noOverflow": true
+    },
+    {
+      "route": "/a-missing-atlas-path/",
+      "width": 1024,
+      "theme": "light",
+      "status": 404,
+      "noOverflow": true
+    },
+    {
+      "route": "/",
+      "width": 1440,
+      "theme": "dark",
+      "status": 200,
+      "noOverflow": true
+    },
+    {
+      "route": "/articles/",
+      "width": 1440,
+      "theme": "dark",
+      "status": 200,
+      "noOverflow": true
+    },
+    {
+      "route": "/topics/",
+      "width": 1440,
+      "theme": "dark",
+      "status": 200,
+      "noOverflow": true
+    },
+    {
+      "route": "/topics/science/",
+      "width": 1440,
+      "theme": "dark",
+      "status": 200,
+      "noOverflow": true
+    },
+    {
+      "route": "/collections/",
+      "width": 1440,
+      "theme": "dark",
+      "status": 200,
+      "noOverflow": true
+    },
+    {
+      "route": "/collections/how-it-works/",
+      "width": 1440,
+      "theme": "dark",
+      "status": 200,
+      "noOverflow": true
+    },
+    {
+      "route": "/articles/cats-hiding-boxes/",
+      "width": 1440,
+      "theme": "dark",
+      "status": 200,
+      "noOverflow": true
+    },
+    {
+      "route": "/search/?q=%D0%BA%D0%BE%D1%80%D0%BE%D0%B1%D0%BA%D0%B0",
+      "width": 1440,
+      "theme": "dark",
+      "status": 200,
+      "noOverflow": true
+    },
+    {
+      "route": "/saved/",
+      "width": 1440,
+      "theme": "dark",
+      "status": 200,
+      "noOverflow": true
+    },
+    {
+      "route": "/about/",
+      "width": 1440,
+      "theme": "dark",
+      "status": 200,
+      "noOverflow": true
+    },
+    {
+      "route": "/support/",
+      "width": 1440,
+      "theme": "dark",
+      "status": 200,
+      "noOverflow": true
+    },
+    {
+      "route": "/advertising/",
+      "width": 1440,
+      "theme": "dark",
+      "status": 200,
+      "noOverflow": true
+    },
+    {
+      "route": "/privacy/",
+      "width": 1440,
+      "theme": "dark",
+      "status": 200,
+      "noOverflow": true
+    },
+    {
+      "route": "/a-missing-atlas-path/",
+      "width": 1440,
+      "theme": "dark",
+      "status": 404,
+      "noOverflow": true
+    },
+    {
+      "route": "/",
+      "width": 1440,
+      "theme": "light",
+      "status": 200,
+      "noOverflow": true
+    },
+    {
+      "route": "/articles/",
+      "width": 1440,
+      "theme": "light",
+      "status": 200,
+      "noOverflow": true
+    },
+    {
+      "route": "/topics/",
+      "width": 1440,
+      "theme": "light",
+      "status": 200,
+      "noOverflow": true
+    },
+    {
+      "route": "/topics/science/",
+      "width": 1440,
+      "theme": "light",
+      "status": 200,
+      "noOverflow": true
+    },
+    {
+      "route": "/collections/",
+      "width": 1440,
+      "theme": "light",
+      "status": 200,
+      "noOverflow": true
+    },
+    {
+      "route": "/collections/how-it-works/",
+      "width": 1440,
+      "theme": "light",
+      "status": 200,
+      "noOverflow": true
+    },
+    {
+      "route": "/articles/cats-hiding-boxes/",
+      "width": 1440,
+      "theme": "light",
+      "status": 200,
+      "noOverflow": true
+    },
+    {
+      "route": "/search/?q=%D0%BA%D0%BE%D1%80%D0%BE%D0%B1%D0%BA%D0%B0",
+      "width": 1440,
+      "theme": "light",
+      "status": 200,
+      "noOverflow": true
+    },
+    {
+      "route": "/saved/",
+      "width": 1440,
+      "theme": "light",
+      "status": 200,
+      "noOverflow": true
+    },
+    {
+      "route": "/about/",
+      "width": 1440,
+      "theme": "light",
+      "status": 200,
+      "noOverflow": true
+    },
+    {
+      "route": "/support/",
+      "width": 1440,
+      "theme": "light",
+      "status": 200,
+      "noOverflow": true
+    },
+    {
+      "route": "/advertising/",
+      "width": 1440,
+      "theme": "light",
+      "status": 200,
+      "noOverflow": true
+    },
+    {
+      "route": "/privacy/",
+      "width": 1440,
+      "theme": "light",
+      "status": 200,
+      "noOverflow": true
+    },
+    {
+      "route": "/a-missing-atlas-path/",
+      "width": 1440,
+      "theme": "light",
+      "status": 404,
+      "noOverflow": true
+    }
+  ],
+  "screenshots": {
+    "home-dark-desktop.png": "docs/design-2026-12-13/home-dark-desktop.png",
+    "home-light-desktop.png": "docs/design-2026-12-13/home-light-desktop.png",
+    "home-dark-mobile.png": "docs/design-2026-12-13/home-dark-mobile.png",
+    "home-light-mobile.png": "docs/design-2026-12-13/home-light-mobile.png"
+  },
+  "axeResults": [
+    {
+      "name": "home",
+      "width": 390,
+      "theme": "dark",
+      "violations": [],
+      "incomplete": [
+        "aria-prohibited-attr",
+        "color-contrast"
+      ]
+    },
+    {
+      "name": "catalog",
+      "width": 390,
+      "theme": "dark",
+      "violations": [],
+      "incomplete": [
+        "aria-prohibited-attr",
+        "color-contrast"
+      ]
+    },
+    {
+      "name": "reader",
+      "width": 390,
+      "theme": "dark",
+      "violations": [],
+      "incomplete": [
+        "aria-prohibited-attr",
+        "color-contrast"
+      ]
+    },
+    {
+      "name": "search",
+      "width": 390,
+      "theme": "dark",
+      "violations": [],
+      "incomplete": [
+        "aria-prohibited-attr"
+      ]
+    },
+    {
+      "name": "saved",
+      "width": 390,
+      "theme": "dark",
+      "violations": [],
+      "incomplete": [
+        "aria-prohibited-attr"
+      ]
+    },
+    {
+      "name": "404",
+      "width": 390,
+      "theme": "dark",
+      "violations": [],
+      "incomplete": [
+        "aria-prohibited-attr"
+      ]
+    },
+    {
+      "name": "home",
+      "width": 390,
+      "theme": "light",
+      "violations": [],
+      "incomplete": [
+        "aria-prohibited-attr",
+        "color-contrast"
+      ]
+    },
+    {
+      "name": "catalog",
+      "width": 390,
+      "theme": "light",
+      "violations": [],
+      "incomplete": [
+        "aria-prohibited-attr",
+        "color-contrast"
+      ]
+    },
+    {
+      "name": "reader",
+      "width": 390,
+      "theme": "light",
+      "violations": [],
+      "incomplete": [
+        "aria-prohibited-attr",
+        "color-contrast"
+      ]
+    },
+    {
+      "name": "search",
+      "width": 390,
+      "theme": "light",
+      "violations": [],
+      "incomplete": [
+        "aria-prohibited-attr"
+      ]
+    },
+    {
+      "name": "saved",
+      "width": 390,
+      "theme": "light",
+      "violations": [],
+      "incomplete": [
+        "aria-prohibited-attr"
+      ]
+    },
+    {
+      "name": "404",
+      "width": 390,
+      "theme": "light",
+      "violations": [],
+      "incomplete": [
+        "aria-prohibited-attr"
+      ]
+    },
+    {
+      "name": "home",
+      "width": 1440,
+      "theme": "dark",
+      "violations": [],
+      "incomplete": [
+        "aria-prohibited-attr",
+        "color-contrast"
+      ]
+    },
+    {
+      "name": "catalog",
+      "width": 1440,
+      "theme": "dark",
+      "violations": [],
+      "incomplete": [
+        "aria-prohibited-attr",
+        "color-contrast"
+      ]
+    },
+    {
+      "name": "reader",
+      "width": 1440,
+      "theme": "dark",
+      "violations": [],
+      "incomplete": [
+        "aria-prohibited-attr",
+        "color-contrast"
+      ]
+    },
+    {
+      "name": "search",
+      "width": 1440,
+      "theme": "dark",
+      "violations": [],
+      "incomplete": [
+        "aria-prohibited-attr"
+      ]
+    },
+    {
+      "name": "saved",
+      "width": 1440,
+      "theme": "dark",
+      "violations": [],
+      "incomplete": [
+        "aria-prohibited-attr"
+      ]
+    },
+    {
+      "name": "404",
+      "width": 1440,
+      "theme": "dark",
+      "violations": [],
+      "incomplete": [
+        "aria-prohibited-attr"
+      ]
+    },
+    {
+      "name": "home",
+      "width": 1440,
+      "theme": "light",
+      "violations": [],
+      "incomplete": [
+        "aria-prohibited-attr",
+        "color-contrast"
+      ]
+    },
+    {
+      "name": "catalog",
+      "width": 1440,
+      "theme": "light",
+      "violations": [],
+      "incomplete": [
+        "aria-prohibited-attr",
+        "color-contrast"
+      ]
+    },
+    {
+      "name": "reader",
+      "width": 1440,
+      "theme": "light",
+      "violations": [],
+      "incomplete": [
+        "aria-prohibited-attr",
+        "color-contrast"
+      ]
+    },
+    {
+      "name": "search",
+      "width": 1440,
+      "theme": "light",
+      "violations": [],
+      "incomplete": [
+        "aria-prohibited-attr"
+      ]
+    },
+    {
+      "name": "saved",
+      "width": 1440,
+      "theme": "light",
+      "violations": [],
+      "incomplete": [
+        "aria-prohibited-attr"
+      ]
+    },
+    {
+      "name": "404",
+      "width": 1440,
+      "theme": "light",
+      "violations": [],
+      "incomplete": [
+        "aria-prohibited-attr"
+      ]
+    }
+  ],
+  "javascriptErrors": [],
+  "functionalChecks": {
+    "homepageSevenUnique": true,
+    "newestThreeChronologicalAndExcludedFromRandom": true,
+    "systemThemeAndStoredOverride": true,
+    "menuFocusEscapeReturn": true,
+    "legacyPreviewBookmarks": true,
+    "categoryInURL": true,
+    "loadMoreKeepsOrder": true,
+    "randomNavigation": true,
+    "ukrainianAndApostropheSearch": true,
+    "text200PercentNoOverflow": true
+  },
+  "ratings": {
+    "sharedBetweenTwoCookies": true,
+    "editDoesNotAddVote": true,
+    "persistsAfterRestart": true,
+    "storageInstancePreserved": true,
+    "legacyProductionBookmarks": true,
+    "errorRetryWithoutFakeSuccess": true,
+    "productionVotesCreated": 0
+  },
+  "lab": {
+    "conditions": "Localhost, headless Chromium, fresh context, DPR 1, no CPU or network throttling. One sample per width; not field CWV or Lighthouse. INP not measured.",
+    "results": [
+      {
+        "width": 390,
+        "cls": 0.000417953152617693,
+        "lcp": 568
+      },
+      {
+        "width": 1440,
+        "cls": 0.0006698269238884066,
+        "lcp": 780
+      }
+    ]
+  },
+  "contrast": [
+    {
+      "theme": "dark",
+      "foreground": "text",
+      "background": "background",
+      "ratio": 16.11,
+      "normalTextAA": true
+    },
+    {
+      "theme": "dark",
+      "foreground": "text",
+      "background": "surface",
+      "ratio": 13.55,
+      "normalTextAA": true
+    },
+    {
+      "theme": "dark",
+      "foreground": "muted",
+      "background": "background",
+      "ratio": 10.2,
+      "normalTextAA": true
+    },
+    {
+      "theme": "dark",
+      "foreground": "muted",
+      "background": "surface",
+      "ratio": 8.58,
+      "normalTextAA": true
+    },
+    {
+      "theme": "dark",
+      "foreground": "accent",
+      "background": "surface",
+      "ratio": 8.22,
+      "normalTextAA": true
+    },
+    {
+      "theme": "dark",
+      "foreground": "gold",
+      "background": "surface",
+      "ratio": 9.45,
+      "normalTextAA": true
+    },
+    {
+      "theme": "dark",
+      "foreground": "cyan",
+      "background": "surface",
+      "ratio": 9.75,
+      "normalTextAA": true
+    },
+    {
+      "theme": "dark",
+      "foreground": "buttonText",
+      "background": "button",
+      "ratio": 5.7,
+      "normalTextAA": true
+    },
+    {
+      "theme": "light",
+      "foreground": "text",
+      "background": "background",
+      "ratio": 13.06,
+      "normalTextAA": true
+    },
+    {
+      "theme": "light",
+      "foreground": "text",
+      "background": "surface",
+      "ratio": 14.83,
+      "normalTextAA": true
+    },
+    {
+      "theme": "light",
+      "foreground": "muted",
+      "background": "background",
+      "ratio": 5.42,
+      "normalTextAA": true
+    },
+    {
+      "theme": "light",
+      "foreground": "muted",
+      "background": "surface",
+      "ratio": 6.15,
+      "normalTextAA": true
+    },
+    {
+      "theme": "light",
+      "foreground": "accent",
+      "background": "surface",
+      "ratio": 7.15,
+      "normalTextAA": true
+    },
+    {
+      "theme": "light",
+      "foreground": "gold",
+      "background": "surface",
+      "ratio": 6.78,
+      "normalTextAA": true
+    },
+    {
+      "theme": "light",
+      "foreground": "cyan",
+      "background": "surface",
+      "ratio": 6.5,
+      "normalTextAA": true
+    },
+    {
+      "theme": "light",
+      "foreground": "buttonText",
+      "background": "button",
+      "ratio": 7.15,
+      "normalTextAA": true
+    }
+  ],
+  "publishedArticles": 63,
+  "contentAndContactFilesUnchanged": 66,
+  "newDraftsPublished": 0,
+  "gitBase": "261e985922005cccd118b34422637e5f7af83e3f"
+}

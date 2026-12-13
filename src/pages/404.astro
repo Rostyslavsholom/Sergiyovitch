@@ -2,4 +2,4 @@
 import BaseLayout from '../layouts/BaseLayout.astro';
 import GlassButton from '../components/glass/GlassButton.astro';
 ---
-<BaseLayout title="Сторінку не знайдено"><div class="page-heading"><p class="eyebrow">404</p><h1>Ця історія ще не знайдена</h1><p>Можливо, адреса змінилася. Повернися до бібліотеки й обери іншу історію.</p><div style="margin-top:24px"><GlassButton href="/articles/" primary>До бібліотеки</GlassButton></div></div></BaseLayout>
+<BaseLayout title="Сторінку не знайдено"><section class="not-found"><img src="/atlas/guide.webp" alt="Ліхтарик-провідник із картою." width="400" height="366" /><div><p class="atlas-kicker">Стежка 404</p><h1>Ця стежка поки<br />нікуди не веде</h1><p>Перевір адресу або знайди іншу історію в атласі.</p><div class="hero-buttons"><GlassButton href="/" primary>На головну</GlassButton><GlassButton href="/search/">Знайти історію</GlassButton></div></div></section></BaseLayout>

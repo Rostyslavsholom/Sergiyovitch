@@ -1,0 +1,46 @@
+{
+  "providedOn": "2026-12-13",
+  "origin": "Owner-supplied image_gen artwork from mobile project; decorative, not scientific data.",
+  "derivatives": "Sharp resizing to WebP; no scene alteration.",
+  "assets": [
+    {
+      "file": "observatory-480.webp",
+      "width": 480,
+      "sha256": "7482eb9d26d278f994db1a9579e4985e2f4cacc3b1b4177cf282f6b64a861773",
+      "bytes": 41396
+    },
+    {
+      "file": "observatory-768.webp",
+      "width": 768,
+      "sha256": "cdb443f49e31be7b17096fdb7efa79511b813287cc3775efecad03b60d828f09",
+      "bytes": 88476
+    },
+    {
+      "file": "worlds-480.webp",
+      "width": 480,
+      "sha256": "c47cefe168c3811d77ed77c6677147bebc755ba77623ef27bf78623be8e5d08b",
+      "bytes": 33220
+    },
+    {
+      "file": "worlds-768.webp",
+      "width": 768,
+      "sha256": "26115c4d464736f4b6ae427e8a0aecc749b3f006d4fdedf52ced5dcdc128a7b2",
+      "bytes": 68142
+    },
+    {
+      "file": "observatory.webp",
+      "sha256": "41ab015a228c19079a2ff5b9558435631f9aa2d7665b6623b66329b4de701705",
+      "bytes": 168594
+    },
+    {
+      "file": "worlds.webp",
+      "sha256": "37e4bfb99e81749f86eb4578e78161d3213f012863f42e7b75ce68afcaeff662",
+      "bytes": 133884
+    },
+    {
+      "file": "guide.webp",
+      "sha256": "11d4fd0daf59f40de0deccbca83bcdc75d74bb340a540272dbc57d3e9096df1f",
+      "bytes": 31136
+    }
+  ]
+}
