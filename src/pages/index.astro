@@ -1,4 +1,6 @@
 ---
+import PixelIcon from '../components/PixelIcon.astro';
+import LanternGuide from '../components/LanternGuide.astro';
 import BaseLayout from '../layouts/BaseLayout.astro';
 import ArticleCard from '../components/ArticleCard.astro';
 import GlassButton from '../components/glass/GlassButton.astro';
@@ -10,7 +12,6 @@ import SocialLinks from '../components/SocialLinks.astro';
 import CollectionTeaser from '../components/CollectionTeaser.astro';
 import AuthorPortrait from '../components/AuthorPortrait.astro';
 import { getArticles } from '../lib/articles';
-import { Shuffle, Bookmark, Telescope, ArrowRight } from '@lucide/astro';
 const articles=await getArticles();
 const newest=[...articles].sort((a,b)=>(b.data.publishedAt?.getTime()??0)-(a.data.publishedAt?.getTime()??0)||b.data.editorRank-a.data.editorRank).slice(0,3);
 const newIds=new Set(newest.map(a=>a.data.stableId));
@@ -19,16 +20,17 @@ const discoveries=articles.filter(a=>!newIds.has(a.data.stableId)&&a.data.stable
 ---
 <BaseLayout title="Сергійович знає">
   <section class="hero" aria-labelledby="atlas-title">
-    <div class="hero-copy"><p class="atlas-kicker"><Telescope size={18} aria-hidden="true" />Піксельний атлас</p><h1 id="atlas-title">Що відкриємо<br />сьогодні?</h1><p class="hero-description">Історії про світ, який дивує.<br />Українською, з увагою до фактів.</p><div class="hero-buttons"><button class="glass-button primary" data-random><Shuffle size={18} aria-hidden="true" />Здивуй мене</button><GlassButton href="/articles/">Усі історії<ArrowRight size={17} aria-hidden="true" /></GlassButton></div></div>
+    <div class="hero-copy"><p class="atlas-kicker"><PixelIcon name="telescope" size={18} />Піксельний атлас</p><h1 id="atlas-title">Що відкриємо<br />сьогодні?</h1><p class="hero-description">Історії про світ, який дивує.<br />Від звичних речей до далеких галактик.</p><div class="hero-buttons"><button class="glass-button primary" data-random><PixelIcon name="shuffle" size={18} />Здивуй мене</button><GlassButton href="/articles/">Усі історії<PixelIcon name="arrowRight" size={17} /></GlassButton></div></div>
     <picture class="hero-scene"><source srcset="/atlas/observatory-480.webp 480w, /atlas/observatory-768.webp 768w, /atlas/observatory.webp 1152w" sizes="(max-width: 767px) 100vw, 54vw" /><img src="/atlas/observatory.webp" width="1152" height="768" alt="" fetchpriority="high" decoding="async" /></picture>
   </section>
+  <LanternGuide context="home" />
   <section class="recommended-section" aria-labelledby="recommended-heading"><div class="section-heading"><h2 id="recommended-heading">Рекомендована історія</h2><span class="section-aside">З чого почати сьогодні</span></div><div class="feature-wrap" data-home-feature>{featured?<ArticleCard article={featured} featured />:<GlassPanel class="empty-state"><h2>Перші історії готуються</h2><p class="muted">Бібліотека з’явиться після редакційної перевірки.</p></GlassPanel>}</div></section>
-  <section class="content-section" aria-labelledby="worlds-heading"><div class="section-heading"><div><p class="atlas-kicker">Три світи, безліч запитань</p><h2 id="worlds-heading">Обери напрям</h2></div><a href="/topics/">Усі теми<ArrowRight size={17} aria-hidden="true" /></a></div><WorldAtlas /></section>
-  <section class="content-section" aria-labelledby="new-heading"><div class="section-heading"><h2 id="new-heading">Нові історії</h2><a href="/articles/?sort=new">Усі нові<ArrowRight size={17} aria-hidden="true" /></a></div><div class="article-grid" data-home-newest>{newest.map(article=><div data-newest-id={article.data.stableId}><ArticleCard article={article} /></div>)}</div></section>
-  {discoveries.length>0&&<section class="content-section"><div class="section-heading"><h2>Ще приводи здивуватися</h2><a href="/articles/">До бібліотеки<ArrowRight size={17} aria-hidden="true" /></a></div><div class="article-grid" data-home-grid="0">{discoveries.map(article=><ArticleCard article={article} />)}</div></section>}
-  <section class="content-section"><div class="section-heading"><h2>Тематичні добірки</h2><a href="/collections/">Усі добірки<ArrowRight size={17} aria-hidden="true" /></a></div><div class="collection-grid">{collections.slice(0,2).map(collection=><CollectionTeaser collection={collection} />)}</div></section>
-  <GlassPanel class="saved-promo"><Bookmark size={25} aria-hidden="true" /><div><h2>Збережи на потім</h2><p>Знайдена історія залишиться під рукою в цьому браузері.</p></div><a href="/saved/" class="text-link">Мої збережені<ArrowRight size={17} aria-hidden="true" /></a></GlassPanel>
-  <GlassPanel class="about-panel"><div class="about-intro"><AuthorPortrait /><div><p class="eyebrow">Трохи про проєкт</p><h2>За кожною історією — цікавість</h2><p>Я Ростислав, автор «Сергійович знає». Створюю місце, де можна на кілька хвилин зупинитися й відкрити для себе щось цікаве.</p></div></div><div class="about-description"><p>Це бібліотека коротких ілюстрованих історій — про природу, технології, людину й повсякденні речі. Зрозумілою українською, з увагою до фактів і джерел.</p><SocialLinks /></div></GlassPanel>
+  <section class="content-section" aria-labelledby="worlds-heading"><div class="section-heading"><div><p class="atlas-kicker">Три світи, безліч запитань</p><h2 id="worlds-heading">Обери напрям</h2></div><a href="/topics/">Усі теми<PixelIcon name="arrowRight" size={17} /></a></div><WorldAtlas /></section>
+  <section class="content-section" aria-labelledby="new-heading"><div class="section-heading"><h2 id="new-heading">Нові історії</h2><a href="/articles/?sort=new">Усі нові<PixelIcon name="arrowRight" size={17} /></a></div><div class="article-grid" data-home-newest>{newest.map(article=><div data-newest-id={article.data.stableId}><ArticleCard article={article} /></div>)}</div></section>
+  {discoveries.length>0&&<section class="content-section"><div class="section-heading"><h2>Ще приводи здивуватися</h2><a href="/articles/">До бібліотеки<PixelIcon name="arrowRight" size={17} /></a></div><div class="article-grid" data-home-grid="0">{discoveries.map(article=><ArticleCard article={article} />)}</div></section>}
+  <section class="content-section"><div class="section-heading"><h2>Тематичні добірки</h2><a href="/collections/">Усі добірки<PixelIcon name="arrowRight" size={17} /></a></div><div class="collection-grid">{collections.slice(0,2).map(collection=><CollectionTeaser collection={collection} />)}</div></section>
+  <GlassPanel class="saved-promo"><PixelIcon name="bookmark" size={25} /><div><h2>Збережи на потім</h2><p>Знайдена історія залишиться під рукою в цьому браузері.</p></div><a href="/saved/" class="text-link">Мої збережені<PixelIcon name="arrowRight" size={17} /></a></GlassPanel>
+  <GlassPanel class="about-panel"><div class="about-intro"><AuthorPortrait /><div><p class="eyebrow">Трохи про проєкт</p><h2>За кожною історією — цікавість</h2><p>Я Ростислав, автор «Сергійович знає». Створюю місце, де можна на кілька хвилин зупинитися й відкрити для себе щось цікаве.</p></div></div><div class="about-description"><p>Це бібліотека коротких ілюстрованих історій — про природу, технології, людину й повсякденні речі. Знайомі речі тут часто відкриваються з несподіваного боку.</p><SocialLinks /></div></GlassPanel>
   <SupportPanel />
   <template id="home-story-pool">{articles.map(article=><div data-home-id={article.data.stableId}><ArticleCard article={article} /></div>)}</template>
 </BaseLayout>

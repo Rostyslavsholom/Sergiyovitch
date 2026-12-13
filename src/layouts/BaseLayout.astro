@@ -1,34 +1,55 @@
 ---
+import PixelIcon from '../components/PixelIcon.astro';
+import { siteConfig } from '../lib/site-config.mjs';
+import { seoForPage, jsonLd } from '../lib/seo.mjs';
+import AnalyticsConsent from '../components/AnalyticsConsent.astro';
+import type { CollectionEntry } from 'astro:content';
 import '@fontsource-variable/inter';
 import '@fontsource-variable/manrope';
 import '../styles/discovery.css';
 import '../styles/global.css';
-import { Sparkles, Search, Sun, Moon, Menu, House, Shapes, Bookmark, Heart, Library, Layers, Info } from '@lucide/astro';
+import '../styles/pixel-details.css';
 import GlassIconButton from '../components/glass/GlassIconButton.astro';
 
 import { demoMode, getArticles } from '../lib/articles';
 import SocialLinks from '../components/SocialLinks.astro';
 import Brand from '../components/Brand.astro';
+import LanternTour from '../components/LanternTour.astro';
 import { mainNavigation } from '../data/navigation';
-interface Props { title: string; description?: string; seoTitle?: string; }
-const { title, description = 'Коротко, зрозуміло і по суті — про світ навколо нас.', seoTitle } = Astro.props;
+interface Props { title: string; description?: string; seoTitle?: string; article?: CollectionEntry<'articles'>['data']; }
+const { title, description, seoTitle, article } = Astro.props;
 const pathname = Astro.url.pathname;
-const navigationIcons: Record<string, typeof House> = { '/':House, '/articles/':Library, '/topics/':Shapes, '/collections/':Layers, '/saved/':Bookmark, '/about/':Info };
+const config = siteConfig(import.meta.env);
+const seo = seoForPage({pathname,title,description,seoTitle,article,config,preview:demoMode});
+const hasLanternTour=pathname==='/'||(pathname.startsWith('/articles/')&&pathname!=='/articles/');
+const navigationIcons:Record<string,string>={'/':'home','/articles/':'library','/topics/':'topics','/collections/':'layers','/saved/':'bookmark','/about/':'info'};
 const isActive = (href: string) => href === '/' ? pathname === '/' : pathname.startsWith(href);
 const articleIndex = (await getArticles()).map(({data, body}) => ({id: data.stableId, title: data.title, description: data.description, url: `/articles/${data.slug}/`, category: data.category, tags: data.tags, rank: data.editorRank, date: data.publishedAt?.getTime() ?? 0, text: import.meta.env.DEV ? body ?? '' : ''}));
 ---
 <!doctype html>
-<html lang="uk" data-theme="dark" data-demo={String(demoMode)} data-search={import.meta.env.DEV ? 'local' : 'pagefind'}>
+<html lang="uk" data-pixel-ui="on" data-theme="dark" data-demo={String(demoMode)} data-search={import.meta.env.DEV ? 'local' : 'pagefind'}>
   <head>
     <meta charset="utf-8" /><meta name="viewport" content="width=device-width, initial-scale=1" />
-    <title>{seoTitle ?? (title === 'Сергійович знає' ? title : `${title} — Сергійович знає`)}</title>
-    <meta name="description" content={description} />
-    <meta name="robots" content={demoMode ? 'noindex, nofollow' : 'index, follow'} />
-    <meta property="og:title" content={title} /><meta property="og:description" content={description} />
-    <meta property="og:type" content={pathname.startsWith('/articles/') && pathname !== '/articles/' ? 'article' : 'website'} /><meta property="og:locale" content="uk_UA" />
+    <title>{seo.title}</title>
+    <meta name="description" content={seo.description} />
+    <meta name="robots" content={seo.robots} />
+    {seo.canonical && <link rel="canonical" href={seo.canonical} />}
+    <meta property="og:title" content={seo.title} /><meta property="og:description" content={seo.description} />
+    <meta property="og:type" content={seo.type} /><meta property="og:locale" content="uk_UA" />
+    <meta property="og:site_name" content="Сергійович знає" />
+    {seo.canonical && <meta property="og:url" content={seo.canonical} />}
+    <meta property="og:image" content={seo.image} /><meta property="og:image:alt" content={seo.imageAlt} />
+    <meta property="og:image:width" content={seo.imageWidth} /><meta property="og:image:height" content={seo.imageHeight} />
+    <meta name="twitter:card" content="summary_large_image" /><meta name="twitter:title" content={seo.title} />
+    <meta name="twitter:description" content={seo.description} /><meta name="twitter:image" content={seo.image} />
+    <meta name="twitter:image:alt" content={seo.imageAlt} />
+    {article?.publishedAt && <meta property="article:published_time" content={article.publishedAt.toISOString()} />}
+    {article?.updatedAt && <meta property="article:modified_time" content={article.updatedAt.toISOString()} />}
+    {!demoMode && config.googleVerification && <meta name="google-site-verification" content={config.googleVerification} />}
+    {seo.canonical && <script type="application/ld+json" is:inline set:html={jsonLd(seo.structuredData)} />}
     <meta name="theme-color" content="#080F24" />
     <link rel="icon" type="image/png" href="/brand/favicon.png" />
-    <script is:inline>(() => { let stored; try { stored=localStorage.getItem('sz-theme'); } catch {} document.documentElement.dataset.theme=stored==='light'||stored==='dark'?stored:matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light'; })();</script>
+    <script is:inline>(() => { let stored; try { stored=localStorage.getItem('sz-theme'); } catch {} try{document.documentElement.dataset.lanternHints=localStorage.getItem((document.documentElement.dataset.demo==='true'?'sz-demo-':'sz-')+'lantern-hints-v1')==='off'?'off':'on';}catch{} document.documentElement.dataset.theme=stored==='light'||stored==='dark'?stored:matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light'; })();</script>
   </head>
   <body>
     <a class="skip-link" href="#main">До вмісту</a>
@@ -36,30 +57,32 @@ const articleIndex = (await getArticles()).map(({data, body}) => ({id: data.stab
       <header class="site-header glass-navigation">
         <Brand />
         <nav class="desktop-links" aria-label="Головне меню">
-          {mainNavigation.map(item => { const Icon=navigationIcons[item.href] ?? Info; return <a class="nav-chip" href={item.href} aria-current={isActive(item.href) ? 'page' : undefined}><Icon size={16} aria-hidden="true" /><span>{item.title}</span></a>; })}
+          {mainNavigation.map(item => { return <a class="nav-chip" href={item.href} aria-current={isActive(item.href) ? 'page' : undefined}><PixelIcon name={navigationIcons[item.href]??'info'} size={16} /><span>{item.title}</span></a>; })}
         </nav>
         <div class="header-actions">
-          <GlassIconButton href="/search/" label="Пошук історій"><Search size={20} /></GlassIconButton>
-          <GlassIconButton id="theme-toggle" label="Перемкнути світлу або темну тему"><Sun class="sun-icon" size={20} /><Moon class="moon-icon" size={20} /></GlassIconButton>
-          <a href="/support/" class="glass-button primary support-header" data-track="support_cta_click"><Heart size={17} />Підтримати</a>
-          <button class="glass-icon-button menu-toggle" aria-label="Відкрити меню" aria-expanded="false" aria-controls="mobile-menu"><Menu size={21} /></button>
+          <GlassIconButton href="/search/" label="Пошук історій"><PixelIcon name="search" size={20} /></GlassIconButton>
+          <GlassIconButton id="theme-toggle" label="Перемкнути світлу або темну тему"><PixelIcon name="sun" class="sun-icon" size={20} /><PixelIcon name="moon" class="moon-icon" size={20} /></GlassIconButton>
+          <a href="/support/" class="glass-button primary support-header" data-track="support_cta_click"><PixelIcon name="heart" size={17} />Підтримати</a>
+          <button class="glass-icon-button menu-toggle" aria-label="Відкрити меню" aria-expanded="false" aria-controls="mobile-menu"><PixelIcon name="menu" size={21} /></button>
         </div>
         <nav id="mobile-menu" class="mobile-menu glass-panel" aria-label="Мобільне меню" hidden>
-          {mainNavigation.map(item => { const Icon=navigationIcons[item.href] ?? Info; return <a class="nav-chip" href={item.href} aria-current={isActive(item.href) ? 'page' : undefined}><Icon size={18} aria-hidden="true" /><span>{item.title}</span></a>; })}
+          {mainNavigation.map(item => { return <a class="nav-chip" href={item.href} aria-current={isActive(item.href) ? 'page' : undefined}><PixelIcon name={navigationIcons[item.href]??'info'} size={18} /><span>{item.title}</span></a>; })}
           <a href="/support/" aria-current={isActive('/support/') ? 'page' : undefined}>Підтримати</a>
         </nav>
       </header>
-      {demoMode && <div class="demo-notice"><Sparkles size={14} />Перегляд · не публічний випуск</div>}
+      {demoMode && <div class="demo-notice"><PixelIcon name="sparkles" size={14} />Перегляд · не публічний випуск</div>}
       <main id="main" tabindex="-1"><slot /></main>
       <footer class="site-footer">
         <div><Brand footer /><p>Світ вартий твоєї цікавості.</p><span class="footer-atlas">Піксельний атлас</span></div>
         <nav aria-label="Меню внизу"><a href="/">Головна</a><a href="/articles/">Усі історії</a><a href="/about/">Про проєкт</a><a href="/support/">Підтримати</a><a href="/advertising/">Співпраця</a><a href="/privacy/">Конфіденційність</a></nav>
-        <SocialLinks /><p class="footer-note">Короткі історії. Великий світ.</p>
+        <SocialLinks />{config.analytics&&!demoMode&&<button type="button" class="text-link analytics-settings" data-analytics-open>Налаштування статистики</button>}<button type="button" class="text-link lantern-toggle" data-lantern-toggle aria-pressed="true">Підказки ліхтарика: <span data-lantern-toggle-state>увімкнено</span></button><p class="footer-note">Короткі історії. Великий світ.</p>
       </footer>
     </div>
+    {hasLanternTour&&<LanternTour />}
+    {config.analytics&&!demoMode&&<AnalyticsConsent measurementId={config.measurementId} siteOrigin={config.origin} />}
     <div id="site-notice" class="site-notice glass-panel" role="status" hidden></div>
     <script id="article-index" type="application/json" set:html={JSON.stringify(articleIndex).replace(/</g, '\\u003c')} />
-    <script>import '../scripts/discovery'; import '../scripts/ratings';</script>
+    <script>import '../scripts/discovery'; import '../scripts/ratings'; import '../scripts/lantern-guide'; import '../scripts/analytics-consent';</script>
     <script>
       const themeButton=document.querySelector<HTMLButtonElement>('#theme-toggle');
       const preference=matchMedia('(prefers-color-scheme: dark)');

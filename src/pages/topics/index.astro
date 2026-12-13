@@ -1,8 +1,10 @@
 ---
+import PixelIcon from '../../components/PixelIcon.astro';
 import WorldAtlas from '../../components/WorldAtlas.astro';
 import BaseLayout from '../../layouts/BaseLayout.astro';
+import {pixelTopicIcons} from '../../lib/pixel-topic-icons';
 import { topics } from '../../data/topics';
 import { getArticles } from '../../lib/articles';
 const articles = await getArticles();
 ---
-<BaseLayout title="Усі теми"><div class="page-heading"><p class="eyebrow">ВІДКРИВАЙ СВІТ ПО-СВОЄМУ</p><h1>Що тобі цікаво сьогодні?</h1><p>Сім напрямів для маленьких відкриттів.</p></div><WorldAtlas /><h2 class="all-topics-heading">Усі теми атласу</h2><div class="topics-grid">{topics.map(topic => { const Icon = topic.icon; return <a href={`/topics/${topic.slug}/`} class="glass-panel topic-tile" data-track="category_click"><Icon size={30} /><h2>{topic.title}</h2><p>{articles.filter(a => a.data.category === topic.slug).length} історій</p></a>; })}</div></BaseLayout>
+<BaseLayout title="Усі теми"><div class="page-heading"><p class="eyebrow">ВІДКРИВАЙ СВІТ ПО-СВОЄМУ</p><h1>Що тобі цікаво сьогодні?</h1><p>Сім напрямів для маленьких відкриттів.</p></div><WorldAtlas headingLevel={2} /><h2 class="all-topics-heading">Усі теми атласу</h2><div class="topics-grid">{topics.map(topic => { return <a href={`/topics/${topic.slug}/`} class="glass-panel topic-tile" data-track="category_click"><PixelIcon name={pixelTopicIcons[topic.slug]} size={30} /><h2>{topic.title}</h2><p>{articles.filter(a => a.data.category === topic.slug).length} історій</p></a>; })}</div></BaseLayout>

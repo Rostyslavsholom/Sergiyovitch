@@ -1,0 +1,10 @@
+---
+import PixelIcon from './PixelIcon.astro';
+interface Props { context:'home'|'article'; }
+const {context}=Astro.props;
+---
+<aside class="lantern-guide" data-lantern-guide data-guide-context={context} data-pagefind-ignore aria-label="Підказка ліхтарика">
+  <img src="/atlas/guide.webp" width="400" height="366" alt="" decoding="async" />
+  <div><p class="lantern-label">Ліхтарик поруч</p><p class="lantern-copy">{context==='home'?'Обирай свій напрям або довірся випадковій історії. Покажу, де починаються стежки.':'Покажу, як зберегти історію, читати далі чи підтримати атлас.'}</p><button class="text-link lantern-launch" type="button" data-lantern-launch aria-haspopup="dialog" aria-controls="lantern-tour" aria-expanded="false">Покажи де<PixelIcon name="arrowRight" size={16} /></button></div>
+  <button class="glass-icon-button lantern-dismiss" type="button" data-lantern-dismiss aria-label="Сховати підказки ліхтарика"><PixelIcon name="close" size={14} /></button>
+</aside>

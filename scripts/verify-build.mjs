@@ -4,6 +4,9 @@ import assert from 'node:assert/strict';
 import { articleInventory } from './content-import.mjs';
 import { isVisibleArticle } from '../src/lib/content-visibility.ts';
 import { collections } from '../src/data/collections.ts';
+import { siteConfig } from '../src/lib/site-config.mjs';
+import { loadEnv } from 'vite';
+const seoConfig = siteConfig({...loadEnv('production',process.cwd(),'PUBLIC_'),...process.env});
 async function files(dir) {
   const result = [];
   for (const entry of await readdir(dir, { withFileTypes: true })) {
@@ -61,6 +64,9 @@ for (const [root, paths] of [['dist', production], ['dist-demo', demo]]) {
       assert(!html.includes('/demo-media/'), 'Preview asset URL leaked into production');
       assert(!html.includes('Чернетка · локальний перегляд')&&!html.includes('Локальний перегляд · чернетки'), 'Draft label in production');
       assert(!html.includes('noindex, nofollow'),'Production must not inherit preview robots');
+      const utility = /(?:search|saved)[\\/]index\.html$/.test(path) || path.endsWith('404.html');
+      const robots = seoConfig.indexing&&!utility?'index, follow, max-image-preview:large':'noindex, follow';
+      assert(html.includes(`name="robots" content="${robots}"`),`Incorrect release indexing: ${path}`);
     }
     assert.equal((html.match(/<h1[\s>]/g) ?? []).length, 1, `${path}: exactly one H1`);
     for (const entry of inventory.filter(entry => !isVisibleArticle(entry.data,root==='dist-demo'))) {
