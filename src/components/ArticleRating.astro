@@ -1,12 +1,12 @@
 ---
-import PixelIcon from './PixelIcon.astro';
+import SiteIcon from './SiteIcon.astro';
 interface Props { articleId: string; }
 const { articleId } = Astro.props;
 ---
 <section class="article-rating" data-rating-poll={articleId} data-pagefind-ignore aria-labelledby="rating-question">
   <h2 id="rating-question">Твоя думка має значення</h2>
   <div class="rating-stars" role="group" aria-label="Оцінка статті від 1 до 5">
-    {[1,2,3,4,5].map(score => <button class="rating-star" type="button" data-rating-score={score} aria-label={`${score} з 5`} aria-pressed="false" disabled><PixelIcon name="star" size={23} /></button>)}
+    {[1,2,3,4,5].map(score => <button class="rating-star" type="button" data-rating-score={score} aria-label={`${score} з 5`} aria-pressed="false" disabled><SiteIcon name="star" size={23} /></button>)}
   </div>
   <p data-rating-summary class="muted" hidden></p>
   <p data-rating-status class="sr-only" role="status" aria-live="polite"></p>

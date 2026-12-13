@@ -1,9 +1,9 @@
 ---
-import PixelIcon from './PixelIcon.astro';
+import SiteIcon from './SiteIcon.astro';
 import type { collections } from '../data/collections';
 interface Props { collection: typeof collections[number]; }
 const { collection } = Astro.props;
-const icons = { 'world-of-wonders':'telescope', 'everyday-discoveries':'sun', 'how-it-works':'gear', 'mind-and-memory':'brain', 'objects-with-a-history':'hourglass' };
+const icons = { 'world-of-wonders':'telescope', 'everyday-discoveries':'lightbulb', 'how-it-works':'gear', 'mind-and-memory':'brain', 'objects-with-a-history':'hourglass' };
 const icon = icons[collection.slug as keyof typeof icons] ?? 'telescope';
 ---
-<a href={`/collections/${collection.slug}/`} class="glass-panel collection-panel collection-teaser"><PixelIcon name={icon} size={27} class="support-icon" /><h3>{collection.title}</h3><p>{collection.description}</p><span class="glass-button collection-cta">Відкрити добірку</span></a>
+<a href={`/collections/${collection.slug}/`} class="glass-panel collection-panel collection-teaser"><SiteIcon name={icon} size={27} class="support-icon" /><h3>{collection.title}</h3><p>{collection.description}</p><span class="glass-button collection-cta">Відкрити добірку</span></a>
