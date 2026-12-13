@@ -14,13 +14,15 @@ function visitOrder(ids: string[], key: string) {
 const homePool = document.querySelector<HTMLTemplateElement>('#home-story-pool');
 if (homePool) {
   const templates = new Map([...homePool.content.querySelectorAll<HTMLElement>('[data-home-id]')].map(node=>[node.dataset.homeId!,node]));
-  const order = visitOrder([...templates.keys()], 'home');
+  const latest=new Set([...document.querySelectorAll<HTMLElement>('[data-newest-id]')].map(node=>node.dataset.newestId!));
+  const candidates=[...templates.keys()].filter(id=>!latest.has(id));
+  const order=visitOrder(candidates.length?candidates:[...templates.keys()],'home');
   const clone = (id: string) => templates.get(id)!.querySelector<HTMLElement>('.article-card')!.cloneNode(true) as HTMLElement;
   const hero = document.querySelector('[data-home-feature] .article-card');
   if(hero && order[0]) {
     const id=order[0], entry=available.get(id)!, card=clone(id);
     card.classList.add('featured-card');
-    const image=card.querySelector('img')!;image.loading='eager';image.setAttribute('fetchpriority','high');image.sizes='(max-width: 767px) 100vw, 56vw';
+    const image=card.querySelector('img')!;image.loading='lazy';image.setAttribute('fetchpriority','auto');image.sizes='(max-width: 767px) 100vw, 40vw';
     const description=document.createElement('p');description.textContent=entry.description;
     card.querySelector('.card-copy h2')!.after(description);
     const action=hero.querySelector<HTMLAnchorElement>('.card-action')?.cloneNode(true) as HTMLAnchorElement | undefined;

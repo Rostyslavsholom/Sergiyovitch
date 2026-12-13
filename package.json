@@ -21,7 +21,10 @@
     "content:check": "node scripts/content-import.mjs --check",
     "content:import": "node scripts/content-import.mjs --apply",
     "test": "node --test tests/*.test.mjs",
-    "test:content-pipeline": "node scripts/verify-content-pipeline.mjs"
+    "test:content-pipeline": "node scripts/verify-content-pipeline.mjs",
+    "topics:collect": "node scripts/collect-topics.mjs",
+    "topics:report": "node scripts/collect-topics.mjs --report",
+    "topics:search": "node scripts/search-plos.mjs"
   },
   "dependencies": {
     "@astrojs/mdx": "^8.1.6",
@@ -35,6 +38,8 @@
   "devDependencies": {
     "@astrojs/check": "^0.9.12",
     "@types/node": "^26.6.11",
+    "fast-xml-parser": "5.12.1",
+    "fast-xml-validator": "1.4.4",
     "pagefind": "^1.6.0",
     "typescript": "^6.0.3"
   }

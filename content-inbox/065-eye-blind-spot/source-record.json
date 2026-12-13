@@ -1,0 +1,35 @@
+{
+  "preparedOn": "2026-12-09",
+  "mode": "original-ukrainian-explainer-from-verified-facts",
+  "sourceAuthors": [
+    "Xiao Ling",
+    "Edward H. Silson",
+    "Robert D. McIntosh"
+  ],
+  "sources": [
+    {
+      "title": "Ling, Silson, McIntosh: Did you see it? A Python tool for psychophysical assessment of the human blind spot, PLOS ONE (2021)",
+      "url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0254195"
+    },
+    {
+      "title": "Exploratorium: Blind Spot, демонстрація й пояснення",
+      "url": "https://www.exploratorium.edu/snacks/blind-spot"
+    },
+    {
+      "title": "National Eye Institute: How the Eyes Work",
+      "url": "https://www.nei.nih.gov/learn-about-eye-health/healthy-vision/how-eyes-work"
+    }
+  ],
+  "textRights": "Original Ukrainian structure and explanations; PLOS sources acknowledge CC BY. All third-party photographs have separate licences.",
+  "allowedChannels": [
+    "web",
+    "app"
+  ],
+  "ownerApprovalPending": true,
+  "ownerApproved": false,
+  "assetRightsFile": "images.json",
+  "duplicateReview": {
+    "checkedAgainstPublished": 63,
+    "result": "Фізіологічна сліпа пляма й заповнення відрізняються від уже опублікованих неуважної сліпоти та парейдолії."
+  }
+}

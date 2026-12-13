@@ -1,4 +1,4 @@
-/* Sprint 1B interactions retain the approved glass tokens. */
+/* Existing functional components; visual tokens come from the Pixel Atlas system. */
 .article-card { display: flex; flex-direction: column; height: 100%; }
 .cover-wrap { flex-shrink: 0; }
 .reader-random { max-width: 752px; margin: 28px auto; text-align: center; }
@@ -13,7 +13,7 @@
 .explainer-nodes .node-marker { color: var(--accent-light); font: 650 .8rem/1 'Manrope Variable',sans-serif; letter-spacing: .1em; }
 .explainer-nodes.flow li+li::before { content: '→'; position: absolute; left: -19px; top: 45%; color: var(--accent-light); font-size: 1rem; }
 .explainer-nodes.timeline li { border-top: 3px solid var(--accent-light); }
-.explainer-nodes.compare li { background: linear-gradient(160deg,var(--shine),transparent 65%),var(--glass-low); }
+.explainer-nodes.compare li { background: var(--surface); }
 @media(max-width:600px) {
   .article-explainer .explainer-nodes { grid-template-columns: 1fr; gap: 22px; }
   .explainer-nodes li { padding: 18px; }

@@ -1,11 +1,11 @@
 ---
 import '@fontsource-variable/inter';
 import '@fontsource-variable/manrope';
-import '../styles/global.css';
 import '../styles/discovery.css';
-import { Sparkles, Search, Sun, Moon, Menu, House, Shapes, Shuffle, Bookmark, Heart, Library, Layers, Info } from '@lucide/astro';
+import '../styles/global.css';
+import { Sparkles, Search, Sun, Moon, Menu, House, Shapes, Bookmark, Heart, Library, Layers, Info } from '@lucide/astro';
 import GlassIconButton from '../components/glass/GlassIconButton.astro';
-import GlassNavigation from '../components/glass/GlassNavigation.astro';
+
 import { demoMode, getArticles } from '../lib/articles';
 import SocialLinks from '../components/SocialLinks.astro';
 import Brand from '../components/Brand.astro';
@@ -26,9 +26,9 @@ const articleIndex = (await getArticles()).map(({data, body}) => ({id: data.stab
     <meta name="robots" content={demoMode ? 'noindex, nofollow' : 'index, follow'} />
     <meta property="og:title" content={title} /><meta property="og:description" content={description} />
     <meta property="og:type" content={pathname.startsWith('/articles/') && pathname !== '/articles/' ? 'article' : 'website'} /><meta property="og:locale" content="uk_UA" />
-    <meta name="theme-color" content="#151121" />
+    <meta name="theme-color" content="#080F24" />
     <link rel="icon" type="image/png" href="/brand/favicon.png" />
-    <script is:inline>try { document.documentElement.dataset.theme = localStorage.getItem('sz-theme') === 'light' ? 'light' : 'dark'; } catch {}</script>
+    <script is:inline>(() => { let stored; try { stored=localStorage.getItem('sz-theme'); } catch {} document.documentElement.dataset.theme=stored==='light'||stored==='dark'?stored:matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light'; })();</script>
   </head>
   <body>
     <a class="skip-link" href="#main">До вмісту</a>
@@ -49,38 +49,31 @@ const articleIndex = (await getArticles()).map(({data, body}) => ({id: data.stab
           <a href="/support/" aria-current={isActive('/support/') ? 'page' : undefined}>Підтримати</a>
         </nav>
       </header>
-      {demoMode && <div class="demo-notice"><Sparkles size={14} />Локальний перегляд · чернетки й демоматеріали</div>}
-      <main id="main"><slot /></main>
+      {demoMode && <div class="demo-notice"><Sparkles size={14} />Перегляд · не публічний випуск</div>}
+      <main id="main" tabindex="-1"><slot /></main>
       <footer class="site-footer">
-        <div><Brand footer /><p>Світ вартий твоєї цікавості.</p></div>
+        <div><Brand footer /><p>Світ вартий твоєї цікавості.</p><span class="footer-atlas">Піксельний атлас</span></div>
         <nav aria-label="Меню внизу"><a href="/">Головна</a><a href="/articles/">Усі історії</a><a href="/about/">Про проєкт</a><a href="/support/">Підтримати</a><a href="/advertising/">Співпраця</a><a href="/privacy/">Конфіденційність</a></nav>
         <SocialLinks /><p class="footer-note">Короткі історії. Великий світ.</p>
       </footer>
     </div>
-    <GlassNavigation label="Швидка мобільна навігація" class="bottom-nav">
-      <a href="/" aria-current={pathname === '/' ? 'page' : undefined}><House size={21} /><span>Головна</span></a>
-      <a href="/topics/" aria-current={pathname.startsWith('/topics') ? 'page' : undefined}><Shapes size={21} /><span>Теми</span></a>
-      <button data-random><Shuffle size={21} /><span>Випадково</span></button>
-      <a href="/saved/" aria-current={pathname === '/saved/' ? 'page' : undefined}><Bookmark size={21} /><span>Збережені</span></a>
-    </GlassNavigation>
     <div id="site-notice" class="site-notice glass-panel" role="status" hidden></div>
     <script id="article-index" type="application/json" set:html={JSON.stringify(articleIndex).replace(/</g, '\\u003c')} />
     <script>import '../scripts/discovery'; import '../scripts/ratings';</script>
     <script>
-      const themeButton = document.querySelector<HTMLButtonElement>('#theme-toggle');
-      themeButton?.addEventListener('click', () => {
-        const theme = document.documentElement.dataset.theme === 'dark' ? 'light' : 'dark';
-        document.documentElement.dataset.theme = theme;
-        themeButton.setAttribute('aria-pressed', String(theme === 'light'));
-        try { localStorage.setItem('sz-theme', theme); } catch {}
-      });
-      themeButton?.setAttribute('aria-pressed', String(document.documentElement.dataset.theme === 'light'));
-      const menuButton = document.querySelector<HTMLButtonElement>('.menu-toggle');
-      const menu = document.querySelector<HTMLElement>('#mobile-menu');
-      function closeMenu() { if (menu) menu.hidden = true; menuButton?.setAttribute('aria-expanded', 'false'); }
-      menuButton?.addEventListener('click', () => { if (!menu) return; menu.hidden = !menu.hidden; menuButton.setAttribute('aria-expanded', String(!menu.hidden)); });
-      document.addEventListener('keydown', event => { if (event.key === 'Escape' && menu && !menu.hidden) { closeMenu(); menuButton?.focus(); } });
-      document.addEventListener('click', event => { if (event.target instanceof Node && !menu?.contains(event.target) && !menuButton?.contains(event.target)) closeMenu(); });
+      const themeButton=document.querySelector<HTMLButtonElement>('#theme-toggle');
+      const preference=matchMedia('(prefers-color-scheme: dark)');
+      function syncTheme(){const light=document.documentElement.dataset.theme==='light';themeButton?.setAttribute('aria-pressed',String(light));document.querySelector('meta[name="theme-color"]')?.setAttribute('content',light?'#F6F0E3':'#080F24');}
+      themeButton?.addEventListener('click',()=>{const theme=document.documentElement.dataset.theme==='dark'?'light':'dark';document.documentElement.dataset.theme=theme;try{localStorage.setItem('sz-theme',theme);}catch{}syncTheme();});
+      preference.addEventListener('change',e=>{let stored;try{stored=localStorage.getItem('sz-theme');}catch{}if(stored!=='light'&&stored!=='dark'){document.documentElement.dataset.theme=e.matches?'dark':'light';syncTheme();}});syncTheme();
+      const menuButton=document.querySelector<HTMLButtonElement>('.menu-toggle');
+      const menu=document.querySelector<HTMLElement>('#mobile-menu');
+      function closeMenu(){if(menu)menu.hidden=true;menuButton?.setAttribute('aria-expanded','false');menuButton?.setAttribute('aria-label','Відкрити меню');}
+      menuButton?.addEventListener('click',()=>{if(!menu)return;const open=menu.hidden;menu.hidden=!open;menuButton.setAttribute('aria-expanded',String(open));menuButton.setAttribute('aria-label',open?'Закрити меню':'Відкрити меню');if(open)menu.querySelector<HTMLAnchorElement>('a')?.focus();});
+      document.addEventListener('keydown',event=>{if(event.key==='Escape'&&menu&&!menu.hidden){closeMenu();menuButton?.focus();}});
+      document.addEventListener('click',event=>{if(event.target instanceof Node&&!menu?.contains(event.target)&&!menuButton?.contains(event.target))closeMenu();});
+      menu?.addEventListener('focusout',event=>{if(event.relatedTarget instanceof Node&&!menu.contains(event.relatedTarget)&&event.relatedTarget!==menuButton)closeMenu();});
+      matchMedia('(min-width: 1100px)').addEventListener('change',event=>{if(event.matches)closeMenu();});
     </script>
   </body>
 </html>

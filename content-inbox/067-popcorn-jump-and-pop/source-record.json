@@ -1,0 +1,26 @@
+{
+  "preparedOn": "2026-12-09",
+  "mode": "original-ukrainian-explainer-from-verified-facts",
+  "sourceAuthors": [
+    "Emmanuel Virot",
+    "Alexandre Ponomarenko"
+  ],
+  "sources": [
+    {
+      "title": "Emmanuel Virot, Alexandre Ponomarenko: Popcorn: critical temperature, jump and sound, Journal of the Royal Society Interface (2015)",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4345489/"
+    }
+  ],
+  "textRights": "Original Ukrainian explanation of facts, not a full translation or republication. No blanket reuse licence claimed for source website.",
+  "allowedChannels": [
+    "web",
+    "app"
+  ],
+  "ownerApprovalPending": true,
+  "ownerApproved": false,
+  "assetRightsFile": "images.json",
+  "duplicateReview": {
+    "checkedAgainstPublished": 63,
+    "result": "Тиск, стрибок і звук попкорну не повторюють пояснення мікрохвильового нагрівання чи зберігання продуктів."
+  }
+}

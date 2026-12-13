@@ -1,0 +1,61 @@
+{
+  "checkedOn": "2026-12-09",
+  "method": "Editorial reading and comparison with accessible primary/institutional sources; not external expert review.",
+  "ownerApprovalPending": true,
+  "checks": [
+    {
+      "claim": "Сліпа пляма відповідає диску зорового нерва без фоторецепторів.",
+      "sourceUrl": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0254195",
+      "sourceLocation": "Introduction",
+      "interpretationLimit": "Не ототожнено із центром найчіткішого зору.",
+      "status": "verified-against-source",
+      "sourceSnapshotSha256": "5b768d6ed40d52d61130a5d0d81aec0c7a86a6e35139d64de8e706be84737527"
+    },
+    {
+      "claim": "Бінокулярне доповнення другим оком і монокулярне перцептивне заповнення розрізнено.",
+      "sourceUrl": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0254195",
+      "sourceLocation": "Introduction, paragraph on binocular/monocular vision",
+      "interpretationLimit": "Заповнення не подано як відновлення невідомих точних деталей.",
+      "status": "verified-against-source",
+      "sourceSnapshotSha256": "5b768d6ed40d52d61130a5d0d81aec0c7a86a6e35139d64de8e706be84737527"
+    },
+    {
+      "claim": "Для правого ока хрестик ліворуч і крапка праворуч, погляд утримувати на хрестику.",
+      "sourceUrl": "https://www.exploratorium.edu/snacks/blind-spot",
+      "sourceLocation": "To Do and Notice; mirrored equivalent of left-eye example",
+      "interpretationLimit": "Положення в SVG збігається з текстом; без універсальної відстані.",
+      "status": "verified-against-source",
+      "sourceSnapshotSha256": "c4a09939497c89ab0ee2c2285c9aa5a90ded3fdc9bf504138bc271b0227b5fec"
+    },
+    {
+      "claim": "Лінія через позначки може здаватися неперервною під час зникнення крапки.",
+      "sourceUrl": "https://www.exploratorium.edu/snacks/blind-spot",
+      "sourceLocation": "Going Further, Fill in your blind spot",
+      "interpretationLimit": "Опис демонстрації, не клінічна діагностика.",
+      "status": "verified-against-source",
+      "sourceSnapshotSha256": "c4a09939497c89ab0ee2c2285c9aa5a90ded3fdc9bf504138bc271b0227b5fec"
+    },
+    {
+      "claim": "Точне визначення меж залежить від учасника; периметрія використовує повторні покази позначок.",
+      "sourceUrl": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0254195",
+      "sourceLocation": "Introduction; Description of blind spot assessment tool",
+      "interpretationLimit": "Не приписано домашньому аркушу точність периметрії.",
+      "status": "verified-against-source",
+      "sourceSnapshotSha256": "5b768d6ed40d52d61130a5d0d81aec0c7a86a6e35139d64de8e706be84737527"
+    },
+    {
+      "claim": "cover.webp: автор, ліцензія, кадрування й зміст зображення перевірені.",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Eye_closeup_greebrown.jpg",
+      "sourceLocation": "Wikimedia Commons file description / extmetadata; visual inspection",
+      "interpretationLimit": "Кадрування до 16:9, масштабування, WebP; без домальовування.",
+      "status": "verified-against-source"
+    },
+    {
+      "claim": "source-photo.webp: автор, ліцензія, кадрування й зміст зображення перевірені.",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Fundus_photograph-normal_retina_EDA06.JPG",
+      "sourceLocation": "Wikimedia Commons file description / extmetadata; visual inspection",
+      "interpretationLimit": "Масштабування й WebP; без домальовування.",
+      "status": "verified-against-source"
+    }
+  ]
+}

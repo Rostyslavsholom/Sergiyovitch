@@ -1,0 +1,69 @@
+{
+  "checkedOn": "2026-12-09",
+  "method": "Editorial reading and comparison with accessible primary/institutional sources; not external expert review.",
+  "ownerApprovalPending": true,
+  "checks": [
+    {
+      "claim": "Складки шкіри несуть щетинки, які розгалужуються й завершуються сплощеними кінчиками.",
+      "sourceUrl": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0145756",
+      "sourceLocation": "Introduction, hierarchical adhesive system",
+      "interpretationLimit": "Не зображено як мікрофотографію.",
+      "status": "verified-against-source",
+      "sourceSnapshotSha256": "9f718cd748452adfb564191f24a6f3970762edb220eac31314b7a16289ea17d8"
+    },
+    {
+      "claim": "Близький контакт дозволяє діяти силам ван дер Ваальса; липкі виділення не є необхідним механізмом.",
+      "sourceUrl": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0145756",
+      "sourceLocation": "Introduction, close contact and van der Waals forces",
+      "interpretationLimit": "Властивість описано для клейких подушечок, а не всіх видів.",
+      "status": "verified-against-source",
+      "sourceSnapshotSha256": "9f718cd748452adfb564191f24a6f3970762edb220eac31314b7a16289ea17d8"
+    },
+    {
+      "claim": "Сім дорослих Gekko gecko; вимірювання зсуву на гладкій та двох орієнтаціях візерунка в повітрі й воді.",
+      "sourceUrl": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0145756",
+      "sourceLocation": "Materials and Methods, Whole Animal Adhesion",
+      "interpretationLimit": "Не названо випробуванням бігу чи висоти лазіння.",
+      "status": "verified-against-source",
+      "sourceSnapshotSha256": "9f718cd748452adfb564191f24a6f3970762edb220eac31314b7a16289ea17d8"
+    },
+    {
+      "claim": "У повітрі різниці між трьома підкладками не виявили; у воді гладка давала вище зчеплення, ніж обидві рельєфні.",
+      "sourceUrl": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0145756",
+      "sourceLocation": "Results; Fig 3",
+      "interpretationLimit": "Не стверджується значуща різниця між двома рельєфними варіантами.",
+      "status": "verified-against-source",
+      "sourceSnapshotSha256": "9f718cd748452adfb564191f24a6f3970762edb220eac31314b7a16289ea17d8"
+    },
+    {
+      "claim": "Гладкий і поперечний матеріали мали вище зчеплення у воді, ніж у повітрі; поздовжній без значущої зміни.",
+      "sourceUrl": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0145756",
+      "sourceLocation": "Results; Discussion",
+      "interpretationLimit": "Вода не оголошена універсально шкідливою чи корисною.",
+      "status": "verified-against-source",
+      "sourceSnapshotSha256": "9f718cd748452adfb564191f24a6f3970762edb220eac31314b7a16289ea17d8"
+    },
+    {
+      "claim": "Клейкі подушечки не спільні для всіх геконів; в еволюції були повторні появи й втрати.",
+      "sourceUrl": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0039429",
+      "sourceLocation": "Abstract; Discussion",
+      "interpretationLimit": "Друге джерело, без довільного числа еволюційних подій.",
+      "status": "verified-against-source",
+      "sourceSnapshotSha256": "a0cb3c50b7cf43fd9f14209437e52b11103e99a7bd77c13ba9f5add25d6d9f11"
+    },
+    {
+      "claim": "cover.webp: автор, ліцензія, кадрування й зміст зображення перевірені.",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Madagascan_Day_Gecko_(9369358744).jpg",
+      "sourceLocation": "Wikimedia Commons file description / extmetadata; visual inspection",
+      "interpretationLimit": "Кадрування до 16:9, масштабування, WebP; без домальовування.",
+      "status": "verified-against-source"
+    },
+    {
+      "claim": "source-photo.webp: автор, ліцензія, кадрування й зміст зображення перевірені.",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Gecko_foot_on_glass.JPG",
+      "sourceLocation": "Wikimedia Commons file description / extmetadata; visual inspection",
+      "interpretationLimit": "Масштабування й WebP; без домальовування.",
+      "status": "verified-against-source"
+    }
+  ]
+}

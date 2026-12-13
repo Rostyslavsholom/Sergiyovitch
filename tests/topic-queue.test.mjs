@@ -1,0 +1,22 @@
+import {test} from 'node:test';import assert from 'node:assert/strict';import fs from 'node:fs/promises';import path from 'node:path';import {parseFeed,canonicalUrl,mergeTopics,topicId} from '../scripts/topic-queue.mjs';import {collect,requestFeed} from '../scripts/collect-topics.mjs';
+const feed={id:'test',name:'Test',rightsPolicy:'check-rights'};
+test('RSS and Atom decode titles, authors and alternate links without copying full articles',()=>{
+ const rss=parseFeed('<rss><channel><item><title><![CDATA[A <b>small</b> discovery]]></title><link>https://example.org/a?utm_source=x</link><dc:creator xmlns:dc="x">contact@example.org (Jane Doe)</dc:creator><description>Full copyrighted article</description></item></channel></rss>',feed);assert.equal(rss[0].title,'A small discovery');assert.deepEqual(rss[0].authors,['Jane Doe']);assert.equal(rss[0].url,'https://example.org/a');assert(!('description' in rss[0]));
+ const atom=parseFeed('<feed xmlns="http://www.w3.org/2005/Atom"><entry><title>A &amp; B</title><link rel="self" href="https://example.org/api"/><link rel="alternate" href="https://example.org/read"/><author><name>John</name></author></entry></feed>',feed);assert.equal(atom[0].url,'https://example.org/read');assert.equal(atom[0].title,'A & B');assert.deepEqual(atom[0].authors,['John']);
+ assert.throws(()=>parseFeed('<!DOCTYPE x [<!ENTITY a SYSTEM "file:///etc/passwd">]><rss/>',feed),/forbidden/);assert.throws(()=>parseFeed('<rss><channel>',feed),/Invalid/);assert.equal(parseFeed('<rss><channel><item><title>Bad</title><link>javascript:alert(1)</link></item></channel></rss>',feed).length,0);
+});
+test('DOI variants, tracked URLs and exact titles reveal duplicates while preserving editorial decisions',()=>{
+ const plos='https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0223492&utm_source=rss';assert.equal(canonicalUrl(plos),'https://doi.org/10.1371/journal.pone.0223492');assert.equal(canonicalUrl('https://doi.org/10.1371%2Fjournal.pone.0223492'),canonicalUrl(plos));assert.equal(topicId(plos),topicId('https://doi.org/10.1371/journal.pone.0223492'));
+ const item={id:topicId(plos),url:canonicalUrl(plos),title:'Cats',authors:['A'],discoveredVia:'plos',sourceName:'PLOS'};
+ const q=mergeTopics(null,[item],[{stableId:'article-cats',title:'Коти',sources:[plos]}],{now:'first'});assert.equal(q.items[0].duplicateOf.id,'article-cats');q.items[0].status='drafted';q.items[0].editorNotes='Keep angle';q.items[0].checks.facts='verified';
+ const again=mergeTopics(q,[{...item,discoveredVia:'other'}],[],{now:'later'});assert.equal(again.items.length,1);assert.equal(again.items[0].status,'drafted');assert.equal(again.items[0].editorNotes,'Keep angle');assert.equal(again.items[0].checks.facts,'verified');assert.equal(again.items[0].firstSeenAt,'first');assert.deepEqual(again.items[0].discoveredVia,['plos','other']);
+ const second={...item,id:topicId('https://example.org/new'),url:'https://example.org/new',title:'CATS!'};assert.equal(mergeTopics(null,[item,second],[]).items[1].duplicateOf.type,'queue');
+});
+test('failed feeds do not delete earlier candidates and a total outage does not overwrite the queue',async()=>{
+ const previous={items:[{id:'old',url:'https://example.org/old',title:'Old',status:'selected'}]};const request=async f=>{if(f.id==='bad')throw Error('HTTP 503');return {items:[],status:'not-modified'};};const result=await collect({feeds:[{id:'bad'},{id:'ok'}],previous,published:[],request});assert.equal(result.queue.items[0].status,'selected');assert.equal(result.results[0].status,'failed');await assert.rejects(collect({feeds:[{id:'bad'}],previous,published:[],request}),/not overwritten/);
+});
+test('HTTP 304 uses validated cached XML through the regular transport',async()=>{
+ const dir=await fs.mkdtemp(path.resolve('work/feed-test-'));const originalFetch=global.fetch;try{
+  await fs.writeFile(path.join(dir,'test.json'),JSON.stringify({url:'https://example.org/rss',etag:'"123"',xml:'<rss><channel><item><title>Cached</title><link>https://example.org/cached</link></item></channel></rss>'}));global.fetch=async(url,options)=>{assert.equal(url,'https://example.org/rss');assert.equal(options.headers['If-None-Match'],'"123"');return new Response(null,{status:304});};const result=await requestFeed({...feed,url:'https://example.org/rss'},{cacheDir:dir});assert.equal(result.status,'not-modified');assert.equal(result.items[0].title,'Cached');
+ }finally{global.fetch=originalFetch;await fs.rm(dir,{recursive:true,force:true});}
+});

@@ -13,7 +13,7 @@ const { articles, controls = false, saved = false } = Astro.props;
   </form>}
   <p class="list-count muted" aria-live="polite"></p>
   <div class="article-grid" hidden={saved}>{articles.map(article => <div data-article-id={article.data.stableId}><ArticleCard article={article} /></div>)}</div>
-  <div class="glass-panel empty-state" data-empty-list hidden><h2>{saved ? 'Збережи свою першу історію' : 'Історій поки не знайдено'}</h2><p class="muted">{saved ? 'Натисни закладку на картці або в статті. Реєстрація не потрібна.' : 'Спробуй інше запитання або обери іншу тему.'}</p><a class="glass-button" href="/articles/">Усі історії</a></div>
+  <div class="glass-panel empty-state" data-empty-list hidden><img class="empty-guide" src="/atlas/guide.webp" alt="" width="400" height="366" loading="lazy" /><h2>{saved ? 'Збережи свою першу історію' : 'Історій поки не знайдено'}</h2><p class="muted">{saved ? 'Натисни закладку на картці або в статті. Реєстрація не потрібна.' : 'Спробуй інше запитання або обери іншу тему.'}</p><a class="glass-button" href="/articles/">Усі історії</a></div>
   <div class="load-more-wrap"><button class="glass-button" data-load-more hidden>Показати ще</button></div>
   <noscript><p class="muted">Для фільтрів і локальних закладок увімкни JavaScript. Історії можна читати без нього.</p></noscript>
 </section>
