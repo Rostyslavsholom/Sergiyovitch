@@ -20,7 +20,7 @@ const related = [...others].sort((a,b) => similarity(b) - similarity(a) || b.dat
 const next = all[(all.findIndex(item => item.data.stableId === data.stableId) + 1) % all.length];
 const imageCredits = [...new Set(data.assetCredits.filter(asset => asset.rightsApproved && !asset.generated && !/-(640|960)\.webp$/.test(asset.file)).map(asset => asset.credit))];
 ---
-<BaseLayout title={data.title} description={data.description} seoTitle={data.seoTitle}>
+<BaseLayout title={data.title} description={data.description} seoTitle={data.seoTitle} article={data}>
   <progress id="reading-progress" value="0" max="100" aria-label="Прогрес читання"></progress>
   <article class="reader" data-pagefind-body>
     <a class="back-link" href="/articles/"><PixelIcon name="chevronLeft" size={18} />До всіх історій</a>

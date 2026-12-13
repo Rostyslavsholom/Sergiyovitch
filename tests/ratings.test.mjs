@@ -70,11 +70,15 @@ test('ratings persist after the SQLite store is reopened',async()=>{
 });
 test('static server serves only build files, never private files outside the root',async t=>{
  const root=await mkdtemp(join(tmpdir(),'sz-static-'));await writeFile(join(root,'index.html'),'<h1>Site</h1>');
+ await mkdir(join(root,'stories'));await writeFile(join(root,'stories/index.html'),'<h1>Stories</h1>');
+ await writeFile(join(root,'robots.txt'),'User-agent: *\nAllow: /\n');await writeFile(join(root,'sitemap.xml'),'<urlset/>');
  const app=createApp({articleIds:[],dbPath:':memory:',secret:'b'.repeat(48),staticRoot:root});
  await new Promise(resolve=>app.server.listen(0,'127.0.0.1',resolve));
  t.after(async()=>{await new Promise(resolve=>app.server.close(resolve));app.store.close();});
  const base=`http://127.0.0.1:${app.server.address().port}`;
  assert.equal(await(await fetch(base+'/')).text(),'<h1>Site</h1>');
+ const redirect=await fetch(base+'/stories?utm_source=review',{redirect:'manual'});assert.equal(redirect.status,301);assert.equal(redirect.headers.get('location'),'/stories/?utm_source=review');
+ assert.match((await fetch(base+'/sitemap.xml')).headers.get('content-type'),/^application\/xml/);assert.match((await fetch(base+'/robots.txt')).headers.get('content-type'),/^text\/plain/);
  assert.equal((await fetch(base+'/%2e%2e%2fsecret.key')).status,403);
  assert.equal((await fetch(base+'/server/app.mjs')).status,404);
 });

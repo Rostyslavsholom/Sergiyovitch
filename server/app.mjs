@@ -6,7 +6,7 @@ import { pathToFileURL } from 'node:url';
 import { openRatingsStore } from './ratings-store.mjs';
 
 const cookieName='sz_rating_visitor';
-const mime={'.html':'text/html; charset=utf-8','.js':'text/javascript; charset=utf-8','.css':'text/css; charset=utf-8','.json':'application/json; charset=utf-8','.svg':'image/svg+xml','.webp':'image/webp','.png':'image/png','.ico':'image/x-icon','.woff2':'font/woff2','.wasm':'application/wasm'};
+const mime={'.xml':'application/xml; charset=utf-8','.txt':'text/plain; charset=utf-8','.html':'text/html; charset=utf-8','.js':'text/javascript; charset=utf-8','.css':'text/css; charset=utf-8','.json':'application/json; charset=utf-8','.svg':'image/svg+xml','.webp':'image/webp','.png':'image/png','.ico':'image/x-icon','.woff2':'font/woff2','.wasm':'application/wasm'};
 export async function persistentSecret(databasePath) {
   const file=resolve(dirname(databasePath),'ratings-secret.key');
   await mkdir(dirname(file),{recursive:true});
@@ -60,7 +60,7 @@ export function createApp({articleIds,dbPath,secret,origin='http://127.0.0.1:432
       let file=resolve(root,'.'+decoded);let rel=relative(root,file);
       if(rel.startsWith('..')||isAbsolute(rel)){res.writeHead(403);return res.end();}
       try{
-        let info=await stat(file);if(info.isDirectory()){file=resolve(file,'index.html');info=await stat(file);}
+        let info=await stat(file);if(info.isDirectory()){if(!url.pathname.endsWith('/')){res.writeHead(301,{'Location':url.pathname+'/'+url.search});return res.end();}file=resolve(file,'index.html');info=await stat(file);}
         const actual=await realpath(file);rel=relative(root,actual);if(rel.startsWith('..')||isAbsolute(rel)||!info.isFile()){res.writeHead(403);return res.end();}
         const bytes=await readFile(actual);res.writeHead(200,{'Content-Type':mime[extname(file)]??'application/octet-stream','Content-Length':bytes.length,'Cache-Control':extname(file)==='.html'?'no-cache':'public, max-age=3600'});res.end(req.method==='HEAD'?undefined:bytes);
       }catch(e){if(e.code!=='ENOENT')throw e;res.writeHead(404,{'Content-Type':'text/html; charset=utf-8'});res.end(req.method==='HEAD'?'':await readFile(resolve(root,'404.html'),'utf8').catch(()=>'Not found'));}

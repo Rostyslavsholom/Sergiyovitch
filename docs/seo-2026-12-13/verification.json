@@ -1,0 +1,129 @@
+{
+  "date": "2026-12-13",
+  "productionUpdated": false,
+  "designCheckpointsPushed": true,
+  "publicationBlockedByAutomaticReview": true,
+  "unitTests": 39,
+  "astroDiagnostics": {
+    "errors": 0,
+    "warnings": 0,
+    "hints": 0
+  },
+  "baseline": [
+    {
+      "path": "/",
+      "status": 200,
+      "title": "Сергійович знає",
+      "description": "Коротко, зрозуміло і по суті — про світ навколо нас.",
+      "robots": "index, follow",
+      "schema": [],
+      "h1": 1
+    },
+    {
+      "path": "/articles/",
+      "status": 200,
+      "title": "Усі історії — Сергійович знає",
+      "description": "Бібліотека коротких ілюстрованих історій про світ навколо нас.",
+      "robots": "index, follow",
+      "schema": [],
+      "h1": 1
+    },
+    {
+      "path": "/topics/science/",
+      "status": 200,
+      "title": "Наука та природа — Сергійович знає",
+      "description": "Коротко, зрозуміло і по суті — про світ навколо нас.",
+      "robots": "index, follow",
+      "schema": [],
+      "h1": 1
+    },
+    {
+      "path": "/articles/cats-hiding-boxes/",
+      "status": 200,
+      "title": "Навіщо котові коробка: що показав експеримент у притулку — Сергійович знає",
+      "description": "Картонна схованка змінила поведінку котів у новому місці. Вага тварин розповіла іншу частину історії.",
+      "robots": "index, follow",
+      "schema": [],
+      "h1": 1
+    },
+    {
+      "path": "/search/",
+      "status": 200,
+      "title": "Пошук історій — Сергійович знає",
+      "description": "Коротко, зрозуміло і по суті — про світ навколо нас.",
+      "robots": "index, follow",
+      "schema": [],
+      "h1": 1
+    },
+    {
+      "path": "/saved/",
+      "status": 200,
+      "title": "Збережені історії — Сергійович знає",
+      "description": "Коротко, зрозуміло і по суті — про світ навколо нас.",
+      "robots": "index, follow",
+      "schema": [],
+      "h1": 1
+    },
+    {
+      "path": "/not-a-real-story/",
+      "status": 404,
+      "title": "Сторінку не знайдено — Сергійович знає",
+      "description": "Коротко, зрозуміло і по суті — про світ навколо нас.",
+      "robots": "index, follow",
+      "schema": [],
+      "h1": 1
+    },
+    {
+      "path": "/robots.txt",
+      "status": 200
+    },
+    {
+      "path": "/sitemap.xml",
+      "status": 404
+    }
+  ],
+  "releases": [
+    {
+      "mode": "staging",
+      "pages": 86,
+      "articles": 63,
+      "uniqueTitles": 86,
+      "uniqueDescriptions": 86,
+      "sitemapUrls": 0
+    },
+    {
+      "mode": "demo",
+      "pages": 86,
+      "articles": 63,
+      "uniqueTitles": 86,
+      "uniqueDescriptions": 86,
+      "sitemapUrls": 0
+    },
+    {
+      "mode": "indexed",
+      "pages": 86,
+      "articles": 63,
+      "uniqueTitles": 86,
+      "uniqueDescriptions": 86,
+      "sitemapUrls": 83
+    }
+  ],
+  "browser": {
+    "pageChecks": 36,
+    "analyticsChecks": 6,
+    "axeChecks": 30,
+    "axeViolations": [],
+    "javascriptErrors": []
+  },
+  "analytics": {
+    "configured": false,
+    "googlePropertyCreated": false,
+    "realTrackingDataSent": false
+  },
+  "notMeasured": [
+    "Search Console index coverage",
+    "search rankings/CTR",
+    "field Core Web Vitals",
+    "Google Rich Results Test on the final domain"
+  ]
+}
