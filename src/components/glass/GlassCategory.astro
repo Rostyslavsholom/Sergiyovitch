@@ -1,7 +1,9 @@
 ---
+import PixelIcon from '../PixelIcon.astro';
+import {pixelTopicIcons} from '../../lib/pixel-topic-icons';
 import { topicFor } from '../../data/topics';
 interface Props { slug: string; }
 const topic = topicFor(Astro.props.slug);
-const Icon = topic.icon;
+const icon=pixelTopicIcons[topic.slug];
 ---
-<a href={`/topics/${topic.slug}/`} class="glass-category" title={topic.title} data-track="category_click"><Icon size={19} stroke-width={1.6} />{topic.short}</a>
+<a href={`/topics/${topic.slug}/`} class="glass-category" title={topic.title} data-track="category_click"><PixelIcon name={icon} size={20} />{topic.short}</a>

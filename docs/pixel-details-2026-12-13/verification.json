@@ -1,0 +1,52 @@
+{
+  "date": "2026-12-13",
+  "baseline": "4e972f177de55fb9217860dd84a4b7ef15b464bf",
+  "productionUpdated": false,
+  "unitTests": 35,
+  "astroDiagnostics": {
+    "errors": 0,
+    "warnings": 0,
+    "hints": 0
+  },
+  "build": {
+    "demoPages": 86,
+    "productionPages": 86,
+    "searchArticles": 63
+  },
+  "browser": {
+    "combinations": 168,
+    "javascriptErrors": [],
+    "axeChecks": 24,
+    "violations": []
+  },
+  "guide": {
+    "cases": 24,
+    "axeChecks": 8,
+    "violations": [],
+    "postRequests": []
+  },
+  "final": {
+    "checks": [
+      {
+        "theme": "dark",
+        "guideAxe": [],
+        "secondaryCollectionLink": true
+      },
+      {
+        "theme": "light",
+        "guideAxe": [],
+        "secondaryCollectionLink": true
+      }
+    ],
+    "zoom200TargetAndControlsVisible": true
+  },
+  "rating": {
+    "sharedBetweenTwoCookies": true,
+    "editDoesNotAddVote": true,
+    "persistsAfterRestart": true,
+    "storageInstancePreserved": true,
+    "legacyProductionBookmarks": true,
+    "errorRetryWithoutFakeSuccess": true,
+    "productionVotesCreated": 0
+  }
+}
