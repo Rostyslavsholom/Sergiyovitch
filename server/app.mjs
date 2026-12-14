@@ -4,8 +4,11 @@ import { readFile, mkdir, writeFile, stat, realpath } from 'node:fs/promises';
 import { resolve, dirname, extname, relative, isAbsolute } from 'node:path';
 import { pathToFileURL } from 'node:url';
 import { openRatingsStore } from './ratings-store.mjs';
+import { publicSiteUrl } from '../src/lib/site-config.mjs';
 
 const cookieName='sz_rating_visitor';
+const publicHostname=new URL(publicSiteUrl).hostname;
+const publicWwwHostname='www.'+publicHostname;
 const mime={'.xml':'application/xml; charset=utf-8','.txt':'text/plain; charset=utf-8','.html':'text/html; charset=utf-8','.js':'text/javascript; charset=utf-8','.css':'text/css; charset=utf-8','.json':'application/json; charset=utf-8','.svg':'image/svg+xml','.webp':'image/webp','.png':'image/png','.ico':'image/x-icon','.woff2':'font/woff2','.wasm':'application/wasm'};
 export async function persistentSecret(databasePath) {
   const file=resolve(dirname(databasePath),'ratings-secret.key');
@@ -25,6 +28,14 @@ export function createApp({articleIds,dbPath,secret,origin='http://127.0.0.1:432
     const json=(status,data)=>{res.writeHead(status,{'Content-Type':'application/json; charset=utf-8','Cache-Control':'no-store'});res.end(JSON.stringify(data));};
     try {
       const url=new URL(req.url,'http://localhost');
+      const requestHost=req.headers.host?.toLowerCase().replace(/:443$/, '');
+      if (appOrigin===publicSiteUrl && requestHost===publicWwwHostname && ['GET','HEAD'].includes(req.method)) {
+        const canonical=new URL(publicSiteUrl);
+        canonical.pathname=url.pathname;
+        canonical.search=url.search;
+        res.writeHead(301, { Location:canonical.href });
+        return res.end();
+      }
       if(url.pathname==='/api/health') {
         if(req.method!=='GET')return json(405,{error:'Method not allowed'});
         return json(200,{status:'ok',articles:allowed.size,storage:'sqlite',storageId:store.instanceId});
