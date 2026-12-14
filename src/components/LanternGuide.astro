@@ -1,11 +1,16 @@
 ---
 interface Props { context:'home'|'article'; }
 const {context}=Astro.props;
-const label = context === 'home' ? 'Підказка ліхтарика' : 'Показати підказки ліхтарика';
+const label = context === 'home' ? 'Підказка ліхтарика' : undefined;
 ---
 <aside class="lantern-guide" data-lantern-guide data-guide-context={context} data-pagefind-ignore aria-label="Підказки ліхтарика">
   <button type="button" class="lantern-launch" data-lantern-launch aria-label={label} title={label} aria-haspopup="dialog" aria-controls="lantern-tour" aria-expanded="false">
     <img src="/atlas/guide.webp" width="400" height="366" alt="" decoding="async" />
-    {context==='home' && <span>Підказка</span>}
+    {context === 'home' ? <span>Підказка</span> : (
+      <span class="lantern-button-copy">
+        <span>Ліхтарик-провідник</span>
+        <span>Показати підказки</span>
+      </span>
+    )}
   </button>
 </aside>
