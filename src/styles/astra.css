@@ -588,7 +588,7 @@ main > *,
   align-items: center;
 }
 .reader-tools {
-  align-items: flex-end;
+  align-items: center;
   gap: 13px;
   margin: 0;
 }
@@ -607,42 +607,22 @@ main > *,
   line-height: 1;
 }
 .reader-tools .lantern-launch {
-  flex-direction: column;
   gap: 6px;
   padding-inline: 4px;
-  border-radius: 12px;
+  border-radius: 8px;
+  color: var(--muted);
+  font-size: 0.75rem;
+  font-weight: 500;
+  line-height: 1.3;
 }
 .reader-tools .lantern-launch img {
   width: 40px;
   flex: none;
 }
-.lantern-bubble {
-  position: relative;
-  padding: 5px 10px;
-  background: var(--surface);
-  border: 1px solid var(--border);
-  border-radius: 12px;
-  color: var(--text);
-  font-size: 0.75rem;
-  line-height: 1.3;
-  overflow-wrap: anywhere;
-}
-.lantern-bubble::after {
-  content: '';
-  position: absolute;
-  inset: auto auto -5px calc(50% - 4px);
-  width: 8px;
-  height: 8px;
-  transform: rotate(45deg);
-  background: inherit;
-  border-right: 1px solid var(--border);
-  border-bottom: 1px solid var(--border);
-}
-.lantern-bubble strong {
-  display: block;
+.reader-tools .lantern-launch:hover {
   color: var(--accent);
 }
-.lantern-launch:hover .lantern-bubble strong {
+.reader-tools .lantern-launch:hover span {
   text-decoration: underline;
 }
 #reader-cover-caption {
