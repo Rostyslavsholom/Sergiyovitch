@@ -1,0 +1,40 @@
+---
+import { type Article, readingMinutes } from '../lib/articles';
+import { coverSrcset } from '../lib/article-media';
+import SiteIcon from './SiteIcon.astro';
+import { topicFor } from '../data/topics';
+import { topicIconNames } from '../lib/topic-icons';
+interface Props { articles: Article[]; }
+const slides = Astro.props.articles.map(article => {
+  const { data } = article;
+  return {
+    id: data.stableId, url: `/articles/${data.slug}/`, title: data.title,
+    image: data.coverImage, srcset: coverSrcset(data), alt: data.coverAlt,
+    topic: topicFor(data.category).short, category: data.category,
+    minutes: readingMinutes(article)
+  };
+});
+const first = slides[0];
+---
+<section class="story-cover" aria-label="Історії на обкладинці" aria-roledescription="Карусель" data-cover={JSON.stringify(slides)}>
+  <img class="cover-photo" src={first.image} srcset={first.srcset} sizes="(max-width: 767px) 100vw, 76vw" alt={first.alt} fetchpriority="high" width="1600" height="900" />
+  <div class="cover-lead" data-home-feature>
+    <div class="cover-meta">
+      <a href={`/topics/${first.category}/`} data-track="category_click">
+        {Object.entries(topicIconNames).map(([slug,icon])=><span hidden={slug!==first.category} data-cover-icon={slug}><SiteIcon name={icon} size={18}/></span>)}
+        <span data-cover-topic>{first.topic}</span>
+      </a>
+      <span><SiteIcon name="clock" size={16}/><span data-cover-time>{first.minutes} хв</span></span>
+    </div>
+    <h1 aria-live="polite" aria-atomic="true"><a href={first.url}>{first.title}</a></h1>
+    <div class="cover-actions">
+      <a class="glass-button primary" href={first.url}>Читати історію <SiteIcon name="arrowRight"/></a>
+      <button type="button" class="glass-icon-button" data-save-id={first.id} aria-pressed="false" aria-label={`Зберегти: ${first.title}`}><SiteIcon name="bookmark"/></button>
+    </div>
+  </div>
+  {slides.length>1 && <div class="cover-controls" hidden>
+    <div class="cover-pips">{slides.map((s,i)=><button type="button" data-cover-index={i} aria-label={s.title} aria-pressed={i===0}></button>)}</div>
+    <button type="button" class="glass-icon-button" data-cover-step="-1" aria-label="Попередня обкладинка"><SiteIcon name="arrowLeft"/></button>
+    <button type="button" class="glass-icon-button" data-cover-step="1" aria-label="Наступна обкладинка"><SiteIcon name="arrowRight"/></button>
+  </div>}
+</section>

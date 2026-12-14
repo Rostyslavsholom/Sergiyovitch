@@ -52,6 +52,14 @@ const servicePages=18+collections.length;
 assert.equal(production.length, servicePages + published.length);
 assert.equal(demo.length, servicePages + visibleDemo.length);
 for (const [root, entries] of [['dist', published], ['dist-demo', visibleDemo]]) {
+  const home = await readFile(join(root, 'index.html'), 'utf8');
+  assert(home.includes('class="story-cover"') && home.includes('data-cover-step="-1"') && home.includes('data-cover-step="1"'), 'Missing manual cover navigation');
+  const topics = [...home.matchAll(/data-topic="([a-z]+)"/g)].map(match => match[1]);
+  assert.equal(new Set(topics).size, 7, 'Missing topic navigation');
+  for (const lang of ['cyrillic', 'latin']) {
+    const font = await readFile(join(root, 'fonts', 'literata-' + lang + '.woff2'));
+    assert.equal(font.subarray(0, 4).toString(), 'wOF2', 'Invalid reader font');
+  }
   const routes = (await files(join(root,'articles'))).filter(path => /articles[\\/][^\\/]+[\\/]index\.html$/.test(path));
   assert.equal(routes.length, entries.length);
   for (const entry of entries) assert(routes.some(path => path === join(root, 'articles', entry.data.slug, 'index.html')), `Missing article route: ${entry.data.slug}`);
@@ -60,6 +68,9 @@ let checkedLinks = 0;
 for (const [root, paths] of [['dist', production], ['dist-demo', demo]]) {
   for (const path of paths) {
     const html = await readFile(path, 'utf8');
+    if (/articles[\\/][^\\/]+[\\/]index\.html$/.test(path)) {
+      assert(html.includes('class="reader-hero"') && html.includes('data-font-size'), 'Missing reader controls: ' + path);
+    }
     if (root === 'dist') {
       assert(!html.includes('/demo-media/'), 'Preview asset URL leaked into production');
       assert(!html.includes('Чернетка · локальний перегляд')&&!html.includes('Локальний перегляд · чернетки'), 'Draft label in production');

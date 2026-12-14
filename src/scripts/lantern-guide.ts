@@ -9,12 +9,12 @@ const article = Boolean(document.querySelector('.reader'));
 const definitions: Step[] = article ? [
   { selector: '.reader-tools [data-save-id]', title: 'Збережи на потім', copy: 'Ця закладка збереже історію в цьому браузері. Повернешся до неї, коли буде час.' },
   { selector: '.next-story', title: 'Стежка до наступної історії', copy: 'Тут починається наступне відкриття. Натисни на цю картку, щоб продовжити читати.' },
-  { selector: '.reader-support a', title: 'Підтримка атласу', copy: 'Якщо захочеш допомогти проєкту, ця кнопка веде до способів підтримки.' },
+  { selector: '.reader-support a', title: 'Підтримка проєкту', copy: 'Якщо захочеш допомогти проєкту, ця кнопка веде до способів підтримки.' },
 ] : [
-  { selector: '.hero [data-random]', title: 'Довірся випадку', copy: 'Ця кнопка відкриє одну з історій атласу. Уже прочитані матеріали поступаються місцем новим.' },
-  { selector: '.world-atlas a', title: 'Обери свій напрям', copy: 'Обсерваторія, майстерня та бібліотека ведуть до тем. Почни з тієї, яка зараз цікавить.' },
+  { selector: '.site-header [data-random]', title: 'Довірся випадку', copy: 'Ця кнопка відкриє одну з історій. Уже прочитані матеріали поступаються місцем новим.' },
+  { selector: '.topic-bar a[data-topic="science"]', title: 'Обери свій напрям', copy: 'Кожен колір позначає тему. Обери ту, яка тебе зараз цікавить.' },
   { selector: '.article-card [data-save-id]', title: 'Збережи цікаве', copy: 'Закладка додає історію до збережених у цьому браузері. Реєстрація не потрібна.' },
-  { selector: '.support-panel a', title: 'Підтримка атласу', copy: 'Добровільна підтримка допомагає створювати нові історії. Тут можна обрати зручний спосіб.' },
+  { selector: '.support-panel a', title: 'Підтримка проєкту', copy: 'Добровільна підтримка допомагає створювати нові історії. Тут можна обрати зручний спосіб.' },
 ];
 const steps = definitions.filter(step => document.querySelector(step.selector));
 let position = 0;
@@ -98,7 +98,7 @@ for (const button of document.querySelectorAll<HTMLButtonElement>('[data-lantern
   button.addEventListener('click', event => {
     savePreference(false);
     if (event.detail === 0) {
-      const target = document.querySelector<HTMLElement>(article ? '.reader-tools [data-save-id]' : '.hero [data-random]');
+      const target = document.querySelector<HTMLElement>(article ? '.reader-tools [data-save-id]' : '.site-header [data-random]');
       target?.focus({ preventScroll: true });
     }
   });

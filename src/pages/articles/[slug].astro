@@ -24,9 +24,23 @@ const imageCredits = [...new Set(data.assetCredits.filter(asset => asset.rightsA
   <progress id="reading-progress" value="0" max="100" aria-label="Прогрес читання"></progress>
   <article class="reader" data-pagefind-body>
     <a class="back-link" href="/articles/"><SiteIcon name="chevronLeft" size={18} />До всіх історій</a>
-    <header class="reader-heading"><a class="eyebrow" href={`/topics/${data.category}/`}>{topicFor(data.category).title}</a><h1 data-pagefind-meta="title">{data.title}</h1><div class="reader-meta"><span>{readingMinutes(article)} хв читання{data.status === 'demo' ? ' макета' : ''}</span>{data.publishedAt ? <time datetime={data.publishedAt.toISOString()}>{data.publishedAt.toLocaleDateString('uk-UA')}</time> : data.status !== 'published' && <span>{data.status === 'draft' ? 'Чернетка · локальний перегляд' : 'Демо · не опубліковано'}</span>}</div><div class="reader-tools" data-pagefind-ignore><button class="glass-button" data-save-id={data.stableId} aria-pressed="false"><SiteIcon name="bookmark" size={17} /><span data-save-label>Зберегти</span></button><button class="glass-button" data-share><SiteIcon name="share" size={17} />Поділитися</button></div></header>
-    <LanternGuide context="article" />
-    <figure class="reader-cover"><img src={data.coverImage} srcset={coverSrcset(data)} sizes="(max-width: 1016px) 100vw, 960px" alt={data.coverAlt} width={data.coverWidth ?? 1000} height={data.coverHeight ?? 700} fetchpriority="high" />{data.coverCaption ? <figcaption>{data.coverCaption}</figcaption> : data.status === 'demo' && <figcaption>Тимчасова графічна заглушка. Фінальну фотографію додамо після погодження.</figcaption>}</figure>
+    <div class="reader-hero">
+      <header class="reader-heading">
+        <div class="reader-meta">
+          <a href={`/topics/${data.category}/`}>{topicFor(data.category).short}</a>
+          <span><SiteIcon name="clock" size={15}/>{readingMinutes(article)} хв{data.status === 'demo' ? ' макета' : ''}</span>
+          {data.publishedAt ? <time datetime={data.publishedAt.toISOString()}>{data.publishedAt.toLocaleDateString('uk-UA')}</time> : data.status !== 'published' && <span>{data.status === 'draft' ? 'Чернетка · локальний перегляд' : 'Демо · не опубліковано'}</span>}
+        </div>
+        <h1 data-pagefind-meta="title">{data.title}</h1>
+        <div class="reader-tools" data-pagefind-ignore>
+          <button class="glass-icon-button" data-save-id={data.stableId} aria-pressed="false" aria-label="Зберегти"><SiteIcon name="bookmark"/></button>
+          <button class="glass-icon-button" data-share aria-label="Поділитися" title="Поділитися"><SiteIcon name="share"/></button>
+          <button class="glass-icon-button" data-font-size aria-label="Змінити розмір тексту" title="Змінити розмір тексту"><SiteIcon name="type"/></button>
+          <LanternGuide context="article" />
+        </div>
+      </header>
+    <figure class="reader-cover"><img src={data.coverImage} srcset={coverSrcset(data)} sizes="(max-width: 767px) 100vw, 48vw" alt={data.coverAlt} width={data.coverWidth ?? 1000} height={data.coverHeight ?? 700} fetchpriority="high" />{data.coverCaption ? <figcaption>{data.coverCaption}</figcaption> : data.status === 'demo' && <figcaption>Тимчасова графічна заглушка. Фінальну фотографію додамо після погодження.</figcaption>}</figure>
+    </div>
     <div class="reader-content" data-reading-id={data.stableId}><div class="prose"><Content /></div><section class="reader-source"><h2>Джерела</h2>{data.sourceReferences.length ? <ul>{data.sourceReferences.map(source => <li><a href={source.url} target="_blank" rel="noopener noreferrer">{source.title}</a></li>)}</ul> : <p class="muted">Це демонстраційний макет, а не перевірена публікація. Джерела ще не додано. Фактчекінг очікується.</p>}{data.videoLinks.map(url => <p><a href={url} target="_blank" rel="noopener noreferrer">Оригінальне відео</a></p>)}</section>{imageCredits.length > 0 && <section class="reader-source"><h2>Ілюстрації</h2><ul>{imageCredits.map(credit => <li>{credit}</li>)}</ul></section>}</div>
     <ArticleRating articleId={data.stableId} />
     <div class="reader-support" data-pagefind-ignore><SupportPanel /></div>
