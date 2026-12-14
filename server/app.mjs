@@ -9,7 +9,7 @@ import { publicSiteUrl } from '../src/lib/site-config.mjs';
 const cookieName='sz_rating_visitor';
 const publicHostname=new URL(publicSiteUrl).hostname;
 const publicWwwHostname='www.'+publicHostname;
-const mime={'.xml':'application/xml; charset=utf-8','.txt':'text/plain; charset=utf-8','.html':'text/html; charset=utf-8','.js':'text/javascript; charset=utf-8','.css':'text/css; charset=utf-8','.json':'application/json; charset=utf-8','.svg':'image/svg+xml','.webp':'image/webp','.png':'image/png','.ico':'image/x-icon','.woff2':'font/woff2','.wasm':'application/wasm'};
+const mime={'.xml':'application/xml; charset=utf-8','.txt':'text/plain; charset=utf-8','.html':'text/html; charset=utf-8','.js':'text/javascript; charset=utf-8','.css':'text/css; charset=utf-8','.json':'application/json; charset=utf-8','.svg':'image/svg+xml','.webp':'image/webp','.png':'image/png','.jpg':'image/jpeg','.ico':'image/x-icon','.woff2':'font/woff2','.wasm':'application/wasm'};
 export async function persistentSecret(databasePath) {
   const file=resolve(dirname(databasePath),'ratings-secret.key');
   await mkdir(dirname(file),{recursive:true});
@@ -73,7 +73,14 @@ export function createApp({articleIds,dbPath,secret,origin='http://127.0.0.1:432
       try{
         let info=await stat(file);if(info.isDirectory()){if(!url.pathname.endsWith('/')){res.writeHead(301,{'Location':url.pathname+'/'+url.search});return res.end();}file=resolve(file,'index.html');info=await stat(file);}
         const actual=await realpath(file);rel=relative(root,actual);if(rel.startsWith('..')||isAbsolute(rel)||!info.isFile()){res.writeHead(403);return res.end();}
-        const bytes=await readFile(actual);res.writeHead(200,{'Content-Type':mime[extname(file)]??'application/octet-stream','Content-Length':bytes.length,'Cache-Control':extname(file)==='.html'?'no-cache':'public, max-age=3600'});res.end(req.method==='HEAD'?undefined:bytes);
+        const bytes=await readFile(actual);
+        const versionedAsset=/^\/_astro\/[^/]+\.[A-Za-z0-9_-]{8,}\.(css|js)$/.test(decoded);
+        const cacheControl=versionedAsset ? 'public, max-age=31536000, immutable'
+          : extname(file)==='.html' ? 'no-cache' : 'public, max-age=3600';
+        const contentType=decoded==='/rss.xml' ? 'application/rss+xml; charset=utf-8'
+          : mime[extname(file)]??'application/octet-stream';
+        res.writeHead(200,{'Content-Type':contentType,'Content-Length':bytes.length,'Cache-Control':cacheControl});
+        res.end(req.method==='HEAD'?undefined:bytes);
       }catch(e){if(e.code!=='ENOENT')throw e;res.writeHead(404,{'Content-Type':'text/html; charset=utf-8'});res.end(req.method==='HEAD'?'':await readFile(resolve(root,'404.html'),'utf8').catch(()=>'Not found'));}
     }catch(error){console.error('Request failed:',error.code??error.name);if(!res.headersSent)json(500,{error:'Service temporarily unavailable'});else res.end();}
   });

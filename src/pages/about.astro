@@ -4,6 +4,7 @@ import SupportPanel from '../components/SupportPanel.astro';
 import SocialLinks from '../components/SocialLinks.astro';
 import AuthorPortrait from '../components/AuthorPortrait.astro';
 import { creatorProject, siteName, siteSlogan } from '../data/brand.mjs';
+import { siteLinks } from '../data/site';
 ---
 <BaseLayout title={`Про «${siteName}»`}>
   <div class="page-heading">
@@ -15,8 +16,10 @@ import { creatorProject, siteName, siteSlogan } from '../data/brand.mjs';
       <AuthorPortrait />
       <p>Я Ростислав, автор «{creatorProject}». Я створив Дивослід, щоб зібрати в одному місці історії про те, що викликає запитання. Чому море синє? Як можна побачити чорну діру? І що цікавого ховається у звичних речах, повз які ми проходимо щодня?</p>
     </div>
-    <h2>Кілька хвилин для нового</h2>
-    <p>Ми придивляємося до природи, технологій, історії та повсякденних речей. Розбираємося, чому знайомі речі працюють саме так і що стоїть за незвичайними явищами.</p>
+    <h2>Як я готую історії</h2>
+    <p>Починаю із запитання й шукаю, хто вже досліджував його. Коли історія спирається на експеримент, звіряю опис із публікацією дослідників. Під кожною статтею є джерела, за якими можна простежити пояснення.</p>
+    <h2>Як повідомити про помилку</h2>
+    <p>Якщо помітиш неточність, надішли мені посилання на статтю й напиши, який фрагмент варто перевірити. <a href={siteLinks.instagram}>Написати в Instagram</a>.</p>
     <p>Добровільна підтримка допомагає продовжувати роботу над проєктом.</p>
     <h2>Зустрінемося в соцмережах</h2>
     <SocialLinks />

@@ -19,6 +19,7 @@ const first = slides[0];
 <section class="story-cover" aria-label="Історії на обкладинці" aria-roledescription="Карусель" data-cover={JSON.stringify(slides)}>
   <img class="cover-photo" src={first.image} srcset={first.srcset} sizes="(max-width: 767px) 100vw, 76vw" alt={first.alt} fetchpriority="high" width="1600" height="900" />
   <div class="cover-lead" data-home-feature>
+    <h1 class="cover-site-heading">Дивослід · Ілюстровані історії</h1>
     <div class="cover-meta">
       <a href={`/topics/${first.category}/`} data-track="category_click">
         {Object.entries(topicIconNames).map(([slug,icon])=><span hidden={slug!==first.category} data-cover-icon={slug}><SiteIcon name={icon} size={18}/></span>)}
@@ -26,7 +27,7 @@ const first = slides[0];
       </a>
       <span><SiteIcon name="clock" size={16}/><span data-cover-time>{first.minutes} хв</span></span>
     </div>
-    <h1 aria-live="polite" aria-atomic="true"><a href={first.url}>{first.title}</a></h1>
+    <h2 class="cover-story-title" aria-live="polite" aria-atomic="true"><a href={first.url}>{first.title}</a></h2>
     <div class="cover-actions">
       <a class="glass-button primary" href={first.url}>Читати історію <SiteIcon name="arrowRight"/></a>
       <button type="button" class="glass-icon-button" data-save-id={first.id} aria-pressed="false" aria-label={`Зберегти: ${first.title}`}><SiteIcon name="bookmark"/></button>

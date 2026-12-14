@@ -17,8 +17,8 @@ const data = article.data;
   <div class="card-copy">
     <div class="card-meta">
       <span class="category-label">{topicFor(data.category).short}</span>
-      <span class="reading-time"><SiteIcon name="clock" size={15}/>{readingMinutes(article)} хв</span>
-      {data.status !== 'published' && <span class="demo-label">{data.status === 'demo' ? 'ДЕМО' : 'ЧЕРНЕТКА'}</span>}
+      <span class="reading-time"><SiteIcon name="clock" size={15}/><span data-card-minutes>{readingMinutes(article)} хв</span></span>
+      <span class="demo-label" hidden={data.status === 'published'}>{data.status === 'demo' ? 'ДЕМО' : data.status === 'draft' ? 'ЧЕРНЕТКА' : ''}</span>
     </div>
     <h2><a href={`/articles/${data.slug}/`} class="card-link">{data.title}</a></h2>
   </div>

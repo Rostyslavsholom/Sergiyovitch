@@ -2,7 +2,7 @@
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import ArticleList from '../../components/ArticleList.astro';
 import { getArticles } from '../../lib/articles';
-const articles = await getArticles();
+const articles = await getArticles({ newestFirst: true });
 ---
 <BaseLayout title="Усі історії" description="Бібліотека коротких ілюстрованих історій про світ навколо нас.">
   <div class="page-heading"><h1>Усі історії</h1></div><ArticleList articles={articles} controls />

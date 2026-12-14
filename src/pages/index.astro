@@ -12,7 +12,9 @@ import { collections } from '../data/collections';
 import SocialLinks from '../components/SocialLinks.astro';
 import CollectionTeaser from '../components/CollectionTeaser.astro';
 import AuthorPortrait from '../components/AuthorPortrait.astro';
-import { getArticles } from '../lib/articles';
+import { getArticles, readingMinutes } from '../lib/articles';
+import { coverSrcset } from '../lib/article-media';
+import { topicFor } from '../data/topics';
 const articles=await getArticles();
 const newest=[...articles].sort((a,b)=>(b.data.publishedAt?.getTime()??0)-(a.data.publishedAt?.getTime()??0)||b.data.editorRank-a.data.editorRank).slice(0,3);
 const newIds=new Set(newest.map(a=>a.data.stableId));
@@ -24,6 +26,20 @@ const covers = candidates.filter(a => coverIds.includes(a.data.stableId))
 if (!covers.length && candidates.length) covers.push(candidates[0]);
 const pool = candidates.filter(a => !covers.includes(a));
 const discoveries=pool.slice(0,3);
+const discoveryCards = pool.map(article => {
+  const data = article.data;
+  return {
+    id: data.stableId,
+    image: data.coverImage,
+    srcset: coverSrcset(data),
+    alt: data.coverAlt,
+    width: data.coverWidth ?? 1000,
+    height: data.coverHeight ?? 700,
+    topic: topicFor(data.category).short,
+    minutes: readingMinutes(article),
+    status: data.status,
+  };
+});
 ---
 <BaseLayout title={siteName}>
   {covers.length ? <StoryCover articles={covers}/> : <h1>{siteName}</h1>}
@@ -40,5 +56,8 @@ const discoveries=pool.slice(0,3);
   <GlassPanel class="saved-promo"><SiteIcon name="bookmark" size={25} /><div><h2>Збережи на потім</h2><p>Знайдена історія залишиться під рукою в цьому браузері.</p></div><a href="/saved/" class="text-link">Мої збережені<SiteIcon name="arrowRight" size={17} /></a></GlassPanel>
   <GlassPanel class="about-panel"><div class="about-intro"><AuthorPortrait /><div><p class="eyebrow">Трохи про проєкт</p><h2>За кожною історією — цікавість</h2><p>Я Ростислав, автор «{creatorProject}». Створив «{siteName}», щоб зібрати історії про те, що викликає запитання.</p></div></div><div class="about-description"><p>Це бібліотека коротких ілюстрованих історій — про природу, технології, людину й повсякденні речі. Знайомі речі тут часто відкриваються з несподіваного боку.</p><SocialLinks /></div></GlassPanel>
   <SupportPanel />
-  <template id="home-story-pool">{pool.map(article=><div data-home-id={article.data.stableId}><ArticleCard article={article} /></div>)}</template>
+  {discoveries.length>0 && <>
+    <template id="home-story-card"><ArticleCard article={discoveries[0]}/></template>
+    <script id="home-story-pool" type="application/json" set:html={JSON.stringify(discoveryCards).replace(/</g, '\\u003c')} />
+  </>}
 </BaseLayout>

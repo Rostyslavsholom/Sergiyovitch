@@ -186,14 +186,22 @@ main > *,
   padding: 30px 0 44px;
   width: 54%;
 }
-.cover-lead h1 {
+.cover-site-heading {
+  margin-bottom: 10px;
+  font-size: 0.875rem;
+  font-weight: 650;
+  line-height: 1.4;
+  letter-spacing: 0;
+  text-wrap: wrap;
+}
+.cover-story-title {
   font-size: clamp(3.25rem, 5.15vw, 5.375rem);
   line-height: 1.045;
   letter-spacing: -0.052em;
   margin: 18px 0 32px;
   font-weight: 760;
 }
-.cover-lead h1 a:hover {
+.cover-story-title a:hover {
   color: #fff;
 }
 .cover-actions,
@@ -544,7 +552,7 @@ main > *,
   padding: 16px var(--edge) 22px;
   min-height: clamp(410px, 56svh, 590px);
   display: grid;
-  grid-template-rows: auto 1fr;
+  grid-template-rows: 1fr auto;
   align-items: start;
   align-content: start;
   background: var(--bg);
@@ -572,9 +580,6 @@ main > *,
   inset: 0;
   background: linear-gradient(#08131cdb, transparent 32%);
   pointer-events: none;
-}
-.reader-back {
-  justify-self: start;
 }
 .reader-heading {
   margin: 0;
@@ -736,7 +741,7 @@ main:has(> .prose) .page-heading {
   .desktop-links {
     display: none;
   }
-  .cover-lead h1 {
+  .cover-story-title {
     font-size: clamp(2.625rem, 5.5vw, 3.5rem);
   }
   .reader-heading h1 {
@@ -747,6 +752,19 @@ main:has(> .prose) .page-heading {
   }
   .reader .prose {
     font-size: calc(1.125rem + var(--reader-zoom, 0rem));
+  }
+}
+@media (min-width: 768px) and (max-height: 700px) {
+  .story-cover {
+    min-height: 0;
+    padding-block: calc(var(--bar) + 12px) 18px;
+  }
+  .cover-lead {
+    padding-block: 12px 20px;
+  }
+  .cover-story-title {
+    font-size: clamp(2.5rem, 4.2vw, 4rem);
+    margin-block: 10px 18px;
   }
 }
 @media (max-width: 767px) {
@@ -799,7 +817,7 @@ main:has(> .prose) .page-heading {
     width: 100%;
     padding: clamp(266px, 74vw, 395px) 0 22px;
   }
-  .cover-lead h1 {
+  .cover-story-title {
     font-size: clamp(2.125rem, 9.7vw, 3.375rem);
     line-height: 1.06;
     letter-spacing: -0.044em;
@@ -863,19 +881,13 @@ main:has(> .prose) .page-heading {
     height: var(--photo-height);
     mask-image: linear-gradient(#000 46%, transparent);
   }
-  .reader-hero .reader-back {
-    padding-inline: 10px 14px;
-    color: white;
-    background: #08131cde;
-    border-radius: 24px;
-  }
   .reader-heading {
     width: 100%;
-    margin-top: calc(var(--photo-height) - 100px);
+    margin-top: calc(var(--photo-height) - 44px);
     padding-block: 0;
   }
   [data-theme='dark'] .reader-heading {
-    margin-top: calc(var(--photo-height) - var(--bar) - 100px);
+    margin-top: calc(var(--photo-height) - var(--bar) - 44px);
   }
   .reader-heading h1 {
     font-size: clamp(1.8125rem, 7.8vw, 2.5625rem);
