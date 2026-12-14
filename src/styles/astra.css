@@ -1,17 +1,4 @@
 /* Shared navigation and editorial surfaces */
-@font-face {
-  font-family: Literata;
-  src: url('/fonts/literata-latin.woff2');
-  font-weight: 200 900;
-  font-display: swap;
-}
-@font-face {
-  font-family: Literata;
-  src: url('/fonts/literata-cyrillic.woff2');
-  font-weight: 200 900;
-  font-display: swap;
-  unicode-range: U+0400-052F;
-}
 :root {
   --edge: max(5.6vw, (100% - 1280px) / 2);
   --bar: 88px;
@@ -542,14 +529,8 @@ main > *,
   margin: 0;
   min-width: 0;
 }
-.reader-heading h1,
-.reader .prose,
-.reader .prose :is(h2, h3) {
-  font-family: Literata, Georgia, serif;
-}
 .reader-heading h1 {
   font-size: clamp(2.25rem, 3.55vw, 3.875rem);
-  font-weight: 540;
   line-height: 1.14;
   letter-spacing: -0.045em;
   margin: 18px 0 26px;
@@ -608,10 +589,8 @@ main > *,
 .reader .prose h2 {
   font-size: 1.55em;
   letter-spacing: -0.035em;
-  font-weight: 580;
 }
 .reader .prose h3 {
-  font-weight: 600;
   letter-spacing: -0.025em;
 }
 .reader .prose figure {

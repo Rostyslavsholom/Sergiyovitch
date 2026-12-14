@@ -56,10 +56,6 @@ for (const [root, entries] of [['dist', published], ['dist-demo', visibleDemo]])
   assert(home.includes('class="story-cover"') && home.includes('data-cover-step="-1"') && home.includes('data-cover-step="1"'), 'Missing manual cover navigation');
   const topics = [...home.matchAll(/data-topic="([a-z]+)"/g)].map(match => match[1]);
   assert.equal(new Set(topics).size, 7, 'Missing topic navigation');
-  for (const lang of ['cyrillic', 'latin']) {
-    const font = await readFile(join(root, 'fonts', 'literata-' + lang + '.woff2'));
-    assert.equal(font.subarray(0, 4).toString(), 'wOF2', 'Invalid reader font');
-  }
   const routes = (await files(join(root,'articles'))).filter(path => /articles[\\/][^\\/]+[\\/]index\.html$/.test(path));
   assert.equal(routes.length, entries.length);
   for (const entry of entries) assert(routes.some(path => path === join(root, 'articles', entry.data.slug, 'index.html')), `Missing article route: ${entry.data.slug}`);
