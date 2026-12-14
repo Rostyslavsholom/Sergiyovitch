@@ -4,7 +4,7 @@ import BaseLayout from '../layouts/BaseLayout.astro';
 import GlassPanel from '../components/glass/GlassPanel.astro';
 import { siteLinks } from '../data/site';
 ---
-<BaseLayout title="Підтримати проєкт" description="Обери зручний спосіб добровільно підтримати «Сергійович знає»: разово, регулярно або USDT TRC20.">
+<BaseLayout title="Підтримати проєкт">
   <div class="page-heading"><p class="eyebrow">ТВОЯ ПІДТРИМКА МАЄ ЗНАЧЕННЯ</p><h1>Допоможи цікавим історіям з’являтися</h1><p>Можна підтримати один раз або регулярно. Обирай, як тобі зручно.</p></div>
   <div class="support-options">
     <GlassPanel class="support-option"><span class="option-icon"><SiteIcon name="piggy" size={30} /></span><p class="eyebrow">ОДИН РАЗ</p><h2>Разова підтримка</h2><p>Один внесок на будь-яку комфортну суму через monobase.</p><a href={siteLinks.oneTime} class="glass-button primary" target="_blank" rel="noopener noreferrer" data-track="support_cta_click">Підтримати разово</a><p class="small-note">Суму обирай на зовнішній сторінці підтримки.</p></GlassPanel>

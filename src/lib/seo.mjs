@@ -1,6 +1,6 @@
 import {pageSeo} from '../data/page-seo.mjs';
 import {articleSeo} from '../data/article-seo.mjs';
-export const siteName = 'Сергійович знає';
+import {siteName} from '../data/brand.mjs';
 export const utilityPaths = new Set(['/search/', '/saved/', '/404/']);
 export function normalizePath(path) {
   if (path === '/404.html') return '/404/';
@@ -11,6 +11,7 @@ export function normalizePath(path) {
 export function seoForPage({pathname, title, description, seoTitle, article, config, preview = false}) {
   const path = normalizePath(pathname);
   const meta = article ? articleSeo[article.stableId] : pageSeo[path];
+  // Older manuscripts include the former site name in their title suffix.
   const shortTitle = (meta?.[0] ?? seoTitle ?? title).replace(/\s*[|—]\s*Сергійович знає\s*$/, '');
   const fullTitle = shortTitle.includes(siteName) || shortTitle.length + siteName.length + 3 > 65 ? shortTitle : `${shortTitle} — ${siteName}`;
   const summary = meta?.[1] ?? description ?? 'Ілюстровані історії про світ навколо нас: природні явища, технології, людське сприйняття та несподівані пояснення звичних речей.';
@@ -35,7 +36,7 @@ export function seoForPage({pathname, title, description, seoTitle, article, con
     crumbs.push({name:article?.title??title,path});
     graph.push({'@type':'BreadcrumbList',itemListElement:crumbs.map((crumb,i)=>({'@type':'ListItem',position:i+1,name:crumb.name,item:new URL(crumb.path,config.origin).href}))});
   }
-  return {title:fullTitle,description:summary,canonical,image,imageAlt:article?.coverAlt??'Ліхтарик у піксельній обсерваторії «Сергійович знає»',imageWidth:article?.coverWidth??1152,imageHeight:article?.coverHeight??768,type:article?'article':'website',robots:preview?'noindex, nofollow':indexable?'index, follow, max-image-preview:large':'noindex, follow',indexable,structuredData:{'@context':'https://schema.org','@graph':graph}};
+  return {title:fullTitle,description:summary,canonical,image,imageAlt:article?.coverAlt??`Ліхтарик в обсерваторії «${siteName}»`,imageWidth:article?.coverWidth??1152,imageHeight:article?.coverHeight??768,type:article?'article':'website',robots:preview?'noindex, nofollow':indexable?'index, follow, max-image-preview:large':'noindex, follow',indexable,structuredData:{'@context':'https://schema.org','@graph':graph}};
 }
 export const jsonLd = value => JSON.stringify(value).replace(/</g, '\\u003c');
 export const escapeXml = value => String(value).replace(/[&<>"']/g, char => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&apos;'}[char]));
