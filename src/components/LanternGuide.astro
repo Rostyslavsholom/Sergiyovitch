@@ -5,12 +5,10 @@ const label = context === 'home' ? 'Підказка ліхтарика' : undef
 ---
 <aside class="lantern-guide" data-lantern-guide data-guide-context={context} data-pagefind-ignore aria-label="Підказки ліхтарика">
   <button type="button" class="lantern-launch" data-lantern-launch aria-label={label} title={label} aria-haspopup="dialog" aria-controls="lantern-tour" aria-expanded="false">
-    <img src="/atlas/guide.webp" width="400" height="366" alt="" decoding="async" />
-    {context === 'home' ? <span>Підказка</span> : (
-      <span class="lantern-button-copy">
-        <span>Ліхтарик-провідник</span>
-        <span>Показати підказки</span>
-      </span>
+    {context === 'article' && (
+      <span class="lantern-bubble">Я твій провідник. <strong>Підказати?</strong></span>
     )}
+    <img src="/atlas/guide.webp" width="400" height="366" alt="" decoding="async" />
+    {context === 'home' && <span>Підказка</span>}
   </button>
 </aside>

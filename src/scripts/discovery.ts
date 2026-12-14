@@ -281,13 +281,18 @@ if (cover) {
 const sizeButton = document.querySelector<HTMLButtonElement>('[data-font-size]');
 if (sizeButton && reading) {
   const labels = ['Звичайний текст','Збільшений текст','Великий текст'];
+  const sign = sizeButton.querySelector('[data-font-size-sign]');
   const key = prefix+'reader-size';
   let size = 0;
   try { size = Number(localStorage.getItem(key)); } catch {}
   if (!labels[size]) size=0;
   function applySize() {
+    const atLargestSize = size === labels.length - 1;
+    const action = atLargestSize ? 'Повернути звичайний розмір тексту' : 'Збільшити текст';
     reading!.style.setProperty('--reader-zoom',size * 0.125 + 'rem');
-    sizeButton!.setAttribute('aria-label',labels[size]+'. Змінити розмір тексту');
+    sizeButton!.setAttribute('aria-label',action + '. ' + labels[size]);
+    sizeButton!.title = action;
+    if (sign) sign.textContent = atLargestSize ? '−' : '+';
   }
   applySize();
   sizeButton.addEventListener('click',()=>{

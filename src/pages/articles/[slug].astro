@@ -43,7 +43,9 @@ const imageCredits = [...new Set(data.assetCredits.filter(asset => asset.rightsA
         <div class="reader-tools" data-pagefind-ignore>
           <button class="glass-icon-button" data-save-id={data.stableId} aria-pressed="false" aria-label="Зберегти"><SiteIcon name="bookmark"/></button>
           <button class="glass-icon-button" data-share aria-label="Поділитися" title="Поділитися"><SiteIcon name="share"/></button>
-          <button class="glass-icon-button" data-font-size aria-label="Змінити розмір тексту" title="Змінити розмір тексту"><SiteIcon name="type"/></button>
+          <button class="glass-icon-button" data-font-size aria-label="Збільшити текст" title="Збільшити текст">
+            <SiteIcon name="type" size={18}/><span data-font-size-sign aria-hidden="true">+</span>
+          </button>
           <LanternGuide context="article" />
         </div>
       </div>
