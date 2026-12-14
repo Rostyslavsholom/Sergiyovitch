@@ -530,7 +530,7 @@ main > *,
   padding: 16px var(--edge) 22px;
   min-height: clamp(410px, 56svh, 590px);
   display: grid;
-  grid-template-rows: auto 1fr;
+  grid-template-rows: 1fr auto;
   align-items: start;
   align-content: start;
   background: var(--bg);
@@ -560,7 +560,7 @@ main > *,
   pointer-events: none;
 }
 .reader-back {
-  justify-self: start;
+  margin-top: 6px;
 }
 .reader-heading {
   margin: 0;
@@ -849,19 +849,13 @@ main:has(> .prose) .page-heading {
     height: var(--photo-height);
     mask-image: linear-gradient(#000 46%, transparent);
   }
-  .reader-hero .reader-back {
-    padding-inline: 10px 14px;
-    color: white;
-    background: #08131cde;
-    border-radius: 24px;
-  }
   .reader-heading {
     width: 100%;
-    margin-top: calc(var(--photo-height) - 100px);
+    margin-top: calc(var(--photo-height) - 44px);
     padding-block: 0;
   }
   [data-theme='dark'] .reader-heading {
-    margin-top: calc(var(--photo-height) - var(--bar) - 100px);
+    margin-top: calc(var(--photo-height) - var(--bar) - 44px);
   }
   .reader-heading h1 {
     font-size: clamp(1.8125rem, 7.8vw, 2.5625rem);
