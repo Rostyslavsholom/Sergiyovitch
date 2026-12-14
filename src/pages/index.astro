@@ -26,9 +26,14 @@ const discoveries=pool.slice(0,3);
 ---
 <BaseLayout title="Сергійович знає">
   {covers.length ? <StoryCover articles={covers}/> : <h1>Сергійович знає</h1>}
-  <TopicBar />
+  <section class="home-topics" aria-labelledby="home-topics-heading">
+    <div class="home-topics-intro">
+      <h2 id="home-topics-heading">Обери тему</h2>
+      <LanternGuide context="home" />
+    </div>
+    <TopicBar />
+  </section>
   <section class="content-section" aria-labelledby="new-heading"><div class="section-heading"><h2 id="new-heading">Нові історії</h2><a href="/articles/">Усі історії<SiteIcon name="arrowRight" size={17} /></a></div><div class="article-grid" data-home-newest>{newest.map(article=><div data-newest-id={article.data.stableId}><ArticleCard article={article} /></div>)}</div></section>
-  <LanternGuide context="home" />
   {discoveries.length>0&&<section class="content-section"><div class="section-heading"><h2>Ще приводи здивуватися</h2><a href="/articles/">До бібліотеки<SiteIcon name="arrowRight" size={17} /></a></div><div class="article-grid" data-home-grid="0">{discoveries.map(article=><ArticleCard article={article} />)}</div></section>}
   <section class="content-section"><div class="section-heading"><h2>Тематичні добірки</h2><a href="/collections/">Усі добірки<SiteIcon name="arrowRight" size={17} /></a></div><div class="collection-grid">{collections.slice(0,2).map(collection=><CollectionTeaser collection={collection} />)}</div></section>
   <GlassPanel class="saved-promo"><SiteIcon name="bookmark" size={25} /><div><h2>Збережи на потім</h2><p>Знайдена історія залишиться під рукою в цьому браузері.</p></div><a href="/saved/" class="text-link">Мої збережені<SiteIcon name="arrowRight" size={17} /></a></GlassPanel>

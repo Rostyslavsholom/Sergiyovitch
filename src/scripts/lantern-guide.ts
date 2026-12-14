@@ -11,8 +11,8 @@ const definitions: Step[] = article ? [
   { selector: '.next-story', title: 'Стежка до наступної історії', copy: 'Тут починається наступне відкриття. Натисни на цю картку, щоб продовжити читати.' },
   { selector: '.reader-support a', title: 'Підтримка проєкту', copy: 'Якщо захочеш допомогти проєкту, ця кнопка веде до способів підтримки.' },
 ] : [
+  { selector: '.home-topics a[data-topic="science"]', title: 'Обери тему', copy: 'Натисни на тему, щоб побачити її історії. Кнопка «Усі» відкриває весь каталог.' },
   { selector: '.site-header [data-random]', title: 'Довірся випадку', copy: 'Ця кнопка відкриє одну з історій. Уже прочитані матеріали поступаються місцем новим.' },
-  { selector: '.topic-bar a[data-topic="science"]', title: 'Обери свій напрям', copy: 'Кожен колір позначає тему. Обери ту, яка тебе зараз цікавить.' },
   { selector: '.article-card [data-save-id]', title: 'Збережи цікаве', copy: 'Закладка додає історію до збережених у цьому браузері. Реєстрація не потрібна.' },
   { selector: '.support-panel a', title: 'Підтримка проєкту', copy: 'Добровільна підтримка допомагає створювати нові історії. Тут можна обрати зручний спосіб.' },
 ];
@@ -94,15 +94,6 @@ for (const button of launchers) button.addEventListener('click', () => {
   position = 0;
   showStep();
 });
-for (const button of document.querySelectorAll<HTMLButtonElement>('[data-lantern-dismiss]')) {
-  button.addEventListener('click', event => {
-    savePreference(false);
-    if (event.detail === 0) {
-      const target = document.querySelector<HTMLElement>(article ? '.reader-tools [data-save-id]' : '.site-header [data-random]');
-      target?.focus({ preventScroll: true });
-    }
-  });
-}
 for (const button of switches) button.addEventListener('click', () => savePreference(!allowHints));
 panel?.querySelector('[data-lantern-next]')?.addEventListener('click', () => {
   if (position === steps.length - 1) closeTour(true);
