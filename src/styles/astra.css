@@ -559,9 +559,6 @@ main > *,
   background: linear-gradient(#08131cdb, transparent 32%);
   pointer-events: none;
 }
-.reader-back {
-  margin-top: 6px;
-}
 .reader-heading {
   margin: 0;
   min-width: 0;
