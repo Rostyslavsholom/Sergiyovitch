@@ -1,0 +1,16 @@
+---
+import { topics } from '../data/topics';
+import { topicIconNames } from '../lib/topic-icons';
+import SiteIcon from './SiteIcon.astro';
+interface Props { active?: string; filter?: boolean }
+const { active, filter = false } = Astro.props;
+const options = [{slug:'', short:'Усі',title:'Усі історії'}, ...topics];
+---
+<nav class="topic-bar" aria-label="Вибір теми" data-topic-filter={filter || undefined}>
+  {options.map(({slug,short,title}) =>
+    <a href={slug ? `/topics/${slug}/` : '/articles/'} data-topic={slug} title={title}
+      aria-current={active===slug ? 'page' : undefined} data-track="category_click">
+      <SiteIcon name={topicIconNames[slug] ?? 'topics'} size={17}/>{short}
+    </a>
+  )}
+</nav>

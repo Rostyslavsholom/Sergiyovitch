@@ -3,8 +3,10 @@ import SiteIcon from './SiteIcon.astro';
 interface Props { context:'home'|'article'; }
 const {context}=Astro.props;
 ---
-<aside class="lantern-guide" data-lantern-guide data-guide-context={context} data-pagefind-ignore aria-label="Підказка ліхтарика">
-  <img src="/atlas/guide.webp" width="400" height="366" alt="" decoding="async" />
-  <div><p class="lantern-label">Ліхтарик поруч</p><p class="lantern-copy">{context==='home'?'Обирай свій напрям або довірся випадковій історії. Покажу, де починаються стежки.':'Покажу, як зберегти історію, читати далі чи підтримати атлас.'}</p><button class="text-link lantern-launch" type="button" data-lantern-launch aria-haspopup="dialog" aria-controls="lantern-tour" aria-expanded="false">Покажи де<SiteIcon name="arrowRight" size={16} /></button></div>
-  <button class="glass-icon-button lantern-dismiss" type="button" data-lantern-dismiss aria-label="Сховати підказки ліхтарика"><SiteIcon name="close" size={14} /></button>
+<aside class="lantern-guide" data-lantern-guide data-guide-context={context} data-pagefind-ignore aria-label="Підказки ліхтарика">
+  <button type="button" class="lantern-launch" data-lantern-launch aria-label="Показати підказки ліхтарика" title="Показати підказки ліхтарика" aria-haspopup="dialog" aria-controls="lantern-tour" aria-expanded="false">
+    <img src="/atlas/guide.webp" width="400" height="366" alt="" decoding="async" />
+    {context==='home' && <>Показати, що тут є? <SiteIcon name="arrowRight" size={16}/></>}
+  </button>
+  {context==='home' && <button class="glass-icon-button lantern-dismiss" type="button" data-lantern-dismiss aria-label="Сховати підказки ліхтарика"><SiteIcon name="close" size={15}/></button>}
 </aside>

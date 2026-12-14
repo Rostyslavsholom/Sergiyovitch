@@ -14,23 +14,10 @@ function visitOrder(ids: string[], key: string) {
 const homePool = document.querySelector<HTMLTemplateElement>('#home-story-pool');
 if (homePool) {
   const templates = new Map([...homePool.content.querySelectorAll<HTMLElement>('[data-home-id]')].map(node=>[node.dataset.homeId!,node]));
-  const latest=new Set([...document.querySelectorAll<HTMLElement>('[data-newest-id]')].map(node=>node.dataset.newestId!));
-  const candidates=[...templates.keys()].filter(id=>!latest.has(id));
-  const order=visitOrder(candidates.length?candidates:[...templates.keys()],'home');
+  const order=visitOrder([...templates.keys()],'home');
   const clone = (id: string) => templates.get(id)!.querySelector<HTMLElement>('.article-card')!.cloneNode(true) as HTMLElement;
-  const hero = document.querySelector('[data-home-feature] .article-card');
-  if(hero && order[0]) {
-    const id=order[0], entry=available.get(id)!, card=clone(id);
-    card.classList.add('featured-card');
-    const image=card.querySelector('img')!;image.loading='lazy';image.setAttribute('fetchpriority','auto');image.sizes='(max-width: 767px) 100vw, 40vw';
-    const description=document.createElement('p');description.textContent=entry.description;
-    card.querySelector('.card-copy h2')!.after(description);
-    const action=hero.querySelector<HTMLAnchorElement>('.card-action')?.cloneNode(true) as HTMLAnchorElement | undefined;
-    if(action){action.href=entry.url;action.setAttribute('aria-label','Читати: '+entry.title);card.querySelector('.card-button-group')!.append(action);}
-    hero.replaceWith(card);
-  }
   document.querySelectorAll<HTMLElement>('[data-home-grid]').forEach(grid=>{
-    const offset=1+Number(grid.dataset.homeGrid)*3;
+    const offset=Number(grid.dataset.homeGrid)*3;
     grid.replaceChildren(...order.slice(offset,offset+3).map(clone));
   });
 }
@@ -114,6 +101,16 @@ document.querySelectorAll<HTMLElement>('[data-article-list]').forEach(list => {
   const form = list.querySelector<HTMLFormElement>('[data-filter-form]');
   const query = form?.querySelector<HTMLInputElement>('[name=q]');
   const category = form?.querySelector<HTMLSelectElement>('[name=category]');
+  const topics = list.querySelectorAll<HTMLAnchorElement>('[data-topic-filter] a');
+  if (category && topics.length) {
+    category.hidden = true;
+    for (const tab of topics) tab.addEventListener('click', event => {
+      if (event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return;
+      event.preventDefault();
+      category.value = tab.dataset.topic ?? '';
+      category.dispatchEvent(new Event('change',{bubbles:true}));
+    });
+  }
   const sort = form?.querySelector<HTMLSelectElement>('[name=sort]');
   const grid = list.querySelector<HTMLElement>('.article-grid')!;
   const cards = [...grid.querySelectorAll<HTMLElement>('[data-article-id]')];
@@ -126,6 +123,10 @@ document.querySelectorAll<HTMLElement>('[data-article-list]').forEach(list => {
   async function update() {
     const request = ++version;
     const q = query?.value.trim() ?? '';
+    for (const tab of topics) {
+      if (tab.dataset.topic === category?.value) tab.setAttribute('aria-current','true');
+      else tab.removeAttribute('aria-current');
+    }
     let matchedUrls: Set<string> | undefined;
     if (q) {
       try { matchedUrls = new Set((await search(q)).map(a => new URL(a.url, location.origin).pathname)); }
@@ -232,4 +233,67 @@ if (reading) {
   window.addEventListener('scroll', () => { if (!scheduled) { scheduled = true; requestAnimationFrame(update); } }, { passive: true });
   window.addEventListener('resize', () => { if (!scheduled) { scheduled = true; requestAnimationFrame(update); } });
   update();
+}
+
+// Update the existing controls in place so focus and bookmark listeners survive a slide change.
+const cover = document.querySelector<HTMLElement>('[data-cover]');
+if (cover) {
+  type Slide = {id:string; url:string; title:string; image:string; srcset?:string;
+    alt:string; category:string; topic:string; minutes:number};
+  const slides:Slide[] = JSON.parse(cover.dataset.cover!);
+  const pips = cover.querySelectorAll<HTMLButtonElement>('[data-cover-index]');
+  const sessionKey = prefix+'last-cover';
+  let position = 0;
+  function showSlide(n:number) {
+    if(!cover) return;
+    position=(n+slides.length)%slides.length;
+    const slide=slides[position];
+    const img=cover.querySelector('img')!;
+    img.alt=slide.alt;
+    img.srcset=slide.srcset??'';
+    img.src=slide.image;
+    cover.querySelectorAll<HTMLAnchorElement>('h1 a,.cover-actions a').forEach(a=>a.href=slide.url);
+    cover.querySelector('h1 a')!.textContent=slide.title;
+    cover.querySelector<HTMLAnchorElement>('.cover-meta a')!.href=`/topics/${slide.category}/`;
+    cover.querySelectorAll<HTMLElement>('[data-cover-icon]').forEach(node=>node.hidden=node.dataset.coverIcon!==slide.category);
+    cover.querySelector('[data-cover-topic]')!.textContent=slide.topic;
+    cover.querySelector('[data-cover-time]')!.textContent=slide.minutes+' хв';
+    cover.querySelector<HTMLElement>('[data-save-id]')!.dataset.saveId=slide.id;
+    pips.forEach((button,i)=>button.setAttribute('aria-pressed',String(i===position)));
+    syncSaved();
+    try { sessionStorage.setItem(sessionKey,slide.id); } catch {}
+  }
+  pips.forEach((button,i)=>button.addEventListener('click',()=>showSlide(i)));
+  cover.querySelectorAll<HTMLButtonElement>('[data-cover-step]').forEach(button=>
+    button.addEventListener('click',()=>showSlide(position+Number(button.dataset.coverStep))));
+  const controls=cover.querySelector<HTMLElement>('.cover-controls');
+  if(controls) controls.hidden=false;
+  let previous:string|null=null;
+  try { previous=sessionStorage.getItem(sessionKey); } catch {}
+  if(previous) {
+    const first=shuffleForVisit(slides.map(s=>s.id),previous)[0];
+    showSlide(slides.findIndex(s=>s.id===first));
+  } else {
+    try { sessionStorage.setItem(sessionKey,slides[0].id); } catch {}
+  }
+}
+
+const sizeButton = document.querySelector<HTMLButtonElement>('[data-font-size]');
+if (sizeButton && reading) {
+  const labels = ['Звичайний текст','Збільшений текст','Великий текст'];
+  const key = prefix+'reader-size';
+  let size = 0;
+  try { size = Number(localStorage.getItem(key)); } catch {}
+  if (!labels[size]) size=0;
+  function applySize() {
+    reading!.style.setProperty('--reader-zoom',size * 0.125 + 'rem');
+    sizeButton!.setAttribute('aria-label',labels[size]+'. Змінити розмір тексту');
+  }
+  applySize();
+  sizeButton.addEventListener('click',()=>{
+    size=(size+1)%labels.length;
+    applySize();
+    try { localStorage.setItem(key,String(size)); } catch {}
+    announce(labels[size]);
+  });
 }
