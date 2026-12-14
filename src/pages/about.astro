@@ -3,5 +3,23 @@ import BaseLayout from '../layouts/BaseLayout.astro';
 import SupportPanel from '../components/SupportPanel.astro';
 import SocialLinks from '../components/SocialLinks.astro';
 import AuthorPortrait from '../components/AuthorPortrait.astro';
+import { creatorProject, siteName, siteSlogan } from '../data/brand.mjs';
 ---
-<BaseLayout title="Про проєкт та автора"><div class="page-heading"><p class="eyebrow">ПРИВІТ, Я РОСТИСЛАВ</p><h1>Світ вартий твоєї цікавості</h1><p>«Сергійович знає» — пізнавальний медіапроєкт і бібліотека коротких ілюстрованих історій.</p></div><div class="reader-content prose"><div class="about-author"><AuthorPortrait /><div><p class="eyebrow">РОСТИСЛАВ · СЕРГІЙОВИЧ ЗНАЄ</p><p>За кожною історією — цікавість до світу й бажання поділитися відкриттям.</p></div></div><h2>Кілька хвилин для нового</h2><p>Ми придивляємося до природи, технологій, історії та повсякденних речей. Розбираємося, чому знайомі речі працюють саме так і що стоїть за незвичайними явищами.</p><p>Добровільна підтримка допомагає продовжувати роботу над проєктом.</p><h2>Зустрінемося в соцмережах</h2><SocialLinks /></div><section class="content-section"><SupportPanel /></section></BaseLayout>
+<BaseLayout title={`Про «${siteName}»`}>
+  <div class="page-heading">
+    <h1>{siteSlogan}</h1>
+    <p>«{siteName}» — бібліотека коротких ілюстрованих історій від «{creatorProject}».</p>
+  </div>
+  <div class="reader-content prose">
+    <div class="about-author">
+      <AuthorPortrait />
+      <p>Я Ростислав, автор «{creatorProject}». Я створив Дивослід, щоб зібрати в одному місці історії про те, що викликає запитання. Чому море синє? Як можна побачити чорну діру? І що цікавого ховається у звичних речах, повз які ми проходимо щодня?</p>
+    </div>
+    <h2>Кілька хвилин для нового</h2>
+    <p>Ми придивляємося до природи, технологій, історії та повсякденних речей. Розбираємося, чому знайомі речі працюють саме так і що стоїть за незвичайними явищами.</p>
+    <p>Добровільна підтримка допомагає продовжувати роботу над проєктом.</p>
+    <h2>Зустрінемося в соцмережах</h2>
+    <SocialLinks />
+  </div>
+  <section class="content-section"><SupportPanel /></section>
+</BaseLayout>

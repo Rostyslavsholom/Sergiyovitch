@@ -6,6 +6,7 @@ import {articleSeo} from '../src/data/article-seo.mjs';
 import {articleInventory} from '../scripts/content-import.mjs';
 import {get} from 'node:http';
 import {createApp} from '../server/app.mjs';
+import {siteName} from '../src/data/brand.mjs';
 const config=siteConfig({PUBLIC_SITE_URL:'https://atlas.example',PUBLIC_INDEXING_ENABLED:'true'});
 const temporaryConfig=siteConfig({PUBLIC_SITE_URL:temporarySiteUrl});
 test('the live domain is indexable by default while previews and the temporary domain stay noindex',()=>{
@@ -26,6 +27,15 @@ test('sitemap includes all public routes and stories, excludes personal pages an
 });
 test('canonical strips campaign parameters and JSON-LD cannot break out of its script element',()=>{
  const seo=seoForPage({pathname:'/articles/?utm_source=review#part',title:'Catalogue',config});assert.equal(seo.canonical,'https://atlas.example/articles/');assert.equal(JSON.parse(jsonLd({name:'</script><script>alert(1)</script>'})).name,'</script><script>alert(1)</script>');assert(!jsonLd({name:'</script>'}).includes('<'));
+});
+test('site metadata uses Дивослід and keeps old manuscript titles readable',()=>{
+ const home=seoForPage({pathname:'/',title:siteName,config});
+ assert.equal(home.title,'Дивослід — цікаві факти й пояснення');
+ for (const type of ['WebSite','Organization']) {
+  assert.equal(home.structuredData['@graph'].find(item=>item['@type']===type).name,siteName);
+ }
+ const article=seoForPage({pathname:'/articles/example/',title:'Назва історії',seoTitle:'Як це працює? | Сергійович знає',article:{stableId:'example',title:'Назва історії'},config});
+ assert.equal(article.title,'Як це працює? — Дивослід');
 });
 test('the www alias redirects to dyvoslid.com and keeps the article path and query', async t => {
  const {server,store}=createApp({articleIds:[],dbPath:':memory:',secret:'a'.repeat(48),origin:publicSiteUrl});

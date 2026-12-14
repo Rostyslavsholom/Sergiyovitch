@@ -15,6 +15,7 @@ import GlassIconButton from '../components/glass/GlassIconButton.astro';
 import { demoMode, getArticles } from '../lib/articles';
 import SocialLinks from '../components/SocialLinks.astro';
 import Brand from '../components/Brand.astro';
+import { creatorProject, siteName, siteSlogan } from '../data/brand.mjs';
 import LanternTour from '../components/LanternTour.astro';
 import { mainNavigation } from '../data/navigation';
 interface Props { title: string; description?: string; seoTitle?: string; article?: CollectionEntry<'articles'>['data']; }
@@ -37,7 +38,7 @@ const articleIndex = (await getArticles()).map(({data, body}) => ({id: data.stab
     {seo.canonical && <link rel="canonical" href={seo.canonical} />}
     <meta property="og:title" content={seo.title} /><meta property="og:description" content={seo.description} />
     <meta property="og:type" content={seo.type} /><meta property="og:locale" content="uk_UA" />
-    <meta property="og:site_name" content="Сергійович знає" />
+    <meta property="og:site_name" content={siteName} />
     {seo.canonical && <meta property="og:url" content={seo.canonical} />}
     <meta property="og:image" content={seo.image} /><meta property="og:image:alt" content={seo.imageAlt} />
     <meta property="og:image:width" content={seo.imageWidth} /><meta property="og:image:height" content={seo.imageHeight} />
@@ -75,9 +76,13 @@ const articleIndex = (await getArticles()).map(({data, body}) => ({id: data.stab
       </header>
       <main id="main" tabindex="-1"><slot /></main>
       <footer class="site-footer">
-        <div><Brand footer /><p>Світ вартий твоєї цікавості.</p></div>
+        <div>
+          <Brand footer />
+          <p class="footer-slogan">{siteSlogan}.</p>
+          <p>Проєкт від «{creatorProject}».</p>
+        </div>
         <nav aria-label="Меню внизу"><a href="/">Головна</a><a href="/articles/">Усі історії</a><a href="/about/">Про проєкт</a><a href="/support/">Підтримати</a><a href="/advertising/">Співпраця</a><a href="/privacy/">Конфіденційність</a></nav>
-        <SocialLinks />{config.analytics&&!demoMode&&<button type="button" class="text-link analytics-settings" data-analytics-open>Налаштування статистики</button>}<button type="button" class="text-link lantern-toggle" data-lantern-toggle aria-pressed="true">Підказки ліхтарика: <span data-lantern-toggle-state>увімкнено</span></button><p class="footer-note">Короткі історії. Великий світ.</p>
+        <SocialLinks />{config.analytics&&!demoMode&&<button type="button" class="text-link analytics-settings" data-analytics-open>Налаштування статистики</button>}<button type="button" class="text-link lantern-toggle" data-lantern-toggle aria-pressed="true">Підказки ліхтарика: <span data-lantern-toggle-state>увімкнено</span></button>
       </footer>
     </div>
     {hasLanternTour&&<LanternTour />}

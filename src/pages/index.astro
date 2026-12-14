@@ -1,4 +1,5 @@
 ---
+import { creatorProject, siteName } from '../data/brand.mjs';
 import SiteIcon from '../components/SiteIcon.astro';
 import LanternGuide from '../components/LanternGuide.astro';
 import BaseLayout from '../layouts/BaseLayout.astro';
@@ -24,8 +25,8 @@ if (!covers.length && candidates.length) covers.push(candidates[0]);
 const pool = candidates.filter(a => !covers.includes(a));
 const discoveries=pool.slice(0,3);
 ---
-<BaseLayout title="Сергійович знає">
-  {covers.length ? <StoryCover articles={covers}/> : <h1>Сергійович знає</h1>}
+<BaseLayout title={siteName}>
+  {covers.length ? <StoryCover articles={covers}/> : <h1>{siteName}</h1>}
   <section class="home-topics" aria-labelledby="home-topics-heading">
     <div class="home-topics-intro">
       <h2 id="home-topics-heading">Обери тему</h2>
@@ -37,7 +38,7 @@ const discoveries=pool.slice(0,3);
   {discoveries.length>0&&<section class="content-section"><div class="section-heading"><h2>Ще приводи здивуватися</h2><a href="/articles/">До бібліотеки<SiteIcon name="arrowRight" size={17} /></a></div><div class="article-grid" data-home-grid="0">{discoveries.map(article=><ArticleCard article={article} />)}</div></section>}
   <section class="content-section"><div class="section-heading"><h2>Тематичні добірки</h2><a href="/collections/">Усі добірки<SiteIcon name="arrowRight" size={17} /></a></div><div class="collection-grid">{collections.slice(0,2).map(collection=><CollectionTeaser collection={collection} />)}</div></section>
   <GlassPanel class="saved-promo"><SiteIcon name="bookmark" size={25} /><div><h2>Збережи на потім</h2><p>Знайдена історія залишиться під рукою в цьому браузері.</p></div><a href="/saved/" class="text-link">Мої збережені<SiteIcon name="arrowRight" size={17} /></a></GlassPanel>
-  <GlassPanel class="about-panel"><div class="about-intro"><AuthorPortrait /><div><p class="eyebrow">Трохи про проєкт</p><h2>За кожною історією — цікавість</h2><p>Я Ростислав, автор «Сергійович знає». Створюю місце, де можна на кілька хвилин зупинитися й відкрити для себе щось цікаве.</p></div></div><div class="about-description"><p>Це бібліотека коротких ілюстрованих історій — про природу, технології, людину й повсякденні речі. Знайомі речі тут часто відкриваються з несподіваного боку.</p><SocialLinks /></div></GlassPanel>
+  <GlassPanel class="about-panel"><div class="about-intro"><AuthorPortrait /><div><p class="eyebrow">Трохи про проєкт</p><h2>За кожною історією — цікавість</h2><p>Я Ростислав, автор «{creatorProject}». Створив «{siteName}», щоб зібрати історії про те, що викликає запитання.</p></div></div><div class="about-description"><p>Це бібліотека коротких ілюстрованих історій — про природу, технології, людину й повсякденні речі. Знайомі речі тут часто відкриваються з несподіваного боку.</p><SocialLinks /></div></GlassPanel>
   <SupportPanel />
   <template id="home-story-pool">{pool.map(article=><div data-home-id={article.data.stableId}><ArticleCard article={article} /></div>)}</template>
 </BaseLayout>
