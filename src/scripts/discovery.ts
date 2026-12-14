@@ -1,6 +1,6 @@
 import { chooseRandom, validIds, rememberRead, shuffleForVisit } from '../lib/discovery';
 import { track, type EventName } from '../lib/events';
-type Entry = { id: string; title: string; description: string; url: string; category: string; tags: string[]; rank: number; date: number; text: string };
+type Entry = { id: string; title: string; url: string; category: string; rank: number; date: number; text?: string };
 const index: Entry[] = JSON.parse(document.querySelector('#article-index')?.textContent ?? '[]');
 const available = new Map(index.map(a => [a.id, a]));
 const prefix = document.documentElement.dataset.demo === 'true' ? 'sz-demo-' : 'sz-';
@@ -11,11 +11,37 @@ function visitOrder(ids: string[], key: string) {
   try { if(order[0]) sessionStorage.setItem(prefix + 'order-' + key,order[0]); } catch {}
   return order;
 }
-const homePool = document.querySelector<HTMLTemplateElement>('#home-story-pool');
-if (homePool) {
-  const templates = new Map([...homePool.content.querySelectorAll<HTMLElement>('[data-home-id]')].map(node=>[node.dataset.homeId!,node]));
-  const order=visitOrder([...templates.keys()],'home');
-  const clone = (id: string) => templates.get(id)!.querySelector<HTMLElement>('.article-card')!.cloneNode(true) as HTMLElement;
+const homeCardTemplate = document.querySelector<HTMLTemplateElement>('#home-story-card');
+const homePool = document.querySelector('#home-story-pool');
+if (homePool && homeCardTemplate) {
+  type HomeCard = {id: string; image: string; srcset?: string; alt: string; width: number; height: number; topic: string; minutes: number; status: string};
+  const cards = new Map((JSON.parse(homePool.textContent ?? '[]') as HomeCard[]).map(card => [card.id, card]));
+  const order = visitOrder([...cards.keys()],'home');
+  const clone = (id: string) => {
+    const data = cards.get(id)!;
+    const entry = available.get(id)!;
+    const card = homeCardTemplate.content.firstElementChild!.cloneNode(true) as HTMLElement;
+    const hitbox = card.querySelector<HTMLAnchorElement>('.card-hitbox')!;
+    hitbox.href = entry.url;
+    hitbox.setAttribute('aria-label', `Читати: ${entry.title}`);
+    const link = card.querySelector<HTMLAnchorElement>('.card-link')!;
+    link.href = entry.url;
+    link.textContent = entry.title;
+    const image = card.querySelector('img')!;
+    image.alt = data.alt;
+    image.width = data.width;
+    image.height = data.height;
+    image.srcset = data.srcset ?? '';
+    image.src = data.image;
+    card.querySelector<HTMLElement>('[data-rating-badge]')!.dataset.ratingBadge = id;
+    card.querySelector<HTMLButtonElement>('[data-save-id]')!.dataset.saveId = id;
+    card.querySelector('.category-label')!.textContent = data.topic;
+    card.querySelector('[data-card-minutes]')!.textContent = data.minutes + ' хв';
+    const marker = card.querySelector<HTMLElement>('.demo-label')!;
+    marker.hidden = data.status === 'published';
+    marker.textContent = data.status === 'demo' ? 'ДЕМО' : 'ЧЕРНЕТКА';
+    return card;
+  };
   document.querySelectorAll<HTMLElement>('[data-home-grid]').forEach(grid=>{
     const offset=Number(grid.dataset.homeGrid)*3;
     grid.replaceChildren(...order.slice(offset,offset+3).map(clone));
@@ -89,7 +115,7 @@ async function search(query: string): Promise<SearchHit[]> {
   if (!index.length) return [];
   if (document.documentElement.dataset.search === 'local') {
     const words = query.toLocaleLowerCase('uk').split(/\s+/).filter(Boolean);
-    return index.filter(a => words.every(word => `${a.title} ${a.text}`.toLocaleLowerCase('uk').includes(word))).map(a => ({ url: a.url, meta: { title: a.title }, excerpt: a.text.slice(0, 180) }));
+    return index.filter(a => words.every(word => `${a.title} ${a.text ?? ''}`.toLocaleLowerCase('uk').includes(word))).map(a => ({ url: a.url, meta: { title: a.title }, excerpt: (a.text ?? '').slice(0, 180) }));
   }
   const url = '/pagefind/pagefind.js';
   pagefindPromise ??= import(/* @vite-ignore */ url);
@@ -147,20 +173,20 @@ document.querySelectorAll<HTMLElement>('[data-article-list]').forEach(list => {
     filtered.forEach((card, i) => { card.hidden = i >= limit; grid.append(card); });
     list.querySelector<HTMLElement>('[data-empty-list]')!.hidden = filtered.length > 0;
     const count = list.querySelector('.list-count');
-    if (count) count.textContent = `Показано ${Math.min(limit, filtered.length)} із ${filtered.length} історій`;
+    if (count) count.textContent = filtered.length === 1 ? 'Показано 1 історію' : `Показано ${Math.min(limit, filtered.length)} із ${filtered.length} історій`;
     more.hidden = limit >= filtered.length;
     if (form) {
       const params = new URLSearchParams();
       if (q) params.set('q', q);
       if (category?.value) params.set('category', category.value);
-      if (sort && ['new','rank'].includes(sort.value)) params.set('sort',sort.value);
+      if (sort && ['random','rank'].includes(sort.value)) params.set('sort',sort.value);
       history.replaceState(null, '', `${location.pathname}${params.size ? '?' + params : ''}`);
     }
   }
   const params = new URLSearchParams(location.search);
   if (query) query.value = params.get('q') ?? '';
   if (category) category.value = params.get('category') ?? '';
-  if (sort) sort.value = ['new','rank'].includes(params.get('sort') ?? '') ? params.get('sort')! : 'random';
+  if (sort) sort.value = ['random','rank'].includes(params.get('sort') ?? '') ? params.get('sort')! : 'new';
   form?.addEventListener('submit', event => { event.preventDefault(); clearTimeout(timer); limit = 6; void update(); });
   form?.addEventListener('input', () => { clearTimeout(timer); timer = setTimeout(() => { limit = 6; void update(); }, 240); });
   form?.addEventListener('change', () => { clearTimeout(timer); limit = 6; void update(); });
@@ -252,8 +278,8 @@ if (cover) {
     img.alt=slide.alt;
     img.srcset=slide.srcset??'';
     img.src=slide.image;
-    cover.querySelectorAll<HTMLAnchorElement>('h1 a,.cover-actions a').forEach(a=>a.href=slide.url);
-    cover.querySelector('h1 a')!.textContent=slide.title;
+    cover.querySelectorAll<HTMLAnchorElement>('.cover-story-title a,.cover-actions a').forEach(a=>a.href=slide.url);
+    cover.querySelector('.cover-story-title a')!.textContent=slide.title;
     cover.querySelector<HTMLAnchorElement>('.cover-meta a')!.href=`/topics/${slide.category}/`;
     cover.querySelectorAll<HTMLElement>('[data-cover-icon]').forEach(node=>node.hidden=node.dataset.coverIcon!==slide.category);
     cover.querySelector('[data-cover-topic]')!.textContent=slide.topic;

@@ -22,7 +22,11 @@ const others = all.filter(item => item.data.stableId !== data.stableId);
 const similarity = (item: typeof article) => Number(item.data.category === data.category) * 3 + item.data.tags.filter(tag => data.tags.includes(tag)).length;
 const related = [...others].sort((a,b) => similarity(b) - similarity(a) || b.data.editorRank - a.data.editorRank).slice(0,3);
 const next = all[(all.findIndex(item => item.data.stableId === data.stableId) + 1) % all.length];
-const imageCredits = [...new Set(data.assetCredits.filter(asset => asset.rightsApproved && !asset.generated && !/-(640|960)\.webp$/.test(asset.file)).map(asset => asset.credit))];
+const imageCredits = [...new Set(data.assetCredits
+  .filter(asset => asset.rightsApproved && !asset.generated && !/-(640|960)\.webp$/.test(asset.file))
+  .map(asset => asset.credit
+    .replace(/^Власна навчальна схема до пояснення статті; не фотографія, не вимірювання\.$/, 'Власна ілюстрація до пояснення.')
+    .replace(/^Програмна функціональна схема за затвердженим завданням; не анатомічна реконструкція\.$/, 'Спрощена схема кровообігу восьминога.')))];
 ---
 <BaseLayout title={data.title} description={data.description} seoTitle={data.seoTitle} article={data}>
   <progress id="reading-progress" value="0" max="100" aria-label="Прогрес читання"></progress>
@@ -32,9 +36,8 @@ const imageCredits = [...new Set(data.assetCredits.filter(asset => asset.rightsA
         sizes="(max-width: 767px) 100vw, 76vw" alt={data.coverAlt}
         width={data.coverWidth ?? 1000} height={data.coverHeight ?? 700} fetchpriority="high"
         aria-describedby={coverCaption ? 'reader-cover-caption' : undefined} />
-      <a class="back-link reader-back" href="/articles/"><SiteIcon name="chevronLeft" size={18} />До всіх історій</a>
       <div class="reader-heading">
-        <div class="reader-meta">
+        <div class="reader-meta" data-pagefind-ignore>
           <a href={`/topics/${data.category}/`}><SiteIcon name={topicIconNames[data.category]} size={17}/>{topicFor(data.category).short}</a>
           <span><SiteIcon name="clock" size={15}/>{readingMinutes(article)} хв{data.status === 'demo' ? ' макета' : ''}</span>
           {data.publishedAt ? <time datetime={data.publishedAt.toISOString()}>{data.publishedAt.toLocaleDateString('uk-UA')}</time> : data.status !== 'published' && <span>{data.status === 'draft' ? 'Чернетка · локальний перегляд' : 'Демо · не опубліковано'}</span>}
@@ -49,7 +52,7 @@ const imageCredits = [...new Set(data.assetCredits.filter(asset => asset.rightsA
           <LanternGuide context="article" />
         </div>
       </div>
-      {coverCaption && <p id="reader-cover-caption">{coverCaption}</p>}
+      {coverCaption && <p id="reader-cover-caption" data-pagefind-ignore>{coverCaption}</p>}
     </header>
     <div class="reader-content" data-reading-id={data.stableId}><div class="prose"><Content /></div><section class="reader-source"><h2>Джерела</h2>{data.sourceReferences.length ? <ul>{data.sourceReferences.map(source => <li><a href={source.url} target="_blank" rel="noopener noreferrer">{source.title}</a></li>)}</ul> : <p class="muted">Це демонстраційний макет, а не перевірена публікація. Джерела ще не додано. Фактчекінг очікується.</p>}{data.videoLinks.map(url => <p><a href={url} target="_blank" rel="noopener noreferrer">Оригінальне відео</a></p>)}</section>{imageCredits.length > 0 && <section class="reader-source"><h2>Ілюстрації</h2><ul>{imageCredits.map(credit => <li>{credit}</li>)}</ul></section>}</div>
     <ArticleRating articleId={data.stableId} />

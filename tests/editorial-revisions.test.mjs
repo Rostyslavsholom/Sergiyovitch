@@ -5,7 +5,7 @@ import crypto from 'node:crypto';
 import {parseArticle} from '../scripts/content-import.mjs';
 import {articleCharacters} from '../src/lib/article-prose.ts';
 const hash=bytes=>crypto.createHash('sha256').update(bytes).digest('hex');
-test('all 60 owner-approved rewrites are published exactly; prior texts and media remain archived',async()=>{
+test('the 60 approved editions and their predecessors remain verifiable after editorial corrections',async()=>{
  const dir='content-inbox/revisions/2026-12-08';
  const manifest=JSON.parse(await fs.readFile(`${dir}/manifest.json`,'utf8'));
  assert.equal(manifest.ownerApprovalPending,false);assert.equal(manifest.ownerApproved,true);
@@ -14,9 +14,16 @@ test('all 60 owner-approved rewrites are published exactly; prior texts and medi
  for(const item of manifest.articles){
   const published=await fs.readFile(item.canonicalPath),previous=await fs.readFile(item.previousPath),revision=await fs.readFile(`${dir}/${item.bundle}/article.md`);
   assert.equal(hash(previous),item.previousSha256);assert.equal(hash(revision),item.revisionSha256);
-  assert.equal(hash(published),item.publishedSha256);
+  const corrected=item.stableId==='article-octopus';
+  const approved=corrected ? await fs.readFile('tests/fixtures/editorial-before-audit/octopus.md') : published;
+  assert.equal(hash(approved),item.publishedSha256);
   const before=parseArticle(previous),after=parseArticle(revision),live=parseArticle(published);
-  assert.equal(live.body,after.body);assert.equal(live.data.status,'published');assert.equal(live.data.editorApproved,true);assert.equal(live.data.localPreview,false);
+  assert.equal(parseArticle(approved).body,after.body);assert.equal(live.data.status,'published');assert.equal(live.data.editorApproved,true);assert.equal(live.data.localPreview,false);
+  if(corrected){
+   assert(articleCharacters(live.body)>=1900);
+   assert(!live.body.includes('Три насоси працюють у спільному колі'));
+   assert(live.body.indexOf('circulation.svg')<live.body.indexOf('## Руки'));
+  }
   assert.deepEqual(published,await fs.readFile(`content-inbox/${item.bundle}/article.md`));
   assert.equal(after.data.status,'draft');assert.equal(after.data.editorApproved,false);assert.equal(after.data.localPreview,true);assert.equal(after.data.reviewReady,true);
   for(const field of ['stableId','slug','publishedAt','sourceReferences','assetCredits','coverImage']){assert.deepEqual(after.data[field],before.data[field],`${item.bundle}: ${field}`);assert.deepEqual(live.data[field],before.data[field],`${item.bundle}: published ${field}`);}

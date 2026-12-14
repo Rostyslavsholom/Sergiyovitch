@@ -16,7 +16,7 @@ export function seoForPage({pathname, title, description, seoTitle, article, con
   const fullTitle = shortTitle.includes(siteName) || shortTitle.length + siteName.length + 3 > 65 ? shortTitle : `${shortTitle} — ${siteName}`;
   const summary = meta?.[1] ?? description ?? 'Ілюстровані історії про світ навколо нас: природні явища, технології, людське сприйняття та несподівані пояснення звичних речей.';
   const canonical = path === '/404/' ? null : new URL(path, config.origin).href;
-  const image = new URL(article?.coverImage ?? '/atlas/observatory.webp', config.origin).href;
+  const image = new URL(article?.coverImage ?? '/atlas/social-cover.jpg', config.origin).href;
   const indexable = config.indexing && !preview && !utilityPaths.has(path);
   const graph = [];
   if (canonical) {
@@ -36,7 +36,7 @@ export function seoForPage({pathname, title, description, seoTitle, article, con
     crumbs.push({name:article?.title??title,path});
     graph.push({'@type':'BreadcrumbList',itemListElement:crumbs.map((crumb,i)=>({'@type':'ListItem',position:i+1,name:crumb.name,item:new URL(crumb.path,config.origin).href}))});
   }
-  return {title:fullTitle,description:summary,canonical,image,imageAlt:article?.coverAlt??`Ліхтарик в обсерваторії «${siteName}»`,imageWidth:article?.coverWidth??1152,imageHeight:article?.coverHeight??768,type:article?'article':'website',robots:preview?'noindex, nofollow':indexable?'index, follow, max-image-preview:large':'noindex, follow',indexable,structuredData:{'@context':'https://schema.org','@graph':graph}};
+  return {title:fullTitle,description:summary,canonical,image,imageAlt:article?.coverAlt??`Ліхтарик в обсерваторії «${siteName}»`,imageWidth:article ? article.coverWidth : 1200,imageHeight:article ? article.coverHeight : 630,type:article?'article':'website',robots:preview?'noindex, nofollow':indexable?'index, follow, max-image-preview:large':'noindex, follow',indexable,structuredData:{'@context':'https://schema.org','@graph':graph}};
 }
 export const jsonLd = value => JSON.stringify(value).replace(/</g, '\\u003c');
 export const escapeXml = value => String(value).replace(/[&<>"']/g, char => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&apos;'}[char]));

@@ -26,7 +26,7 @@ const seo = seoForPage({pathname,title,description,seoTitle,article,config,previ
 const hasLanternTour=pathname==='/'||(pathname.startsWith('/articles/')&&pathname!=='/articles/');
 const navigationIcons:Record<string,string>={'/':'home','/articles/':'library','/topics/':'topics','/collections/':'layers','/saved/':'bookmark','/about/':'info'};
 const isActive = (href: string) => href === '/' ? pathname === '/' : pathname.startsWith(href);
-const articleIndex = (await getArticles()).map(({data, body}) => ({id: data.stableId, title: data.title, description: data.description, url: `/articles/${data.slug}/`, category: data.category, tags: data.tags, rank: data.editorRank, date: data.publishedAt?.getTime() ?? 0, text: import.meta.env.DEV ? body ?? '' : ''}));
+const articleIndex = (await getArticles()).map(({data, body}) => ({id: data.stableId, title: data.title, url: `/articles/${data.slug}/`, category: data.category, rank: data.editorRank, date: data.publishedAt?.getTime() ?? 0, text: import.meta.env.DEV ? body ?? '' : undefined}));
 ---
 <!doctype html>
 <html lang="uk" data-ui="astra" data-theme="dark" data-demo={String(demoMode)} data-search={import.meta.env.DEV ? 'local' : 'pagefind'}>
@@ -51,6 +51,8 @@ const articleIndex = (await getArticles()).map(({data, body}) => ({id: data.stab
     {seo.canonical && <script type="application/ld+json" is:inline set:html={jsonLd(seo.structuredData)} />}
     <meta name="theme-color" content="#08131c" />
     <link rel="icon" type="image/png" href="/brand/favicon.png" />
+    <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
+    {!demoMode && <link rel="alternate" type="application/rss+xml" title={siteName} href="/rss.xml" />}
     <script is:inline>(() => { let stored; try { stored=localStorage.getItem('sz-theme'); } catch {} try{document.documentElement.dataset.lanternHints=localStorage.getItem((document.documentElement.dataset.demo==='true'?'sz-demo-':'sz-')+'lantern-hints-v1')==='off'?'off':'on';}catch{} document.documentElement.dataset.theme=stored==='light'||stored==='dark'?stored:matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light'; })();</script>
   </head>
   <body class:list={{front:pathname==='/', journal:!!article}}>
@@ -71,7 +73,7 @@ const articleIndex = (await getArticles()).map(({data, body}) => ({id: data.stab
         </div>
         <nav id="mobile-menu" class="mobile-menu glass-panel" aria-label="Мобільне меню" hidden>
           {mainNavigation.map(item => { return <a class="nav-chip" href={item.href} aria-current={isActive(item.href) ? 'page' : undefined}><SiteIcon name={navigationIcons[item.href]??'info'} size={18} /><span>{item.title}</span></a>; })}
-          <a href="/support/" aria-current={isActive('/support/') ? 'page' : undefined}>Підтримати</a>
+          <a class="nav-chip" href="/support/" aria-current={isActive('/support/') ? 'page' : undefined}><SiteIcon name="heart" size={18} />Підтримати</a>
         </nav>
       </header>
       <main id="main" tabindex="-1"><slot /></main>
