@@ -9,10 +9,14 @@ import ArticleRating from '../../components/ArticleRating.astro';
 import { getArticles, readingMinutes } from '../../lib/articles';
 import { coverSrcset } from '../../lib/article-media';
 import { topicFor } from '../../data/topics';
+import { topicIconNames } from '../../lib/topic-icons';
 export async function getStaticPaths() { return (await getArticles()).map(article => ({ params: { slug: article.data.slug }, props: { article } })); }
 const { article } = Astro.props;
 const { Content } = await render(article);
 const data = article.data;
+const coverCaption = data.coverCaption || (data.status === 'demo'
+  ? 'Тимчасова графічна заглушка. Фінальну фотографію додамо після погодження.'
+  : undefined);
 const all = await getArticles();
 const others = all.filter(item => item.data.stableId !== data.stableId);
 const similarity = (item: typeof article) => Number(item.data.category === data.category) * 3 + item.data.tags.filter(tag => data.tags.includes(tag)).length;
@@ -23,11 +27,15 @@ const imageCredits = [...new Set(data.assetCredits.filter(asset => asset.rightsA
 <BaseLayout title={data.title} description={data.description} seoTitle={data.seoTitle} article={data}>
   <progress id="reading-progress" value="0" max="100" aria-label="Прогрес читання"></progress>
   <article class="reader" data-pagefind-body>
-    <a class="back-link" href="/articles/"><SiteIcon name="chevronLeft" size={18} />До всіх історій</a>
-    <div class="reader-hero">
-      <header class="reader-heading">
+    <header class="reader-hero">
+      <img class="reader-photo" src={data.coverImage} srcset={coverSrcset(data)}
+        sizes="(max-width: 767px) 100vw, 76vw" alt={data.coverAlt}
+        width={data.coverWidth ?? 1000} height={data.coverHeight ?? 700} fetchpriority="high"
+        aria-describedby={coverCaption ? 'reader-cover-caption' : undefined} />
+      <a class="back-link reader-back" href="/articles/"><SiteIcon name="chevronLeft" size={18} />До всіх історій</a>
+      <div class="reader-heading">
         <div class="reader-meta">
-          <a href={`/topics/${data.category}/`}>{topicFor(data.category).short}</a>
+          <a href={`/topics/${data.category}/`}><SiteIcon name={topicIconNames[data.category]} size={17}/>{topicFor(data.category).short}</a>
           <span><SiteIcon name="clock" size={15}/>{readingMinutes(article)} хв{data.status === 'demo' ? ' макета' : ''}</span>
           {data.publishedAt ? <time datetime={data.publishedAt.toISOString()}>{data.publishedAt.toLocaleDateString('uk-UA')}</time> : data.status !== 'published' && <span>{data.status === 'draft' ? 'Чернетка · локальний перегляд' : 'Демо · не опубліковано'}</span>}
         </div>
@@ -38,9 +46,9 @@ const imageCredits = [...new Set(data.assetCredits.filter(asset => asset.rightsA
           <button class="glass-icon-button" data-font-size aria-label="Змінити розмір тексту" title="Змінити розмір тексту"><SiteIcon name="type"/></button>
           <LanternGuide context="article" />
         </div>
-      </header>
-    <figure class="reader-cover"><img src={data.coverImage} srcset={coverSrcset(data)} sizes="(max-width: 767px) 100vw, 48vw" alt={data.coverAlt} width={data.coverWidth ?? 1000} height={data.coverHeight ?? 700} fetchpriority="high" />{data.coverCaption ? <figcaption>{data.coverCaption}</figcaption> : data.status === 'demo' && <figcaption>Тимчасова графічна заглушка. Фінальну фотографію додамо після погодження.</figcaption>}</figure>
-    </div>
+      </div>
+      {coverCaption && <p id="reader-cover-caption">{coverCaption}</p>}
+    </header>
     <div class="reader-content" data-reading-id={data.stableId}><div class="prose"><Content /></div><section class="reader-source"><h2>Джерела</h2>{data.sourceReferences.length ? <ul>{data.sourceReferences.map(source => <li><a href={source.url} target="_blank" rel="noopener noreferrer">{source.title}</a></li>)}</ul> : <p class="muted">Це демонстраційний макет, а не перевірена публікація. Джерела ще не додано. Фактчекінг очікується.</p>}{data.videoLinks.map(url => <p><a href={url} target="_blank" rel="noopener noreferrer">Оригінальне відео</a></p>)}</section>{imageCredits.length > 0 && <section class="reader-source"><h2>Ілюстрації</h2><ul>{imageCredits.map(credit => <li>{credit}</li>)}</ul></section>}</div>
     <ArticleRating articleId={data.stableId} />
     <div class="reader-support" data-pagefind-ignore><SupportPanel /></div>
