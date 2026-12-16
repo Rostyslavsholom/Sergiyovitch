@@ -2,28 +2,24 @@
 stableId: article-eye-blind-spot
 slug: eye-blind-spot
 title: "Куди зникає крапка: сліпа пляма, якої ми не помічаємо"
-description: У сітківці є ділянка без світлових рецепторів. Чому ми бачимо цілу
-  картину і як помітити цю прогалину на аркуші?
+description: У сітківці є ділянка без світлових рецепторів. Чому ми бачимо цілу картину і як помітити цю прогалину на аркуші?
 category: human
 tags:
   - зір
   - мозок
   - сприйняття
 coverImage: /media/articles/article-eye-blind-spot/cover.webp
-coverAlt: "Людське око зблизька: зелено-коричнева райдужка навколо зіниці; сліпа
-  пляма розташована всередині ока."
+coverAlt: "Людське око зблизька: зелено-коричнева райдужка навколо зіниці; сліпа пляма розташована всередині ока."
 coverWidth: 1600
 coverHeight: 900
-coverCaption: "Фото: Stefan Schroeder / Wikimedia Commons, CC BY-SA 3.0.
-  Кадрування до 16:9, масштабування, WebP; без домальовування."
-status: draft
-localPreview: true
-reviewReady: true
+coverCaption: "Фото: Stefan Schroeder / Wikimedia Commons, CC BY-SA 3.0. Кадрування до 16:9, масштабування, WebP; без домальовування."
+status: published
+localPreview: false
+reviewReady: false
 factCheckStatus: verified
-editorApproved: false
+editorApproved: true
 sourceReferences:
-  - title: "Ling, Silson, McIntosh: Did you see it? A Python tool for psychophysical
-      assessment of the human blind spot, PLOS ONE (2021)"
+  - title: "Ling, Silson, McIntosh: Did you see it? A Python tool for psychophysical assessment of the human blind spot, PLOS ONE (2021)"
     url: https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0254195
   - title: "Exploratorium: Blind Spot, демонстрація й пояснення"
     url: https://www.exploratorium.edu/snacks/blind-spot
@@ -38,40 +34,34 @@ featured: false
 editorRank: 124.35
 assetCredits:
   - file: cover.webp
-    credit: Stefan Schroeder; CC BY-SA 3.0; Кадрування до 16:9, масштабування, WebP;
-      без домальовування.
+    credit: Stefan Schroeder; CC BY-SA 3.0; Кадрування до 16:9, масштабування, WebP; без домальовування.
     rightsApproved: true
     generated: false
   - file: cover-960.webp
-    credit: Stefan Schroeder; CC BY-SA 3.0; Кадрування до 16:9, масштабування, WebP;
-      без домальовування.
+    credit: Stefan Schroeder; CC BY-SA 3.0; Кадрування до 16:9, масштабування, WebP; без домальовування.
     rightsApproved: true
     generated: false
   - file: cover-640.webp
-    credit: Stefan Schroeder; CC BY-SA 3.0; Кадрування до 16:9, масштабування, WebP;
-      без домальовування.
+    credit: Stefan Schroeder; CC BY-SA 3.0; Кадрування до 16:9, масштабування, WebP; без домальовування.
     rightsApproved: true
     generated: false
   - file: source-photo.webp
-    credit: National Eye Institute, National Institutes of Health; Public domain;
-      Масштабування й WebP; без домальовування.
+    credit: National Eye Institute, National Institutes of Health; Public domain; Масштабування й WebP; без домальовування.
     rightsApproved: true
     generated: false
   - file: retina-exit.svg
-    credit: Сергійович знає; Project-owned original explanatory diagram; Власна
-      програмна навчальна схема; умовні розміри, не вимірювання.
+    credit: Сергійович знає; Project-owned original explanatory diagram; Власна програмна навчальна схема; умовні розміри, не вимірювання.
     rightsApproved: true
     generated: false
   - file: dot-and-cross.svg
-    credit: Сергійович знає; Project-owned original explanatory diagram; Власна
-      програмна навчальна схема; умовні розміри, не вимірювання.
+    credit: Сергійович знає; Project-owned original explanatory diagram; Власна програмна навчальна схема; умовні розміри, не вимірювання.
     rightsApproved: true
     generated: false
   - file: line-completion.svg
-    credit: Сергійович знає; Project-owned original explanatory diagram; Власна
-      програмна навчальна схема; умовні розміри, не вимірювання.
+    credit: Сергійович знає; Project-owned original explanatory diagram; Власна програмна навчальна схема; умовні розміри, не вимірювання.
     rightsApproved: true
     generated: false
+publishedAt: 2026-12-16
 ---
 
 Намалюй хрестик ліворуч на аркуші, а чорну крапку — за кілька сантиметрів праворуч. Закрий ліве око, правим дивися на хрестик і повільно рухай аркуш до себе. В одному положенні крапка зникне. Варто наблизити папір ще трохи, й вона повернеться. Під час цього досліду ти весь час бачиш хрестик. Змінюється лише те, куди на сітківці потрапляє зображення крапки.

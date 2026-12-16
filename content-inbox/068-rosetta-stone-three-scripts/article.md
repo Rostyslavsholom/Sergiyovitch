@@ -2,8 +2,7 @@
 stableId: article-rosetta-stone-three-scripts
 slug: rosetta-stone-three-scripts
 title: "Дві мови, три письма: як читали Розетський камінь"
-description: Повторений указ дав дослідникам опору для розшифрування ієрогліфів.
-  Але камінь не був готовим словником.
+description: Повторений указ дав дослідникам опору для розшифрування ієрогліфів. Але камінь не був готовим словником.
 category: history
 tags:
   - Єгипет
@@ -13,16 +12,14 @@ coverImage: /media/articles/article-rosetta-stone-three-scripts/cover.webp
 coverAlt: Розетський камінь із трьома ділянками напису; верхня частина стели втрачена.
 coverWidth: 1600
 coverHeight: 900
-coverCaption: "Фото: Hans Hillewaert / Wikimedia Commons, CC BY-SA 4.0. Вписано
-  без обрізання у тло 16:9; масштабування, WebP."
-status: draft
-localPreview: true
-reviewReady: true
+coverCaption: "Фото: Hans Hillewaert / Wikimedia Commons, CC BY-SA 4.0. Вписано без обрізання у тло 16:9; масштабування, WebP."
+status: published
+localPreview: false
+reviewReady: false
 factCheckStatus: verified
-editorApproved: false
+editorApproved: true
 sourceReferences:
-  - title: "British Museum: Everything you ever wanted to know about the Rosetta
-      Stone"
+  - title: "British Museum: Everything you ever wanted to know about the Rosetta Stone"
     url: https://www.britishmuseum.org/blog/everything-you-ever-wanted-know-about-rosetta-stone
   - title: "British Museum, EA24: Rosetta Stone, каталог предмета"
     url: https://www.britishmuseum.org/collection/object/Y_EA24
@@ -35,40 +32,34 @@ featured: false
 editorRank: 124.32
 assetCredits:
   - file: cover.webp
-    credit: Hans Hillewaert; CC BY-SA 4.0; Вписано без обрізання у тло 16:9;
-      масштабування, WebP.
+    credit: Hans Hillewaert; CC BY-SA 4.0; Вписано без обрізання у тло 16:9; масштабування, WebP.
     rightsApproved: true
     generated: false
   - file: cover-960.webp
-    credit: Hans Hillewaert; CC BY-SA 4.0; Вписано без обрізання у тло 16:9;
-      масштабування, WebP.
+    credit: Hans Hillewaert; CC BY-SA 4.0; Вписано без обрізання у тло 16:9; масштабування, WebP.
     rightsApproved: true
     generated: false
   - file: cover-640.webp
-    credit: Hans Hillewaert; CC BY-SA 4.0; Вписано без обрізання у тло 16:9;
-      масштабування, WebP.
+    credit: Hans Hillewaert; CC BY-SA 4.0; Вписано без обрізання у тло 16:9; масштабування, WebP.
     rightsApproved: true
     generated: false
   - file: source-photo.webp
-    credit: Hans Hillewaert; CC BY-SA 4.0; Кадровано нижню частину з грецьким
-      написом; масштабування й WebP; без домальовування.
+    credit: Hans Hillewaert; CC BY-SA 4.0; Кадровано нижню частину з грецьким написом; масштабування й WebP; без домальовування.
     rightsApproved: true
     generated: false
   - file: two-languages.svg
-    credit: Сергійович знає; Project-owned original explanatory diagram; Власна
-      програмна навчальна схема; умовні розміри, не вимірювання.
+    credit: Сергійович знає; Project-owned original explanatory diagram; Власна програмна навчальна схема; умовні розміри, не вимірювання.
     rightsApproved: true
     generated: false
   - file: comparison-key.svg
-    credit: Сергійович знає; Project-owned original explanatory diagram; Власна
-      програмна навчальна схема; умовні розміри, не вимірювання.
+    credit: Сергійович знає; Project-owned original explanatory diagram; Власна програмна навчальна схема; умовні розміри, не вимірювання.
     rightsApproved: true
     generated: false
   - file: decipherment-years.svg
-    credit: Сергійович знає; Project-owned original explanatory diagram; Власна
-      програмна навчальна схема; умовні розміри, не вимірювання.
+    credit: Сергійович знає; Project-owned original explanatory diagram; Власна програмна навчальна схема; умовні розміри, не вимірювання.
     rightsApproved: true
     generated: false
+publishedAt: 2026-12-16
 ---
 
 Якби тобі дали копію Розетського каменя, найзручніше було б почати знизу. Там написано давньогрецькою, яку європейські вчені на початку XIX століття вже могли читати. У тексті йдеться про царя Птолемея V. Це ім’я стало одним із пошукових орієнтирів. У верхній частині стели можна було шукати групу знаків, яка теж називає царя, а потім перевіряти здогад на інших написах.

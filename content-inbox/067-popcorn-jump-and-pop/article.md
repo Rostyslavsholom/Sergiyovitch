@@ -2,28 +2,24 @@
 stableId: article-popcorn-jump-and-pop
 slug: popcorn-jump-and-pop
 title: Що підкидає попкорн і звідки береться його «поп»
-description: У нагрітому зерні накопичується тиск. Швидкісна зйомка допомогла
-  розділити розрив оболонки, стрибок і звук.
+description: У нагрітому зерні накопичується тиск. Швидкісна зйомка допомогла розділити розрив оболонки, стрибок і звук.
 category: everyday
 tags:
   - їжа
   - фізика
   - дослідження
 coverImage: /media/articles/article-popcorn-jump-and-pop/cover.webp
-coverAlt: Розкритий білий попкорн серед нерозкритих зерен на світлій тарілці;
-  ілюстративне фото, не кадр із досліду.
+coverAlt: Розкритий білий попкорн серед нерозкритих зерен на світлій тарілці; ілюстративне фото, не кадр із досліду.
 coverWidth: 1600
 coverHeight: 900
-coverCaption: "Фото: Deavmi / Wikimedia Commons, CC BY-SA 3.0. Кадрування до
-  16:9, масштабування, WebP; без домальовування."
-status: draft
-localPreview: true
-reviewReady: true
+coverCaption: "Фото: Deavmi / Wikimedia Commons, CC BY-SA 3.0. Кадрування до 16:9, масштабування, WebP; без домальовування."
+status: published
+localPreview: false
+reviewReady: false
 factCheckStatus: verified
-editorApproved: false
+editorApproved: true
 sourceReferences:
-  - title: "Emmanuel Virot, Alexandre Ponomarenko: Popcorn: critical temperature,
-      jump and sound, Journal of the Royal Society Interface (2015)"
+  - title: "Emmanuel Virot, Alexandre Ponomarenko: Popcorn: critical temperature, jump and sound, Journal of the Royal Society Interface (2015)"
     url: https://pmc.ncbi.nlm.nih.gov/articles/PMC4345489/
   - title: "Deavmi: фото обкладинки, CC BY-SA 3.0"
     url: https://commons.wikimedia.org/wiki/File:Popcorn_6.jpg
@@ -34,18 +30,15 @@ featured: false
 editorRank: 124.33
 assetCredits:
   - file: cover.webp
-    credit: Deavmi; CC BY-SA 3.0; Кадрування до 16:9, масштабування, WebP; без
-      домальовування.
+    credit: Deavmi; CC BY-SA 3.0; Кадрування до 16:9, масштабування, WebP; без домальовування.
     rightsApproved: true
     generated: false
   - file: cover-960.webp
-    credit: Deavmi; CC BY-SA 3.0; Кадрування до 16:9, масштабування, WebP; без
-      домальовування.
+    credit: Deavmi; CC BY-SA 3.0; Кадрування до 16:9, масштабування, WebP; без домальовування.
     rightsApproved: true
     generated: false
   - file: cover-640.webp
-    credit: Deavmi; CC BY-SA 3.0; Кадрування до 16:9, масштабування, WebP; без
-      домальовування.
+    credit: Deavmi; CC BY-SA 3.0; Кадрування до 16:9, масштабування, WebP; без домальовування.
     rightsApproved: true
     generated: false
   - file: source-photo.webp
@@ -53,20 +46,18 @@ assetCredits:
     rightsApproved: true
     generated: false
   - file: kernel-pressure.svg
-    credit: Сергійович знає; Project-owned original explanatory diagram; Власна
-      програмна навчальна схема; умовні розміри, не вимірювання.
+    credit: Сергійович знає; Project-owned original explanatory diagram; Власна програмна навчальна схема; умовні розміри, не вимірювання.
     rightsApproved: true
     generated: false
   - file: starch-leg.svg
-    credit: Сергійович знає; Project-owned original explanatory diagram; Власна
-      програмна навчальна схема; умовні розміри, не вимірювання.
+    credit: Сергійович знає; Project-owned original explanatory diagram; Власна програмна навчальна схема; умовні розміри, не вимірювання.
     rightsApproved: true
     generated: false
   - file: sound-sequence.svg
-    credit: Сергійович знає; Project-owned original explanatory diagram; Власна
-      програмна навчальна схема; умовні розміри, не вимірювання.
+    credit: Сергійович знає; Project-owned original explanatory diagram; Власна програмна навчальна схема; умовні розміри, не вимірювання.
     rightsApproved: true
     generated: false
+publishedAt: 2026-12-16
 ---
 
 Зерно на гарячій поверхні лускає і підстрибує. Важко навіть сказати, що сталося першим, якщо стежити за ним на кухні. Фізики Емманюель Віро й Александр Пономаренко поставили поруч зі зразком швидкісну камеру й мікрофон. На записі з’ясувалося, що тріщина, звук і стрибок розділені в часі. У зерна встигає вирости крохмальна «ніжка», якою воно відштовхується від поверхні.

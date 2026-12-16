@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-09T11:24:09.339Z",
+  "updatedAt": "2026-12-16T21:02:53.823Z",
   "publicationMode": "manual-owner-review",
   "items": [
     {
@@ -2899,8 +2899,8 @@
       "rightsPolicy": "verify article CC BY version and third-party figure credits",
       "firstSeenAt": "2026-12-09T11:05:28.270Z",
       "lastSeenAt": "2026-12-09T11:17:34.931Z",
-      "status": "drafted",
-      "editorNotes": "Чернетка з обкладинкою та 4 внутрішніми ілюстраціями. Чекає перегляду власника.",
+      "status": "published",
+      "editorNotes": "Погоджена історія увійшла до випуску від 2026-12-16.",
       "checks": {
         "rights": "verified-per-asset-in-images.json",
         "facts": "verified-in-fact-check.json",
@@ -2987,8 +2987,8 @@
       "rightsPolicy": "original-explainer-from-facts; images separately licensed",
       "firstSeenAt": "2026-12-09T11:17:34.931Z",
       "lastSeenAt": "2026-12-09T11:17:34.931Z",
-      "status": "drafted",
-      "editorNotes": "Чернетка з обкладинкою та 4 внутрішніми ілюстраціями. Чекає перегляду власника.",
+      "status": "published",
+      "editorNotes": "Погоджена історія увійшла до випуску від 2026-12-16.",
       "checks": {
         "rights": "verified-per-asset-in-images.json",
         "facts": "verified-in-fact-check.json",
@@ -3015,8 +3015,8 @@
       "rightsPolicy": "original-explainer-from-facts; images separately licensed",
       "firstSeenAt": "2026-12-09T11:17:34.931Z",
       "lastSeenAt": "2026-12-09T11:17:34.931Z",
-      "status": "drafted",
-      "editorNotes": "Чернетка з обкладинкою та 4 внутрішніми ілюстраціями. Чекає перегляду власника.",
+      "status": "published",
+      "editorNotes": "Погоджена історія увійшла до випуску від 2026-12-16.",
       "checks": {
         "rights": "verified-per-asset-in-images.json",
         "facts": "verified-in-fact-check.json",
@@ -3044,8 +3044,8 @@
       "rightsPolicy": "original-explainer-from-facts; images separately licensed",
       "firstSeenAt": "2026-12-09T11:17:34.931Z",
       "lastSeenAt": "2026-12-09T11:17:34.931Z",
-      "status": "drafted",
-      "editorNotes": "Чернетка з обкладинкою та 4 внутрішніми ілюстраціями. Чекає перегляду власника.",
+      "status": "published",
+      "editorNotes": "Погоджена історія увійшла до випуску від 2026-12-16.",
       "checks": {
         "rights": "verified-per-asset-in-images.json",
         "facts": "verified-in-fact-check.json",
@@ -3072,8 +3072,8 @@
       "rightsPolicy": "original-explainer-from-facts; images separately licensed",
       "firstSeenAt": "2026-12-09T11:17:34.931Z",
       "lastSeenAt": "2026-12-09T11:17:34.931Z",
-      "status": "drafted",
-      "editorNotes": "Чернетка з обкладинкою та 4 внутрішніми ілюстраціями. Чекає перегляду власника.",
+      "status": "published",
+      "editorNotes": "Погоджена історія увійшла до випуску від 2026-12-16.",
       "checks": {
         "rights": "verified-per-asset-in-images.json",
         "facts": "verified-in-fact-check.json",

@@ -298,5 +298,30 @@
     "bundle": "063-ice-sheet-clues",
     "stableId": "article-ice-sheet-clues",
     "slug": "ice-sheet-clues"
+  },
+  {
+    "bundle": "064-gecko-grip",
+    "stableId": "article-gecko-grip",
+    "slug": "gecko-grip"
+  },
+  {
+    "bundle": "065-eye-blind-spot",
+    "stableId": "article-eye-blind-spot",
+    "slug": "eye-blind-spot"
+  },
+  {
+    "bundle": "066-electronic-paper-memory",
+    "stableId": "article-electronic-paper-memory",
+    "slug": "electronic-paper-memory"
+  },
+  {
+    "bundle": "067-popcorn-jump-and-pop",
+    "stableId": "article-popcorn-jump-and-pop",
+    "slug": "popcorn-jump-and-pop"
+  },
+  {
+    "bundle": "068-rosetta-stone-three-scripts",
+    "stableId": "article-rosetta-stone-three-scripts",
+    "slug": "rosetta-stone-three-scripts"
   }
 ]

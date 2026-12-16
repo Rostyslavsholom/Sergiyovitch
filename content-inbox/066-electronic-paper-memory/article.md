@@ -2,25 +2,22 @@
 stableId: article-electronic-paper-memory
 slug: electronic-paper-memory
 title: Чому електронна книжка пам’ятає сторінку без живлення
-description: В електронному папері рухаються частинки пігменту. Поле змінює
-  зображення, а утримувати його допомагає бістабільність.
+description: В електронному папері рухаються частинки пігменту. Поле змінює зображення, а утримувати його допомагає бістабільність.
 category: technology
 tags:
   - екрани
   - фізика
   - електроніка
 coverImage: /media/articles/article-electronic-paper-memory/cover.webp
-coverAlt: Дисплей електронного паперу з розкладом автобусів на зупинці Church у
-  Петуорті, Англія; ілюстративне фото.
+coverAlt: Дисплей електронного паперу з розкладом автобусів на зупинці Church у Петуорті, Англія; ілюстративне фото.
 coverWidth: 1600
 coverHeight: 900
-coverCaption: "Фото: Andy Li / Wikimedia Commons, CC0. Кадрування до 16:9,
-  масштабування й WebP; без домальовування."
-localPreview: true
-reviewReady: true
-status: draft
+coverCaption: "Фото: Andy Li / Wikimedia Commons, CC0. Кадрування до 16:9, масштабування й WebP; без домальовування."
+localPreview: false
+reviewReady: false
+status: published
 factCheckStatus: verified
-editorApproved: false
+editorApproved: true
 sourceReferences:
   - title: "E Ink: How It Works, будова електрофоретичного дисплея"
     url: https://www.eink.com/tech/detail/How_it_works
@@ -51,20 +48,18 @@ assetCredits:
     rightsApproved: true
     generated: false
   - file: pigment-motion.svg
-    credit: Сергійович знає; Project-owned original explanatory diagram; Власна
-      програмна навчальна схема; умовні розміри, не вимірювання.
+    credit: Сергійович знає; Project-owned original explanatory diagram; Власна програмна навчальна схема; умовні розміри, не вимірювання.
     rightsApproved: true
     generated: false
   - file: hold-or-refresh.svg
-    credit: Сергійович знає; Project-owned original explanatory diagram; Власна
-      програмна навчальна схема; умовні розміри, не вимірювання.
+    credit: Сергійович знає; Project-owned original explanatory diagram; Власна програмна навчальна схема; умовні розміри, не вимірювання.
     rightsApproved: true
     generated: false
   - file: reflected-light.svg
-    credit: Сергійович знає; Project-owned original explanatory diagram; Власна
-      програмна навчальна схема; умовні розміри, не вимірювання.
+    credit: Сергійович знає; Project-owned original explanatory diagram; Власна програмна навчальна схема; умовні розміри, не вимірювання.
     rightsApproved: true
     generated: false
+publishedAt: 2026-12-16
 ---
 
 Електронна книжка розрядилася, а обкладинка на екрані залишилася. Ти натискаєш кнопку живлення й чекаєш, але напис не змінюється. За виглядом сторінки й справді не завжди можна визначити, чи працює пристрій. В електронному папері зображення створюють частинки пігменту. Після вимкнення вони можуть залишатися там, куди їх востаннє пересунула електроніка.

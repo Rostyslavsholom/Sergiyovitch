@@ -2,32 +2,26 @@
 stableId: article-gecko-grip
 slug: gecko-grip
 title: Як гекон тримається на склі й чому вода змінює правила
-description: Під лапкою гекона працюють безліч дрібних контактів. Досліди з
-  рельєфними поверхнями показали межі цього зчеплення.
+description: Під лапкою гекона працюють безліч дрібних контактів. Досліди з рельєфними поверхнями показали межі цього зчеплення.
 category: science
 tags:
   - гекони
   - фізика
   - тварини
 coverImage: /media/articles/article-gecko-grip/cover.webp
-coverAlt: Зелений мадагаскарський денний гекон; ілюстративне фото, не тварина з
-  описаного дослідження.
+coverAlt: Зелений мадагаскарський денний гекон; ілюстративне фото, не тварина з описаного дослідження.
 coverWidth: 1600
 coverHeight: 900
-coverCaption: "Фото: Bernard Spragg. NZ from Christchurch, New Zealand /
-  Wikimedia Commons, CC0. Кадрування до 16:9, масштабування, WebP; без
-  домальовування."
-status: draft
-localPreview: true
-reviewReady: true
+coverCaption: "Фото: Bernard Spragg. NZ from Christchurch, New Zealand / Wikimedia Commons, CC0. Кадрування до 16:9, масштабування, WebP; без домальовування."
+status: published
+localPreview: false
+reviewReady: false
 factCheckStatus: verified
-editorApproved: false
+editorApproved: true
 sourceReferences:
-  - title: "Stark та співавтори: Gecko Adhesion on Wet and Dry Patterned Substrates,
-      PLOS ONE (2015)"
+  - title: "Stark та співавтори: Gecko Adhesion on Wet and Dry Patterned Substrates, PLOS ONE (2015)"
     url: https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0145756
-  - title: "Gamble та співавтори: Repeated Origin and Loss of Adhesive Toepads in
-      Geckos, PLOS ONE (2012)"
+  - title: "Gamble та співавтори: Repeated Origin and Loss of Adhesive Toepads in Geckos, PLOS ONE (2012)"
     url: https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0039429
   - title: "Bernard Spragg. NZ from Christchurch, New Zealand: фото обкладинки, CC0"
     url: https://commons.wikimedia.org/wiki/File:Madagascan_Day_Gecko_(9369358744).jpg
@@ -38,40 +32,34 @@ featured: false
 editorRank: 124.36
 assetCredits:
   - file: cover.webp
-    credit: Bernard Spragg. NZ from Christchurch, New Zealand; CC0; Кадрування до
-      16:9, масштабування, WebP; без домальовування.
+    credit: Bernard Spragg. NZ from Christchurch, New Zealand; CC0; Кадрування до 16:9, масштабування, WebP; без домальовування.
     rightsApproved: true
     generated: false
   - file: cover-960.webp
-    credit: Bernard Spragg. NZ from Christchurch, New Zealand; CC0; Кадрування до
-      16:9, масштабування, WebP; без домальовування.
+    credit: Bernard Spragg. NZ from Christchurch, New Zealand; CC0; Кадрування до 16:9, масштабування, WebP; без домальовування.
     rightsApproved: true
     generated: false
   - file: cover-640.webp
-    credit: Bernard Spragg. NZ from Christchurch, New Zealand; CC0; Кадрування до
-      16:9, масштабування, WebP; без домальовування.
+    credit: Bernard Spragg. NZ from Christchurch, New Zealand; CC0; Кадрування до 16:9, масштабування, WebP; без домальовування.
     rightsApproved: true
     generated: false
   - file: source-photo.webp
-    credit: Bjørn Christian Tørrissen; CC BY-SA 3.0; Масштабування й WebP; без
-      домальовування.
+    credit: Bjørn Christian Tørrissen; CC BY-SA 3.0; Масштабування й WebP; без домальовування.
     rightsApproved: true
     generated: false
   - file: toe-hierarchy.svg
-    credit: Сергійович знає; Project-owned original explanatory diagram; Власна
-      програмна навчальна схема; умовні розміри, не вимірювання.
+    credit: Сергійович знає; Project-owned original explanatory diagram; Власна програмна навчальна схема; умовні розміри, не вимірювання.
     rightsApproved: true
     generated: false
   - file: close-contact.svg
-    credit: Сергійович знає; Project-owned original explanatory diagram; Власна
-      програмна навчальна схема; умовні розміри, не вимірювання.
+    credit: Сергійович знає; Project-owned original explanatory diagram; Власна програмна навчальна схема; умовні розміри, не вимірювання.
     rightsApproved: true
     generated: false
   - file: water-and-texture.svg
-    credit: Сергійович знає; Project-owned original explanatory diagram; Власна
-      програмна навчальна схема; умовні розміри, не вимірювання.
+    credit: Сергійович знає; Project-owned original explanatory diagram; Власна програмна навчальна схема; умовні розміри, не вимірювання.
     rightsApproved: true
     generated: false
+publishedAt: 2026-12-16
 ---
 
 Гекон зупиняється на вертикальній шибці. Одна лапа вже відірвалася, а решта тримають його на місці. Якщо придивитися до наступного кроку, пальці спочатку лягають на скло, а коли лапа відривається, загинаються. Так тварина змінює площу контакту з опорою впродовж одного руху. На гладкій шибці ця зміна важливіша за гостроту кігтів.

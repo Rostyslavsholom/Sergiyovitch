@@ -1,6 +1,6 @@
 {
   "reviewedOn": "2026-12-16",
-  "ownerApprovalPending": true,
+  "ownerApprovalPending": false,
   "articles": [
     {
       "bundle": "023-black-hole-observation",
@@ -15,7 +15,10 @@
       "characters": 5468,
       "words": 871,
       "minutes": 5,
-      "notes": "Тінь і горизонт подій, інтерферометрія, перевірка зображень M87* і Стрільця A*."
+      "notes": "Тінь і горизонт подій, інтерферометрія, перевірка зображень M87* і Стрільця A*.",
+      "previousPath": "content-inbox/revisions/2026-12-16/023-black-hole-observation/previous.md",
+      "reviewedBodySha256": "6e098b7f21628ed7db589d5a0a8fd04179a6fe2fa223188ec316921fb3a9a5da",
+      "publishedSha256": "af873f9d66357dfd591cf774d90af706e5da6b171e528835d2b0e4231b234638"
     },
     {
       "bundle": "049-bread-fridge",
@@ -30,7 +33,10 @@
       "characters": 3606,
       "words": 568,
       "minutes": 4,
-      "notes": "Амілопектин, перерозподіл вологи, охолодження, заморожування і підігрів."
+      "notes": "Амілопектин, перерозподіл вологи, охолодження, заморожування і підігрів.",
+      "previousPath": "content-inbox/revisions/2026-12-16/049-bread-fridge/previous.md",
+      "reviewedBodySha256": "86ad88e8594e033d154e0ea643c0559d95f933e70865a5108fb80e246f464c26",
+      "publishedSha256": "6063d296d3f37b74c247fae3236e58d384de5a2a1f2270e78d0516683d6c52e7"
     },
     {
       "bundle": "015-leaning-tower-pisa",
@@ -45,7 +51,10 @@
       "characters": 3597,
       "words": 575,
       "minutes": 4,
-      "notes": "Етапи будівництва, нерівномірне осідання, перерозподіл навантаження й вилучення ґрунту."
+      "notes": "Етапи будівництва, нерівномірне осідання, перерозподіл навантаження й вилучення ґрунту.",
+      "previousPath": "content-inbox/revisions/2026-12-16/015-leaning-tower-pisa/previous.md",
+      "reviewedBodySha256": "83497bc3b3c8c17ed0652f3d4dd61a2ae748d63a389fbfd41758b648242b29c4",
+      "publishedSha256": "285f61f45ddab60cbb5c7c745881bc5152257b1d506bbdb63b33fc34491502a9"
     },
     {
       "bundle": "012-ocean-blue",
@@ -60,7 +69,10 @@
       "characters": 3858,
       "words": 644,
       "minutes": 4,
-      "notes": "Поглинання й розсіювання світла, колір мілин і супутникові вимірювання."
+      "notes": "Поглинання й розсіювання світла, колір мілин і супутникові вимірювання.",
+      "previousPath": "content-inbox/revisions/2026-12-16/012-ocean-blue/previous.md",
+      "reviewedBodySha256": "8bdf37f1dccc79ba9a54525a8ed95326417f801430bc607ab144292a559897a4",
+      "publishedSha256": "18a4a767a2d5c20297c1047a274f1d83ffd5d112e12b0331ef9899c7cc7d55af"
     },
     {
       "bundle": "002-octopus",
@@ -75,7 +87,10 @@
       "characters": 4000,
       "words": 628,
       "minutes": 4,
-      "notes": "Потоки води й крові, гемоціанін і нервові структури в руках. Прибрано повторну схему."
+      "notes": "Потоки води й крові, гемоціанін і нервові структури в руках. Прибрано повторну схему.",
+      "previousPath": "content-inbox/revisions/2026-12-16/002-octopus/previous.md",
+      "reviewedBodySha256": "dcda0e86e0b35a8719d6a0d40d6152eeb91ff8d8ed5c459f15e9e3c272bfa384",
+      "publishedSha256": "62f26e29d3f438d181fc48baf177eadeefd266c6fd018a2eaa61cdc719f0e5a5"
     },
     {
       "bundle": "018-qr-code",
@@ -90,7 +105,13 @@
       "characters": 3907,
       "words": 634,
       "minutes": 4,
-      "notes": "Кутові мітки, відновлення сітки, межа корекції помилок і запит до сайту."
+      "notes": "Кутові мітки, відновлення сітки, межа корекції помилок і запит до сайту.",
+      "previousPath": "content-inbox/revisions/2026-12-16/018-qr-code/previous.md",
+      "reviewedBodySha256": "552fc7926a1dc6611e30e8e81eb168f52727f9b7f1f9ce63468d7dcbdd9ef052",
+      "publishedSha256": "8fe7d81177e67b16ceb02b50ce3808f9a7bcea81a1847476126e8653f2aedfde"
     }
-  ]
+  ],
+  "ownerApproved": true,
+  "approvedOn": "2026-12-16",
+  "releaseManifest": "content-inbox/releases/2026-12-16.json"
 }

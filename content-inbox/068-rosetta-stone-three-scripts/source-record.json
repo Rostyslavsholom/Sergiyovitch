@@ -19,11 +19,12 @@
     "web",
     "app"
   ],
-  "ownerApprovalPending": true,
-  "ownerApproved": false,
+  "ownerApprovalPending": false,
+  "ownerApproved": true,
   "assetRightsFile": "images.json",
   "duplicateReview": {
     "checkedAgainstPublished": 63,
     "result": "Читання письма за паралельними написами не повторює хронологію Клеопатри/пірамід або історію каміння Стоунгенджа."
-  }
+  },
+  "approvedOn": "2026-12-16"
 }
