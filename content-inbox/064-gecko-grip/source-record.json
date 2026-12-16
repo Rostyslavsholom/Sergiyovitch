@@ -25,11 +25,12 @@
     "web",
     "app"
   ],
-  "ownerApprovalPending": true,
-  "ownerApproved": false,
+  "ownerApprovalPending": false,
+  "ownerApproved": true,
   "assetRightsFile": "images.json",
   "duplicateReview": {
     "checkedAgainstPublished": 63,
     "result": "Головне запитання про контакт лапки з поверхнею відсутнє серед 63 опублікованих; не повторює історію про коробки й котів."
-  }
+  },
+  "approvedOn": "2026-12-16"
 }

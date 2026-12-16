@@ -1,0 +1,99 @@
+{
+  "approvedOn": "2026-12-16",
+  "plannedPublicationOn": "2026-12-16",
+  "site": "https://dyvoslid.com",
+  "ownerApproved": true,
+  "approvalInstruction": "Викладай",
+  "newBatch": "content-inbox/next-batch-2026-12-09.json",
+  "revisionManifest": "content-inbox/revisions/2026-12-16/manifest.json",
+  "articles": [
+    {
+      "bundle": "064-gecko-grip",
+      "stableId": "article-gecko-grip",
+      "slug": "gecko-grip",
+      "type": "new",
+      "characters": 3497,
+      "sha256": "3cf0460b15d0b7366533558ed9779ab00c4486d7e9198d62f40b7a9b0e0ec2c8"
+    },
+    {
+      "bundle": "065-eye-blind-spot",
+      "stableId": "article-eye-blind-spot",
+      "slug": "eye-blind-spot",
+      "type": "new",
+      "characters": 3597,
+      "sha256": "8687cf51ca0a806d35698499bf3c40ba51a1499f164fe4d2a5c8ae9e689ec7d5"
+    },
+    {
+      "bundle": "066-electronic-paper-memory",
+      "stableId": "article-electronic-paper-memory",
+      "slug": "electronic-paper-memory",
+      "type": "new",
+      "characters": 3557,
+      "sha256": "1658fab3da9b74340e94641f00d16458784e55911f4abd75f2cec15bb8da1e8e"
+    },
+    {
+      "bundle": "067-popcorn-jump-and-pop",
+      "stableId": "article-popcorn-jump-and-pop",
+      "slug": "popcorn-jump-and-pop",
+      "type": "new",
+      "characters": 3502,
+      "sha256": "d3d357da42d417ef0eaf345a70b5ff52137d8302b6e9a5499da3676b28990a11"
+    },
+    {
+      "bundle": "068-rosetta-stone-three-scripts",
+      "stableId": "article-rosetta-stone-three-scripts",
+      "slug": "rosetta-stone-three-scripts",
+      "type": "new",
+      "characters": 4568,
+      "sha256": "bc9771446385ac40fb8c233443aa4c6cae4069ef54db032376ddba9902e65e31"
+    },
+    {
+      "bundle": "023-black-hole-observation",
+      "stableId": "article-black-hole-observation",
+      "slug": "black-hole-observation",
+      "type": "revision",
+      "characters": 5468,
+      "sha256": "af873f9d66357dfd591cf774d90af706e5da6b171e528835d2b0e4231b234638"
+    },
+    {
+      "bundle": "049-bread-fridge",
+      "stableId": "article-bread-fridge",
+      "slug": "bread-fridge",
+      "type": "revision",
+      "characters": 3606,
+      "sha256": "6063d296d3f37b74c247fae3236e58d384de5a2a1f2270e78d0516683d6c52e7"
+    },
+    {
+      "bundle": "015-leaning-tower-pisa",
+      "stableId": "article-leaning-tower-pisa",
+      "slug": "leaning-tower-pisa",
+      "type": "revision",
+      "characters": 3597,
+      "sha256": "285f61f45ddab60cbb5c7c745881bc5152257b1d506bbdb63b33fc34491502a9"
+    },
+    {
+      "bundle": "012-ocean-blue",
+      "stableId": "article-ocean-blue",
+      "slug": "ocean-blue",
+      "type": "revision",
+      "characters": 3858,
+      "sha256": "18a4a767a2d5c20297c1047a274f1d83ffd5d112e12b0331ef9899c7cc7d55af"
+    },
+    {
+      "bundle": "002-octopus",
+      "stableId": "article-octopus",
+      "slug": "octopus-three-hearts-blue-blood",
+      "type": "revision",
+      "characters": 4000,
+      "sha256": "62f26e29d3f438d181fc48baf177eadeefd266c6fd018a2eaa61cdc719f0e5a5"
+    },
+    {
+      "bundle": "018-qr-code",
+      "stableId": "article-qr-code",
+      "slug": "qr-code",
+      "type": "revision",
+      "characters": 3907,
+      "sha256": "8fe7d81177e67b16ceb02b50ce3808f9a7bcea81a1847476126e8653f2aedfde"
+    }
+  ]
+}

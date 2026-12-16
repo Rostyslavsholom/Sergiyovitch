@@ -25,11 +25,12 @@
     "web",
     "app"
   ],
-  "ownerApprovalPending": true,
-  "ownerApproved": false,
+  "ownerApprovalPending": false,
+  "ownerApproved": true,
   "assetRightsFile": "images.json",
   "duplicateReview": {
     "checkedAgainstPublished": 63,
     "result": "Фізіологічна сліпа пляма й заповнення відрізняються від уже опублікованих неуважної сліпоти та парейдолії."
-  }
+  },
+  "approvedOn": "2026-12-16"
 }

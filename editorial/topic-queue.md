@@ -1,14 +1,9 @@
 # Редакційна черга
 
-Оновлено: 2026-12-09T11:24:09.339Z. Збір метаданих, без автоматичної публікації. «Повтор» означає збіг URL/DOI або заголовка; змістові повтори між різними мовами перевіряє редактор. Ліцензію тексту та кожного зображення перевіряємо перед підготовкою.
+Оновлено: 2026-12-16T21:02:53.823Z. Збір метаданих, без автоматичної публікації. «Повтор» означає збіг URL/DOI або заголовка; змістові повтори між різними мовами перевіряє редактор. Ліцензію тексту та кожного зображення перевіряємо перед підготовкою.
 
 | Статус | Тема / джерело | Повтор | Редакційна нотатка |
 | --- | --- | --- | --- |
-| drafted | [Як гекон тримається на склі й чому вода змінює правила](https://doi.org/10.1371/journal.pone.0145756) · PLOS ONE | — | Чернетка з обкладинкою та 4 внутрішніми ілюстраціями. Чекає перегляду власника. |
-| drafted | [Куди зникає крапка: сліпа пляма, якої ми не помічаємо](https://doi.org/10.1371/journal.pone.0254195) · PLOS ONE | — | Чернетка з обкладинкою та 4 внутрішніми ілюстраціями. Чекає перегляду власника. |
-| drafted | [Чому електронна книжка пам’ятає сторінку без живлення](https://www.eink.com/tech/detail/How_it_works) · E Ink technical documentation | — | Чернетка з обкладинкою та 4 внутрішніми ілюстраціями. Чекає перегляду власника. |
-| drafted | [Що підкидає попкорн і звідки береться його «поп»](https://pmc.ncbi.nlm.nih.gov/articles/PMC4345489) · Journal of the Royal Society Interface | — | Чернетка з обкладинкою та 4 внутрішніми ілюстраціями. Чекає перегляду власника. |
-| drafted | [Дві мови, три письма: як читали Розетський камінь](https://www.britishmuseum.org/blog/everything-you-ever-wanted-know-about-rosetta-stone) · British Museum | — | Чернетка з обкладинкою та 4 внутрішніми ілюстраціями. Чекає перегляду власника. |
 | candidate | [APOD: 2026 December 9 – Gaia Discovers Thousands of Potential Exoplanets](https://science.nasa.gov/image-article/apod-2026-december-9-gaia-discovers-thousands-of-potential-exoplanets) · NASA | — |  |
 | candidate | [Perseverance Update: When Hearing Hoofbeats, Think… Zebras](https://science.nasa.gov/blog/perseverance-update-when-hearing-hoofbeats-think-zebras) · NASA | — |  |
 | candidate | [NASA, Italian Space Agency Partner to Build, Launch Moon Base Habitat](https://www.nasa.gov/news-release/nasa-italian-space-agency-partner-to-build-launch-moon-base-habitat) · NASA | — |  |
@@ -102,3 +97,8 @@
 | candidate | [Geckos as Springs: Mechanics Explain Across-Species Scaling of Adhesion](https://doi.org/10.1371/journal.pone.0134604) · PLOS ONE | — |  |
 | candidate | [A step towards modelling amyotrophic lateral sclerosis in primates](https://elifesciences.org/articles/113568) · eLife | — |  |
 | published | [Hunting for Hidden Fires in the Amazon](https://science.nasa.gov/earth/earth-observatory/hunting-for-hidden-fires-in-the-amazon) · NASA | article-hidden-amazon-fires | Джерело вже використане в опублікованій історії; не дублювати без іншого погодженого ракурсу. |
+| published | [Як гекон тримається на склі й чому вода змінює правила](https://doi.org/10.1371/journal.pone.0145756) · PLOS ONE | — | Погоджена історія увійшла до випуску від 2026-12-16. |
+| published | [Куди зникає крапка: сліпа пляма, якої ми не помічаємо](https://doi.org/10.1371/journal.pone.0254195) · PLOS ONE | — | Погоджена історія увійшла до випуску від 2026-12-16. |
+| published | [Чому електронна книжка пам’ятає сторінку без живлення](https://www.eink.com/tech/detail/How_it_works) · E Ink technical documentation | — | Погоджена історія увійшла до випуску від 2026-12-16. |
+| published | [Що підкидає попкорн і звідки береться його «поп»](https://pmc.ncbi.nlm.nih.gov/articles/PMC4345489) · Journal of the Royal Society Interface | — | Погоджена історія увійшла до випуску від 2026-12-16. |
+| published | [Дві мови, три письма: як читали Розетський камінь](https://www.britishmuseum.org/blog/everything-you-ever-wanted-know-about-rosetta-stone) · British Museum | — | Погоджена історія увійшла до випуску від 2026-12-16. |

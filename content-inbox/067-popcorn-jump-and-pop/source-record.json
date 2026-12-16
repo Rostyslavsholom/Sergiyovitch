@@ -16,11 +16,12 @@
     "web",
     "app"
   ],
-  "ownerApprovalPending": true,
-  "ownerApproved": false,
+  "ownerApprovalPending": false,
+  "ownerApproved": true,
   "assetRightsFile": "images.json",
   "duplicateReview": {
     "checkedAgainstPublished": 63,
     "result": "Тиск, стрибок і звук попкорну не повторюють пояснення мікрохвильового нагрівання чи зберігання продуктів."
-  }
+  },
+  "approvedOn": "2026-12-16"
 }

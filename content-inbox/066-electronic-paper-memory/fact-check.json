@@ -1,7 +1,7 @@
 {
   "checkedOn": "2026-12-09",
   "method": "Editorial reading and comparison with accessible primary/institutional sources; not external expert review.",
-  "ownerApprovalPending": true,
+  "ownerApprovalPending": false,
   "checks": [
     {
       "claim": "Чорно-білі електрофоретичні капсули містять заряджені частинки пігменту в рідині, поле змінює їхнє положення.",
@@ -57,5 +57,7 @@
       "interpretationLimit": "Масштабування й WebP; без домальовування.",
       "status": "verified-against-source"
     }
-  ]
+  ],
+  "ownerApproved": true,
+  "approvedOn": "2026-12-16"
 }

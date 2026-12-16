@@ -1,7 +1,7 @@
 {
   "checkedOn": "2026-12-09",
   "method": "Editorial reading and comparison with accessible primary/institutional sources; not external expert review.",
-  "ownerApprovalPending": true,
+  "ownerApprovalPending": false,
   "checks": [
     {
       "claim": "Указ 196 року до н. е. стосується Птолемея V; дві мови, три системи письма.",
@@ -65,5 +65,7 @@
       "interpretationLimit": "Кадровано нижню частину з грецьким написом; масштабування й WebP; без домальовування.",
       "status": "verified-against-source"
     }
-  ]
+  ],
+  "ownerApproved": true,
+  "approvedOn": "2026-12-16"
 }

@@ -1,8 +1,8 @@
 {
   "version": 1,
   "preparedOn": "2026-12-09",
-  "ownerApprovalPending": true,
-  "scope": "Five new review-only articles; published 63 remain unchanged.",
+  "ownerApprovalPending": false,
+  "scope": "Five approved new illustrated articles.",
   "articles": [
     {
       "number": 64,
@@ -10,12 +10,14 @@
       "stableId": "article-gecko-grip",
       "slug": "gecko-grip",
       "title": "Як гекон тримається на склі й чому вода змінює правила",
-      "characters": 3414,
-      "words": 570,
+      "characters": 3497,
+      "words": 603,
       "minutes": 4,
       "illustrations": 4,
       "cover": true,
-      "manuscriptSha256": "050d1154871ea6c2bf4a09d4bcf60c79d77232e4c9a0da4af9d9df8af8c833af"
+      "manuscriptSha256": "9036beadc3ac64a8af454ea757c299872a46e1c9e39719f972cccd994b0cdb04",
+      "reviewedBodySha256": "f8abeaa74168f8476fb06f466c133f522c8edd693937e81de884d346ac096e17",
+      "publishedSha256": "3cf0460b15d0b7366533558ed9779ab00c4486d7e9198d62f40b7a9b0e0ec2c8"
     },
     {
       "number": 65,
@@ -23,12 +25,14 @@
       "stableId": "article-eye-blind-spot",
       "slug": "eye-blind-spot",
       "title": "Куди зникає крапка: сліпа пляма, якої ми не помічаємо",
-      "characters": 3395,
-      "words": 585,
+      "characters": 3597,
+      "words": 642,
       "minutes": 4,
       "illustrations": 4,
       "cover": true,
-      "manuscriptSha256": "c4b5c7551fafa859d276daed1144c315c79dd03985fafa603710decf1b8e61bd"
+      "manuscriptSha256": "8e7a5eef952e12f92e9e7199a92e1ca1d1ef917a55c40d91c23d52fbfa777491",
+      "reviewedBodySha256": "4c496119a5e6cad70a2be04369c0d7e7ac919d4e76e04cdb3318d8e4698ad5da",
+      "publishedSha256": "8687cf51ca0a806d35698499bf3c40ba51a1499f164fe4d2a5c8ae9e689ec7d5"
     },
     {
       "number": 66,
@@ -36,12 +40,14 @@
       "stableId": "article-electronic-paper-memory",
       "slug": "electronic-paper-memory",
       "title": "Чому електронна книжка пам’ятає сторінку без живлення",
-      "characters": 3558,
-      "words": 559,
+      "characters": 3557,
+      "words": 589,
       "minutes": 4,
       "illustrations": 4,
       "cover": true,
-      "manuscriptSha256": "596635c1e5edbfcae4b9ea33277b797593f2a19bf7456310b7eeef653aa713c3"
+      "manuscriptSha256": "f377bd6db255f68b9bf8c7d2496d8233ab728625cd708a0627d765db128ac2e9",
+      "reviewedBodySha256": "0072f0569d6b41417026701c836e4b88ebfb21ddb0c4dec05d8182463db4b72f",
+      "publishedSha256": "1658fab3da9b74340e94641f00d16458784e55911f4abd75f2cec15bb8da1e8e"
     },
     {
       "number": 67,
@@ -49,12 +55,14 @@
       "stableId": "article-popcorn-jump-and-pop",
       "slug": "popcorn-jump-and-pop",
       "title": "Що підкидає попкорн і звідки береться його «поп»",
-      "characters": 3368,
-      "words": 560,
+      "characters": 3502,
+      "words": 610,
       "minutes": 4,
       "illustrations": 4,
       "cover": true,
-      "manuscriptSha256": "075f83f03933797866b3b2e7bd880c0bd1e2db5c381681e3277f4ee31b032951"
+      "manuscriptSha256": "adbe820101604d4f6b00e6e72c6c0ecb3a92f123c5aa83f574e218e5c714958f",
+      "reviewedBodySha256": "6a03216080e2edded7f867744d2fda0e481c03d779357d8b6a5e21966e3135da",
+      "publishedSha256": "d3d357da42d417ef0eaf345a70b5ff52137d8302b6e9a5499da3676b28990a11"
     },
     {
       "number": 68,
@@ -62,12 +70,18 @@
       "stableId": "article-rosetta-stone-three-scripts",
       "slug": "rosetta-stone-three-scripts",
       "title": "Дві мови, три письма: як читали Розетський камінь",
-      "characters": 3516,
-      "words": 592,
-      "minutes": 4,
+      "characters": 4568,
+      "words": 777,
+      "minutes": 5,
       "illustrations": 4,
       "cover": true,
-      "manuscriptSha256": "9a271bcd11a3a6cbc293520e5b1ef4d7056161912842d24e6e785a3808b6e2fc"
+      "manuscriptSha256": "71fad8333f39715268e409179602f8cc58b7e9c6cbb86d265df7c9ed2a3ba8cc",
+      "reviewedBodySha256": "aabfacc2ef88fda768428e00f45db35dfb55de6155314b92f631154b0568cb93",
+      "publishedSha256": "bc9771446385ac40fb8c233443aa4c6cae4069ef54db032376ddba9902e65e31"
     }
-  ]
+  ],
+  "revisedOn": "2026-12-16",
+  "ownerApproved": true,
+  "approvedOn": "2026-12-16",
+  "releaseManifest": "content-inbox/releases/2026-12-16.json"
 }

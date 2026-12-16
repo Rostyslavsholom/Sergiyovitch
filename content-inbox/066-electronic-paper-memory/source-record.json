@@ -19,11 +19,12 @@
     "web",
     "app"
   ],
-  "ownerApprovalPending": true,
-  "ownerApproved": false,
+  "ownerApprovalPending": false,
+  "ownerApproved": true,
   "assetRightsFile": "images.json",
   "duplicateReview": {
     "checkedAgainstPublished": 63,
     "result": "Механізм відбивного бістабільного дисплея відрізняється від статей про місткість павербанків і заряджання телефона."
-  }
+  },
+  "approvedOn": "2026-12-16"
 }
