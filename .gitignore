@@ -98,6 +98,7 @@ content-inbox/**/images/*
 
 # Owner-requested revisions reviewed for upload; publication still needs approval.
 !content-inbox/revisions/2026-12-08/*/article.md
+!content-inbox/revisions/2026-12-16/*/article.md
 
 # Three owner-requested illustrated pilots, retained as pending drafts.
 !content-inbox/061-cats-hiding-boxes/article.md
