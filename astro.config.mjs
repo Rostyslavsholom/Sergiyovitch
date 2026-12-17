@@ -3,11 +3,13 @@ import mdx from '@astrojs/mdx';
 import { loadEnv } from 'vite';
 import { siteConfig } from './src/lib/site-config.mjs';
 import demoMedia from './scripts/demo-media.mjs';
+import shop from './scripts/shop.mjs';
+import { shopEnabled } from './src/lib/shop-mode.mjs';
 
 const config = siteConfig({...loadEnv(process.argv.includes('dev')?'development':'production',process.cwd(),'PUBLIC_'),...process.env});
 export default defineConfig({
   site: config.origin,
-  integrations: [mdx(), ...(process.env.DEMO_MODE === 'true' ? [demoMedia()] : [])],
+  integrations: [mdx(), ...(process.env.DEMO_MODE === 'true' ? [demoMedia()] : []), ...(shopEnabled() ? [shop()] : [])],
   outDir: process.env.DEMO_MODE === 'true' ? './dist-demo' : './dist',
   trailingSlash: 'always',
   devToolbar: { enabled: false },

@@ -18,13 +18,14 @@ import Brand from '../components/Brand.astro';
 import { creatorProject, siteName, siteSlogan } from '../data/brand.mjs';
 import LanternTour from '../components/LanternTour.astro';
 import { mainNavigation } from '../data/navigation';
-interface Props { title: string; description?: string; seoTitle?: string; article?: CollectionEntry<'articles'>['data']; }
-const { title, description, seoTitle, article } = Astro.props;
+import { shopEnabled } from '../lib/shop-mode.mjs';
+interface Props { title: string; description?: string; seoTitle?: string; shareImage?: { path: string; alt: string; width: number; height: number }; article?: CollectionEntry<'articles'>['data']; }
+const { title, description, seoTitle, article, shareImage } = Astro.props;
 const pathname = Astro.url.pathname;
 const config = siteConfig(import.meta.env);
-const seo = seoForPage({pathname,title,description,seoTitle,article,config,preview:demoMode});
+const seo = seoForPage({pathname,title,description,seoTitle,article,shareImage,config,preview:demoMode});
 const hasLanternTour=pathname==='/'||(pathname.startsWith('/articles/')&&pathname!=='/articles/');
-const showShop=demoMode && process.env.SHOP_PREVIEW==='true';
+const showShop=shopEnabled();
 const navigation=showShop ? [mainNavigation[0],{href:'/shop/',title:'Крамниця'},...mainNavigation.slice(1)] : mainNavigation;
 const navigationIcons:Record<string,string>={'/':'home','/articles/':'library','/topics/':'topics','/collections/':'layers','/saved/':'bookmark','/about/':'info','/shop/':'shoppingBag'};
 const isActive = (href: string) => href === '/' ? pathname === '/' : pathname.startsWith(href);

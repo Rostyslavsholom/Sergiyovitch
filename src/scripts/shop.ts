@@ -3,7 +3,6 @@ import { coffeeFormats, coffeeProducts, packLabel, priceLabel } from '../data/co
 type CartItem = { sku: string; quantity: number };
 const storageKey = 'dyvoslid-shop-preview-cart';
 const maxQuantity = 20;
-const products = new Map(coffeeProducts.map(product => [product.id, product]));
 const variants = new Map(coffeeProducts.flatMap(product => product.variants.map(variant =>
   [variant.sku, { product, variant }] as const,
 )));
@@ -39,7 +38,15 @@ const addFeedback = new WeakMap<HTMLButtonElement, number>();
 let cart = loadCart();
 let opener: HTMLButtonElement | null = null;
 
-const total = () => cart.reduce((sum, item) => sum + variants.get(item.sku)!.variant.price * item.quantity, 0);
+function total() {
+  let sum = 0;
+  for (const item of cart) {
+    const { price } = variants.get(item.sku)!.variant;
+    if (price === null) return null;
+    sum += price * item.quantity;
+  }
+  return sum;
+}
 
 function renderCart() {
   const count = cart.reduce((sum, item) => sum + item.quantity, 0);
@@ -56,7 +63,7 @@ function renderCart() {
     row.querySelector('img')!.src = '/shop-media/' + product.image + '.webp';
     row.querySelector('[data-line-name]')!.textContent = product.name;
     row.querySelector('[data-line-format]')!.textContent = coffeeFormats[variant.format] + ', ' + pack;
-    row.querySelector('[data-line-total]')!.textContent = priceLabel(variant.price * item.quantity);
+    row.querySelector('[data-line-total]')!.textContent = priceLabel(variant.price === null ? null : variant.price * item.quantity);
     row.querySelector('[data-line-quantity]')!.textContent = String(item.quantity);
     const itemLabel = product.name + ', ' + coffeeFormats[variant.format] + ', ' + pack;
     const minus = row.querySelector<HTMLButtonElement>('[data-delta="-1"]')!;
@@ -85,31 +92,13 @@ function showStage(stage: 'cart' | 'checkout' | 'success') {
 }
 
 shop.querySelectorAll<HTMLFormElement>('[data-coffee-id]').forEach(selection => {
-  const product = products.get(selection.dataset.coffeeId ?? '');
-  if (!product) return;
   const button = selection.querySelector<HTMLButtonElement>('button[type="submit"]')!;
   const caption = button.querySelector('span')!;
-  function refreshSelection() {
-    const values = new FormData(selection);
-    const size = Number(values.get('size'));
-    const sameSize = product!.variants.filter(variant => variant.size === size);
-    const selected = sameSize.find(variant => variant.format === values.get('format')) ?? sameSize[0];
-    selection.querySelectorAll<HTMLInputElement>('input[name="format"][type="radio"]').forEach(option => {
-      option.disabled = !sameSize.some(variant => variant.format === option.value);
-      option.checked = option.value === selected?.format;
-    });
-    button.disabled = !selected;
-    if (!selected) return;
-    selection.querySelector('[data-pack-label]')!.textContent = packLabel(selected.size, product!.packUnit);
-    selection.querySelector('[data-variant-price]')!.textContent = priceLabel(selected.price);
-    return selected;
-  }
-  selection.addEventListener('change', refreshSelection);
-  refreshSelection();
   selection.addEventListener('submit', event => {
     event.preventDefault();
-    const variant = refreshSelection();
-    if (!variant) return;
+    const item = variants.get(selection.dataset.selectedSku ?? '');
+    if (!item || item.product.id !== selection.dataset.coffeeId) return;
+    const { product, variant } = item;
     const existing = cart.find(item => item.sku === variant.sku);
     if (existing && existing.quantity >= maxQuantity) {
       status.textContent = 'У кошику вже ' + maxQuantity + ' упаковок цієї кави.';

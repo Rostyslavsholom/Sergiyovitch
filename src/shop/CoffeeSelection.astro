@@ -1,23 +1,24 @@
 ---
 import { Plus } from '@lucide/astro';
-import { coffeeFormats, coffeeProducts, packLabel, priceLabel } from '../data/coffee';
-interface Props { product: (typeof coffeeProducts)[number]; detail?: boolean; }
+import { coffeeFormats, packLabel, priceLabel, productPath, productTitle, type CoffeeProduct } from '../data/coffee';
+import { demoMode } from '../lib/articles';
+interface Props { product: CoffeeProduct; detail?: boolean; }
 const { product, detail = false } = Astro.props;
 const [initial] = product.variants;
 const sizes = [...new Set(product.variants.map(variant => variant.size))];
 const formats = [...new Set(product.variants.map(variant => variant.format))];
-const pack = packLabel(initial.size, product.packUnit);
+const title = productTitle(product, initial);
 ---
-<form class:list={['coffee-selection', { 'coffee-detail-selection': detail }]} data-coffee-id={product.id}>
+<form class:list={['coffee-selection', { 'coffee-detail-selection': detail }]} data-coffee-id={product.id} data-coffee-detail={detail || undefined} data-selected-sku={initial.sku}>
   <div class="coffee-card-title">
     {detail
-      ? <h1>{product.name}, <span data-pack-label>{pack}</span></h1>
-      : <h3><a href={'/shop/' + product.slug + '/'}>{product.name}, <span data-pack-label>{pack}</span></a></h3>}
-    <strong data-variant-price>{priceLabel(initial.price)}</strong>
+      ? <h1 data-variant-title aria-live="polite">{title}</h1>
+      : <h3><a href={productPath(product)} data-variant-title aria-live="polite">{title}</a></h3>}
+    <strong data-variant-price aria-live="polite">{priceLabel(initial.price)}</strong>
   </div>
   <p class="coffee-tasting"><span>{product.variety}</span><span>{product.note}</span></p>
-  {sizes.length > 1
-    ? <fieldset class="coffee-formats">
+  {detail && sizes.length > 1
+    ? <fieldset class="coffee-formats coffee-packs">
       <legend>Фасування</legend>
       {sizes.map(size => <label>
         <input type="radio" name="size" value={size} checked={size === initial.size} />
@@ -35,7 +36,7 @@ const pack = packLabel(initial.size, product.packUnit);
       </label>)}
     </fieldset>
     : <input type="hidden" name="format" value={initial.format} />}
-  <button type="submit" class="shop-add" aria-label={'До кошика: ' + product.name}>
+  {demoMode && <button type="submit" class="shop-add" aria-label={'До кошика: ' + title}>
     <Plus size={18} aria-hidden="true" /><span>До кошика</span>
-  </button>
+  </button>}
 </form>

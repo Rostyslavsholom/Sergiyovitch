@@ -2,10 +2,13 @@
 import { ArrowDown } from '@lucide/astro';
 import ShopLayout from './ShopLayout.astro';
 import CoffeeSelection from './CoffeeSelection.astro';
-import { coffeeProducts } from '../data/coffee';
+import { coffeeProducts, packLabel, productPath, productTitle } from '../data/coffee';
 import { creatorProject } from '../data/brand.mjs';
+import { demoMode } from '../lib/articles';
 ---
-<ShopLayout title="Крамниця" description={creatorProject + ' — кава для допитливих.'}>
+<ShopLayout title="Крамниця" seoTitle="Кава в зернах і мелена кава — крамниця Дивосліду"
+  description="Кава «Без поспіху» з Гондурасу й бленд «Момент для себе». Середнє обсмаження, у зернах або мелена."
+  shareImage={{ path: '/shop-media/coffee-hero.webp', alt: 'Кавові пакети й чашка еспресо', width: 1440, height: 960 }}>
     <section class="shop-hero" aria-labelledby="shop-title">
       <picture>
         <source media="(max-width: 640px)" srcset="/shop-media/coffee-hero-mobile.webp" width="760" height="760" />
@@ -22,18 +25,22 @@ import { creatorProject } from '../data/brand.mjs';
   <section id="coffee" class="shop-catalog" aria-labelledby="coffee-title">
     <div class="shop-catalog-header">
       <h2 id="coffee-title">Кава</h2>
-      <p>Тестове оформлення</p>
+      {demoMode && <p>Тестове оформлення</p>}
     </div>
     <div class="shop-grid">
       {coffeeProducts.map(product => (
         <article class="coffee-card">
-          <div class="coffee-photo">
+          <a class="coffee-photo" href={productPath(product)} data-coffee-photo
+            aria-label={'Відкрити товар: ' + productTitle(product, product.variants[0])}>
             <img src={'/shop-media/' + product.image + '.webp'} alt="" width="504" height="463" loading="lazy" />
-          </div>
+            <span class="coffee-pack-badges">
+              {[...new Set(product.variants.map(variant => variant.size))].map(size => <span>{packLabel(size, product.packUnit)}</span>)}
+            </span>
+          </a>
           <CoffeeSelection {product} />
         </article>
       ))}
     </div>
-    <noscript><p>Для кошика й тестового оформлення потрібен JavaScript.</p></noscript>
+    {demoMode && <noscript><p>Для кошика й тестового оформлення потрібен JavaScript.</p></noscript>}
   </section>
 </ShopLayout>

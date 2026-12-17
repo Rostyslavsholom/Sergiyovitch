@@ -2,8 +2,8 @@ export const coffeeFormats = { beans: 'У зернах', ground: 'Мелена',
 type CoffeeFormat = keyof typeof coffeeFormats;
 type CoffeeSize = 250 | 500 | 1000;
 
-type CoffeeVariant = { sku: string; size: number; format: CoffeeFormat; price: number };
-type CoffeeProduct = {
+export type CoffeeVariant = { sku: string; size: number; format: CoffeeFormat; price: number | null };
+export type CoffeeProduct = {
   id: string;
   slug: string;
   name: string;
@@ -19,7 +19,7 @@ type CoffeeProduct = {
   variants: readonly [CoffeeVariant, ...CoffeeVariant[]];
 };
 
-function coffeePack(id: string, size: CoffeeSize, price: number): [CoffeeVariant, CoffeeVariant] {
+function coffeePack(id: string, size: CoffeeSize, price: number | null): [CoffeeVariant, CoffeeVariant] {
   return [
     { sku: id + '-' + size + '-beans', size, format: 'beans', price },
     { sku: id + '-' + size + '-ground', size, format: 'ground', price },
@@ -40,7 +40,7 @@ export const coffeeProducts: readonly CoffeeProduct[] = [
     processing: 'Мита',
     roast: 'Середнє',
     packUnit: 'grams',
-    variants: coffeePack('caramel-orbit', 250, 550),
+    variants: [...coffeePack('caramel-orbit', 250, 550), ...coffeePack('caramel-orbit', 500, null), ...coffeePack('caramel-orbit', 1000, null)],
   },
   {
     id: 'milky-way',
@@ -54,14 +54,24 @@ export const coffeeProducts: readonly CoffeeProduct[] = [
     processing: 'Натуральна та мита',
     roast: 'Середнє',
     packUnit: 'grams',
-    variants: coffeePack('milky-way', 250, 500),
+    variants: [...coffeePack('milky-way', 250, 500), ...coffeePack('milky-way', 500, null), ...coffeePack('milky-way', 1000, null)],
   },
 ];
 
 export const packLabel = (size: number, unit: CoffeeProduct['packUnit']) =>
   unit === 'drips' ? size + ' шт.' : size === 1000 ? '1 кг' : size + ' г';
 
+const formatsInTitle = { beans: 'Кава в зернах', ground: 'Мелена кава', drip: 'Дріп-кава' };
+export const productTitle = (product: CoffeeProduct, variant: CoffeeVariant) =>
+  formatsInTitle[variant.format] + ' «' + product.name + '», ' + packLabel(variant.size, product.packUnit);
+
+export const productPath = (product: CoffeeProduct) => '/shop/' + product.slug + '/';
+export function variantPath(product: CoffeeProduct, variant: CoffeeVariant) {
+  if (variant.sku === product.variants[0].sku) return productPath(product);
+  return productPath(product) + '?' + new URLSearchParams({ format: variant.format, size: String(variant.size) });
+}
+
 const currency = new Intl.NumberFormat('uk-UA', {
   style: 'currency', currency: 'UAH', currencyDisplay: 'narrowSymbol', maximumFractionDigits: 0,
 });
-export const priceLabel = (amount: number) => currency.format(amount);
+export const priceLabel = (amount: number | null) => amount === null ? 'Ціна уточнюється' : currency.format(amount);
