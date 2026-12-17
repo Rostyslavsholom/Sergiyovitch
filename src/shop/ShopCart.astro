@@ -1,0 +1,73 @@
+---
+import { ArrowLeft, ArrowRight, Check, Minus, Plus, ShoppingBag, X } from '@lucide/astro';
+import { demoMode } from '../lib/articles';
+---
+    <div class="shop-cart-mobile" data-mobile-cart hidden>
+      <button type="button" class="shop-primary" data-cart-open>
+        <ShoppingBag size={19} aria-hidden="true" /> Кошик <span data-cart-count>0</span>
+        <span class="shop-mobile-total" data-cart-total>0 ₴</span>
+      </button>
+    </div>
+    <p class="shop-sr-only" role="status" data-shop-status></p>
+
+    <dialog class="shop-drawer" aria-labelledby="shop-drawer-title">
+      <div class="shop-drawer-content">
+        <header class="shop-drawer-header">
+          <h2 id="shop-drawer-title" tabindex="-1">Кошик</h2>
+          <button type="button" class="shop-icon-button" data-cart-close aria-label="Закрити кошик"><X size={22} aria-hidden="true" /></button>
+        </header>
+        <div data-cart-stage class="shop-cart-stage">
+          <div class="shop-empty" data-cart-empty>
+            <ShoppingBag size={34} aria-hidden="true" />
+            <p>У кошику поки нічого немає.</p>
+            <button class="shop-primary" type="button" data-cart-close>Обрати каву</button>
+          </div>
+          <ul class="shop-lines" data-cart-lines aria-label="Товари в кошику"></ul>
+          <div class="shop-totals" data-cart-totals hidden>
+            <div><span>Разом за каву</span><strong data-cart-total>0 ₴</strong></div>
+            <p>Доставка оплачується окремо за тарифом Нової пошти.</p>
+            <button type="button" class="shop-primary" data-checkout-open>До оформлення <ArrowRight size={18} aria-hidden="true" /></button>
+          </div>
+        </div>
+        <section class="shop-checkout" data-checkout-stage hidden aria-labelledby="shop-drawer-title">
+          <button type="button" class="shop-back" data-checkout-back><ArrowLeft size={17} aria-hidden="true" /> До кошика</button>
+          {demoMode && <p class="shop-demo-notice">Тестове замовлення. Для перегляду використовуй вигадані контакти.</p>}
+          <form data-checkout-form method="post" action="/api/coffee-orders">
+            <label>Ім’я та прізвище <input type="text" name="customer" required maxlength="100" autocomplete={demoMode ? 'off' : 'name'} /></label>
+            <label>Телефон <input type="tel" name="phone" placeholder="+380 …" required minlength="7" maxlength="30" autocomplete={demoMode ? 'off' : 'tel'} /></label>
+            <fieldset>
+              <legend>Доставка Новою поштою</legend>
+              <label>Місто <input type="text" name="city" placeholder="Місто отримання" required maxlength="100" autocomplete="off" /></label>
+              <label>Відділення або поштомат <input type="text" name="branch" placeholder="Номер або адреса" required maxlength="120" autocomplete="off" /></label>
+            </fieldset>
+            <div class="shop-payment"><strong>Оплата після підтвердження</strong><p>Спосіб оплати узгоджуємо під час підтвердження замовлення.</p></div>
+            <div class="shop-totals">
+              <div><span>Разом за каву</span><strong data-cart-total>0 ₴</strong></div>
+              <p role="alert" data-order-error hidden></p>
+              <button type="submit" class="shop-primary">{demoMode ? 'Оформити тестове замовлення' : 'Надіслати замовлення'}</button>
+            </div>
+          </form>
+        </section>
+        <section class="shop-success" data-success-stage hidden>
+          <span class="shop-success-icon"><Check size={30} aria-hidden="true" /></span>
+          {demoMode
+            ? <p>Разом за каву — <strong data-order-total></strong>.</p>
+            : <p>Номер заявки <strong data-order-number></strong>. Власник зв’яжеться з тобою для підтвердження оплати й доставки.</p>}
+          <button type="button" class="shop-primary" data-cart-close>До кави</button>
+        </section>
+      </div>
+    </dialog>
+    <template data-cart-row>
+      <li class="shop-line">
+        <img width="64" height="56" alt="" />
+        <div class="shop-line-copy"><strong data-line-name></strong><span data-line-format></span></div>
+        <strong data-line-total></strong>
+        <div class="shop-stepper">
+          <button type="button" data-delta="-1"><Minus size={16} aria-hidden="true" /></button>
+          <span data-line-quantity></span>
+          <button type="button" data-delta="1"><Plus size={16} aria-hidden="true" /></button>
+        </div>
+        <button class="shop-remove" type="button" data-delta="remove">Прибрати</button>
+      </li>
+    </template>
+  <script>if (document.querySelector("[data-cart-stage]")) void import("../scripts/shop");</script>

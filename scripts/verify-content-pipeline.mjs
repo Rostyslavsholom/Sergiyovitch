@@ -17,6 +17,7 @@ try {
   await cp(join(root,'public'),join(scratch,'public'),{recursive:true});
   await mkdir(join(scratch,'scripts'),{recursive:true});
   await copyFile(join(root,'scripts/demo-media.mjs'),join(scratch,'scripts/demo-media.mjs'));
+  await copyFile(join(root,'scripts/shop.mjs'),join(scratch,'scripts/shop.mjs'));
   for (const file of ['astro.config.mjs','package.json','tsconfig.json']) await copyFile(join(root,file),join(scratch,file));
   for (const [slug,extension,status] of [['qa-published-md','md','published'],['qa-published-mdx','mdx','published'],['qa-private-draft','md','draft']]) {
     const dir = join(scratch,'content-inbox',slug);
@@ -29,7 +30,7 @@ try {
     const imported=await applyImport({root:scratch,bundle:slug});
     assert.deepEqual(await readFile(imported.target),bytes);
   }
-  const built=await run(process.execPath,[join(root,'node_modules/astro/bin/astro.mjs'),'build'],{cwd:scratch,env:{...process.env,ASTRO_TELEMETRY_DISABLED:'1',DEMO_MODE:'false'},maxBuffer:2*1024*1024});
+  const built=await run(process.execPath,[join(root,'node_modules/astro/bin/astro.mjs'),'build'],{cwd:scratch,env:{...process.env,ASTRO_TELEMETRY_DISABLED:'1',DEMO_MODE:'false',SHOP_ENABLED:'false'},maxBuffer:2*1024*1024});
   assert(built.stdout.includes('Complete!'));
   const catalogue=await readFile(join(scratch,'dist/articles/index.html'),'utf8');
   const category=await readFile(join(scratch,'dist/topics/science/index.html'),'utf8');

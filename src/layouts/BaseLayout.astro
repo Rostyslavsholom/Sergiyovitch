@@ -18,13 +18,16 @@ import Brand from '../components/Brand.astro';
 import { creatorProject, siteName, siteSlogan } from '../data/brand.mjs';
 import LanternTour from '../components/LanternTour.astro';
 import { mainNavigation } from '../data/navigation';
-interface Props { title: string; description?: string; seoTitle?: string; article?: CollectionEntry<'articles'>['data']; }
-const { title, description, seoTitle, article } = Astro.props;
+import { shopEnabled } from '../lib/shop-mode.mjs';
+interface Props { title: string; description?: string; seoTitle?: string; shareImage?: { path: string; alt: string; width: number; height: number }; article?: CollectionEntry<'articles'>['data']; }
+const { title, description, seoTitle, article, shareImage } = Astro.props;
 const pathname = Astro.url.pathname;
 const config = siteConfig(import.meta.env);
-const seo = seoForPage({pathname,title,description,seoTitle,article,config,preview:demoMode});
+const seo = seoForPage({pathname,title,description,seoTitle,article,shareImage,config,preview:demoMode});
 const hasLanternTour=pathname==='/'||(pathname.startsWith('/articles/')&&pathname!=='/articles/');
-const navigationIcons:Record<string,string>={'/':'home','/articles/':'library','/topics/':'topics','/collections/':'layers','/saved/':'bookmark','/about/':'info'};
+const showShop=shopEnabled();
+const navigation=showShop ? mainNavigation.flatMap(item=>item.href==='/saved/' ? [item,{href:'/shop/',title:'Крамниця'}] : [item]) : mainNavigation;
+const navigationIcons:Record<string,string>={'/':'home','/articles/':'library','/topics/':'topics','/collections/':'layers','/saved/':'bookmark','/about/':'info','/shop/':'shoppingBag'};
 const isActive = (href: string) => href === '/' ? pathname === '/' : pathname.startsWith(href);
 const articleIndex = (await getArticles()).map(({data, body}) => ({id: data.stableId, title: data.title, description: data.description, url: `/articles/${data.slug}/`, category: data.category, tags: data.tags, rank: data.editorRank, date: data.publishedAt?.getTime() ?? 0, text: import.meta.env.DEV ? body ?? '' : ''}));
 ---
@@ -57,10 +60,10 @@ const articleIndex = (await getArticles()).map(({data, body}) => ({id: data.stab
     <a class="skip-link" href="#main">До вмісту</a>
     <div class="site-shell">
       {demoMode && <div class="demo-notice"><SiteIcon name="sparkles" size={14} />Перегляд · не публічний випуск</div>}
-      <header class="site-header glass-navigation">
+      <header class:list={['site-header glass-navigation', { 'has-shop': showShop }]}>
         <Brand />
         <nav class="desktop-links" aria-label="Головне меню">
-          {mainNavigation.map(item => { return <a class="nav-chip" href={item.href} aria-current={isActive(item.href) ? 'page' : undefined}><SiteIcon name={navigationIcons[item.href]??'info'} size={16} /><span>{item.title}</span></a>; })}
+          {navigation.map(item => { return <a class="nav-chip" href={item.href} aria-current={isActive(item.href) ? 'page' : undefined} aria-label={item.href==='/saved/' ? item.title : undefined} title={item.href==='/saved/' ? item.title : undefined}><SiteIcon name={navigationIcons[item.href]??'info'} size={16} /><span>{item.title}</span></a>; })}
         </nav>
         <div class="header-actions">
           <a href="/saved/" class="glass-icon-button header-saved" aria-label="Збережені" title="Збережені"><SiteIcon name="bookmark" size={20}/></a>
@@ -70,7 +73,7 @@ const articleIndex = (await getArticles()).map(({data, body}) => ({id: data.stab
           <button class="glass-icon-button menu-toggle" aria-label="Відкрити меню" aria-expanded="false" aria-controls="mobile-menu"><SiteIcon name="menu" size={21} /></button>
         </div>
         <nav id="mobile-menu" class="mobile-menu glass-panel" aria-label="Мобільне меню" hidden>
-          {mainNavigation.map(item => { return <a class="nav-chip" href={item.href} aria-current={isActive(item.href) ? 'page' : undefined}><SiteIcon name={navigationIcons[item.href]??'info'} size={18} /><span>{item.title}</span></a>; })}
+          {navigation.map(item => { return <a class="nav-chip" href={item.href} aria-current={isActive(item.href) ? 'page' : undefined}><SiteIcon name={navigationIcons[item.href]??'info'} size={18} /><span>{item.title}</span></a>; })}
           <a href="/support/" aria-current={isActive('/support/') ? 'page' : undefined}>Підтримати</a>
         </nav>
       </header>

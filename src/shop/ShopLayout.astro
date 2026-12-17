@@ -1,0 +1,26 @@
+---
+import { ArrowLeft, ShoppingBag } from '@lucide/astro';
+import BaseLayout from '../layouts/BaseLayout.astro';
+import { demoMode } from '../lib/articles';
+import ShopCart from './ShopCart.astro';
+import '../styles/shop.css';
+interface Props { title: string; description: string; productPage?: boolean; seoTitle?: string; shareImage?: { path: string; alt: string; width: number; height: number }; schema?: Record<string, unknown>; }
+const { title, description, productPage = false, seoTitle, shareImage, schema } = Astro.props;
+---
+<BaseLayout {title} {description} {seoTitle} {shareImage}>
+  {schema && !demoMode && <script type="application/ld+json" is:inline set:html={JSON.stringify(schema).replace(/</g, "\\u003c")} />}
+  <div class="coffee-shop" data-shop data-test-shop={String(demoMode)}>
+    <div class="shop-bar">
+      {productPage ? <a class="shop-back" href="/shop/"><ArrowLeft size={17} aria-hidden="true" /> Крамниця</a> : <p>Крамниця</p>}
+      <button type="button" class="shop-cart-toggle" data-cart-open data-order-enabled hidden={!demoMode}>
+        <ShoppingBag size={19} aria-hidden="true" />
+        <span>Кошик</span>
+        <span class="shop-count" data-cart-count>0</span>
+      </button>
+    </div>
+    <slot />
+
+    <ShopCart />
+  </div>
+  <script>import '../scripts/coffee-selection';</script>
+</BaseLayout>
