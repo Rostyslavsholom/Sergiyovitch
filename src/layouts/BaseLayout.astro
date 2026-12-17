@@ -26,7 +26,7 @@ const config = siteConfig(import.meta.env);
 const seo = seoForPage({pathname,title,description,seoTitle,article,shareImage,config,preview:demoMode});
 const hasLanternTour=pathname==='/'||(pathname.startsWith('/articles/')&&pathname!=='/articles/');
 const showShop=shopEnabled();
-const navigation=showShop ? [mainNavigation[0],{href:'/shop/',title:'Крамниця'},...mainNavigation.slice(1)] : mainNavigation;
+const navigation=showShop ? mainNavigation.flatMap(item=>item.href==='/saved/' ? [item,{href:'/shop/',title:'Крамниця'}] : [item]) : mainNavigation;
 const navigationIcons:Record<string,string>={'/':'home','/articles/':'library','/topics/':'topics','/collections/':'layers','/saved/':'bookmark','/about/':'info','/shop/':'shoppingBag'};
 const isActive = (href: string) => href === '/' ? pathname === '/' : pathname.startsWith(href);
 const articleIndex = (await getArticles()).map(({data, body}) => ({id: data.stableId, title: data.title, description: data.description, url: `/articles/${data.slug}/`, category: data.category, tags: data.tags, rank: data.editorRank, date: data.publishedAt?.getTime() ?? 0, text: import.meta.env.DEV ? body ?? '' : ''}));
@@ -60,10 +60,10 @@ const articleIndex = (await getArticles()).map(({data, body}) => ({id: data.stab
     <a class="skip-link" href="#main">До вмісту</a>
     <div class="site-shell">
       {demoMode && <div class="demo-notice"><SiteIcon name="sparkles" size={14} />Перегляд · не публічний випуск</div>}
-      <header class="site-header glass-navigation">
+      <header class:list={['site-header glass-navigation', { 'has-shop': showShop }]}>
         <Brand />
         <nav class="desktop-links" aria-label="Головне меню">
-          {navigation.map(item => { return <a class="nav-chip" href={item.href} aria-current={isActive(item.href) ? 'page' : undefined}><SiteIcon name={navigationIcons[item.href]??'info'} size={16} /><span>{item.title}</span></a>; })}
+          {navigation.map(item => { return <a class="nav-chip" href={item.href} aria-current={isActive(item.href) ? 'page' : undefined} aria-label={item.href==='/saved/' ? item.title : undefined} title={item.href==='/saved/' ? item.title : undefined}><SiteIcon name={navigationIcons[item.href]??'info'} size={16} /><span>{item.title}</span></a>; })}
         </nav>
         <div class="header-actions">
           <a href="/saved/" class="glass-icon-button header-saved" aria-label="Збережені" title="Збережені"><SiteIcon name="bookmark" size={20}/></a>

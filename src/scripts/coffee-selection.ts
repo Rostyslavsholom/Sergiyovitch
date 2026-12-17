@@ -1,6 +1,7 @@
 import { coffeeProducts, priceLabel, productTitle, variantPath } from '../data/coffee';
 
 const products = new Map(coffeeProducts.map(product => [product.id, product]));
+const demo = document.querySelector('[data-shop]')?.getAttribute('data-test-shop') === 'true';
 
 document.querySelectorAll<HTMLFormElement>('[data-coffee-id]').forEach(selection => {
   const product = products.get(selection.dataset.coffeeId ?? '');
@@ -28,7 +29,11 @@ document.querySelectorAll<HTMLFormElement>('[data-coffee-id]').forEach(selection
     title.textContent = label;
     price.textContent = priceLabel(selected.price);
     selection.dataset.selectedSku = selected.sku;
-    if (button) button.setAttribute('aria-label', 'До кошика: ' + label);
+    if (button) {
+      button.setAttribute('aria-label', 'До кошика: ' + label);
+      button.disabled = !demo && selected.price === null;
+      button.querySelector('span')!.textContent = button.disabled ? 'Фасування ще готується' : 'До кошика';
+    }
     if (photoLink) {
       photoLink.href = path;
       photoLink.setAttribute('aria-label', 'Відкрити товар: ' + label);

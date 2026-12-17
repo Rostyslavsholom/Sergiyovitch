@@ -6,6 +6,9 @@ const maxQuantity = 20;
 const variants = new Map(coffeeProducts.flatMap(product => product.variants.map(variant =>
   [variant.sku, { product, variant }] as const,
 )));
+const shop = document.querySelector<HTMLElement>('[data-shop]')!;
+const demo = shop.dataset.testShop === 'true';
+let ordersAvailable = demo;
 
 function loadCart() {
   try {
@@ -13,7 +16,8 @@ function loadCart() {
     if (!Array.isArray(value)) return [];
     const items = new Map<string, CartItem>();
     for (const item of value) {
-      if (!item || !variants.has(item.sku) ||
+      const variant = item && variants.get(item.sku)?.variant;
+      if (!variant || (!demo && variant.price === null) ||
           !Number.isInteger(item.quantity) || item.quantity < 1) continue;
       items.set(item.sku, { sku: item.sku, quantity: Math.min(item.quantity, maxQuantity) });
     }
@@ -23,13 +27,13 @@ function loadCart() {
   }
 }
 
-const shop = document.querySelector<HTMLElement>('[data-shop]')!;
 const dialog = shop.querySelector<HTMLDialogElement>('dialog')!;
 const cartStage = dialog.querySelector<HTMLElement>('[data-cart-stage]')!;
 const checkoutStage = dialog.querySelector<HTMLElement>('[data-checkout-stage]')!;
 const successStage = dialog.querySelector<HTMLElement>('[data-success-stage]')!;
 const heading = dialog.querySelector<HTMLElement>('#shop-drawer-title')!;
 const form = dialog.querySelector<HTMLFormElement>('[data-checkout-form]')!;
+const orderError = form.querySelector<HTMLElement>('[data-order-error]')!;
 const lines = dialog.querySelector<HTMLUListElement>('[data-cart-lines]')!;
 const rowTemplate = shop.querySelector<HTMLTemplateElement>('[data-cart-row]')!;
 const cartOpener = shop.querySelector<HTMLButtonElement>('[data-cart-open]')!;
@@ -37,6 +41,8 @@ const status = shop.querySelector<HTMLElement>('[data-shop-status]')!;
 const addFeedback = new WeakMap<HTMLButtonElement, number>();
 let cart = loadCart();
 let opener: HTMLButtonElement | null = null;
+let pending = false;
+let attempt: { key: string; id: string } | undefined;
 
 function total() {
   let sum = 0;
@@ -52,7 +58,7 @@ function renderCart() {
   const count = cart.reduce((sum, item) => sum + item.quantity, 0);
   shop.querySelectorAll<HTMLElement>('[data-cart-count]').forEach(el => { el.textContent = String(count); });
   shop.querySelectorAll<HTMLElement>('[data-cart-total]').forEach(el => { el.textContent = priceLabel(total()); });
-  shop.querySelector<HTMLElement>('[data-mobile-cart]')!.hidden = count === 0;
+  shop.querySelector<HTMLElement>('[data-mobile-cart]')!.hidden = !ordersAvailable || count === 0;
   dialog.querySelector<HTMLElement>('[data-cart-empty]')!.hidden = count > 0;
   dialog.querySelector<HTMLElement>('[data-cart-totals]')!.hidden = count === 0;
   lines.replaceChildren(...cart.map(item => {
@@ -86,7 +92,7 @@ function showStage(stage: 'cart' | 'checkout' | 'success') {
   cartStage.hidden = stage !== 'cart';
   checkoutStage.hidden = stage !== 'checkout';
   successStage.hidden = stage !== 'success';
-  heading.textContent = { cart: 'Кошик', checkout: 'Оформлення замовлення', success: 'Тестове замовлення готове' }[stage];
+  heading.textContent = { cart: 'Кошик', checkout: 'Оформлення замовлення', success: demo ? 'Тестове замовлення готове' : 'Замовлення надіслано' }[stage];
   dialog.scrollTop = 0;
   heading.focus();
 }
@@ -97,7 +103,7 @@ shop.querySelectorAll<HTMLFormElement>('[data-coffee-id]').forEach(selection => 
   selection.addEventListener('submit', event => {
     event.preventDefault();
     const item = variants.get(selection.dataset.selectedSku ?? '');
-    if (!item || item.product.id !== selection.dataset.coffeeId) return;
+    if (!ordersAvailable || !item || item.product.id !== selection.dataset.coffeeId || (!demo && item.variant.price === null)) return;
     const { product, variant } = item;
     const existing = cart.find(item => item.sku === variant.sku);
     if (existing && existing.quantity >= maxQuantity) {
@@ -125,11 +131,12 @@ shop.querySelectorAll<HTMLButtonElement>('[data-cart-open]').forEach(button => b
 }));
 dialog.querySelectorAll('[data-cart-close]').forEach(button => button.addEventListener('click', () => dialog.close()));
 dialog.addEventListener('close', () => {
-  form.reset();
+  if (!pending) form.reset();
   (opener?.offsetWidth ? opener : cartOpener).focus();
 });
+dialog.addEventListener('cancel', event => { if (pending) event.preventDefault(); });
 dialog.addEventListener('click', event => {
-  if (event.target === dialog && event.clientX < dialog.getBoundingClientRect().left) dialog.close();
+  if (!pending && event.target === dialog && event.clientX < dialog.getBoundingClientRect().left) dialog.close();
 });
 dialog.querySelector('[data-checkout-open]')!.addEventListener('click', () => showStage('checkout'));
 dialog.querySelector('[data-checkout-back]')!.addEventListener('click', () => showStage('cart'));
@@ -150,13 +157,54 @@ lines.addEventListener('click', event => {
     lines.querySelector<HTMLElement>('button:not(:disabled)') ?? heading).focus();
 });
 
-form.addEventListener('submit', event => {
+form.addEventListener('submit', async event => {
   event.preventDefault();
-  if (!cart.length) return;
-  dialog.querySelector('[data-order-total]')!.textContent = priceLabel(total());
+  if (!ordersAvailable || !cart.length || pending) return;
+  if (demo) {
+    dialog.querySelector('[data-order-total]')!.textContent = priceLabel(total());
+  } else {
+    const order = { ...Object.fromEntries(new FormData(form)), items: cart };
+    const key = JSON.stringify(order);
+    if (attempt?.key !== key) attempt = { key, id: crypto.randomUUID() };
+    pending = true;
+    orderError.hidden = true;
+    const controls = [...dialog.querySelectorAll<HTMLButtonElement>('[data-cart-close], [data-checkout-back], button[type="submit"]')];
+    controls.forEach(control => { control.disabled = true; });
+    try {
+      const response = await fetch('/api/coffee-orders', {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify({ ...order, id: attempt.id }),
+      });
+      const result = await response.json();
+      if (!response.ok || typeof result.id !== 'string') {
+        orderError.textContent = result.error ?? 'Заявку не вдалося надіслати. Спробуй ще раз.';
+        orderError.hidden = false;
+        return;
+      }
+      dialog.querySelector('[data-order-number]')!.textContent = result.id.slice(0, 8);
+      attempt = undefined;
+    } catch {
+      orderError.textContent = 'Не вдалося зв’язатися із сайтом. Спробуй ще раз.';
+      orderError.hidden = false;
+      return;
+    } finally {
+      pending = false;
+      controls.forEach(control => { control.disabled = false; });
+    }
+  }
   form.reset();
   cart = [];
   saveCart();
   showStage('success');
 });
 renderCart();
+if (!demo) {
+  fetch('/api/coffee-orders').then(response => response.ok ? response.json() : null).then(result => {
+    if (result?.available !== true) return;
+    ordersAvailable = true;
+    shop.querySelectorAll<HTMLElement>('[data-order-enabled]').forEach(element => { element.hidden = false; });
+    shop.querySelectorAll<HTMLElement>('[data-order-unavailable]').forEach(element => { element.hidden = true; });
+    renderCart();
+  }).catch(() => {});
+}

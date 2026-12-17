@@ -5,6 +5,8 @@ import { articleInventory } from './content-import.mjs';
 import { isVisibleArticle } from '../src/lib/content-visibility.ts';
 import { collections } from '../src/data/collections.ts';
 import { siteConfig } from '../src/lib/site-config.mjs';
+import { coffeeProducts, productPath } from '../src/data/coffee.ts';
+import { shopEnabled } from '../src/lib/shop-mode.mjs';
 import { loadEnv } from 'vite';
 const seoConfig = siteConfig({...loadEnv('production',process.cwd(),'PUBLIC_'),...process.env});
 async function files(dir) {
@@ -49,8 +51,14 @@ for (const [root, count] of [['dist', published.length], ['dist-demo', visibleDe
   assert.equal(index.languages.uk?.page_count ?? 0, count, `Unexpected Pagefind article count in ${root}`);
 }
 const servicePages=18+collections.length;
-assert.equal(production.length, servicePages + published.length);
+const shopPaths=shopEnabled({...process.env,DEMO_MODE:'false'}) ? ['/shop/',...coffeeProducts.map(productPath)] : [];
+assert.equal(production.length, servicePages + published.length + shopPaths.length);
 assert.equal(demo.length, servicePages + visibleDemo.length);
+const sitemap=await readFile('dist/sitemap.xml','utf8');
+for (const path of shopPaths) {
+  assert(production.includes(join('dist',path,'index.html')), 'Missing shop route: ' + path);
+  assert.equal(sitemap.includes('<loc>'+seoConfig.origin+path+'</loc>'),seoConfig.indexing);
+}
 for (const [root, entries] of [['dist', published], ['dist-demo', visibleDemo]]) {
   const home = await readFile(join(root, 'index.html'), 'utf8');
   assert(home.includes('class="story-cover"') && home.includes('data-cover-step="-1"') && home.includes('data-cover-step="1"'), 'Missing manual cover navigation');

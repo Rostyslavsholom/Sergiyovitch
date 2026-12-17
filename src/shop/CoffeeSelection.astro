@@ -36,7 +36,8 @@ const title = productTitle(product, initial);
       </label>)}
     </fieldset>
     : <input type="hidden" name="format" value={initial.format} />}
-  {demoMode && <button type="submit" class="shop-add" aria-label={'До кошика: ' + title}>
+  <button type="submit" class="shop-add" data-order-enabled hidden={!demoMode} aria-label={'До кошика: ' + title}>
     <Plus size={18} aria-hidden="true" /><span>До кошика</span>
-  </button>}
+  </button>
+  {!demoMode && <p data-order-unavailable>Онлайн-замовлення поки недоступні.</p>}
 </form>

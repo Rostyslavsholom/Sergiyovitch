@@ -2,9 +2,10 @@
 import ShopLayout from './ShopLayout.astro';
 import CoffeeSelection from './CoffeeSelection.astro';
 import { coffeeFormats, coffeeProducts, packLabel, productPath, productTitle, variantPath } from '../data/coffee';
+import { demoMode } from '../lib/articles';
 
 export function getStaticPaths() {
-  return coffeeProducts.flatMap(product => [product.slug, product.id].map(path => ({
+  return coffeeProducts.flatMap(product => (demoMode ? [product.slug, product.id] : [product.slug]).map(path => ({
     params: { product: path },
     props: { product },
   })));

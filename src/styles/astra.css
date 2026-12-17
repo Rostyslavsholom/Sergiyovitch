@@ -93,6 +93,20 @@ main > *,
 .desktop-links .nav-chip[href='/shop/'] svg {
   display: block;
 }
+.has-shop .desktop-links .nav-chip[href='/saved/'] { display: inline-flex; padding-inline: 6px; }
+.has-shop .desktop-links .nav-chip[href='/saved/'] svg { display: block; }
+.has-shop .desktop-links .nav-chip[href='/saved/'] span { display: none; }
+.has-shop .nav-chip[href='/shop/'] {
+  border: 1px solid color-mix(in srgb, var(--accent) 50%, var(--border));
+  border-radius: 10px;
+  box-shadow: none;
+}
+.has-shop .desktop-links .nav-chip[href='/shop/'] { padding-inline: 9px; }
+.has-shop .nav-chip[href='/shop/'][aria-current] { background: var(--bg-secondary); }
+@media (min-width: 1100px) {
+  .has-shop .header-saved { display: none; }
+  .has-shop .desktop-links { gap: clamp(10px, 1.45vw, 28px); }
+}
 .glass-icon-button {
   border-radius: 50%;
 }

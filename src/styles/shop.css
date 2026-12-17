@@ -161,6 +161,7 @@
 .coffee-formats legend:not(.shop-sr-only) { padding-inline: 5px; margin-left: 4px; font-size: .8rem; color: var(--muted); }
 .shop-add { border-radius: 10px; width: 100%; min-height: 44px; background: transparent; color: var(--text); border-color: var(--border); }
 .shop-add:hover, .shop-add[data-added] { background: var(--coffee-button); color: var(--coffee-ink); border-color: transparent; }
+.shop-add:disabled { opacity: .55; cursor: default; }
 .shop-cart-mobile { display: none; }
 
 .coffee-detail {
