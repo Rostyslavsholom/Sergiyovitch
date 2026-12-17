@@ -1,0 +1,27 @@
+---
+import ShopLayout from './ShopLayout.astro';
+import CoffeeSelection from './CoffeeSelection.astro';
+import { coffeeProducts } from '../data/coffee';
+
+export function getStaticPaths() {
+  return coffeeProducts.map(product => ({ params: { product: product.id }, props: { product } }));
+}
+
+const { product } = Astro.props;
+---
+<ShopLayout title={product.name} description={product.description} productPage>
+  <div class="coffee-detail">
+    <div class="coffee-detail-image">
+      <img src={'/shop-media/' + product.image + '.webp'} alt="" width="504" height="463" fetchpriority="high" />
+    </div>
+    <div class="coffee-detail-content">
+      <CoffeeSelection {product} detail />
+      <p class="coffee-description">{product.description}</p>
+      <dl class="coffee-specs">
+        <div><dt>Походження</dt><dd>{product.origin}</dd></div>
+        <div><dt>Обсмажка</dt><dd>{product.roast}</dd></div>
+        <div><dt>Обробка</dt><dd>{product.processing}</dd></div>
+      </dl>
+    </div>
+  </div>
+</ShopLayout>

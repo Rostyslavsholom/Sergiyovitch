@@ -1,0 +1,41 @@
+---
+import { Plus } from '@lucide/astro';
+import { coffeeFormats, coffeeProducts, packLabel, priceLabel } from '../data/coffee';
+interface Props { product: (typeof coffeeProducts)[number]; detail?: boolean; }
+const { product, detail = false } = Astro.props;
+const [initial] = product.variants;
+const sizes = [...new Set(product.variants.map(variant => variant.size))];
+const formats = [...new Set(product.variants.map(variant => variant.format))];
+const pack = packLabel(initial.size, product.packUnit);
+---
+<form class:list={['coffee-selection', { 'coffee-detail-selection': detail }]} data-coffee-id={product.id}>
+  <div class="coffee-card-title">
+    {detail
+      ? <h1>{product.name}, <span data-pack-label>{pack}</span></h1>
+      : <h3><a href={'/shop/' + product.id + '/'}>{product.name}, <span data-pack-label>{pack}</span></a></h3>}
+    <strong data-variant-price>{priceLabel(initial.price)}</strong>
+  </div>
+  <p>{product.note}</p>
+  {sizes.length > 1
+    ? <fieldset class="coffee-formats">
+      <legend>Фасування</legend>
+      {sizes.map(size => <label>
+        <input type="radio" name="size" value={size} checked={size === initial.size} />
+        <span>{packLabel(size, product.packUnit)}</span>
+      </label>)}
+    </fieldset>
+    : <input type="hidden" name="size" value={initial.size} />}
+  {formats.length > 1
+    ? <fieldset class="coffee-formats">
+      <legend class="shop-sr-only">Формат кави {product.name}</legend>
+      {formats.map(format => <label>
+        <input type="radio" name="format" value={format} checked={format === initial.format}
+          disabled={!product.variants.some(variant => variant.size === initial.size && variant.format === format)} />
+        <span>{coffeeFormats[format]}</span>
+      </label>)}
+    </fieldset>
+    : <input type="hidden" name="format" value={initial.format} />}
+  <button type="submit" class="shop-add" aria-label={'До кошика: ' + product.name}>
+    <Plus size={18} aria-hidden="true" /><span>До кошика</span>
+  </button>
+</form>

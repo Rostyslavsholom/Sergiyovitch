@@ -25,8 +25,8 @@ const config = siteConfig(import.meta.env);
 const seo = seoForPage({pathname,title,description,seoTitle,article,config,preview:demoMode});
 const hasLanternTour=pathname==='/'||(pathname.startsWith('/articles/')&&pathname!=='/articles/');
 const showShop=demoMode && process.env.SHOP_PREVIEW==='true';
-const navigation=showShop ? [...mainNavigation,{href:'/shop/',title:'Крамниця'}] : mainNavigation;
-const navigationIcons:Record<string,string>={'/':'home','/articles/':'library','/topics/':'topics','/collections/':'layers','/saved/':'bookmark','/about/':'info','/shop/':'cup'};
+const navigation=showShop ? [mainNavigation[0],{href:'/shop/',title:'Крамниця'},...mainNavigation.slice(1)] : mainNavigation;
+const navigationIcons:Record<string,string>={'/':'home','/articles/':'library','/topics/':'topics','/collections/':'layers','/saved/':'bookmark','/about/':'info','/shop/':'shoppingBag'};
 const isActive = (href: string) => href === '/' ? pathname === '/' : pathname.startsWith(href);
 const articleIndex = (await getArticles()).map(({data, body}) => ({id: data.stableId, title: data.title, description: data.description, url: `/articles/${data.slug}/`, category: data.category, tags: data.tags, rank: data.editorRank, date: data.publishedAt?.getTime() ?? 0, text: import.meta.env.DEV ? body ?? '' : ''}));
 ---

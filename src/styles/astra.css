@@ -90,6 +90,9 @@ main > *,
 .desktop-links a[href='/saved/'] {
   display: none;
 }
+.desktop-links .nav-chip[href='/shop/'] svg {
+  display: block;
+}
 .glass-icon-button {
   border-radius: 50%;
 }

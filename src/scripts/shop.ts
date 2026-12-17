@@ -1,11 +1,12 @@
-import { coffeeFormats, coffeeProducts, priceLabel, type CoffeeFormat } from '../data/coffee';
+import { coffeeFormats, coffeeProducts, packLabel, priceLabel } from '../data/coffee';
 
-type CartItem = { productId: string; format: CoffeeFormat; quantity: number };
+type CartItem = { sku: string; quantity: number };
 const storageKey = 'dyvoslid-shop-preview-cart';
 const maxQuantity = 20;
-const products = new Map<string, (typeof coffeeProducts)[number]>(coffeeProducts.map(product => [product.id, product]));
-const isFormat = (format: unknown): format is CoffeeFormat => format === 'beans' || format === 'ground';
-const itemKey = (item: CartItem) => item.productId + ':' + item.format;
+const products = new Map(coffeeProducts.map(product => [product.id, product]));
+const variants = new Map(coffeeProducts.flatMap(product => product.variants.map(variant =>
+  [variant.sku, { product, variant }] as const,
+)));
 
 function loadCart() {
   try {
@@ -13,10 +14,9 @@ function loadCart() {
     if (!Array.isArray(value)) return [];
     const items = new Map<string, CartItem>();
     for (const item of value) {
-      if (!item || !products.has(item.productId) || !isFormat(item.format) ||
+      if (!item || !variants.has(item.sku) ||
           !Number.isInteger(item.quantity) || item.quantity < 1) continue;
-      const line: CartItem = { productId: item.productId, format: item.format, quantity: Math.min(item.quantity, maxQuantity) };
-      items.set(itemKey(line), line);
+      items.set(item.sku, { sku: item.sku, quantity: Math.min(item.quantity, maxQuantity) });
     }
     return [...items.values()];
   } catch {
@@ -39,7 +39,7 @@ const addFeedback = new WeakMap<HTMLButtonElement, number>();
 let cart = loadCart();
 let opener: HTMLButtonElement | null = null;
 
-const total = () => cart.reduce((sum, item) => sum + products.get(item.productId)!.price * item.quantity, 0);
+const total = () => cart.reduce((sum, item) => sum + variants.get(item.sku)!.variant.price * item.quantity, 0);
 
 function renderCart() {
   const count = cart.reduce((sum, item) => sum + item.quantity, 0);
@@ -49,15 +49,16 @@ function renderCart() {
   dialog.querySelector<HTMLElement>('[data-cart-empty]')!.hidden = count > 0;
   dialog.querySelector<HTMLElement>('[data-cart-totals]')!.hidden = count === 0;
   lines.replaceChildren(...cart.map(item => {
-    const product = products.get(item.productId)!;
+    const { product, variant } = variants.get(item.sku)!;
+    const pack = packLabel(variant.size, product.packUnit);
     const row = rowTemplate.content.firstElementChild!.cloneNode(true) as HTMLElement;
-    row.dataset.itemKey = itemKey(item);
-    row.querySelector('img')!.src = '/shop-media/' + product.id + '.webp';
+    row.dataset.itemKey = item.sku;
+    row.querySelector('img')!.src = '/shop-media/' + product.image + '.webp';
     row.querySelector('[data-line-name]')!.textContent = product.name;
-    row.querySelector('[data-line-format]')!.textContent = coffeeFormats[item.format] + ', ' + product.weight + ' г';
-    row.querySelector('[data-line-total]')!.textContent = priceLabel(product.price * item.quantity);
+    row.querySelector('[data-line-format]')!.textContent = coffeeFormats[variant.format] + ', ' + pack;
+    row.querySelector('[data-line-total]')!.textContent = priceLabel(variant.price * item.quantity);
     row.querySelector('[data-line-quantity]')!.textContent = String(item.quantity);
-    const itemLabel = product.name + ', ' + coffeeFormats[item.format];
+    const itemLabel = product.name + ', ' + coffeeFormats[variant.format] + ', ' + pack;
     const minus = row.querySelector<HTMLButtonElement>('[data-delta="-1"]')!;
     minus.setAttribute('aria-label', 'Зменшити кількість — ' + itemLabel);
     minus.disabled = item.quantity === 1;
@@ -84,22 +85,40 @@ function showStage(stage: 'cart' | 'checkout' | 'success') {
 }
 
 shop.querySelectorAll<HTMLFormElement>('[data-coffee-id]').forEach(selection => {
+  const product = products.get(selection.dataset.coffeeId ?? '');
+  if (!product) return;
+  const button = selection.querySelector<HTMLButtonElement>('button[type="submit"]')!;
+  const caption = button.querySelector('span')!;
+  function refreshSelection() {
+    const values = new FormData(selection);
+    const size = Number(values.get('size'));
+    const sameSize = product!.variants.filter(variant => variant.size === size);
+    const selected = sameSize.find(variant => variant.format === values.get('format')) ?? sameSize[0];
+    selection.querySelectorAll<HTMLInputElement>('input[name="format"][type="radio"]').forEach(option => {
+      option.disabled = !sameSize.some(variant => variant.format === option.value);
+      option.checked = option.value === selected?.format;
+    });
+    button.disabled = !selected;
+    if (!selected) return;
+    selection.querySelector('[data-pack-label]')!.textContent = packLabel(selected.size, product!.packUnit);
+    selection.querySelector('[data-variant-price]')!.textContent = priceLabel(selected.price);
+    return selected;
+  }
+  selection.addEventListener('change', refreshSelection);
+  refreshSelection();
   selection.addEventListener('submit', event => {
     event.preventDefault();
-    const product = products.get(selection.dataset.coffeeId ?? '');
-    const format = new FormData(selection).get('format');
-    if (!product || !isFormat(format)) return;
-    const existing = cart.find(item => item.productId === product.id && item.format === format);
+    const variant = refreshSelection();
+    if (!variant) return;
+    const existing = cart.find(item => item.sku === variant.sku);
     if (existing && existing.quantity >= maxQuantity) {
       status.textContent = 'У кошику вже ' + maxQuantity + ' упаковок цієї кави.';
       return;
     }
     if (existing) existing.quantity += 1;
-    else cart.push({ productId: product.id, format, quantity: 1 });
+    else cart.push({ sku: variant.sku, quantity: 1 });
     saveCart();
-    status.textContent = 'У кошику: ' + product.name + ', ' + coffeeFormats[format] + ', ' + (existing?.quantity ?? 1) + ' шт.';
-    const button = selection.querySelector<HTMLButtonElement>('button[type="submit"]')!;
-    const caption = button.querySelector('span')!;
+    status.textContent = 'У кошику: ' + product.name + ', ' + coffeeFormats[variant.format] + ', ' + packLabel(variant.size, product.packUnit) + ', ' + (existing?.quantity ?? 1) + ' шт.';
     clearTimeout(addFeedback.get(button));
     button.dataset.added = '';
     caption.textContent = 'У кошику';
@@ -131,7 +150,7 @@ lines.addEventListener('click', event => {
   const control = event.target.closest<HTMLButtonElement>('button[data-delta]');
   if (!control) return;
   const key = control.closest<HTMLElement>('[data-item-key]')?.dataset.itemKey;
-  const item = cart.find(line => itemKey(line) === key);
+  const item = cart.find(line => line.sku === key);
   if (!item) return;
   const action = control.dataset.delta;
   if (action === 'remove') cart = cart.filter(line => line !== item);

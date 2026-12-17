@@ -25,7 +25,10 @@ export default function demoMedia() {
     name: 'local-demo-media',
     hooks: {
       'astro:config:setup': ({ updateConfig, injectRoute }) => {
-        if (showShop) injectRoute({ pattern: '/shop', entrypoint: './src/shop/preview.astro' });
+        if (showShop) {
+          injectRoute({ pattern: '/shop', entrypoint: './src/shop/preview.astro' });
+          injectRoute({ pattern: '/shop/[product]', entrypoint: './src/shop/product.astro' });
+        }
         updateConfig({ vite: { plugins: [{
           name: 'local-demo-media',
           configureServer(server) {
