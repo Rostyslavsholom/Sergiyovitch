@@ -1,0 +1,133 @@
+---
+import { ArrowDown, ArrowLeft, ArrowRight, Check, Minus, Plus, ShoppingBag, X } from '@lucide/astro';
+import BaseLayout from '../layouts/BaseLayout.astro';
+import { coffeeFormats, coffeeProducts, priceLabel } from '../data/coffee';
+import '../styles/shop.css';
+---
+<BaseLayout title="Крамниця" description="Кавова добірка Дивосліду.">
+  <div class="coffee-shop" data-shop>
+    <div class="shop-bar">
+      <p>Крамниця</p>
+      <button type="button" class="shop-cart-toggle" data-cart-open>
+        <ShoppingBag size={19} aria-hidden="true" />
+        <span>Кошик</span>
+        <span class="shop-count" data-cart-count>0</span>
+      </button>
+    </div>
+
+    <section class="shop-hero" aria-labelledby="shop-title">
+      <picture>
+        <source media="(max-width: 640px)" srcset="/shop-media/coffee-hero-mobile.webp" width="760" height="760" />
+        <img src="/shop-media/coffee-hero.webp" alt="" width="1440" height="960" fetchpriority="high" />
+      </picture>
+      <div class="shop-hero-content">
+        <h1 id="shop-title">Кава від<br />Дивосліду</h1>
+        <p>П’ять смаків для щоденної чашки.<br />Обирай у зернах або мелену.</p>
+        <a class="shop-primary" href="#coffee">Обрати каву <ArrowDown size={19} aria-hidden="true" /></a>
+      </div>
+    </section>
+
+    <section id="coffee" class="shop-catalog" aria-labelledby="coffee-title">
+      <div class="shop-catalog-header">
+        <h2 id="coffee-title">Кава</h2>
+        <p>Демотовари · тестове оформлення</p>
+      </div>
+      <div class="shop-grid">
+        {coffeeProducts.map(product => (
+          <article class="coffee-card">
+            <div class:list={['coffee-photo', 'coffee-photo-' + product.id]}>
+              <img src={'/shop-media/' + product.id + '.webp'} alt="" width="504" height="463" loading="lazy" />
+              <span class="coffee-weight">{product.weight} г</span>
+            </div>
+            <form class="coffee-selection" data-coffee-id={product.id}>
+              <div class="coffee-card-title">
+                <h3>{product.name}</h3><strong>{priceLabel(product.price)}</strong>
+              </div>
+              <p>{product.note}</p>
+              <fieldset class="coffee-formats">
+                <legend class="shop-sr-only">Формат кави {product.name}</legend>
+                {Object.entries(coffeeFormats).map(([value, label]) => (
+                  <label>
+                    <input type="radio" name="format" value={value} checked={value === 'beans'} />
+                    <span>{label}</span>
+                  </label>
+                ))}
+              </fieldset>
+              <button type="submit" class="shop-add" aria-label={'До кошика: ' + product.name}>
+                <Plus size={18} aria-hidden="true" /><span>До кошика</span>
+              </button>
+            </form>
+          </article>
+        ))}
+      </div>
+      <noscript><p>Для кошика й тестового оформлення потрібен JavaScript.</p></noscript>
+    </section>
+
+    <div class="shop-cart-mobile" data-mobile-cart hidden>
+      <button type="button" class="shop-primary" data-cart-open>
+        <ShoppingBag size={19} aria-hidden="true" /> Кошик <span data-cart-count>0</span>
+        <span class="shop-mobile-total" data-cart-total>0 ₴</span>
+      </button>
+    </div>
+    <p class="shop-sr-only" role="status" data-shop-status></p>
+
+    <dialog class="shop-drawer" aria-labelledby="shop-drawer-title">
+      <div class="shop-drawer-content">
+        <header class="shop-drawer-header">
+          <h2 id="shop-drawer-title" tabindex="-1">Кошик</h2>
+          <button type="button" class="shop-icon-button" data-cart-close aria-label="Закрити кошик"><X size={22} aria-hidden="true" /></button>
+        </header>
+        <div data-cart-stage class="shop-cart-stage">
+          <div class="shop-empty" data-cart-empty>
+            <ShoppingBag size={34} aria-hidden="true" />
+            <p>У кошику поки нічого немає.</p>
+            <button class="shop-primary" type="button" data-cart-close>Обрати каву</button>
+          </div>
+          <ul class="shop-lines" data-cart-lines aria-label="Товари в кошику"></ul>
+          <div class="shop-totals" data-cart-totals hidden>
+            <div><span>Разом за каву</span><strong data-cart-total>0 ₴</strong></div>
+            <p>Доставка оплачується окремо за тарифом Нової пошти.</p>
+            <button type="button" class="shop-primary" data-checkout-open>До оформлення <ArrowRight size={18} aria-hidden="true" /></button>
+          </div>
+        </div>
+        <section class="shop-checkout" data-checkout-stage hidden aria-labelledby="shop-drawer-title">
+          <button type="button" class="shop-back" data-checkout-back><ArrowLeft size={17} aria-hidden="true" /> До кошика</button>
+          <p class="shop-demo-notice">Тестове замовлення. Для перегляду використовуй вигадані контакти.</p>
+          <form data-checkout-form method="post">
+            <label>Ім’я та прізвище <input type="text" name="customer" placeholder="Тестовий покупець" required maxlength="100" autocomplete="off" /></label>
+            <label>Телефон <input type="tel" name="phone" placeholder="+380 …" required minlength="7" maxlength="30" autocomplete="off" /></label>
+            <fieldset>
+              <legend>Доставка Новою поштою</legend>
+              <label>Місто <input type="text" name="city" placeholder="Місто отримання" required maxlength="100" autocomplete="off" /></label>
+              <label>Відділення або поштомат <input type="text" name="branch" placeholder="Номер або адреса" required maxlength="120" autocomplete="off" /></label>
+            </fieldset>
+            <div class="shop-payment"><strong>Оплата після підтвердження</strong><p>Спосіб оплати узгоджуємо під час підтвердження замовлення.</p></div>
+            <div class="shop-totals">
+              <div><span>Разом за каву</span><strong data-cart-total>0 ₴</strong></div>
+              <button type="submit" class="shop-primary">Оформити тестове замовлення</button>
+            </div>
+          </form>
+        </section>
+        <section class="shop-success" data-success-stage hidden>
+          <span class="shop-success-icon"><Check size={30} aria-hidden="true" /></span>
+          <p>Суму <strong data-order-total></strong> пораховано. У робочій крамниці після цього власник отримає заявку та зв’яжеться з покупцем.</p>
+          <button type="button" class="shop-primary" data-cart-close>До кави</button>
+        </section>
+      </div>
+    </dialog>
+    <template data-cart-row>
+      <li class="shop-line">
+        <img width="64" height="56" alt="" />
+        <div class="shop-line-copy"><strong data-line-name></strong><span data-line-format></span></div>
+        <strong data-line-total></strong>
+        <div class="shop-stepper">
+          <button type="button" data-delta="-1"><Minus size={16} aria-hidden="true" /></button>
+          <span data-line-quantity></span>
+          <button type="button" data-delta="1"><Plus size={16} aria-hidden="true" /></button>
+        </div>
+        <button class="shop-remove" type="button" data-delta="remove">Прибрати</button>
+      </li>
+    </template>
+  </div>
+  <script>import '../scripts/shop';</script>
+</BaseLayout>

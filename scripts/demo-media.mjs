@@ -14,10 +14,18 @@ export default function demoMedia() {
   const assets = pilots.flatMap(({ bundle, stableId }) => readdirSync(new URL(`../content-inbox/${bundle}/`, import.meta.url))
     .filter(file => /^[a-z0-9][a-z0-9.-]*\.(webp|svg)$/.test(file))
     .map(file => ({ path: `media/articles/${stableId}/${file}`, source: new URL(`../content-inbox/${bundle}/${file}`, import.meta.url) })));
+  const showShop = process.env.SHOP_PREVIEW === 'true';
+  if (showShop) {
+    const coffeeImages = new URL('../design/coffee-shop/', import.meta.url);
+    for (const file of readdirSync(coffeeImages).filter(name => name.endsWith('.webp'))) {
+      assets.push({ path: 'shop-media/' + file, source: new URL(file, coffeeImages) });
+    }
+  }
   return {
     name: 'local-demo-media',
     hooks: {
-      'astro:config:setup': ({ updateConfig }) => {
+      'astro:config:setup': ({ updateConfig, injectRoute }) => {
+        if (showShop) injectRoute({ pattern: '/shop', entrypoint: './src/shop/preview.astro' });
         updateConfig({ vite: { plugins: [{
           name: 'local-demo-media',
           configureServer(server) {
