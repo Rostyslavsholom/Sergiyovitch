@@ -12,10 +12,10 @@ const pack = packLabel(initial.size, product.packUnit);
   <div class="coffee-card-title">
     {detail
       ? <h1>{product.name}, <span data-pack-label>{pack}</span></h1>
-      : <h3><a href={'/shop/' + product.id + '/'}>{product.name}, <span data-pack-label>{pack}</span></a></h3>}
+      : <h3><a href={'/shop/' + product.slug + '/'}>{product.name}, <span data-pack-label>{pack}</span></a></h3>}
     <strong data-variant-price>{priceLabel(initial.price)}</strong>
   </div>
-  <p>{product.note}</p>
+  <p class="coffee-tasting"><span>{product.variety}</span><span>{product.note}</span></p>
   {sizes.length > 1
     ? <fieldset class="coffee-formats">
       <legend>Фасування</legend>

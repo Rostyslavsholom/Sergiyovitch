@@ -5,11 +5,14 @@ type CoffeeSize = 250 | 500 | 1000;
 type CoffeeVariant = { sku: string; size: number; format: CoffeeFormat; price: number };
 type CoffeeProduct = {
   id: string;
+  slug: string;
   name: string;
+  variety: string;
   image: string;
   note: string;
   description: string;
-  origin: string;
+  composition: string;
+  origin?: string;
   processing: string;
   roast: string;
   packUnit: 'grams' | 'drips';
@@ -25,28 +28,33 @@ function coffeePack(id: string, size: CoffeeSize, price: number): [CoffeeVariant
 
 export const coffeeProducts: readonly CoffeeProduct[] = [
   {
-    id: 'milky-way',
-    name: 'Молочний шлях',
-    image: 'colombia',
-    note: 'Молочний шоколад, фрукти, цитрус',
-    description: 'Щільний і кремовий еспресо-бленд із нотами молочного шоколаду та фруктів. Цитрус додає свіжості в післясмаку. Якщо любиш капучино чи лате, ця кава добре поєднується з молоком і зберігає виразний смак.',
-    origin: 'Бразилія Santos, Ефіопія Sidamo, Колумбія Supremo',
-    processing: 'Натурально-мита',
-    roast: 'Середня, під еспресо',
-    packUnit: 'grams',
-    variants: coffeePack('milky-way', 250, 500),
-  },
-  {
     id: 'caramel-orbit',
-    name: 'Карамельна орбіта',
+    slug: 'bez-pospikhu',
+    name: 'Без поспіху',
+    variety: 'Гондурас Caturra',
     image: 'brazil',
     note: 'Шоколад, горіх, карамель',
-    description: 'Гондураська Caturra з округлим смаком шоколаду, горіха й карамелі. Збалансована в еспресо, а з молоком добре пасує до капучино чи флет-вайта.',
-    origin: 'Гондурас, Caturra',
+    description: 'Збалансована кава з теплими шоколадно-горіховими нотами для моментів, коли хочеться сповільнитися й насолодитися життям.',
+    composition: '100% арабіка',
+    origin: 'Гондурас',
     processing: 'Мита',
-    roast: 'Середня, під еспресо',
+    roast: 'Середнє',
     packUnit: 'grams',
     variants: coffeePack('caramel-orbit', 250, 550),
+  },
+  {
+    id: 'milky-way',
+    slug: 'moment-dlia-sebe',
+    name: 'Момент для себе',
+    variety: 'Бленд Barista',
+    image: 'colombia',
+    note: 'Молочний шоколад, фрукти, цитрус',
+    description: 'Кава з кремовою текстурою, нотами молочного шоколаду та фруктів. Для тих маленьких моментів, які хочеться присвятити лише собі.',
+    composition: '100% арабіка, бленд трьох сортів',
+    processing: 'Натуральна та мита',
+    roast: 'Середнє',
+    packUnit: 'grams',
+    variants: coffeePack('milky-way', 250, 500),
   },
 ];
 

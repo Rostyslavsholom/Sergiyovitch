@@ -75,6 +75,7 @@
   letter-spacing: -0.074em;
 }
 .shop-hero p { color: #f3e1cd; margin: 22px 0 29px; font-size: clamp(1rem, 1.65vw, 1.25rem); line-height: 1.5; }
+.shop-hero .shop-hero-brand { margin: 0 0 10px; font-weight: 700; }
 .shop-primary, .shop-add {
   display: inline-flex;
   justify-content: center;
@@ -124,6 +125,8 @@
 [data-pack-label] { white-space: nowrap; }
 .coffee-card-title strong { font-size: 1rem; white-space: nowrap; }
 .coffee-selection p { color: var(--muted); margin: 0 0 5px; font-size: .9rem; }
+.coffee-tasting { display: grid; gap: 3px; }
+.coffee-tasting span:first-child { font-weight: 700; color: var(--text); }
 .coffee-formats {
   display: grid;
   grid-template-columns: 1fr 1fr;

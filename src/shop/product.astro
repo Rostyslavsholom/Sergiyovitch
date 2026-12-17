@@ -4,10 +4,14 @@ import CoffeeSelection from './CoffeeSelection.astro';
 import { coffeeProducts } from '../data/coffee';
 
 export function getStaticPaths() {
-  return coffeeProducts.map(product => ({ params: { product: product.id }, props: { product } }));
+  return coffeeProducts.flatMap(product => [product.slug, product.id].map(path => ({
+    params: { product: path },
+    props: { product },
+  })));
 }
 
 const { product } = Astro.props;
+if (Astro.params.product !== product.slug) return Astro.redirect('/shop/' + product.slug + '/', 301);
 ---
 <ShopLayout title={product.name} description={product.description} productPage>
   <div class="coffee-detail">
@@ -18,8 +22,9 @@ const { product } = Astro.props;
       <CoffeeSelection {product} detail />
       <p class="coffee-description">{product.description}</p>
       <dl class="coffee-specs">
-        <div><dt>Походження</dt><dd>{product.origin}</dd></div>
-        <div><dt>Обсмажка</dt><dd>{product.roast}</dd></div>
+        <div><dt>Склад</dt><dd>{product.composition}</dd></div>
+        {product.origin && <div><dt>Походження</dt><dd>{product.origin}</dd></div>}
+        <div><dt>Обсмаження</dt><dd>{product.roast}</dd></div>
         <div><dt>Обробка</dt><dd>{product.processing}</dd></div>
       </dl>
     </div>
