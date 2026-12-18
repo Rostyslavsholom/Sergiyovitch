@@ -33,6 +33,7 @@ test('club notification links to Telegram and a failed email can be retried', as
   const address = 'preview@example.test';
   const messages = [];
   const service = createCoffeeInterest({ dbPath: ':memory:', mailer: { address, transport: {
+    verify: async () => true,
     sendMail: async message => {
       messages.push(message);
       return { accepted: messages.length === 1 ? [] : [address] };
@@ -46,4 +47,26 @@ test('club notification links to Telegram and a failed email can be retried', as
   assert.equal(messages.length, 2);
   assert.equal(messages[1].to, address);
   assert.match(messages[1].text, /https:\/\/t\.me\/dyvoslid_test/);
+});
+
+test('production applications wait for SMTP authentication', async t => {
+  let now = 0;
+  let checks = 0;
+  const address = 'preview@example.test';
+  const service = createCoffeeInterest({ dbPath: ':memory:', clock: () => now, mailer: { address, transport: {
+    verify: async () => {
+      checks += 1;
+      if (now < 60_000) throw new Error('Authentication unavailable');
+    },
+    sendMail: async () => ({ accepted: [address] }),
+  } } });
+  t.after(() => service.close());
+  const request = club();
+  assert.equal(await service.available(), false);
+  assert.equal((await service.submit(request)).status, 503);
+  assert.equal(checks, 1);
+  now = 60_000;
+  assert.equal(await service.available(), true);
+  assert.equal((await service.submit(request)).status, 201);
+  assert.equal(checks, 2);
 });

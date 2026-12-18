@@ -28,6 +28,21 @@ function validateOrder(input, variants) {
   return { id: input.id, customer, phone, city, branch, items: [...items.values()].sort((a, b) => a.sku.localeCompare(b.sku)) };
 }
 
+export function coffeeMailReadiness(transport, clock) {
+  let check;
+  let nextCheck = 0;
+
+  function available() {
+    if (!check || clock() >= nextCheck) {
+      nextCheck = clock() + 60_000;
+      check = Promise.resolve().then(() => transport.verify()).then(() => true, () => false);
+    }
+    return check;
+  }
+
+  return { available, invalidate: () => { nextCheck = 0; } };
+}
+
 export function createCoffeeOrders({ dbPath, secret, transport, address, clock = Date.now, catalog = coffeeProducts }) {
   const variants = new Map(catalog.flatMap(product => product.variants
     .filter(variant => variant.status === 'available')
@@ -42,18 +57,9 @@ export function createCoffeeOrders({ dbPath, secret, transport, address, clock =
   const claim = db.prepare('UPDATE coffee_notification SET lease = ? WHERE id = ? AND sent = 0 AND lease <= ?');
   const markSent = db.prepare('UPDATE coffee_notification SET sent = 1 WHERE id = ?');
   const release = db.prepare('UPDATE coffee_notification SET lease = 0 WHERE id = ?');
-  let check;
-  let nextCheck = 0;
+  const { available, invalidate } = coffeeMailReadiness(transport, clock);
   let windowStart = 0;
   let count = 0;
-
-  function available() {
-    if (!check || clock() >= nextCheck) {
-      nextCheck = clock() + 60_000;
-      check = Promise.resolve().then(() => transport.verify()).then(() => true, () => false);
-    }
-    return check;
-  }
 
   async function submit(input) {
     const order = validateOrder(input, variants);
@@ -99,7 +105,7 @@ export function createCoffeeOrders({ dbPath, secret, transport, address, clock =
       if (!info.accepted?.length) throw new Error('No recipient accepted');
     } catch {
       release.run(order.id);
-      nextCheck = 0;
+      invalidate();
       return { status: 503, error: 'Заявку не вдалося надіслати. Спробуй ще раз.' };
     }
     markSent.run(order.id);

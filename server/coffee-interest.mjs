@@ -1,5 +1,6 @@
 import { DatabaseSync } from 'node:sqlite';
 import { coffeeProducts, priceLabel, productTitle } from '../src/data/coffee.ts';
+import { coffeeMailReadiness } from './coffee-orders.mjs';
 
 const preorderVariants = new Map(coffeeProducts.flatMap(product => product.variants
   .filter(variant => variant.status === 'preorder')
@@ -58,6 +59,8 @@ export function createCoffeeInterest({ dbPath, mailer, clock = Date.now }) {
   const claim = db.prepare('UPDATE coffee_interest SET lease = ? WHERE id = ? AND notified = 0 AND lease <= ?');
   const finish = db.prepare('UPDATE coffee_interest SET notified = ?, lease = 0 WHERE id = ?');
   const demo = !mailer;
+  const mailReadiness = mailer ? coffeeMailReadiness(mailer.transport, clock) : null;
+  const available = mailReadiness?.available ?? (() => true);
   let minute = -1;
   let count = 0;
 
@@ -75,6 +78,7 @@ export function createCoffeeInterest({ dbPath, mailer, clock = Date.now }) {
     if (minute !== currentMinute) { minute = currentMinute; count = 0; }
     if (count >= 20) return { status: 429, error: 'Забагато спроб. Спробуй за хвилину.' };
     count += 1;
+    if (!await available()) return { status: 503, error: 'Надсилання заявок тимчасово недоступне.' };
 
     const created = insert.run(id, now, payload).changes > 0;
     const saved = get.get(id);
@@ -91,11 +95,12 @@ export function createCoffeeInterest({ dbPath, mailer, clock = Date.now }) {
         finish.run(1, id);
       } catch {
         finish.run(0, id);
+        mailReadiness.invalidate();
         return { status: 503, error: 'Не вдалося підтвердити надсилання. Спробуй ще раз.' };
       }
     }
     return { status: created ? 201 : 200, id };
   }
 
-  return { demo, available: () => true, submit, close: () => db.close() };
+  return { demo, available, submit, close: () => db.close() };
 }

@@ -43,8 +43,8 @@ const schema = {
     <div class="coffee-detail-image">
       <img src={photo.path} alt={photo.alt} width="960" height="960" fetchpriority="high" data-variant-image />
     </div>
-    <div class="coffee-detail-content">
-      <CoffeeSelection {product} detail />
+    <CoffeeSelection {product} detail />
+    <div class="coffee-detail-about">
       <p class="coffee-description">{product.description}</p>
       <dl class="coffee-specs">
         <div><dt>Склад</dt><dd>{product.composition}</dd></div>
@@ -54,6 +54,8 @@ const schema = {
         <div><dt>Кислотність</dt><dd>{product.acidity}/10</dd></div>
         <div><dt>Щільність</dt><dd>{product.body}/10</dd></div>
       </dl>
+    </div>
+    <div class="coffee-detail-order">
       <section class="coffee-preorder" id="coffee-request" aria-labelledby="coffee-request-title">
         <h2 id="coffee-request-title">Попереднє замовлення</h2>
         <p>Перша партія готується. Залиш заявку без передоплати — я зв’яжуся з тобою, щоб підтвердити наявність і деталі відправлення.</p>
