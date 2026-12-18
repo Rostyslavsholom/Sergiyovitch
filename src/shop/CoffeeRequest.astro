@@ -1,0 +1,25 @@
+---
+import { demoMode } from '../lib/articles';
+interface Props { kind: 'club' | 'preorder'; sku?: string; }
+const { kind, sku } = Astro.props;
+const club = kind === 'club';
+---
+<form class="coffee-request" data-coffee-request={kind} data-request-demo={String(demoMode)} method="post" action="/api/coffee-interest">
+  <fieldset data-request-fields disabled>
+    <label>Ім’я <input name="customer" autocomplete="given-name" required maxlength="100" /></label>
+    {club
+      ? <label>Telegram <input name="telegram" placeholder="@username" required maxlength="33" pattern="@?[A-Za-z0-9_]{5,32}" autocapitalize="none" spellcheck="false" /></label>
+      : <>
+        <input type="hidden" name="sku" value={sku} />
+        <label>Телефон або email <input name="contact" required maxlength="120" /></label>
+        <label>Кількість пачок <input name="quantity" type="number" value="1" min="1" max="20" required /></label>
+        <label>Коментар <textarea name="note" maxlength="300" rows="2"></textarea></label>
+      </>}
+    <label class="coffee-request-consent"><input name="consent" type="checkbox" required /><span>
+      {club ? 'Погоджуюсь, щоб зі мною зв’язалися в Telegram щодо клубу.' : 'Погоджуюсь, щоб зі мною зв’язалися щодо заявки.'}
+      <a href="/privacy/">Політика конфіденційності</a>
+    </span></label>
+    <button type="submit" class="shop-primary">Залишити заявку</button>
+  </fieldset>
+  <p data-request-status role="status">{demoMode ? 'Завантажуємо форму для тестових заявок…' : 'Приймання заявок поки недоступне.'}</p>
+</form>

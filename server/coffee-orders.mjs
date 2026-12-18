@@ -4,13 +4,10 @@ import { join } from 'node:path';
 import nodemailer from 'nodemailer';
 import { coffeeFormats, coffeeProducts, packLabel, priceLabel } from '../src/data/coffee.ts';
 
-const variants = new Map(coffeeProducts.flatMap(product => product.variants
-  .filter(variant => variant.price !== null)
-  .map(variant => [variant.sku, { product, variant }])));
 const field = (value, maximum) => typeof value === 'string' && value.trim().length > 0 &&
   value.trim().length <= maximum && !/[\r\n\x00-\x1f\x7f]/.test(value) ? value.trim() : null;
 
-function validateOrder(input) {
+function validateOrder(input, variants) {
   if (!input || typeof input.id !== 'string' || !/^[0-9a-f-]{36}$/.test(input.id) ||
       !Array.isArray(input.items) || input.items.length < 1 || input.items.length > variants.size) return null;
   const customer = field(input.customer, 100);
@@ -31,7 +28,25 @@ function validateOrder(input) {
   return { id: input.id, customer, phone, city, branch, items: [...items.values()].sort((a, b) => a.sku.localeCompare(b.sku)) };
 }
 
-export function createCoffeeOrders({ dbPath, secret, transport, address, clock = Date.now }) {
+export function coffeeMailReadiness(transport, clock) {
+  let check;
+  let nextCheck = 0;
+
+  function available() {
+    if (!check || clock() >= nextCheck) {
+      nextCheck = clock() + 60_000;
+      check = Promise.resolve().then(() => transport.verify()).then(() => true, () => false);
+    }
+    return check;
+  }
+
+  return { available, invalidate: () => { nextCheck = 0; } };
+}
+
+export function createCoffeeOrders({ dbPath, secret, transport, address, clock = Date.now, catalog = coffeeProducts }) {
+  const variants = new Map(catalog.flatMap(product => product.variants
+    .filter(variant => variant.status === 'available')
+    .map(variant => [variant.sku, { product, variant }])));
   const db = new DatabaseSync(dbPath);
   db.exec(`PRAGMA busy_timeout=3000;
     CREATE TABLE IF NOT EXISTS coffee_notification (
@@ -42,21 +57,12 @@ export function createCoffeeOrders({ dbPath, secret, transport, address, clock =
   const claim = db.prepare('UPDATE coffee_notification SET lease = ? WHERE id = ? AND sent = 0 AND lease <= ?');
   const markSent = db.prepare('UPDATE coffee_notification SET sent = 1 WHERE id = ?');
   const release = db.prepare('UPDATE coffee_notification SET lease = 0 WHERE id = ?');
-  let check;
-  let nextCheck = 0;
+  const { available, invalidate } = coffeeMailReadiness(transport, clock);
   let windowStart = 0;
   let count = 0;
 
-  function available() {
-    if (!check || clock() >= nextCheck) {
-      nextCheck = clock() + 60_000;
-      check = Promise.resolve().then(() => transport.verify()).then(() => true, () => false);
-    }
-    return check;
-  }
-
   async function submit(input) {
-    const order = validateOrder(input);
+    const order = validateOrder(input, variants);
     if (!order) return { status: 400, error: 'Перевір контактні дані й доступність вибраної кави.' };
     const now = clock();
     const fingerprint = createHmac('sha256', secret).update(JSON.stringify(order)).digest('hex');
@@ -99,7 +105,7 @@ export function createCoffeeOrders({ dbPath, secret, transport, address, clock =
       if (!info.accepted?.length) throw new Error('No recipient accepted');
     } catch {
       release.run(order.id);
-      nextCheck = 0;
+      invalidate();
       return { status: 503, error: 'Заявку не вдалося надіслати. Спробуй ще раз.' };
     }
     markSent.run(order.id);
@@ -109,7 +115,7 @@ export function createCoffeeOrders({ dbPath, secret, transport, address, clock =
   return { available, submit, close: () => db.close() };
 }
 
-export function gmailCoffeeOrders({ directory, secret, env = process.env }) {
+export function gmailOrderMailer(env = process.env) {
   const address = env.ORDER_EMAIL_TO?.trim().toLowerCase();
   const password = env.ORDER_EMAIL_APP_PASSWORD?.replace(/\s/g, '');
   if (!address || !/^[a-z0-9._+%-]+@gmail\.com$/.test(address) || !password) return null;
@@ -117,5 +123,10 @@ export function gmailCoffeeOrders({ directory, secret, env = process.env }) {
     host: 'smtp.gmail.com', port: 465, secure: true, auth: { user: address, pass: password },
     connectionTimeout: 6000, greetingTimeout: 6000, socketTimeout: 12_000,
   });
-  return createCoffeeOrders({ dbPath: join(directory, 'coffee-notifications.sqlite'), secret, transport, address });
+  return { transport, address };
+}
+
+export function gmailCoffeeOrders({ directory, secret, env = process.env }) {
+  const mailer = gmailOrderMailer(env);
+  return mailer ? createCoffeeOrders({ dbPath: join(directory, 'coffee-notifications.sqlite'), secret, ...mailer }) : null;
 }

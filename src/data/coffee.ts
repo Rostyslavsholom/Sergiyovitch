@@ -2,68 +2,89 @@ export const coffeeFormats = { beans: 'У зернах', ground: 'Мелена',
 type CoffeeFormat = keyof typeof coffeeFormats;
 type CoffeeSize = 250 | 500 | 1000;
 
-export type CoffeeVariant = { sku: string; size: number; format: CoffeeFormat; price: number | null };
+export type CoffeeVariant = { sku: string; size: number; format: CoffeeFormat; price: number; status: 'available' | 'preorder' | 'coming_soon' };
 export type CoffeeProduct = {
   id: string;
   slug: string;
   name: string;
   variety: string;
-  image: string;
+  images: { beans: string; ground: string };
+  accent: 'terracotta' | 'violet';
   note: string;
   description: string;
   composition: string;
   origin?: string;
   processing: string;
   roast: string;
+  acidity: number;
+  body: number;
   packUnit: 'grams' | 'drips';
   variants: readonly [CoffeeVariant, ...CoffeeVariant[]];
 };
 
-function coffeePack(id: string, size: CoffeeSize, price: number | null): [CoffeeVariant, CoffeeVariant] {
+function coffeePack(id: string, size: CoffeeSize, price: number): [CoffeeVariant, CoffeeVariant] {
+  const status = size === 250 ? 'preorder' : 'coming_soon';
   return [
-    { sku: id + '-' + size + '-beans', size, format: 'beans', price },
-    { sku: id + '-' + size + '-ground', size, format: 'ground', price },
+    { sku: id + '-beans-' + size, size, format: 'beans', price, status },
+    { sku: id + '-ground-' + size, size, format: 'ground', price, status },
   ];
 }
 
 export const coffeeProducts: readonly CoffeeProduct[] = [
   {
-    id: 'caramel-orbit',
+    id: 'kenya',
     slug: 'bez-pospikhu',
     name: 'Без поспіху',
-    variety: 'Гондурас Caturra',
-    image: 'brazil',
-    note: 'Шоколад, горіх, карамель',
-    description: 'Збалансована кава з теплими шоколадно-горіховими нотами для моментів, коли хочеться сповільнитися й насолодитися життям.',
+    variety: 'Кенія AA',
+    images: { beans: 'kenya-beans', ground: 'kenya-ground' },
+    accent: 'terracotta',
+    note: 'Квіти, карамель, червоні ягоди, молочний шоколад',
+    description: 'Квіткова арабіка з Кенії, обсмажена під фільтр. У чашці відчуваються червоні ягоди, карамель і молочний шоколад. Для моментів, коли можна видихнути й нікуди не поспішати.',
     composition: '100% арабіка',
-    origin: 'Гондурас',
+    origin: 'Кенія',
     processing: 'Мита',
-    roast: 'Середнє',
+    roast: 'Під фільтр',
+    acidity: 8,
+    body: 4,
     packUnit: 'grams',
-    variants: [...coffeePack('caramel-orbit', 250, 550), ...coffeePack('caramel-orbit', 500, null), ...coffeePack('caramel-orbit', 1000, null)],
+    variants: [...coffeePack('kenya', 250, 400), ...coffeePack('kenya', 500, 749), ...coffeePack('kenya', 1000, 1400)],
   },
   {
-    id: 'milky-way',
+    id: 'burundi',
     slug: 'moment-dlia-sebe',
     name: 'Момент для себе',
-    variety: 'Бленд Barista',
-    image: 'colombia',
-    note: 'Молочний шоколад, фрукти, цитрус',
-    description: 'Кава з кремовою текстурою, нотами молочного шоколаду та фруктів. Для тих маленьких моментів, які хочеться присвятити лише собі.',
-    composition: '100% арабіка, бленд трьох сортів',
-    processing: 'Натуральна та мита',
-    roast: 'Середнє',
+    variety: 'Бурунді AA',
+    images: { beans: 'burundi-beans', ground: 'burundi-ground' },
+    accent: 'violet',
+    note: 'Порічка, чайна троянда, грейпфрут, червоне яблуко',
+    description: 'Легка арабіка з Бурунді, обсмажена під фільтр. У чашці є кислинка порічки й грейпфрута, ноти чайної троянди та червоного яблука.',
+    composition: '100% арабіка',
+    origin: 'Бурунді',
+    processing: '',
+    roast: 'Під фільтр',
+    acidity: 9,
+    body: 3,
     packUnit: 'grams',
-    variants: [...coffeePack('milky-way', 250, 500), ...coffeePack('milky-way', 500, null), ...coffeePack('milky-way', 1000, null)],
+    variants: [...coffeePack('burundi', 250, 400), ...coffeePack('burundi', 500, 749), ...coffeePack('burundi', 1000, 1400)],
   },
 ];
+
+export const coffeeClub = { price: 550, packSize: 250 };
 
 export const packLabel = (size: number, unit: CoffeeProduct['packUnit']) =>
   unit === 'drips' ? size + ' шт.' : size === 1000 ? '1 кг' : size + ' г';
 
 const formatsInTitle = { beans: 'Кава в зернах', ground: 'Мелена кава', drip: 'Дріп-кава' };
 export const productTitle = (product: CoffeeProduct, variant: CoffeeVariant) =>
-  formatsInTitle[variant.format] + ' «' + product.name + '», ' + packLabel(variant.size, product.packUnit);
+  formatsInTitle[variant.format] + ' «' + product.name + '», ' + packLabel(variant.size, product.packUnit).replace(' ', '\u00a0');
+
+export function coffeePhoto(product: CoffeeProduct, variant: CoffeeVariant) {
+  const format = variant.format === 'ground' ? 'ground' : 'beans';
+  return {
+    path: '/shop-media/' + product.images[format] + '.webp',
+    alt: 'Макет упаковки «' + product.name + '», ' + product.variety + ', ' + coffeeFormats[format].toLowerCase() + ', 250 г',
+  };
+}
 
 export const productPath = (product: CoffeeProduct) => '/shop/' + product.slug + '/';
 export function variantPath(product: CoffeeProduct, variant: CoffeeVariant) {

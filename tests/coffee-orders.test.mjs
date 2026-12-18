@@ -7,6 +7,10 @@ import { createApp } from '../server/app.mjs';
 const address = 'sender@example.test';
 const origin = 'https://shop.example';
 const secret = 'test-secret-that-does-not-exist-in-production';
+const catalog = [{
+  name: 'Момент для себе', packUnit: 'grams',
+  variants: [{ sku: 'milky-way-250-ground', size: 250, format: 'ground', price: 500, status: 'available' }],
+}];
 const request = () => ({
   id: randomUUID(), customer: 'Тест Покупець', phone: '+380000000000', city: 'Київ', branch: '17',
   items: [{ sku: 'milky-way-250-ground', quantity: 2 }], total: 1, to: 'ignored@example.test',
@@ -14,7 +18,7 @@ const request = () => ({
 
 test('checkout sends the configured recipient verified cart totals and replays a sent order safely', async t => {
   const messages = [];
-  const orders = createCoffeeOrders({ dbPath: ':memory:', secret, address, transport: {
+  const orders = createCoffeeOrders({ dbPath: ':memory:', secret, address, catalog, transport: {
     verify: async () => true,
     sendMail: async message => { messages.push(message); return { accepted: [address] }; },
   } });
@@ -48,7 +52,7 @@ test('checkout sends the configured recipient verified cart totals and replays a
 
 test('a rejected email can be retried under the same order number', async t => {
   let attempts = 0;
-  const orders = createCoffeeOrders({ dbPath: ':memory:', secret, address, transport: {
+  const orders = createCoffeeOrders({ dbPath: ':memory:', secret, address, catalog, transport: {
     verify: async () => true,
     sendMail: async () => ({ accepted: ++attempts === 1 ? [] : [address] }),
   } });

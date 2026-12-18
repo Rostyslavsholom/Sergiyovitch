@@ -2,12 +2,13 @@
 import { ArrowDown } from '@lucide/astro';
 import ShopLayout from './ShopLayout.astro';
 import CoffeeSelection from './CoffeeSelection.astro';
-import { coffeeProducts, packLabel, productPath, productTitle } from '../data/coffee';
+import CoffeeClub from './CoffeeClub.astro';
+import { coffeePhoto, coffeeProducts, packLabel, productPath, productTitle } from '../data/coffee';
 import { creatorProject } from '../data/brand.mjs';
 import { demoMode } from '../lib/articles';
 ---
 <ShopLayout title="Крамниця" seoTitle="Кава в зернах і мелена кава — крамниця Дивосліду"
-  description="Кава «Без поспіху» з Гондурасу й бленд «Момент для себе». Середнє обсмаження, у зернах або мелена."
+  description="Кенія AA та Бурунді AA, 100% арабіка під фільтр. Зернова й мелена кава, кавовий клуб для підтримки блогу."
   shareImage={{ path: '/shop-media/coffee-hero.webp', alt: 'Кавові пакети й чашка еспресо', width: 1440, height: 960 }}>
     <section class="shop-hero" aria-labelledby="shop-title">
       <picture>
@@ -17,7 +18,7 @@ import { demoMode } from '../lib/articles';
       <div class="shop-hero-content">
         <p class="shop-hero-brand">{creatorProject}</p>
         <h1 id="shop-title">Кава для<br />допитливих</h1>
-        <p>Дві кави для еспресо й напоїв із молоком.<br />У зернах або мелена.</p>
+        <p class="shop-hero-description">Кенія та Бурунді під фільтр.<br />У зернах і мелена.</p>
         <a class="shop-primary" href="#coffee">Обрати каву <ArrowDown size={19} aria-hidden="true" /></a>
       </div>
     </section>
@@ -28,19 +29,27 @@ import { demoMode } from '../lib/articles';
       {demoMode && <p>Тестове оформлення</p>}
     </div>
     <div class="shop-grid">
-      {coffeeProducts.map(product => (
-        <article class="coffee-card">
-          <a class="coffee-photo" href={productPath(product)} data-coffee-photo
-            aria-label={'Відкрити товар: ' + productTitle(product, product.variants[0])}>
-            <img src={'/shop-media/' + product.image + '.webp'} alt="" width="504" height="463" loading="lazy" />
-            <span class="coffee-pack-badges">
-              {[...new Set(product.variants.map(variant => variant.size))].map(size => <span>{packLabel(size, product.packUnit)}</span>)}
-            </span>
-          </a>
-          <CoffeeSelection {product} />
-        </article>
-      ))}
+      {coffeeProducts.map(product => {
+        const first = product.variants[0];
+        const photo = coffeePhoto(product, first);
+        const sizes = [...new Set(product.variants.map(variant => variant.size))];
+        const futureSizes = sizes.filter(size => product.variants.every(variant => variant.size !== size || variant.status === 'coming_soon'));
+        return (
+          <article class:list={['coffee-card', 'coffee-' + product.accent]}>
+            <a class="coffee-photo" href={productPath(product)} data-coffee-photo
+              aria-label={'Відкрити товар: ' + productTitle(product, first)}>
+              <img src={photo.path} alt={photo.alt} width="960" height="960" loading="lazy" data-variant-image />
+              <span class="coffee-pack-badges">
+                {sizes.filter(size => !futureSizes.includes(size)).map(size => <span>{packLabel(size, product.packUnit)}</span>)}
+                {futureSizes.length > 0 && <span class="coffee-badge-future">{futureSizes.map(size => packLabel(size, product.packUnit)).join(' і ')} згодом</span>}
+              </span>
+            </a>
+            <CoffeeSelection {product} />
+          </article>
+        );
+      })}
     </div>
-    {demoMode && <noscript><p>Для кошика й тестового оформлення потрібен JavaScript.</p></noscript>}
+    {demoMode && <noscript><p>Щоб надіслати тестову заявку, увімкни JavaScript.</p></noscript>}
   </section>
+  <CoffeeClub />
 </ShopLayout>

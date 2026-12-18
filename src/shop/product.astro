@@ -1,7 +1,8 @@
 ---
 import ShopLayout from './ShopLayout.astro';
 import CoffeeSelection from './CoffeeSelection.astro';
-import { coffeeFormats, coffeeProducts, packLabel, productPath, productTitle, variantPath } from '../data/coffee';
+import CoffeeRequest from './CoffeeRequest.astro';
+import { coffeeFormats, coffeePhoto, coffeeProducts, packLabel, productPath, productTitle, variantPath } from '../data/coffee';
 import { demoMode } from '../lib/articles';
 
 export function getStaticPaths() {
@@ -14,15 +15,14 @@ export function getStaticPaths() {
 const { product } = Astro.props;
 const path = productPath(product);
 if (Astro.params.product !== product.slug) return Astro.redirect(path, 301);
-const image = '/shop-media/' + product.image + '.webp';
-const imageAlt = 'Пакет кави «' + product.name + '»';
+const photo = coffeePhoto(product, product.variants[0]);
 const schema = {
   '@context': 'https://schema.org',
   '@type': 'ProductGroup',
   productGroupID: product.id,
   name: 'Кава «' + product.name + '»',
   description: product.description,
-  image: new URL(image, Astro.site).href,
+  image: new URL(photo.path, Astro.site).href,
   brand: { '@type': 'Brand', name: 'Сергійович знає' },
   url: new URL(path, Astro.site).href,
   variesBy: ['https://schema.org/size', 'Помел'],
@@ -31,26 +31,38 @@ const schema = {
     name: productTitle(product, variant),
     sku: variant.sku,
     size: packLabel(variant.size, product.packUnit),
+    ...(variant.size === 250 ? { image: new URL(coffeePhoto(product, variant).path, Astro.site).href } : {}),
     url: new URL(variantPath(product, variant), Astro.site).href,
     additionalProperty: { '@type': 'PropertyValue', name: 'Помел', value: coffeeFormats[variant.format] },
   })),
 };
 ---
 <ShopLayout title={schema.name} seoTitle={schema.name + ' — у зернах і мелена'} description={product.description} productPage
-  shareImage={{ path: image, alt: imageAlt, width: 504, height: 463 }} {schema}>
-  <div class="coffee-detail">
+  shareImage={{ ...photo, width: 960, height: 960 }} {schema}>
+  <div class:list={['coffee-detail', 'coffee-' + product.accent]}>
     <div class="coffee-detail-image">
-      <img src={image} alt={imageAlt} width="504" height="463" fetchpriority="high" />
+      <img src={photo.path} alt={photo.alt} width="960" height="960" fetchpriority="high" data-variant-image />
     </div>
-    <div class="coffee-detail-content">
-      <CoffeeSelection {product} detail />
+    <CoffeeSelection {product} detail />
+    <div class="coffee-detail-about">
       <p class="coffee-description">{product.description}</p>
       <dl class="coffee-specs">
         <div><dt>Склад</dt><dd>{product.composition}</dd></div>
         {product.origin && <div><dt>Походження</dt><dd>{product.origin}</dd></div>}
         <div><dt>Обсмаження</dt><dd>{product.roast}</dd></div>
-        <div><dt>Обробка</dt><dd>{product.processing}</dd></div>
+        {product.processing && <div><dt>Обробка</dt><dd>{product.processing}</dd></div>}
+        <div><dt>Кислотність</dt><dd>{product.acidity}/10</dd></div>
+        <div><dt>Щільність</dt><dd>{product.body}/10</dd></div>
       </dl>
+    </div>
+    <div class="coffee-detail-order">
+      <section class="coffee-preorder" id="coffee-request" aria-labelledby="coffee-request-title">
+        <h2 id="coffee-request-title">Попереднє замовлення</h2>
+        <p>Перша партія готується. Залиш заявку без передоплати — я зв’яжуся з тобою, щоб підтвердити наявність і деталі відправлення.</p>
+        <p data-request-variant></p>
+        <CoffeeRequest kind="preorder" sku={product.variants[0].sku} />
+      </section>
+      <a class="shop-back" href="/shop/#coffee-club">Дізнатися про кавовий клуб</a>
     </div>
   </div>
 </ShopLayout>
