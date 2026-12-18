@@ -18,7 +18,7 @@ import { demoMode } from '../lib/articles';
       <div class="shop-hero-content">
         <p class="shop-hero-brand">{creatorProject}</p>
         <h1 id="shop-title">Кава для<br />допитливих</h1>
-        <p>Дві кави під фільтр — Кенія та Бурунді. Обери смак і підтримай нові історії «Дивосліду».</p>
+        <p class="shop-hero-description">Кенія та Бурунді під фільтр.<br />У зернах і мелена.</p>
         <a class="shop-primary" href="#coffee">Обрати каву <ArrowDown size={19} aria-hidden="true" /></a>
       </div>
     </section>
@@ -28,7 +28,6 @@ import { demoMode } from '../lib/articles';
       <h2 id="coffee-title">Кава</h2>
       {demoMode && <p>Тестове оформлення</p>}
     </div>
-    <p class="coffee-intro">Я обрав два різні смаки й домовився про обсмажування та фасування у партнера. За чашкою цієї кави ти допомагаєш мені створювати більше історій.</p>
     <div class="shop-grid">
       {coffeeProducts.map(product => {
         const first = product.variants[0];
@@ -40,7 +39,6 @@ import { demoMode } from '../lib/articles';
             <a class="coffee-photo" href={productPath(product)} data-coffee-photo
               aria-label={'Відкрити товар: ' + productTitle(product, first)}>
               <img src={photo.path} alt={photo.alt} width="960" height="960" loading="lazy" data-variant-image />
-              <span class="coffee-photo-caption">Макет упаковки</span>
               <span class="coffee-pack-badges">
                 {sizes.filter(size => !futureSizes.includes(size)).map(size => <span>{packLabel(size, product.packUnit)}</span>)}
                 {futureSizes.length > 0 && <span class="coffee-badge-future">{futureSizes.map(size => packLabel(size, product.packUnit)).join(' і ')} згодом</span>}

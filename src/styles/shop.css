@@ -76,6 +76,7 @@
 }
 .shop-hero p { color: #f3e1cd; margin: 22px 0 29px; font-size: clamp(1rem, 1.65vw, 1.25rem); line-height: 1.5; }
 .shop-hero .shop-hero-brand { margin: 0 0 10px; font-weight: 700; }
+.shop-hero-description { max-inline-size: min(32ch, 52%); text-wrap: pretty; }
 .shop-primary, .shop-add {
   display: inline-flex;
   justify-content: center;
@@ -123,8 +124,8 @@
 }
 .coffee-card-title { align-items: baseline; column-gap: 7px; }
 .coffee-card-title h3 { margin: 0; font-size: clamp(1.1rem, 1.6vw, 1.47rem); font-weight: 780; line-height: 1.16; letter-spacing: -.038em; }
-.coffee-card-title h3 a { color: inherit; text-decoration: underline; text-decoration-color: var(--muted); text-underline-offset: .18em; }
-.coffee-card-title h3 a:hover { text-decoration-color: var(--accent); }
+.coffee-card-title h3 a { color: inherit; text-decoration: none; }
+.coffee-card-title h3 a:hover { color: var(--accent); }
 [data-pack-label] { white-space: nowrap; }
 .coffee-card-title strong { font-size: 1rem; white-space: nowrap; }
 .coffee-selection p { color: var(--muted); margin: 0 0 5px; font-size: .9rem; }
@@ -257,6 +258,7 @@ html:has(.shop-drawer[open]) { overflow: hidden; }
   .shop-hero-content { position: relative; margin-top: -10px; padding: 0 23px 24px; }
   .shop-hero h1 { font-size: clamp(2.8rem, 11vw, 4rem); }
   .shop-hero p { margin: 12px 0 18px; }
+  .shop-hero-description { max-inline-size: 32ch; }
   .shop-catalog-header { gap: 7px; margin-bottom: 13px; }
   .shop-catalog-header p { font-size: .75rem; text-align: right; }
   .shop-grid { gap: 10px; }
@@ -294,19 +296,6 @@ html:has(.shop-drawer[open]) { overflow: hidden; }
   .coffee-card-title { display: flex; }
 }
 
-.coffee-intro { max-width: 66ch; margin: 0 0 22px; color: var(--muted); }
-.coffee-photo-caption {
-  position: absolute;
-  bottom: 10px;
-  left: 10px;
-  margin: 0;
-  padding: 4px 8px;
-  border-radius: 7px;
-  background: #251b16;
-  color: #fff5e5;
-  font-size: .75rem;
-}
-.coffee-detail-image { position: relative; }
 .coffee-packs small { font-size: .69rem; line-height: 1.2; }
 .shop-preorder-link { border-radius: 10px; }
 .coffee-preorder {
@@ -335,11 +324,24 @@ html:has(.shop-drawer[open]) { overflow: hidden; }
   background: color-mix(in srgb, var(--surface) 92%, #8c5bdd);
 }
 .coffee-club h2 {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 10px;
   font-size: clamp(1.9rem, 4.4vw, 3.5rem);
   line-height: 1.05;
   letter-spacing: -.055em;
   margin: 0;
   text-wrap: balance;
+}
+.coffee-club-bean {
+  display: grid;
+  place-items: center;
+  flex: 0 0 36px;
+  aspect-ratio: 1;
+  border-radius: 50%;
+  background: color-mix(in srgb, var(--coffee-button) 22%, var(--surface));
+  color: var(--text);
 }
 .coffee-club p { color: var(--muted); line-height: 1.55; }
 .coffee-club-copy > p { margin: 12px 0 0; }

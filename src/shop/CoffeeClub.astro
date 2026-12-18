@@ -1,11 +1,14 @@
 ---
-import { Coffee, SlidersHorizontal, MessagesSquare, ArrowDown } from '@lucide/astro';
+import { Coffee, SlidersHorizontal, MessagesSquare, ArrowDown, Bean } from '@lucide/astro';
 import { coffeeClub, priceLabel } from '../data/coffee';
 import CoffeeRequest from './CoffeeRequest.astro';
 ---
 <section id="coffee-club" class="coffee-club" aria-labelledby="coffee-club-title">
   <div class="coffee-club-copy">
-    <h2 id="coffee-club-title">Кавовий клуб Сергійовича</h2>
+    <h2 id="coffee-club-title">
+      <span>Кавовий клуб Сергійовича</span>
+      <span class="coffee-club-bean" aria-hidden="true"><Bean size={21} /></span>
+    </h2>
     <p>Щомісяця отримуй каву, підтримуй нові історії «Дивосліду» й пропонуй, про що розповісти далі.</p>
     <ul class="coffee-club-benefits">
       <li><Coffee size={22} aria-hidden="true" /><div><strong>{coffeeClub.packSize} г кави щомісяця</strong><p>Обирай Кенію або Бурунді, у зернах чи мелену.</p></div></li>
