@@ -1,4 +1,4 @@
-import { coffeeFormats, coffeeProducts, packLabel, priceLabel } from '../data/coffee';
+import { coffeeFormats, coffeePhoto, coffeeProducts, packLabel, priceLabel } from '../data/coffee';
 
 type CartItem = { sku: string; quantity: number };
 const storageKey = 'dyvoslid-shop-preview-cart';
@@ -17,7 +17,7 @@ function loadCart() {
     const items = new Map<string, CartItem>();
     for (const item of value) {
       const variant = item && variants.get(item.sku)?.variant;
-      if (!variant || (!demo && variant.price === null) ||
+      if (!variant || variant.status !== 'available' ||
           !Number.isInteger(item.quantity) || item.quantity < 1) continue;
       items.set(item.sku, { sku: item.sku, quantity: Math.min(item.quantity, maxQuantity) });
     }
@@ -66,10 +66,10 @@ function renderCart() {
     const pack = packLabel(variant.size, product.packUnit);
     const row = rowTemplate.content.firstElementChild!.cloneNode(true) as HTMLElement;
     row.dataset.itemKey = item.sku;
-    row.querySelector('img')!.src = '/shop-media/' + product.image + '.webp';
+    row.querySelector('img')!.src = coffeePhoto(product, variant).path;
     row.querySelector('[data-line-name]')!.textContent = product.name;
     row.querySelector('[data-line-format]')!.textContent = coffeeFormats[variant.format] + ', ' + pack;
-    row.querySelector('[data-line-total]')!.textContent = priceLabel(variant.price === null ? null : variant.price * item.quantity);
+    row.querySelector('[data-line-total]')!.textContent = priceLabel(variant.price * item.quantity);
     row.querySelector('[data-line-quantity]')!.textContent = String(item.quantity);
     const itemLabel = product.name + ', ' + coffeeFormats[variant.format] + ', ' + pack;
     const minus = row.querySelector<HTMLButtonElement>('[data-delta="-1"]')!;
@@ -103,7 +103,7 @@ shop.querySelectorAll<HTMLFormElement>('[data-coffee-id]').forEach(selection => 
   selection.addEventListener('submit', event => {
     event.preventDefault();
     const item = variants.get(selection.dataset.selectedSku ?? '');
-    if (!ordersAvailable || !item || item.product.id !== selection.dataset.coffeeId || (!demo && item.variant.price === null)) return;
+    if (!ordersAvailable || !item || item.product.id !== selection.dataset.coffeeId || item.variant.status !== 'available') return;
     const { product, variant } = item;
     const existing = cart.find(item => item.sku === variant.sku);
     if (existing && existing.quantity >= maxQuantity) {

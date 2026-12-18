@@ -8,6 +8,7 @@ const [initial] = product.variants;
 const sizes = [...new Set(product.variants.map(variant => variant.size))];
 const formats = [...new Set(product.variants.map(variant => variant.format))];
 const title = productTitle(product, initial);
+const hasAvailable = product.variants.some(variant => variant.status === 'available');
 ---
 <form class:list={['coffee-selection', { 'coffee-detail-selection': detail }]} data-coffee-id={product.id} data-coffee-detail={detail || undefined} data-selected-sku={initial.sku}>
   <div class="coffee-card-title">
@@ -22,7 +23,7 @@ const title = productTitle(product, initial);
       <legend>Фасування</legend>
       {sizes.map(size => <label>
         <input type="radio" name="size" value={size} checked={size === initial.size} />
-        <span>{packLabel(size, product.packUnit)}</span>
+        <span>{packLabel(size, product.packUnit)}{product.variants.every(variant => variant.size !== size || variant.status === 'coming_soon') && <small>Незабаром</small>}</span>
       </label>)}
     </fieldset>
     : <input type="hidden" name="size" value={initial.size} />}
@@ -36,8 +37,10 @@ const title = productTitle(product, initial);
       </label>)}
     </fieldset>
     : <input type="hidden" name="format" value={initial.format} />}
-  <button type="submit" class="shop-add" data-order-enabled hidden={!demoMode} aria-label={'До кошика: ' + title}>
+  {hasAvailable && <button type="submit" class="shop-add" data-order-enabled hidden={!demoMode} aria-label={'До кошика: ' + title}>
     <Plus size={18} aria-hidden="true" /><span>До кошика</span>
-  </button>
-  {!demoMode && <p data-order-unavailable>Онлайн-замовлення поки недоступні.</p>}
+  </button>}
+  <a class="shop-primary shop-preorder-link" href={detail ? '#coffee-request' : productPath(product) + '#coffee-request'} data-preorder-link hidden={initial.status !== 'preorder'}>{detail ? 'Залишити заявку' : 'Передзамовити'}</a>
+  <p data-variant-coming hidden>Це фасування з’явиться згодом.</p>
+  {hasAvailable && !demoMode && <p data-order-unavailable>Онлайн-замовлення поки недоступні.</p>}
 </form>

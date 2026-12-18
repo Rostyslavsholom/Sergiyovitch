@@ -6,7 +6,8 @@ import { pathToFileURL } from 'node:url';
 import { openRatingsStore } from './ratings-store.mjs';
 import { publicSiteUrl } from '../src/lib/site-config.mjs';
 import { shopEnabled } from '../src/lib/shop-mode.mjs';
-import { gmailCoffeeOrders } from './coffee-orders.mjs';
+import { gmailCoffeeOrders, gmailOrderMailer } from './coffee-orders.mjs';
+import { createCoffeeInterest } from './coffee-interest.mjs';
 
 const cookieName='sz_rating_visitor';
 const publicHostname=new URL(publicSiteUrl).hostname;
@@ -18,7 +19,7 @@ export async function persistentSecret(databasePath) {
   try {await writeFile(file,randomBytes(48).toString('hex'),{flag:'wx',mode:0o600});} catch(e){if(e.code!=='EEXIST')throw e;}
   return (await readFile(file,'utf8')).trim();
 }
-export function createApp({articleIds,dbPath,secret,origin='http://127.0.0.1:4322',staticRoot=null,clock=Date.now,coffeeOrders=null}) {
+export function createApp({articleIds,dbPath,secret,origin='http://127.0.0.1:4322',staticRoot=null,clock=Date.now,coffeeOrders=null,coffeeInterest=null}) {
   if(!secret||secret.length<32)throw Error('Ratings secret must contain at least 32 characters');
   const allowed=new Set(articleIds);const store=openRatingsStore(dbPath);const root=staticRoot?resolve(staticRoot):null;
   const appOrigin=new URL(origin).origin;const secure=appOrigin.startsWith('https:');
@@ -42,15 +43,20 @@ export function createApp({articleIds,dbPath,secret,origin='http://127.0.0.1:432
         if(req.method!=='GET')return json(405,{error:'Method not allowed'});
         return json(200,{status:'ok',articles:allowed.size,storage:'sqlite',storageId:store.instanceId});
       }
-      if (url.pathname === '/api/coffee-orders') {
+      if (url.pathname === '/api/coffee-orders' || url.pathname === '/api/coffee-interest') {
+        const isInterest = url.pathname === '/api/coffee-interest';
+        const service = isInterest ? coffeeInterest : coffeeOrders;
         if (req.headers.origin && req.headers.origin !== appOrigin) return json(403, { error: 'Origin rejected' });
-        if (req.method === 'GET') return json(200, { available: Boolean(coffeeOrders && await coffeeOrders.available()) });
+        if (req.method === 'GET') return json(200, {
+          available: Boolean(service && await service.available()),
+          ...(isInterest ? { demo: coffeeInterest?.demo === true } : {}),
+        });
         if (req.method !== 'POST') {
           res.setHeader('Allow', 'GET, POST');
           return json(405, { error: 'Method not allowed' });
         }
         if (req.headers.origin !== appOrigin) return json(403, { error: 'Origin rejected' });
-        if (!coffeeOrders) return json(503, { error: 'Приймання замовлень тимчасово недоступне.' });
+        if (!service) return json(503, { error: 'Приймання замовлень тимчасово недоступне.' });
         if (req.headers['content-type']?.split(';')[0] !== 'application/json') return json(415, { error: 'JSON required' });
         const chunks = [];
         let bytes = 0;
@@ -65,7 +71,7 @@ export function createApp({articleIds,dbPath,secret,origin='http://127.0.0.1:432
         let payload;
         try { payload = JSON.parse(Buffer.concat(chunks).toString('utf8')); }
         catch { return json(400, { error: 'Не вдалося прочитати заявку.' }); }
-        const { status, ...result } = await coffeeOrders.submit(payload);
+        const { status, ...result } = await service.submit(payload);
         return json(status, result);
       }
       if(url.pathname==='/api/ratings') {
@@ -118,8 +124,19 @@ export async function startSite(){
   const coffeeOrders = process.env.NODE_ENV === 'production' && shopEnabled()
     ? gmailCoffeeOrders({ directory: dirname(dbPath), secret })
     : null;
-  const {server,store}=createApp({articleIds:manifest.ids,dbPath,secret,origin,staticRoot:root,coffeeOrders});
+  const production = process.env.NODE_ENV === 'production';
+  const privatePreview = !production && process.env.COFFEE_REQUEST_PREVIEW === 'true' && manifest.demo === true;
+  const interestMailer = production && shopEnabled() && !manifest.demo && process.env.COFFEE_REQUESTS_ENABLED === 'true'
+    ? gmailOrderMailer()
+    : null;
+  const coffeeInterest = privatePreview || interestMailer
+    ? createCoffeeInterest({
+      dbPath: resolve(dirname(dbPath), privatePreview ? 'coffee-interest-demo.sqlite' : 'coffee-interest.sqlite'),
+      mailer: interestMailer,
+    })
+    : null;
+  const {server,store}=createApp({articleIds:manifest.ids,dbPath,secret,origin,staticRoot:root,coffeeOrders,coffeeInterest});
   server.listen(port,process.env.HOST??'127.0.0.1',()=>console.log(`Site and shared ratings: ${origin}`));
-  for(const signal of ['SIGINT','SIGTERM'])process.on(signal,()=>server.close(()=>{coffeeOrders?.close();store.close();process.exit(0);}));
+  for(const signal of ['SIGINT','SIGTERM'])process.on(signal,()=>server.close(()=>{coffeeOrders?.close();coffeeInterest?.close();store.close();process.exit(0);}));
 }
 if(process.argv[1]&&import.meta.url===pathToFileURL(resolve(process.argv[1])).href)startSite().catch(error=>{console.error(error.message);process.exitCode=1;});

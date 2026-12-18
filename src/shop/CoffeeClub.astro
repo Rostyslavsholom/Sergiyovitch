@@ -1,0 +1,25 @@
+---
+import { Coffee, SlidersHorizontal, MessagesSquare, ArrowDown } from '@lucide/astro';
+import { coffeeClub, priceLabel } from '../data/coffee';
+import CoffeeRequest from './CoffeeRequest.astro';
+---
+<section id="coffee-club" class="coffee-club" aria-labelledby="coffee-club-title">
+  <div class="coffee-club-copy">
+    <h2 id="coffee-club-title">Кавовий клуб Сергійовича</h2>
+    <p>Щомісяця отримуй каву, підтримуй нові історії «Дивосліду» й пропонуй, про що розповісти далі.</p>
+    <ul class="coffee-club-benefits">
+      <li><Coffee size={22} aria-hidden="true" /><div><strong>{coffeeClub.packSize} г кави щомісяця</strong><p>Обирай Кенію або Бурунді, у зернах чи мелену.</p></div></li>
+      <li><SlidersHorizontal size={22} aria-hidden="true" /><div><strong>Вибір перед кожною відправкою</strong><p>Можеш змінити сорт або помел, поки пачку ще не зібрали.</p></div></li>
+      <li><MessagesSquare size={22} aria-hidden="true" /><div><strong>Твоя тема в пріоритетному списку</strong><p>Раз на місяць можеш запропонувати тему ролика. Сергійович обирає, які ідеї підуть у роботу.</p></div></li>
+    </ul>
+  </div>
+  <div class="coffee-club-join">
+    <p class="coffee-club-price"><strong>{priceLabel(coffeeClub.price)}</strong><span>на місяць</span></p>
+    <p>Доставка оплачується окремо. У першому наборі до {coffeeClub.pilotLimit} учасників. Якщо місця заповняться, можна залишити заявку до списку очікування.</p>
+    <details>
+      <summary class="shop-primary">Долучитися до клубу <ArrowDown size={18} aria-hidden="true" /></summary>
+      <p>Залиш Telegram. Сергійович напише тобі, щоб домовитися про участь і оплату. Заявка без оплати.</p>
+      <CoffeeRequest kind="club" />
+    </details>
+  </div>
+</section>
