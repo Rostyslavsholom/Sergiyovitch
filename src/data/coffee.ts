@@ -69,7 +69,7 @@ export const coffeeProducts: readonly CoffeeProduct[] = [
   },
 ];
 
-export const coffeeClub = { price: 550, packSize: 250, pilotLimit: 10 };
+export const coffeeClub = { price: 550, packSize: 250 };
 
 export const packLabel = (size: number, unit: CoffeeProduct['packUnit']) =>
   unit === 'drips' ? size + ' шт.' : size === 1000 ? '1 кг' : size + ' г';

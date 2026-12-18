@@ -324,37 +324,23 @@ html:has(.shop-drawer[open]) { overflow: hidden; }
   background: color-mix(in srgb, var(--surface) 92%, #8c5bdd);
 }
 .coffee-club h2 {
-  display: flex;
-  align-items: flex-start;
-  justify-content: space-between;
-  gap: 10px;
   font-size: clamp(1.9rem, 4.4vw, 3.5rem);
   line-height: 1.05;
   letter-spacing: -.055em;
   margin: 0;
   text-wrap: balance;
 }
-.coffee-club-bean {
-  display: grid;
-  place-items: center;
-  flex: 0 0 36px;
-  aspect-ratio: 1;
-  border-radius: 50%;
-  background: color-mix(in srgb, var(--coffee-button) 22%, var(--surface));
-  color: var(--text);
-}
 .coffee-club p { color: var(--muted); line-height: 1.55; }
 .coffee-club-copy > p { margin: 12px 0 0; }
-.coffee-club-join > p:not(.coffee-club-price) { margin: 8px 0 15px; }
 .coffee-club-join details > p { margin: 12px 0; }
 .coffee-club-benefits { display: grid; gap: 18px; padding: 0; margin: 25px 0 0; list-style: none; }
 .coffee-club-benefits li { display: grid; grid-template-columns: 24px minmax(0, 1fr); gap: 10px; }
 .coffee-club-benefits svg { margin-top: 2px; }
 .coffee-club-benefits p { margin: 2px 0 0; }
-.coffee-club-join { background: var(--bg); border: 1px solid var(--border); border-radius: 16px; padding: clamp(16px, 2.6vw, 26px); }
-.coffee-club-price { display: flex; flex-wrap: wrap; align-items: baseline; gap: 8px; margin: 0; }
+.coffee-club-join { background: var(--bg); border: 1px solid var(--border); border-radius: 16px; padding: clamp(14px, 2.2vw, 22px); }
+.coffee-club-price { display: flex; flex-wrap: wrap; align-items: baseline; gap: 8px; margin: 0 0 12px; }
 .coffee-club-price strong { font-size: 2.15rem; font-weight: 800; line-height: 1.08; letter-spacing: -.05em; color: var(--text); }
-.coffee-club-join summary { display: flex; cursor: pointer; list-style: none; }
+.coffee-club-join summary { display: flex; cursor: pointer; list-style: none; padding-inline: 12px; }
 .coffee-club-join summary::-webkit-details-marker { display: none; }
 .coffee-club-join details[open] summary svg { transform: rotate(180deg); }
 
