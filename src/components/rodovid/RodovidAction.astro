@@ -1,0 +1,17 @@
+---
+import { ArrowDown, ArrowRight } from '@lucide/astro';
+import { rodovid, rodovidOffer } from '../../lib/rodovid.mjs';
+
+interface Props {
+  offer: ReturnType<typeof rodovidOffer>;
+  position: 'hero' | 'demo' | 'offer' | 'sticky';
+}
+const { offer, position } = Astro.props;
+---
+{offer
+  ? <a class="glass-button rodovid-action" href={offer.checkoutUrl} rel="noreferrer" data-rodovid-cta={position}>
+      Купити за {rodovid.price} грн <ArrowRight size={19} aria-hidden="true" />
+    </a>
+  : <a class="glass-button rodovid-action" href="#demo" data-rodovid-demo-jump>
+      Подивитися демо <ArrowDown size={19} aria-hidden="true" />
+    </a>}

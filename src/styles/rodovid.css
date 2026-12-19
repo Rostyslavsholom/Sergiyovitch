@@ -1,0 +1,230 @@
+.rodovid {
+  --rodovid-gold: #ffcf56;
+  --rodovid-ink: #231b10;
+  --rodovid-lavender: #e5def8;
+  max-width: 1120px;
+  margin-inline: auto;
+  padding-block: clamp(22px, 4vw, 54px) clamp(64px, 8vw, 108px);
+}
+
+.rodovid h1, .rodovid h2, .rodovid h3, .rodovid p { margin: 0; }
+.rodovid h2 {
+  font-size: clamp(1.7rem, 3vw, 2.8rem);
+  line-height: 1.12;
+  letter-spacing: -.05em;
+  text-wrap: balance;
+}
+.rodovid p { color: var(--muted); line-height: 1.62; }
+.rodovid a:not(.glass-button) { text-underline-offset: .2em; }
+
+.rodovid-hero {
+  display: grid;
+  grid-template-columns: minmax(0, 1.45fr) minmax(0, 1fr);
+  align-items: center;
+  gap: clamp(26px, 5vw, 72px);
+  border: 1px solid var(--border);
+  border-radius: 28px;
+  padding: clamp(25px, 4vw, 58px);
+  background: color-mix(in srgb, var(--surface) 96%, #8c69bc);
+}
+.rodovid .rodovid-brand { color: var(--gold); font-size: .86rem; font-weight: 750; }
+.rodovid-hero h1 {
+  margin-block: 12px 17px;
+  font-size: clamp(2.2rem, 4.15vw, 4rem);
+  line-height: 1.03;
+  letter-spacing: -.06em;
+  text-wrap: pretty;
+}
+.rodovid .rodovid-lead-text { max-width: 48ch; font-size: clamp(.99rem, 1.6vw, 1.14rem); }
+.rodovid-actions {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-top: 22px;
+}
+.rodovid .rodovid-action {
+  min-height: 48px;
+  padding-inline: 17px;
+  border-color: transparent;
+  border-radius: 99px;
+  background: var(--rodovid-gold);
+  color: var(--rodovid-ink);
+  font-weight: 780;
+  text-align: center;
+}
+.rodovid .rodovid-action:is(:hover, :focus-visible) { background: #ffdd87; color: var(--rodovid-ink); }
+.rodovid .rodovid-demo-link { border-radius: 99px; }
+.rodovid .rodovid-hero-note { margin-top: 10px; font-size: .86rem; }
+
+.rodovid-method, .rodovid-archive {
+  margin: 0;
+  min-width: 0;
+  border-radius: 20px;
+  overflow: hidden;
+}
+.rodovid-method {
+  padding: clamp(16px, 2.8vw, 30px);
+  background: var(--rodovid-lavender);
+  color: #221c36;
+}
+.rodovid-method figcaption { font-weight: 770; }
+.rodovid-method ol {
+  display: grid;
+  gap: 12px;
+  position: relative;
+  margin: 13px 0 0;
+  padding: 0;
+  list-style: none;
+}
+.rodovid-method ol::before {
+  content: '';
+  position: absolute;
+  top: 16px;
+  bottom: 16px;
+  left: 17px;
+  border-left: 1px solid #a468c4;
+}
+.rodovid-method li {
+  position: relative;
+  display: grid;
+  grid-template-columns: 36px minmax(0, 1fr);
+  align-items: center;
+  gap: 10px;
+  border-radius: 12px;
+  padding: 8px 9px 8px 0;
+  background: #f9f6ff;
+}
+.rodovid-method li > svg { justify-self: center; color: #654295; }
+.rodovid-method strong, .rodovid-method small { display: block; }
+.rodovid-method strong { line-height: 1.25; }
+.rodovid-method small { margin-top: 2px; color: #4e4664; line-height: 1.3; }
+.rodovid-archive img { display: block; width: 100%; height: auto; }
+.rodovid-archive figcaption { margin: 9px 0 0; color: var(--muted); font-size: .84rem; }
+
+.rodovid-section { margin-top: clamp(48px, 7.4vw, 102px); }
+.rodovid-section > h2 { max-width: 28ch; }
+.rodovid .rodovid-intro { max-width: 64ch; margin-top: 12px; }
+.rodovid-story, .rodovid-usage, .rodovid-offer, .rodovid-faq {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1.45fr);
+  align-items: start;
+  gap: clamp(18px, 4vw, 52px);
+}
+.rodovid-story blockquote {
+  margin: 0;
+  padding-inline-start: clamp(16px, 3vw, 30px);
+  border-inline-start: 3px solid var(--gold);
+}
+.rodovid-story blockquote p { color: var(--text); font-size: clamp(1.02rem, 1.8vw, 1.25rem); }
+.rodovid-story blockquote footer { margin-top: 10px; font-size: .88rem; font-weight: 730; }
+.rodovid .rodovid-story-note { margin-top: 16px; font-size: .88rem; }
+
+.rodovid-demo {
+  scroll-margin-top: 18px;
+  border-radius: 25px;
+  padding: clamp(20px, 4vw, 42px);
+  background: var(--bg-secondary);
+  border: 1px solid var(--border);
+}
+.rodovid-questions, .rodovid-value ul {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 12px;
+  padding: 0;
+  margin: 20px 0 0;
+}
+.rodovid-questions { list-style: none; counter-reset: rodovid-question; }
+.rodovid-questions li, .rodovid-value li {
+  border: 1px solid var(--border);
+  border-radius: 15px;
+  padding: 15px;
+  background: var(--surface);
+}
+.rodovid-questions li::before {
+  counter-increment: rodovid-question;
+  content: counter(rodovid-question);
+  display: grid;
+  place-items: center;
+  width: 29px;
+  height: 29px;
+  margin-bottom: 10px;
+  border-radius: 50%;
+  color: #302344;
+  background: var(--rodovid-lavender);
+  font-size: .86rem;
+  font-weight: 760;
+}
+.rodovid-example { margin-top: 14px; padding-inline: 12px; }
+.rodovid-details { border-bottom: 1px solid var(--border); }
+.rodovid-details summary {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+  min-height: 48px;
+  padding-block: 9px;
+  cursor: pointer;
+  font-weight: 720;
+  list-style: none;
+}
+.rodovid-details summary::-webkit-details-marker { display: none; }
+.rodovid-details summary svg { flex-shrink: 0; color: var(--accent); }
+.rodovid-details[open] summary svg { transform: rotate(180deg); }
+.rodovid-detail-body { padding: 0 25px 15px 0; }
+.rodovid-detail-body p + p { margin-top: 9px; }
+.rodovid-value ul { list-style: none; }
+.rodovid-value li > svg, .rodovid-offer > div > svg { color: var(--gold); }
+.rodovid-value h3 { margin: 8px 0 6px; font-size: 1.11rem; line-height: 1.3; }
+.rodovid-steps { margin: 0; padding-inline-start: 1.4em; }
+.rodovid-steps li { padding-inline-start: 5px; }
+.rodovid-steps li + li { margin-top: 8px; }
+.rodovid-steps li::marker { color: var(--accent); font-weight: 750; }
+
+.rodovid-offer {
+  grid-template-columns: minmax(0, 1.2fr) minmax(0, 1fr);
+  align-items: center;
+  padding: clamp(22px, 4vw, 45px);
+  border: 1px solid var(--border);
+  border-radius: 24px;
+  background: color-mix(in srgb, var(--surface) 94%, #8866c3);
+}
+.rodovid-offer h2 { margin-block: 9px 11px; }
+.rodovid-price-card { padding: clamp(16px, 3vw, 27px); background: var(--bg); border: 1px solid var(--border); border-radius: 17px; }
+.rodovid-price { display: flex; align-items: baseline; flex-wrap: wrap; gap: 4px 10px; }
+.rodovid-price strong { color: var(--text); font: 800 clamp(1.9rem, 4vw, 2.7rem)/1.1 'Manrope Variable', sans-serif; letter-spacing: -.05em; }
+.rodovid-price span { font-size: .88rem; }
+.rodovid .rodovid-format { display: flex; align-items: center; gap: 7px; margin: 10px 0 14px; font-size: .9rem; }
+.rodovid-format svg { flex-shrink: 0; color: var(--accent); }
+.rodovid-price-card .rodovid-action { width: 100%; }
+.rodovid .rodovid-offer-note { margin-top: 8px; font-size: .85rem; }
+.rodovid-legal { display: flex; flex-wrap: wrap; gap: 8px 16px; margin-top: 24px; color: var(--muted); font-size: .875rem; }
+.rodovid-legal a, .rodovid-legal span { display: inline-flex; align-items: center; min-height: 44px; }
+
+.rodovid-sticky { display: none; }
+@media (max-width: 760px) {
+  .rodovid-hero, .rodovid-story, .rodovid-usage, .rodovid-offer, .rodovid-faq { grid-template-columns: minmax(0, 1fr); }
+  .rodovid-hero { gap: 19px; }
+  .rodovid-questions, .rodovid-value ul { grid-template-columns: minmax(0, 1fr); gap: 9px; }
+  .rodovid-questions li { display: flex; align-items: start; gap: 10px; }
+  .rodovid-questions li::before { margin-bottom: 0; flex: 0 0 29px; }
+  .rodovid-sticky:not([hidden]) {
+    display: block;
+    position: fixed;
+    z-index: 80;
+    inset: auto 0 0;
+    padding: 9px 16px calc(9px + env(safe-area-inset-bottom));
+    border-top: 1px solid var(--border);
+    background: var(--bg);
+  }
+  .rodovid-sticky .rodovid-action { display: flex; }
+  body:has(dialog[open], #analytics-consent:not([hidden]), #mobile-menu:not([hidden])) .rodovid-sticky { display: none; }
+  html:has(.rodovid-sticky:not([hidden])) { scroll-padding-bottom: calc(74px + env(safe-area-inset-bottom)); }
+}
+@media (max-width: 395px) {
+  .rodovid-hero { border-radius: 19px; padding: 17px; }
+  .rodovid-hero h1 { font-size: clamp(1.85rem, 8vw, 2.2rem); }
+}
+@media (prefers-reduced-motion: reduce) {
+  html:has(.rodovid) { scroll-behavior: auto; }
+}
