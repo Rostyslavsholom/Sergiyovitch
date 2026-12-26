@@ -4,8 +4,8 @@ const landing = document.querySelector<HTMLElement>('[data-rodovid]');
 if (landing) {
   landing.addEventListener('click', event => {
     const target = event.target instanceof Element ? event.target : null;
-    const checkout = target?.closest<HTMLAnchorElement>('a[data-rodovid-cta]');
-    if (checkout) track('begin_checkout', { cta_position: checkout.dataset.rodovidCta });
+    const checkout = target?.closest<HTMLAnchorElement>('a[data-rodovid-checkout]');
+    if (checkout) track('begin_checkout', { plan_id: checkout.dataset.rodovidCheckout });
   });
 
   const documentGraphic = landing.querySelector<HTMLElement>('[data-rodovid-document]');
@@ -26,8 +26,8 @@ if (landing) {
   }
 
   const sticky = landing.querySelector<HTMLElement>('[data-rodovid-sticky]');
-  const hero = landing.querySelector('[data-rodovid-cta="hero"]');
-  const offer = landing.querySelector('[data-rodovid-cta="offer"]');
+  const hero = landing.querySelector('[data-rodovid-choose]');
+  const offer = landing.querySelector('#versions');
   const footer = document.querySelector('.site-footer');
   if (sticky && hero && offer && footer) {
     const viewport = window.visualViewport;

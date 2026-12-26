@@ -1,17 +1,18 @@
 ---
-import { ArrowDown, ArrowRight } from '@lucide/astro';
-import { rodovid, rodovidOffer } from '../../lib/rodovid.mjs';
-
+import { ArrowRight } from '@lucide/astro';
+import { rodovidPlans } from '../../lib/rodovid.mjs';
 interface Props {
-  offer: ReturnType<typeof rodovidOffer>;
-  position: 'hero' | 'offer' | 'sticky';
+  plan: (typeof rodovidPlans)[number];
+  checkoutUrl?: string;
 }
-const { offer, position } = Astro.props;
+const { plan, checkoutUrl } = Astro.props;
+const label = `Купити за ${plan.price} грн`;
+const accessibleLabel = `${label} · ${plan.name}`;
 ---
-{offer
-  ? <a class="glass-button rodovid-action" href={offer.checkoutUrl} rel="noreferrer" data-rodovid-cta={position}>
-      Купити за {rodovid.price} грн <ArrowRight size={19} aria-hidden="true" />
+{checkoutUrl
+  ? <a class="glass-button rodovid-action" href={checkoutUrl} rel="noreferrer" data-rodovid-checkout={plan.id} aria-label={accessibleLabel}>
+      {label} <ArrowRight size={19} aria-hidden="true" />
     </a>
-  : <a class="glass-button rodovid-action" href="#what-you-get">
-      Що можна знайти <ArrowDown size={19} aria-hidden="true" />
-    </a>}
+  : <button type="button" class="glass-button rodovid-action" disabled aria-label={accessibleLabel}>
+      {label} <ArrowRight size={19} aria-hidden="true" />
+    </button>}

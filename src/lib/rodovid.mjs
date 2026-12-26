@@ -2,12 +2,19 @@ import { publicSiteUrl, siteConfig } from './site-config.mjs';
 
 export const rodovid = {
   path: '/rodovid/',
-  id: 'mii_rodovid',
   name: 'Мій родовід',
-  price: 250,
+  promptCharacters: 16000,
   currency: 'UAH',
-  description: 'Розгорнутий промпт для ChatGPT українською. Допомагає шукати архівні записи про предків і перевіряти родинні зв’язки.',
+  description: 'Промпти для ChatGPT і Codex, щоб побудувати генеалогічне дерево, знайти архівні записи та перевірити родинні зв’язки.',
 };
+
+export const rodovidPlans = [
+  { id: 'chatgpt', name: 'ChatGPT', price: 250, files: 1 },
+  { id: 'bundle', name: 'ChatGPT + Codex', price: 350, files: 2 },
+  { id: 'codex', name: 'Codex', price: 250, files: 1 },
+];
+
+export const rodovidMinimumPrice = Math.min(...rodovidPlans.map(plan => plan.price));
 
 /** @type {{ archive: { path: string, alt: string, width: number, height: number, credit: string } | null,
  * share: { path: string, alt: string, width: number, height: number } | null }} */
@@ -24,12 +31,19 @@ function httpsUrl(value) {
 
 export function rodovidOffer(env = {}, preview = false) {
   if (preview || env.PUBLIC_RODOVID_SALES_ENABLED !== 'true' || siteConfig(env).origin !== publicSiteUrl) return null;
-  const checkout = httpsUrl(env.PUBLIC_RODOVID_CHECKOUT_URL);
   const terms = httpsUrl(env.PUBLIC_RODOVID_TERMS_URL);
   const support = String(env.PUBLIC_RODOVID_SUPPORT_EMAIL ?? '').trim();
   const seller = String(env.PUBLIC_RODOVID_SELLER ?? '').trim();
-  // Social invoices issued by WayForPay use this exact host and a product slug.
-  if (checkout?.hostname !== 'i.wayforpay.com' || !/^\/[a-z0-9_-]+\/?$/i.test(checkout.pathname) ||
-      checkout.search || checkout.hash || !terms || !/^[\w.+-]+@[\w.-]+\.[a-z]{2,}$/i.test(support) || !seller) return null;
-  return { checkoutUrl: checkout.href, termsUrl: terms.href, support, seller };
+  if (!terms || !/^[\w.+-]+@[\w.-]+\.[a-z]{2,}$/i.test(support) || !seller) return null;
+
+  /** @type {Record<string, string>} */
+  const checkoutUrls = {};
+  for (const { id } of rodovidPlans) {
+    const url = httpsUrl(env[`PUBLIC_RODOVID_CHECKOUT_${id.toUpperCase()}_URL`]);
+    // WayForPay social invoices use this exact host and a single product slug.
+    if (url?.hostname !== 'i.wayforpay.com' || !/^\/[a-z0-9_-]+\/?$/i.test(url.pathname) || url.search || url.hash) return null;
+    checkoutUrls[id] = url.href;
+  }
+  if (new Set(Object.values(checkoutUrls).map(url => url.replace(/\/$/, ''))).size !== rodovidPlans.length) return null;
+  return { checkoutUrls, termsUrl: terms.href, support, seller };
 }
