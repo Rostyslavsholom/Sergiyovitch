@@ -5,13 +5,13 @@ export const rodovid = {
   name: 'Мій родовід',
   promptCharacters: 16000,
   currency: 'UAH',
-  description: 'Промпти для ChatGPT і Codex, щоб побудувати генеалогічне дерево, знайти архівні записи та перевірити родинні зв’язки.',
+  description: 'Промпти для ChatGPT і Claude, щоб побудувати генеалогічне дерево, знайти архівні записи та перевірити родинні зв’язки.',
 };
 
 export const rodovidPlans = [
   { id: 'chatgpt', name: 'ChatGPT', price: 250, files: 1 },
-  { id: 'bundle', name: 'ChatGPT + Codex', price: 350, files: 2 },
-  { id: 'codex', name: 'Codex', price: 250, files: 1 },
+  { id: 'bundle', name: 'ChatGPT + Claude', price: 350, files: 2 },
+  { id: 'claude', name: 'Claude', price: 250, files: 1 },
 ];
 
 export const rodovidMinimumPrice = Math.min(...rodovidPlans.map(plan => plan.price));

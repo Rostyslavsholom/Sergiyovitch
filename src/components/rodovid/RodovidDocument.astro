@@ -1,6 +1,9 @@
 ---
 import { FileText } from '@lucide/astro';
 
+interface Props { characters: string; }
+const { characters } = Astro.props;
+
 // Abstract proportions and accent colors based on the reference editor. No document text is rendered.
 const paragraphs = [
   [38, 98, 96, 92, 80],
@@ -40,7 +43,7 @@ const paragraphs = [
     </div>
   </div>
   <figcaption class="rodovid-document-caption">
-    <span>Візуалізація за скриншотом</span>
+    <span>Повний промпт для ChatGPT · <strong>{characters} символів</strong></span>
     <button type="button" class="rodovid-document-toggle" data-rodovid-document-toggle hidden>Зупинити прокрутку</button>
   </figcaption>
 </figure>

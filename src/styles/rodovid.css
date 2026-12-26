@@ -53,8 +53,6 @@
   text-align: center;
 }
 .rodovid .rodovid-action:is(:hover, :focus-visible) { background: #ffdd87; color: var(--rodovid-ink); }
-.rodovid .rodovid-hero-volume { margin-top: 13px; font-size: .94rem; }
-.rodovid-hero-volume strong { color: var(--text); }
 .rodovid .rodovid-hero-note { margin-top: 10px; font-size: .86rem; }
 
 .rodovid-document {
