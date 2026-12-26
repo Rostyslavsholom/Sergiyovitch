@@ -8,23 +8,6 @@ if (landing) {
     if (checkout) track('begin_checkout', { plan_id: checkout.dataset.rodovidCheckout });
   });
 
-  const documentGraphic = landing.querySelector<HTMLElement>('[data-rodovid-document]');
-  const toggle = documentGraphic?.querySelector<HTMLButtonElement>('[data-rodovid-document-toggle]');
-  if (documentGraphic && toggle) {
-    const motion = matchMedia('(prefers-reduced-motion: reduce)');
-    const setScrolling = (playing: boolean) => {
-      documentGraphic.toggleAttribute('data-scrolling', playing);
-      toggle.textContent = playing ? 'Зупинити прокрутку' : 'Відновити прокрутку';
-    };
-    const syncPreference = () => {
-      toggle.hidden = motion.matches;
-      setScrolling(!motion.matches);
-    };
-    syncPreference();
-    motion.addEventListener('change', syncPreference);
-    toggle.addEventListener('click', () => setScrolling(!documentGraphic.hasAttribute('data-scrolling')));
-  }
-
   const sticky = landing.querySelector<HTMLElement>('[data-rodovid-sticky]');
   const hero = landing.querySelector('[data-rodovid-choose]');
   const offer = landing.querySelector('#versions');
