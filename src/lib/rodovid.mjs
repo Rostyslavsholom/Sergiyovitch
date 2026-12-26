@@ -6,7 +6,7 @@ export const rodovid = {
   name: 'Мій родовід',
   price: 250,
   currency: 'UAH',
-  description: 'Готова українська інструкція для ChatGPT: від сімейних спогадів до пошуку архівних записів і перевірки родинних зв’язків.',
+  description: 'Розгорнутий промпт для ChatGPT українською. Допомагає шукати архівні записи про предків і перевіряти родинні зв’язки.',
 };
 
 /** @type {{ archive: { path: string, alt: string, width: number, height: number, credit: string } | null,

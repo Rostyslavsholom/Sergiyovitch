@@ -6,12 +6,24 @@ if (landing) {
     const target = event.target instanceof Element ? event.target : null;
     const checkout = target?.closest<HTMLAnchorElement>('a[data-rodovid-cta]');
     if (checkout) track('begin_checkout', { cta_position: checkout.dataset.rodovidCta });
-    if (target?.closest('a[data-rodovid-demo-jump]')) track('rodovid_demo_open', { demo_type: 'jump' });
   });
-  const example = landing.querySelector<HTMLDetailsElement>('[data-rodovid-example]');
-  example?.addEventListener('toggle', () => {
-    if (example.open) track('rodovid_demo_open', { demo_type: 'example' });
-  });
+
+  const documentGraphic = landing.querySelector<HTMLElement>('[data-rodovid-document]');
+  const toggle = documentGraphic?.querySelector<HTMLButtonElement>('[data-rodovid-document-toggle]');
+  if (documentGraphic && toggle) {
+    const motion = matchMedia('(prefers-reduced-motion: reduce)');
+    const setScrolling = (playing: boolean) => {
+      documentGraphic.toggleAttribute('data-scrolling', playing);
+      toggle.textContent = playing ? 'Зупинити прокрутку' : 'Відновити прокрутку';
+    };
+    const syncPreference = () => {
+      toggle.hidden = motion.matches;
+      setScrolling(!motion.matches);
+    };
+    syncPreference();
+    motion.addEventListener('change', syncPreference);
+    toggle.addEventListener('click', () => setScrolling(!documentGraphic.hasAttribute('data-scrolling')));
+  }
 
   const sticky = landing.querySelector<HTMLElement>('[data-rodovid-sticky]');
   const hero = landing.querySelector('[data-rodovid-cta="hero"]');

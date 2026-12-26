@@ -1,0 +1,37 @@
+---
+import { FileText } from '@lucide/astro';
+
+// Abstract line lengths. The paid document is never part of this graphic.
+const paragraphs = [
+  [41, 98, 91, 97, 62],
+  [54, 95, 87, 92, 98, 70],
+  [37, 88, 96, 79],
+  [47, 97, 89, 94, 48],
+  [56, 91, 97, 84, 97, 63],
+  [44, 95, 82, 94, 56],
+  [39, 97, 89, 98, 72],
+  [49, 88, 97, 91, 76],
+];
+---
+<figure class="rodovid-document" data-rodovid-document>
+  <div class="rodovid-document-frame" aria-hidden="true">
+    <div class="rodovid-document-bar"><FileText size={18} /> Мій родовід.md</div>
+    <div class="rodovid-document-window">
+      <div class="rodovid-document-track">
+        {[0, 1].map(() => (
+          <div class="rodovid-document-sheet">
+            {paragraphs.map(lines => (
+              <div class="rodovid-document-paragraph">
+                {lines.map(width => <span style={`--line-width: ${width}%`}></span>)}
+              </div>
+            ))}
+          </div>
+        ))}
+      </div>
+    </div>
+  </div>
+  <figcaption class="rodovid-document-caption">
+    <span>Умовна візуалізація файла</span>
+    <button type="button" class="rodovid-document-toggle" data-rodovid-document-toggle hidden>Зупинити прокрутку</button>
+  </figcaption>
+</figure>
