@@ -4,5 +4,7 @@ import { sitemapXml } from '../lib/crawl-policy.mjs';
 import { getArticles, demoMode } from '../lib/articles';
 import { shopEnabled } from '../lib/shop-mode.mjs';
 import { coffeeProducts, productPath } from '../data/coffee';
+import { rodovid, rodovidOffer } from '../lib/rodovid.mjs';
 const shopPaths = !demoMode && shopEnabled() ? ['/shop/', ...coffeeProducts.map(productPath)] : [];
-export const GET: APIRoute = async () => new Response(sitemapXml(siteConfig(import.meta.env), await getArticles(), demoMode, shopPaths), {headers:{'Content-Type':'application/xml; charset=utf-8'}});
+const routes = rodovidOffer(import.meta.env, demoMode || import.meta.env.DEV) ? [...shopPaths, rodovid.path] : shopPaths;
+export const GET: APIRoute = async () => new Response(sitemapXml(siteConfig(import.meta.env), await getArticles(), demoMode, routes), {headers:{'Content-Type':'application/xml; charset=utf-8'}});
