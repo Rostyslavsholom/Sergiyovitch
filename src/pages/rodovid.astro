@@ -6,7 +6,7 @@ import RodovidAction from '../components/rodovid/RodovidAction.astro';
 import RodovidDocument from '../components/rodovid/RodovidDocument.astro';
 import { demoMode } from '../lib/articles';
 import { jsonLd } from '../lib/seo.mjs';
-import { rodovid, rodovidMedia, rodovidMinimumPrice, rodovidOffer, rodovidPlans } from '../lib/rodovid.mjs';
+import { rodovid, rodovidMedia, rodovidOffer, rodovidPlans } from '../lib/rodovid.mjs';
 import '../styles/rodovid.css';
 
 const offer = rodovidOffer(import.meta.env, demoMode || import.meta.env.DEV);
@@ -14,12 +14,12 @@ const { archive, share } = rodovidMedia;
 const characters = new Intl.NumberFormat('uk-UA').format(rodovid.promptCharacters);
 const planDescriptions: Record<string, string> = {
   chatgpt: 'Для пошуку в чаті. Отримаєш готовий промпт на ' + characters + ' символів, який веде від першої зачіпки до перевірки джерел.',
-  bundle: 'Обидві інструкції в одному замовленні. Обирай, де продовжити пошук, і перемикайся між ChatGPT та Claude.',
-  claude: 'Окремий промпт для Claude від Anthropic. Веди родинне дослідження в чаті, перевіряй записи й упорядковуй знайдене.',
+  bundle: 'Обидві інструкції в одному замовленні. Почни пошук у ChatGPT або Claude, а другим інструментом звір висновки з архівними джерелами.',
+  claude: 'Окремий промпт для Claude. Веди родинне дослідження в чаті, перевіряй записи й упорядковуй знайдене.',
 };
 const benefits = [
-  { icon: FileText, title: 'Записи про народження й шлюби', text: 'З’ясуй, за які роки шукати метричні книги чи акти та що з них можна дізнатися про батьків і прізвища до шлюбу.' },
-  { icon: MapPin, title: 'Місця, звідки походить родина', text: 'Знайди, до якої парафії належало село, як воно називалося раніше і де можуть зберігатися його записи.' },
+  { icon: FileText, title: 'Записи про народження й шлюби', text: 'У сканах метричних книг і актів можна знайти дати народження й шлюбу, імена батьків, дошлюбні прізвища, а іноді й підписи предків.' },
+  { icon: MapPin, title: 'Місця, звідки походить родина', text: 'Дізнайся, у яких країнах, містах чи селах жили твої предки та в яких архівах можуть зберігатися записи про них.' },
   { icon: SearchCheck, title: 'Підтверджені родинні зв’язки', text: 'Зістав імена, дати й місця, щоб відрізнити родича від тезки. Зберігай посилання на записи для кожної знахідки.' },
 ];
 const questions = [
@@ -27,7 +27,7 @@ const questions = [
   { title: 'Чи можна шукати самостійно?', answer: 'Так. Інструкція дає готову послідовність запитань і перевірок, щоб ти міг зосередитися на самих джерелах.' },
   { title: 'Чи потрібен ChatGPT Plus?', answer: 'Plus бажаний, особливо якщо плануєш довгі сесії або роботу з вкладеннями. Почати можна з того доступу, який уже маєш. Можливості та ліміти залежать від тарифу й моделі.' },
   { title: 'На чому я перевіряв інструкцію?', answer: 'Метод і промпт я пропрацював у ChatGPT під час пошуку власного родоводу. Для Claude підготував окрему версію.' },
-  { title: 'Чи працює промпт у Claude?', answer: 'Так. Для Claude від Anthropic є окремий файл. Відкрий новий чат у Claude й додай інструкцію. У комплекті є обидва файли — для Claude та ChatGPT.' },
+  { title: 'Чи працює промпт у Claude?', answer: 'Так. Для Claude є окремий файл. Відкрий новий чат у Claude й додай інструкцію. У комплекті є обидва файли — для Claude та ChatGPT.' },
   { title: 'Що саме отримаю після оплати?', answer: 'Якщо обереш один інструмент, отримаєш один файл .md за 250 грн. У комплекті за 350 грн є два файли. Посилання на обрані файли прийдуть на email після оплати.' },
   { title: 'Що, якщо архівної книги немає онлайн?', answer: 'Перевір архівні описи, пошукай інші записи або підготуй точний запит до архіву. Доступність залежить від того, що збереглося і які документи відкриті.' },
 ];
@@ -62,7 +62,6 @@ const schema = offer && {
         <div class="rodovid-actions">
           <a class="glass-button rodovid-action" href="#versions" data-rodovid-choose>Обрати версію <ArrowDown size={19} aria-hidden="true" /></a>
         </div>
-        <p class="rodovid-hero-note">Від {rodovidMinimumPrice} грн · разова оплата</p>
       </div>
       <RodovidDocument {characters} />
     </section>
@@ -121,7 +120,6 @@ const schema = offer && {
           <li>У ChatGPT додай файл або встав його текст і напиши «Старт». У Claude відкрий новий чат, додай файл для Claude й попроси дотримуватися інструкції.</li>
           <li>Рухайся від відомих фактів до нових знахідок і зберігай джерела для кожного зв’язку в дереві.</li>
         </ol>
-        <p class="rodovid-story-note">Перед завантаженням документів приховай персональні дані живих людей.</p>
       </div>
     </section>
 

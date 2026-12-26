@@ -14,8 +14,6 @@ export const rodovidPlans = [
   { id: 'claude', name: 'Claude', price: 250, files: 1 },
 ];
 
-export const rodovidMinimumPrice = Math.min(...rodovidPlans.map(plan => plan.price));
-
 /** @type {{ archive: { path: string, alt: string, width: number, height: number, credit: string } | null,
  * share: { path: string, alt: string, width: number, height: number } | null }} */
 export const rodovidMedia = { archive: null, share: null };

@@ -53,7 +53,6 @@
   text-align: center;
 }
 .rodovid .rodovid-action:is(:hover, :focus-visible) { background: #ffdd87; color: var(--rodovid-ink); }
-.rodovid .rodovid-hero-note { margin-top: 10px; font-size: .86rem; }
 
 .rodovid-document {
   margin: 0;
@@ -88,15 +87,16 @@
   overflow: hidden;
   mask-image: linear-gradient(to bottom, #000 82%, transparent);
 }
-.rodovid-document-track { animation: rodovid-document-scroll 60s linear infinite paused; }
-.rodovid-document[data-scrolling] .rodovid-document-track { animation-play-state: running; }
-@keyframes rodovid-document-scroll {
-  to { transform: translateY(-50%); }
-}
-.rodovid-document-sheet {
+.rodovid-document-track {
   display: grid;
   gap: 16px;
   padding: 17px 16px 0;
+}
+@media (prefers-reduced-motion: no-preference) {
+  .rodovid-document-track { animation: rodovid-document-scroll 4.5s ease-out forwards; }
+}
+@keyframes rodovid-document-scroll {
+  to { transform: translateY(-56px); }
 }
 .rodovid-document-texture { display: block; width: 100%; height: auto; }
 .rodovid-document-paragraph { display: grid; gap: 7px; filter: blur(1.25px); }
@@ -109,26 +109,9 @@
 .rodovid-document-paragraph span:first-child { background: repeating-linear-gradient(90deg, #8dc5f8 0 6px, transparent 6px 9px); height: 5px; }
 .rodovid-document-highlight span:not(:first-child) { background: repeating-linear-gradient(90deg, #84bc98 0 6px, transparent 6px 9px); }
 .rodovid-document-caption {
-  display: flex;
-  flex-wrap: wrap;
-  align-items: center;
-  justify-content: space-between;
-  column-gap: 9px;
-  padding-top: 4px;
+  margin-top: 8px;
   color: #cfc3df;
   font-size: .76rem;
-}
-.rodovid-document-toggle:not([hidden]) {
-  min-height: 44px;
-  padding: 0 3px;
-  background: transparent;
-  color: #f0e5ff;
-  border: 0;
-  font: inherit;
-  font-weight: 700;
-  cursor: pointer;
-  text-decoration: underline;
-  text-underline-offset: .19em;
 }
 .rodovid-archive { margin: 0 0 20px; }
 .rodovid-archive img { display: block; width: 100%; height: auto; border-radius: 15px; }
@@ -152,7 +135,6 @@
 .rodovid-story blockquote footer { display: flex; align-items: center; gap: 11px; margin-top: 16px; font-size: .88rem; font-weight: 730; }
 .rodovid .rodovid-author-portrait { flex: 0 0 54px; width: 54px; border-radius: 50%; }
 .rodovid-author-portrait img { display: block; width: 100%; height: auto; aspect-ratio: 1; object-fit: cover; }
-.rodovid .rodovid-story-note { margin-top: 16px; font-size: .88rem; }
 
 .rodovid-value { scroll-margin-top: 18px; }
 .rodovid-value ul {
@@ -262,5 +244,4 @@
 }
 @media (prefers-reduced-motion: reduce) {
   html:has(.rodovid) { scroll-behavior: auto; }
-  .rodovid-document-track { animation: none; }
 }
