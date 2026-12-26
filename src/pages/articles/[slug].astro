@@ -32,7 +32,6 @@ const imageCredits = [...new Set(data.assetCredits.filter(asset => asset.rightsA
         sizes="(max-width: 767px) 100vw, 76vw" alt={data.coverAlt}
         width={data.coverWidth ?? 1000} height={data.coverHeight ?? 700} fetchpriority="high"
         aria-describedby={coverCaption ? 'reader-cover-caption' : undefined} />
-      <a class="back-link reader-back" href="/articles/"><SiteIcon name="chevronLeft" size={18} />До всіх історій</a>
       <div class="reader-heading">
         <div class="reader-meta">
           <a href={`/topics/${data.category}/`}><SiteIcon name={topicIconNames[data.category]} size={17}/>{topicFor(data.category).short}</a>
