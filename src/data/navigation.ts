@@ -4,5 +4,6 @@ export const mainNavigation = [
   { href: '/topics/', title: 'Теми' },
   { href: '/collections/', title: 'Добірки' },
   { href: '/saved/', title: 'Збережені' },
+  { href: '/rodovid/', title: 'Мій родовід' },
   { href: '/about/', title: 'Про проєкт' },
 ];

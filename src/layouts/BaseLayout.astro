@@ -27,7 +27,7 @@ const seo = seoForPage({pathname,title,description,seoTitle,article,shareImage,c
 const hasLanternTour=pathname==='/'||(pathname.startsWith('/articles/')&&pathname!=='/articles/');
 const showShop=shopEnabled();
 const navigation=showShop ? mainNavigation.flatMap(item=>item.href==='/saved/' ? [item,{href:'/shop/',title:'Крамниця'}] : [item]) : mainNavigation;
-const navigationIcons:Record<string,string>={'/':'home','/articles/':'library','/topics/':'topics','/collections/':'layers','/saved/':'bookmark','/about/':'info','/shop/':'shoppingBag'};
+const navigationIcons:Record<string,string>={'/':'home','/articles/':'library','/topics/':'topics','/collections/':'layers','/saved/':'bookmark','/about/':'info','/shop/':'shoppingBag','/rodovid/':'book'};
 const isActive = (href: string) => href === '/' ? pathname === '/' : pathname.startsWith(href);
 const articleIndex = (minimalHeader ? [] : await getArticles()).map(({data, body}) => ({id: data.stableId, title: data.title, description: data.description, url: `/articles/${data.slug}/`, category: data.category, tags: data.tags, rank: data.editorRank, date: data.publishedAt?.getTime() ?? 0, text: import.meta.env.DEV ? body ?? '' : ''}));
 ---
