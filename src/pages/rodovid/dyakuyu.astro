@@ -1,0 +1,46 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import RodovidFooter from '../../components/rodovid/RodovidFooter.astro';
+import { siteConfig } from '../../lib/site-config.mjs';
+import { demoMode } from '../../lib/articles';
+import { rodovidOffer } from '../../lib/rodovid.mjs';
+import '../../styles/rodovid.css';
+
+const preview = import.meta.env.DEV;
+const title = 'Перевіряємо оплату';
+const offer = rodovidOffer(import.meta.env, preview || demoMode);
+const statistics = preview || demoMode || siteConfig(import.meta.env).analytics;
+---
+<BaseLayout {title} noindex minimalHeader compactConsent layoutClass="rodovid-layout">
+  <RodovidFooter slot="footer" termsUrl={offer?.termsUrl} support={offer?.support} seller={offer?.seller} {statistics} {preview} />
+  <section class="rodovid-thanks">
+    <div class="rodovid-wrap">
+      <h1 id="rodovid-status-title">{title}</h1>
+      <div id="rodovid-status-body">
+        <p>Зазвичай це недовго. Щойно банк підтвердить платіж, ми надішлемо файл на твій email.</p>
+      </div>
+    </div>
+  </section>
+  {preview && <>
+    <template id="rodovid-paid-preview" data-title="Готово. Файл уже їде на твій email">
+      <ol>
+        <li>Відкрий лист і завантаж файл.</li>
+        <li>Додай його в новий чат.</li>
+        <li>Напиши «Старт» і назви одну людину.</li>
+      </ol>
+      <p>Немає листа? Перевір «Спам» і «Промоакції».</p>
+    </template>
+    <template id="rodovid-failed-preview" data-title="Оплата не пройшла">
+      <p>Спробуй ще раз або вибери іншу картку.</p>
+      <a class="rodovid-button rodovid-primary" href="/rodovid/#offer">Повернутися до оплати</a>
+    </template>
+    <script is:inline>
+      const status = new URLSearchParams(location.search).get('status');
+      if (status === 'paid' || status === 'failed') {
+        const sample = document.getElementById('rodovid-' + status + '-preview');
+        document.getElementById('rodovid-status-title').textContent = sample.dataset.title;
+        document.getElementById('rodovid-status-body').replaceChildren(sample.content.cloneNode(true));
+      }
+    </script>
+  </>}
+</BaseLayout>

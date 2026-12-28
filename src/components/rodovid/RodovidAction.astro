@@ -1,18 +1,15 @@
 ---
-import { ArrowRight } from '@lucide/astro';
 import { rodovidPlans } from '../../lib/rodovid.mjs';
+
 interface Props {
   plan: (typeof rodovidPlans)[number];
   checkoutUrl?: string;
 }
+
 const { plan, checkoutUrl } = Astro.props;
 const label = `Купити за ${plan.price} грн`;
-const accessibleLabel = `${label} · ${plan.name}`;
+const classes = 'rodovid-button rodovid-primary';
 ---
 {checkoutUrl
-  ? <a class="glass-button rodovid-action" href={checkoutUrl} rel="noreferrer" data-rodovid-checkout={plan.id} aria-label={accessibleLabel}>
-      {label} <ArrowRight size={19} aria-hidden="true" />
-    </a>
-  : <button type="button" class="glass-button rodovid-action" disabled aria-label={accessibleLabel}>
-      {label} <ArrowRight size={19} aria-hidden="true" />
-    </button>}
+  ? <a class:list={classes} href={checkoutUrl} rel="noreferrer" data-rodovid-checkout={plan.id}>{label}</a>
+  : <button type="button" class:list={classes} disabled>{label}</button>}
