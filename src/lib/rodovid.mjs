@@ -3,9 +3,9 @@ import { publicSiteUrl, siteConfig } from './site-config.mjs';
 export const rodovid = {
   path: '/rodovid/',
   name: 'Мій родовід',
-  promptCharacters: 16000,
   currency: 'UAH',
-  description: 'Промпти для ChatGPT і Claude, щоб побудувати генеалогічне дерево, знайти архівні записи та перевірити родинні зв’язки.',
+  seoTitle: 'Мій родовід: знайди записи про прадідів із ChatGPT | Дивослід',
+  description: 'Інструкція для ChatGPT, яка веде від одного імені до архівного запису. Почни з імені, села або приблизного року. 250 грн.',
 };
 
 export const rodovidPlans = [
@@ -13,10 +13,6 @@ export const rodovidPlans = [
   { id: 'bundle', name: 'ChatGPT + Claude', price: 350, files: 2 },
   { id: 'claude', name: 'Claude', price: 250, files: 1 },
 ];
-
-/** @type {{ archive: { path: string, alt: string, width: number, height: number, credit: string } | null,
- * share: { path: string, alt: string, width: number, height: number } | null }} */
-export const rodovidMedia = { archive: null, share: null };
 
 function httpsUrl(value) {
   try {

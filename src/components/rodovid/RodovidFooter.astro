@@ -1,0 +1,21 @@
+---
+interface Props {
+  termsUrl?: string;
+  support?: string;
+  seller?: string;
+  statistics?: boolean;
+  preview?: boolean;
+}
+
+const { termsUrl, support, seller, statistics, preview } = Astro.props;
+---
+<footer class="rodovid-footer site-footer">
+  <nav aria-label="Інформація про покупку">
+    {termsUrl ? <a href={termsUrl}>Оферта й повернення</a> : preview && <span>Оферта й повернення</span>}
+    <a href="/privacy/">Конфіденційність</a>
+    {support ? <a href={`mailto:${support}`}>Підтримка</a> : preview && <span>Підтримка</span>}
+    {statistics && <button type="button" data-analytics-open>Налаштування статистики</button>}
+  </nav>
+  {seller && <p>Продавець — {seller}</p>}
+  <p>«Мій родовід» — незалежний продукт, не пов’язаний з OpenAI чи Anthropic.</p>
+</footer>

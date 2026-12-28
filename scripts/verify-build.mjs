@@ -52,7 +52,7 @@ for (const [root, count] of [['dist', published.length], ['dist-demo', visibleDe
   const index = JSON.parse(await readFile(join(root, 'pagefind/pagefind-entry.json'), 'utf8'));
   assert.equal(index.languages.uk?.page_count ?? 0, count, `Unexpected Pagefind article count in ${root}`);
 }
-const servicePages=19+collections.length;
+const servicePages=20+collections.length;
 const shopPaths=shopEnabled({...process.env,DEMO_MODE:'false'}) ? ['/shop/',...coffeeProducts.map(productPath)] : [];
 assert.equal(production.length, servicePages + published.length + shopPaths.length);
 assert.equal(demo.length, servicePages + visibleDemo.length);
@@ -60,6 +60,8 @@ const sitemap=await readFile('dist/sitemap.xml','utf8');
 const offer = rodovidOffer(releaseEnv);
 assert.equal(sitemap.includes('<loc>'+seoConfig.origin+rodovid.path+'</loc>'), Boolean(offer && seoConfig.indexing));
 const rodovidPage = join('dist', rodovid.path, 'index.html');
+const rodovidThanks = join('dist', rodovid.path, 'dyakuyu', 'index.html');
+assert(!sitemap.includes('<loc>'+seoConfig.origin+rodovid.path+'dyakuyu/</loc>'));
 for (const path of shopPaths) {
   assert(production.includes(join('dist',path,'index.html')), 'Missing shop route: ' + path);
   assert.equal(sitemap.includes('<loc>'+seoConfig.origin+path+'</loc>'),seoConfig.indexing);
@@ -84,7 +86,7 @@ for (const [root, paths] of [['dist', production], ['dist-demo', demo]]) {
       assert(!html.includes('/demo-media/'), 'Preview asset URL leaked into production');
       assert(!html.includes('Чернетка · локальний перегляд')&&!html.includes('Локальний перегляд · чернетки'), 'Draft label in production');
       assert(!html.includes('noindex, nofollow'),'Production must not inherit preview robots');
-      const utility = /(?:search|saved)[\\/]index\.html$/.test(path) || path.endsWith('404.html') || path === rodovidPage && !offer;
+      const utility = /(?:search|saved)[\\/]index\.html$/.test(path) || path.endsWith('404.html') || path === rodovidThanks || path === rodovidPage && !offer;
       const robots = seoConfig.indexing&&!utility?'index, follow, max-image-preview:large':'noindex, follow';
       assert(html.includes(`name="robots" content="${robots}"`),`Incorrect release indexing: ${path}`);
     }

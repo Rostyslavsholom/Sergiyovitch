@@ -1,0 +1,31 @@
+---
+import { Image } from 'astro:assets';
+import type { ImageMetadata } from 'astro';
+
+interface Props {
+  image?: ImageMetadata;
+  label: string;
+  alt: string;
+  preview: boolean;
+  hero?: boolean;
+  zoom?: boolean;
+}
+
+const { image, label, alt, preview, hero, zoom } = Astro.props;
+---
+{image ? (
+  zoom ? (
+    <a class:list={['rodovid-scan rodovid-scan-link', { 'rodovid-scan-hero': hero }]} href={image.src} data-rodovid-scan aria-label={`Збільшити. ${alt}`}>
+      <Image src={image} alt={alt} format="webp" widths={[480, 800, 1200]} sizes="(max-width: 700px) calc(100vw - 48px), 500px" priority={hero} />
+    </a>
+  ) : (
+    <div class:list={['rodovid-scan', { 'rodovid-scan-hero': hero }]}>
+      <Image src={image} alt={alt} format="webp" widths={[480, 800, 1200]} sizes="(max-width: 700px) calc(100vw - 48px), 500px" priority={hero} />
+    </div>
+  )
+) : preview && (
+  <div class:list={['rodovid-scan-placeholder', { 'rodovid-scan-hero': hero }]}>
+    <span>Місце для скана</span>
+    <strong>{label}</strong>
+  </div>
+)}

@@ -2,24 +2,52 @@ import type { EventName } from '../lib/events';
 import { rodovid, rodovidPlans } from '../lib/rodovid.mjs';
 
 const settings = document.querySelector<HTMLElement>('#analytics-consent');
-if (settings && settings.dataset.siteOrigin === location.origin) {
+const preview = settings?.dataset.preview === 'true';
+if (settings && (preview || settings.dataset.siteOrigin === location.origin)) {
   const measurementId = settings.dataset.measurementId!;
-  const storageKey = 'sz-analytics-consent-v1';
+  const storageKey = preview ? 'sz-rodovid-preview-consent-v1' : 'sz-analytics-consent-v1';
+  const attributionKey = 'sz-rodovid-utm-v1';
   const queue: unknown[] = [];
   let choice: string | null = null;
   let started = false;
   let returnFocus: HTMLElement | null = null;
+  let offerObserver: IntersectionObserver | undefined;
+  let viewedOffer = false;
   try { choice = localStorage.getItem(storageKey); } catch { /* Consent can apply for this page only. */ }
   const gaWindow = window as unknown as Record<string, unknown>;
-  const rodovidPage = Boolean(document.querySelector('[data-rodovid]'));
+  const rodovidOffer = document.querySelector('[data-rodovid] #offer');
   const rodovidItems = new Map(rodovidPlans.map(plan => [
     plan.id, { item_id: 'mii_rodovid_' + plan.id, item_name: rodovid.name + ' · ' + plan.name, price: plan.price, quantity: 1 },
   ]));
   const safeEvents = new Set<EventName>(['article_view','article_read_50','article_read_90','article_complete','random_article_click','category_click','related_article_click','article_saved','search','share_article','support_cta_click','outbound_base_click','social_link_click']);
   function gtag(..._args: unknown[]) { queue.push(arguments); }
+  function rodovidAttribution() {
+    const query = new URLSearchParams(location.search);
+    const values: Record<string, string> = {};
+    for (const key of ['utm_source', 'utm_medium', 'utm_campaign', 'utm_content', 'utm_term']) {
+      const value = query.get(key)?.trim();
+      if (value && /^[\p{L}\p{N} _.-]{1,80}$/u.test(value)) values[key] = value;
+    }
+    try {
+      if (Object.keys(values).length) sessionStorage.setItem(attributionKey, JSON.stringify(values));
+      else return JSON.parse(sessionStorage.getItem(attributionKey) ?? '{}') as Record<string, string>;
+    } catch { /* Attribution is optional if session storage is unavailable. */ }
+    return values;
+  }
+  function observeOffer() {
+    if (!rodovidOffer || viewedOffer) return;
+    offerObserver = new IntersectionObserver(([entry]) => {
+      if (!entry?.isIntersecting || choice !== 'accepted' || viewedOffer) return;
+      viewedOffer = true;
+      offerObserver?.disconnect();
+      gtag('event', 'view_offer');
+    });
+    offerObserver.observe(rodovidOffer);
+  }
   function start() {
+    if (preview) return;
     gaWindow[`ga-disable-${measurementId}`] = false;
-    if (started) return;
+    if (started) { observeOffer(); return; }
     started = true;
     gaWindow.dataLayer = queue;
     gaWindow.gtag = gtag;
@@ -28,15 +56,23 @@ if (settings && settings.dataset.siteOrigin === location.origin) {
     let referrer = '';
     try { const url = new URL(document.referrer); referrer = url.origin + url.pathname; } catch { /* A direct visit has no referrer. */ }
     gtag('config',measurementId,{send_page_view:false,allow_google_signals:false,allow_ad_personalization_signals:false,page_location:location.origin+location.pathname,page_referrer:referrer});
-    // Query strings, fragments, search phrases and external-link destinations are never forwarded.
+    // Only individual campaign fields are read from the landing URL. The URL itself excludes its query and hash.
     gtag('event','page_view',{page_location:location.origin+location.pathname,page_title:document.title,page_referrer:referrer});
-    if (rodovidPage) gtag('event', 'view_item_list', { item_list_id: 'mii_rodovid', items: [...rodovidItems.values()] });
+    if (rodovidOffer) {
+      gtag('event', 'view_landing', rodovidAttribution());
+      observeOffer();
+    }
     const script = document.createElement('script');
     script.async = true;
     script.src = `https://www.googletagmanager.com/gtag/js?id=${measurementId}`;
     document.head.append(script);
   }
   function stop() {
+    if (preview) return;
+    offerObserver?.disconnect();
+    if (rodovidOffer) {
+      try { sessionStorage.removeItem(attributionKey); } catch { /* Storage can be unavailable. */ }
+    }
     gaWindow[`ga-disable-${measurementId}`] = true;
     const domains = location.hostname.split('.');
     for (const entry of document.cookie.split(';')) {
@@ -62,10 +98,10 @@ if (settings && settings.dataset.siteOrigin === location.origin) {
     if (!detail) return;
     const { name, plan_id: planId } = detail;
     if (safeEvents.has(name)) gtag('event',name,{page_location:location.origin+location.pathname});
-    if (!rodovidPage) return;
+    if (!rodovidOffer) return;
     const item = rodovidItems.get(planId ?? '');
-    if (name === 'begin_checkout' && item) {
-      gtag('event', name, { currency: rodovid.currency, value: item.price, items: [item], transport_type: 'beacon' });
+    if (name === 'click_buy' && item) {
+      gtag('event', name, { version: planId, currency: rodovid.currency, value: item.price, items: [item], transport_type: 'beacon' });
     }
   });
   window.addEventListener('storage',event=>{
@@ -78,6 +114,6 @@ if (settings && settings.dataset.siteOrigin === location.origin) {
   if (choice==='accepted') start();
 }
 
-if (settings && settings.dataset.siteOrigin !== location.origin) {
+if (settings && !preview && settings.dataset.siteOrigin !== location.origin) {
   for (const button of document.querySelectorAll<HTMLElement>('[data-analytics-open]')) button.hidden=true;
 }

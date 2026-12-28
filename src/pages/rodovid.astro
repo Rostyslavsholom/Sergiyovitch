@@ -1,35 +1,61 @@
 ---
-import { ArrowDown, ChevronDown, FileText, Files, MapPin, SearchCheck } from '@lucide/astro';
+import type { ImageMetadata } from 'astro';
+import { CircleQuestionMark, TriangleAlert } from '@lucide/astro';
 import BaseLayout from '../layouts/BaseLayout.astro';
 import AuthorPortrait from '../components/AuthorPortrait.astro';
 import RodovidAction from '../components/rodovid/RodovidAction.astro';
-import RodovidDocument from '../components/rodovid/RodovidDocument.astro';
+import RodovidFooter from '../components/rodovid/RodovidFooter.astro';
+import RodovidScan from '../components/rodovid/RodovidScan.astro';
 import { demoMode } from '../lib/articles';
 import { jsonLd } from '../lib/seo.mjs';
-import { rodovid, rodovidMedia, rodovidOffer, rodovidPlans } from '../lib/rodovid.mjs';
+import { rodovid, rodovidOffer, rodovidPlans } from '../lib/rodovid.mjs';
+import { siteConfig } from '../lib/site-config.mjs';
 import '../styles/rodovid.css';
 
-const offer = rodovidOffer(import.meta.env, demoMode || import.meta.env.DEV);
-const { archive, share } = rodovidMedia;
-const characters = new Intl.NumberFormat('uk-UA').format(rodovid.promptCharacters);
+const preview = demoMode || import.meta.env.DEV;
+const offer = rodovidOffer(import.meta.env, preview);
+const statistics = preview || siteConfig(import.meta.env).analytics;
+const assets = import.meta.glob<ImageMetadata>('../assets/rodovid/*.{webp,avif}', { eager: true, import: 'default' });
+const image = (name: string) => assets[`../assets/rodovid/${name}.webp`] ?? assets[`../assets/rodovid/${name}.avif`];
+const marriage = image('scan-marriage');
+const chatStart = image('chat-start');
+const share = image('og-rodovid');
+const shareImage = share && { path: share.src, width: share.width, height: share.height, alt: 'Архівний запис про шлюб моїх прадідуся й прабабусі' };
 const planDescriptions: Record<string, string> = {
-  chatgpt: 'Для пошуку в чаті. Отримаєш готовий промпт на ' + characters + ' символів, який веде від першої зачіпки до перевірки джерел.',
-  bundle: 'Обидві інструкції в одному замовленні. Почни пошук у ChatGPT або Claude, а другим інструментом звір висновки з архівними джерелами.',
-  claude: 'Окремий промпт для Claude. Веди родинне дослідження в чаті, перевіряй записи й упорядковуй знайдене.',
+  chatgpt: 'Повна інструкція на 16 000 символів для ChatGPT.',
+  bundle: 'Дві окремі інструкції. Підійде, якщо користуєшся обома: шукай в одному, а висновки перевіряй в іншому.',
+  claude: 'Окрема інструкція для Claude. Допоможе перевіряти архівні записи й упорядковувати знахідки в родинне дерево.',
 };
-const benefits = [
-  { icon: FileText, title: 'Записи про народження й шлюби', text: 'У сканах метричних книг і актів можна знайти дати народження й шлюбу, імена батьків, дошлюбні прізвища, а іноді й підписи предків.' },
-  { icon: MapPin, title: 'Місця, звідки походить родина', text: 'Дізнайся, у яких країнах, містах чи селах жили твої предки та в яких архівах можуть зберігатися записи про них.' },
-  { icon: SearchCheck, title: 'Підтверджені родинні зв’язки', text: 'Зістав імена, дати й місця, щоб відрізнити родича від тезки. Зберігай посилання на записи для кожної знахідки.' },
+const finds = [
+  {
+    year: '1933', title: 'Перша сім’я мого прадідуся', file: 'scan-first-family-1933',
+    alt: 'Акт про розірвання першого шлюбу прадідуся, 1933 рік',
+    paragraphs: ['В архіві я знайшов акт про розірвання першого шлюбу мого прадідуся. У ньому зазначено, що в подружжя була одна неповнолітня дитина. Так я дізнався більше про його першу сім’ю.'],
+  },
+  {
+    year: '1766', place: 'Мостище, Бобровицька сотня', title: 'Двори № 15 і № 60 у селі, де згодом жив мій рід',
+    file: 'scan-mostyshche-1766', alt: 'Розворот опису Мостища із записом про двір № 60',
+    paragraphs: [
+      'На аркуші 150 стоїть 1766 рік. Книга охоплює 1766–1768 роки. У вступі писар згадує річку Трубіж і дерев’яну церкву Архістратига Михаїла. За цими деталями я впізнав Мостище на Козелеччині, де згодом жив мій рід.',
+      'У дворі № 60 записані тридцятирічні Іван і Євдокія та їхні доньки. Анні було сім років, молодшій, імовірно Марині, три. Івана назвали уродженцем Мостища. Найманих працівників у дворі не записано.',
+    ],
+  },
+  {
+    year: '1766–1768', title: '«Сынъ козачій» в іншій книзі', file: 'scan-household-1766-1768',
+    alt: 'Розворот перепису 1766–1768 років із записом про другу хату у дворі № 2',
+    paragraphs: [
+      'У дворі № 2, у другій хаті, записано Олексія, уродженця того самого села. У рядку про його походження читається «сынъ козачій». Його дружину звали Агафія, а по батькові я прочитав як Андріївна.',
+      'Далі йдуть двоє синів і дві доньки. Виразно читається Іван, 11 років, а в рядках про доньок бачу Єфросинію та Марію. Ім’я другого сина ще треба звірити.',
+    ],
+  },
 ];
 const questions = [
-  { title: 'Я майже нічого не знаю про сім’ю. Є сенс?', answer: 'Так. Почни з однієї людини. Ім’я, село або приблизний рік уже можуть дати напрямок пошуку.' },
-  { title: 'Чи можна шукати самостійно?', answer: 'Так. Інструкція дає готову послідовність запитань і перевірок, щоб ти міг зосередитися на самих джерелах.' },
-  { title: 'Чи потрібен ChatGPT Plus?', answer: 'Plus бажаний, особливо якщо плануєш довгі сесії або роботу з вкладеннями. Почати можна з того доступу, який уже маєш. Можливості та ліміти залежать від тарифу й моделі.' },
-  { title: 'На чому я перевіряв інструкцію?', answer: 'Метод і промпт я пропрацював у ChatGPT під час пошуку власного родоводу. Для Claude підготував окрему версію.' },
-  { title: 'Чи працює промпт у Claude?', answer: 'Так. Для Claude є окремий файл. Відкрий новий чат у Claude й додай інструкцію. У комплекті є обидва файли — для Claude та ChatGPT.' },
-  { title: 'Що саме отримаю після оплати?', answer: 'Якщо обереш один інструмент, отримаєш один файл .md за 250 грн. У комплекті за 350 грн є два файли. Посилання на обрані файли прийдуть на email після оплати.' },
-  { title: 'Що, якщо архівної книги немає онлайн?', answer: 'Перевір архівні описи, пошукай інші записи або підготуй точний запит до архіву. Доступність залежить від того, що збереглося і які документи відкриті.' },
+  { title: 'Я майже нічого не знаю про сім’ю. Є сенс?', answer: 'Так. Почни з однієї людини. Ім’я, село або приблизний рік уже можуть дати напрямок.' },
+  { title: 'Чи потрібен платний ChatGPT?', answer: 'Почати можна з безкоштовного. У ньому обмежена кількість файлів на день, тому для довгих сесій зі сканами зручніший Plus.' },
+  { title: 'Чому не пошукати безкоштовні поради?', answer: 'Можна, їх багато. Тут ти платиш за готовий порядок дій в одному файлі, перевірений на моєму пошуку в українських записах.' },
+  { title: 'Що, якщо архівної книги немає онлайн?', answer: 'Інструкція підкаже перевірити архівні описи, пошукати інші записи або підготувати точний запит до архіву.' },
+  { title: 'Чи перевірена версія для Claude?', answer: 'Свій родовід я шукав у ChatGPT. Для Claude підготував окрему версію за тим самим методом.' },
+  { title: 'Що робити, якщо лист не прийшов?', answer: 'Перевір «Спам» і «Промоакції». Якщо листа немає, напиши в підтримку й укажи номер замовлення.' },
 ];
 const schema = offer && {
   '@context': 'https://schema.org',
@@ -39,7 +65,7 @@ const schema = offer && {
     name: rodovid.name + ' · ' + plan.name,
     description: planDescriptions[plan.id],
     url: new URL(rodovid.path, Astro.site).href,
-    ...(share ? { image: new URL(share.path, Astro.site).href } : {}),
+    ...(shareImage ? { image: new URL(shareImage.path, Astro.site).href } : {}),
     offers: {
       '@type': 'Offer',
       price: plan.price,
@@ -50,107 +76,135 @@ const schema = offer && {
   })),
 };
 ---
-<BaseLayout title={rodovid.name} seoTitle="Мій родовід: пошук предків із ChatGPT і Claude | Дивослід"
-  description={rodovid.description} shareImage={share ?? undefined} noindex={!offer} minimalHeader>
+<BaseLayout title={rodovid.name} seoTitle={rodovid.seoTitle} description={rodovid.description} {shareImage}
+  noindex={!offer} compactConsent layoutClass="rodovid-layout">
+  <RodovidFooter slot="footer" termsUrl={offer?.termsUrl} support={offer?.support} seller={offer?.seller} {statistics} {preview} />
   {schema && <script type="application/ld+json" is:inline set:html={jsonLd(schema)} />}
   <div class="rodovid" data-rodovid>
-    <section class="rodovid-hero" aria-labelledby="rodovid-title">
+    <section class="rodovid-hero rodovid-wrap" aria-labelledby="rodovid-title">
       <div class="rodovid-lead">
-        <p class="rodovid-brand">Мій родовід · від Дивосліду</p>
-        <h1 id="rodovid-title">Побудуй своє генеалогічне дерево й дізнайся, ким були твої пращури</h1>
-        <p class="rodovid-lead-text">Я витратив близько чотирьох днів на побудову свого генеалогічного дерева. Під час пошуку знайшов підпис свого прадіда Єгора Шелеста на звороті акта про народження бабусі за 1940 рік. Свої помилки й те, що допомогло знайти записи, зібрав у промпти для ChatGPT і Claude.</p>
-        <div class="rodovid-actions">
-          <a class="glass-button rodovid-action" href="#versions" data-rodovid-choose>Обрати версію <ArrowDown size={19} aria-hidden="true" /></a>
-        </div>
+        <h1 id="rodovid-title">Знайди записи про своїх прадідів разом із ChatGPT</h1>
+        <p>«Мій родовід» — готова інструкція, яка веде від одного імені до архівного запису. Я склав її після власного пошуку, який дійшов до 1700-х років.</p>
+        <a class="rodovid-button rodovid-primary" href="#offer" data-rodovid-choose>Отримати за 250 грн</a>
       </div>
-      <RodovidDocument {characters} />
+      <figure class="rodovid-hero-figure">
+        <RodovidScan image={marriage} label="Запис про шлюб прадідуся й прабабусі" alt="Фрагмент запису про шлюб прадідуся й прабабусі" {preview} hero zoom />
+        <figcaption>Запис про шлюб моїх прадідуся й прабабусі. На цьому аркуші збереглися їхні підписи.</figcaption>
+      </figure>
     </section>
 
-    <section id="what-you-get" class="rodovid-section rodovid-value" aria-labelledby="rodovid-value-title">
-      <h2 id="rodovid-value-title">Що ти можеш віднайти</h2>
-      <ul>
-        {benefits.map(({ icon: Icon, title, text }) => (
-          <li><Icon size={25} aria-hidden="true" /><h3>{title}</h3><p>{text}</p></li>
-        ))}
-      </ul>
-      <p class="rodovid-value-note">Результат залежить від того, які записи збереглися і чи є до них доступ.</p>
-    </section>
-
-    <section class="rodovid-section rodovid-story" aria-labelledby="rodovid-story-title">
-      <h2 id="rodovid-story-title">Я побачив підпис свого прадіда</h2>
-      <div>
-        {archive && <figure class="rodovid-archive">
-          <img src={archive.path} alt={archive.alt} width={archive.width} height={archive.height} loading="lazy" />
-          <figcaption>Підпис мого прадіда на звороті акта про народження бабусі. {archive.credit}</figcaption>
-        </figure>}
-        <blockquote>
-          <p>Підпис прадіда я побачив на звороті акта про народження бабусі. Окремо знайшов акт про народження діда за 1946 рік, а в ньому — імена його батьків. Спочатку шукав запис про діда не в тому році. Саме такі помилки й підказки я зібрав в інструкції.</p>
-          <footer><AuthorPortrait class="rodovid-author-portrait" /><span>Ростислав, автор блогу «Сергійович знає»</span></footer>
-        </blockquote>
-      </div>
-    </section>
-
-    <section id="versions" class="rodovid-section rodovid-offer" aria-labelledby="rodovid-offer-title">
-      <h2 id="rodovid-offer-title">Обери версію «Мого родоводу»</h2>
-      <p class="rodovid-intro">Разова оплата. Посилання на обрані файли надійдуть на email.</p>
-      <div class="rodovid-plans">
-        {rodovidPlans.map(plan => (
-          <article class:list={['rodovid-price-card', { 'rodovid-plan-featured': plan.id === 'bundle' }]} aria-labelledby={'rodovid-plan-' + plan.id}>
-            <div class="rodovid-plan-heading">
-              {plan.files === 2 ? <Files size={22} aria-hidden="true" /> : <FileText size={22} aria-hidden="true" />}
-              <h3 id={'rodovid-plan-' + plan.id}>{plan.name}</h3>
+    <section class="rodovid-section rodovid-dark rodovid-findings" aria-labelledby="rodovid-findings-title">
+      <div class="rodovid-wrap">
+        <h2 id="rodovid-findings-title">Що я знайшов у своєму пошуку</h2>
+        <p class="rodovid-intro">Від першої сім’ї прадідуся до записів XVIII століття про село, де згодом жив мій рід.</p>
+        {finds.map(({ year, place, title, paragraphs, file, alt }) => (
+          <article class="rodovid-find">
+            <div>
+              <p class="rodovid-year">{year}</p>
+              {place && <p class="rodovid-place">{place}</p>}
+              <h3>{title}</h3>
+              {paragraphs.map(paragraph => <p>{paragraph}</p>)}
             </div>
-            <p class="rodovid-price"><strong>{plan.price} грн</strong><span>{plan.files === 2 ? 'Два файли .md' : 'Один файл .md'}</span></p>
-            <p class="rodovid-plan-description">{planDescriptions[plan.id]}</p>
-            <RodovidAction {plan} checkoutUrl={offer?.checkoutUrls[plan.id]} />
+            <RodovidScan image={image(file)} label={title} {alt} {preview} zoom />
           </article>
         ))}
-      </div>
-      <p class="rodovid-offer-note">{offer ? 'Оплата на сторінці WayForPay.' : 'Оплата стане доступною після підключення посилань.'}</p>
-    </section>
-
-    <section class="rodovid-section rodovid-usage" aria-labelledby="rodovid-usage-title">
-      <div>
-        <h2 id="rodovid-usage-title">Як користуватися промптом</h2>
-        <p class="rodovid-intro">Пошук в інтернеті, робота з фото й ліміти залежать від інструмента, який обереш.</p>
-      </div>
-      <div>
-        <ol class="rodovid-steps">
-          <li>Після оплати відкрий посилання на обрані файли <code>.md</code> у листі.</li>
-          <li>У ChatGPT додай файл або встав його текст і напиши «Старт». У Claude відкрий новий чат, додай файл для Claude й попроси дотримуватися інструкції.</li>
-          <li>Рухайся від відомих фактів до нових знахідок і зберігай джерела для кожного зв’язку в дереві.</li>
-        </ol>
+        <p class="rodovid-findings-note">Це мій результат. Твій залежить від того, які записи збереглися і чи відкритий до них доступ.</p>
       </div>
     </section>
 
-    <section class="rodovid-section rodovid-faq" aria-labelledby="rodovid-faq-title">
-      <h2 id="rodovid-faq-title">Запитання й відповіді</h2>
+    <section class="rodovid-section rodovid-wrap rodovid-method" aria-labelledby="rodovid-method-title">
       <div>
-        {questions.map(({ title, answer }) => (
-          <details class="rodovid-details">
-            <summary>{title} <ChevronDown size={20} aria-hidden="true" /></summary>
-            <div class="rodovid-detail-body"><p>{answer}</p></div>
+        <h2 id="rodovid-method-title">Чому не досить написати «знайди моїх предків»</h2>
+        <p>На такий запит ChatGPT може впевнено назвати людину, яка просто має те саме прізвище. Родинне дерево з чужими людьми виглядає так само гарно, як справжнє.</p>
+        <p>Інструкція задає йому порядок роботи:</p>
+        <ul>
+          <li>спершу розпитати тебе про відоме, а вже потім шукати;</li>
+          <li>звірити ім’я, дату й місце, щоб відрізнити родича від тезки;</li>
+          <li>зберегти посилання на запис для кожного зв’язку в дереві;</li>
+          <li>якщо книги немає онлайн, підказати інші записи або скласти запит до архіву.</li>
+        </ul>
+      </div>
+      {chatStart && <figure>
+        <RodovidScan image={chatStart} label="Так починається розмова" alt="Перші запитання ChatGPT після слова «Старт»" {preview} />
+        <figcaption>Так починається розмова</figcaption>
+      </figure>}
+    </section>
+
+    <section class="rodovid-section rodovid-wrap rodovid-steps" aria-labelledby="rodovid-steps-title">
+      <h2 id="rodovid-steps-title">Як почати сьогодні ввечері</h2>
+      <ol>
+        <li><strong>Відкрий файл із листа.</strong> Після оплати на email прийде посилання. Це звичайний текстовий файл, програмувати не треба.</li>
+        <li><strong>Додай його в ChatGPT і напиши «Старт».</strong> Можна прикріпити файл або вставити його текст у новий чат.</li>
+        <li><strong>Розкажи про одну людину.</strong> Вистачить імені, села або приблизного року. Далі рухайся за підказками від запису до запису.</li>
+      </ol>
+    </section>
+
+    <section id="offer" class="rodovid-section rodovid-offer" aria-labelledby="rodovid-offer-title">
+      <div class="rodovid-wrap">
+        <h2 id="rodovid-offer-title">Отримай «Мій родовід»</h2>
+        <p class="rodovid-intro">Генеалогічне дослідження на замовлення може коштувати від $500. Там шукають за тебе. Тут шукаєш ти, а ChatGPT веде тебе крок за кроком.</p>
+        <div class="rodovid-plans">
+          {rodovidPlans.map(plan => (
+            <article class:list={['rodovid-price-card', { 'rodovid-plan-featured': plan.id === 'bundle' }]} aria-labelledby={'rodovid-plan-' + plan.id}>
+              {plan.id === 'bundle' && <p class="rodovid-plan-note">Рекомендую</p>}
+              <h3 id={'rodovid-plan-' + plan.id}>{plan.id === 'bundle' ? plan.name : `Для ${plan.name}`}</h3>
+              <p class="rodovid-price">{plan.price} грн</p>
+              {plan.id === 'chatgpt' ? <ul>
+                <li>повна інструкція на 16 000 символів;</li>
+                <li>шлях від першого імені до перевірки джерел;</li>
+                <li>мої помилки й те, що допомогло їх обійти;</li>
+                <li>файл .md, який лишається в тебе.</li>
+              </ul> : <p>{planDescriptions[plan.id]}</p>}
+              <RodovidAction {plan} checkoutUrl={offer?.checkoutUrls[plan.id]} />
+            </article>
+          ))}
+        </div>
+        <p class="rodovid-payment-note">Оплата на захищеній сторінці WayForPay.</p>
+      </div>
+    </section>
+
+    <section class="rodovid-section rodovid-wrap rodovid-fit" aria-labelledby="rodovid-fit-title">
+      <h2 id="rodovid-fit-title" class="rodovid-heading-icon"><TriangleAlert aria-hidden="true" size={30} />Коли краще не купувати</h2>
+      <div>
+        <p><strong>Якщо хочеш, щоб усе знайшли за тебе.</strong> Інструкція веде, але гортати скани й питати рідних доведеться самому.</p>
+        <p><strong>Якщо чекаєш гарантії, що знайдеться конкретна людина.</strong> Частина книг втрачена, частина ще не оцифрована. Про одного зі своїх дідів я онлайн нічого не знайшов.</p>
+      </div>
+    </section>
+
+    <section class="rodovid-section rodovid-wrap rodovid-faq" aria-labelledby="rodovid-faq-title">
+      <h2 id="rodovid-faq-title" class="rodovid-heading-icon"><CircleQuestionMark aria-hidden="true" size={30} />Запитання перед покупкою</h2>
+      <div>
+        {questions.map(({ title, answer }, index) => (
+          <details open={index === 0}>
+            <summary>{title}</summary>
+            <p>{index === questions.length - 1 && offer ? <>
+              Перевір «Спам» і «Промоакції». Якщо листа немає, напиши в <a href={`mailto:${offer.support}`}>підтримку</a> й укажи номер замовлення.
+            </> : answer}</p>
           </details>
         ))}
-        {offer && <>
-          <details class="rodovid-details">
-            <summary>Що робити, якщо листа немає? <ChevronDown size={20} aria-hidden="true" /></summary>
-            <div class="rodovid-detail-body"><p>Перевір «Спам» і «Промоакції». Якщо листа немає, напиши в <a href={`mailto:${offer.support}`}>підтримку</a> й укажи номер замовлення.</p></div>
-          </details>
-          <details class="rodovid-details">
-            <summary>Які умови оплати й повернення? <ChevronDown size={20} aria-hidden="true" /></summary>
-            <div class="rodovid-detail-body"><p>Умови цифрової покупки й контакти продавця є в <a href={offer.termsUrl}>оферті</a>.</p></div>
-          </details>
-        </>}
       </div>
     </section>
-    {offer && <div class="rodovid-legal">
-      <span>Продавець — {offer.seller}</span>
-      <a href={offer.termsUrl}>Оферта</a>
-      <a href="/privacy/">Конфіденційність</a>
-      <a href={`mailto:${offer.support}`}>Підтримка</a>
-    </div>}
-    {offer && <div class="rodovid-sticky" data-rodovid-sticky hidden><a class="glass-button rodovid-action" href="#versions">Обрати версію <ArrowDown size={19} aria-hidden="true" /></a></div>}
+
+    <section class="rodovid-section rodovid-dark rodovid-final" aria-labelledby="rodovid-final-title">
+      <div class="rodovid-wrap">
+        <div>
+          <h2 id="rodovid-final-title">Як я шукав свій рід</h2>
+          <p>Спочатку я знайшов записи про шлюби прадідуся. Один розповів про його першу сім’ю, а на іншому я побачив підписи прадідуся й прабабусі.</p>
+          <p>Далі я дістався до опису Мостища за 1766 рік. Трубіж і згадка про дерев’яну церкву допомогли впізнати село. А запис «сынъ козачій» в іншій книзі дав ще одну зачіпку. Тепер звіряю зв’язки між поколіннями й повертаюся до імен, які важко розібрати.</p>
+          <p class="rodovid-signature">Ростислав, автор «Сергійович знає»</p>
+          <a class="rodovid-button rodovid-primary" href="#offer">Отримати за 250 грн</a>
+        </div>
+        <AuthorPortrait class="rodovid-author-portrait" />
+      </div>
+    </section>
+
+    <div class="rodovid-sticky" data-rodovid-sticky hidden>
+      <a class="rodovid-button rodovid-primary" href="#offer">Отримати за 250 грн</a>
+    </div>
+    <dialog class="rodovid-lightbox" aria-label="Архівний документ">
+      <form method="dialog"><button class="rodovid-button rodovid-secondary" type="submit">Закрити</button></form>
+      <img alt="" />
+    </dialog>
   </div>
 </BaseLayout>
 <script>import '../scripts/rodovid';</script>
