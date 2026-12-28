@@ -1,6 +1,6 @@
 ---
 import type { ImageMetadata } from 'astro';
-import { CircleQuestionMark, TriangleAlert } from '@lucide/astro';
+import { CircleQuestionMark, Coffee, Donut, TriangleAlert } from '@lucide/astro';
 import BaseLayout from '../layouts/BaseLayout.astro';
 import AuthorPortrait from '../components/AuthorPortrait.astro';
 import RodovidAction from '../components/rodovid/RodovidAction.astro';
@@ -14,6 +14,7 @@ import '../styles/rodovid.css';
 
 const preview = demoMode || import.meta.env.DEV;
 const offer = rodovidOffer(import.meta.env, preview);
+const [chatgptPlan] = rodovidPlans;
 const statistics = preview || siteConfig(import.meta.env).analytics;
 const assets = import.meta.glob<ImageMetadata>('../assets/rodovid/*.{webp,avif}', { eager: true, import: 'default' });
 const image = (name: string) => assets[`../assets/rodovid/${name}.webp`] ?? assets[`../assets/rodovid/${name}.avif`];
@@ -105,11 +106,20 @@ const schema = offer && {
       </div>
     </section>
 
-    <div class="rodovid-price-comparison">
-      <p class="rodovid-wrap">
-        <strong>Почни досліджувати свій родовід за ціною кави й десерту.</strong>
-        Промпт для ChatGPT коштує 250 грн і підкаже, де шукати перші записи.
-      </p>
+    <div id="rodovid-price-comparison" class="rodovid-price-comparison">
+      <div class="rodovid-wrap">
+        <div class="rodovid-price-comparison-copy">
+          <div class="rodovid-price-comparison-icons" aria-hidden="true">
+            <Coffee size={28} />
+            <Donut size={28} />
+          </div>
+          <p>
+            <strong>Почни досліджувати свій родовід за ціною кави й десерту.</strong>
+            Промпт для ChatGPT коштує {chatgptPlan.price} грн і підкаже, де шукати перші записи.
+          </p>
+        </div>
+        <RodovidAction plan={chatgptPlan} checkoutUrl={offer?.checkoutUrls.chatgpt} fallbackHref="#rodovid-plan-chatgpt" />
+      </div>
     </div>
 
     <section class="rodovid-section rodovid-wrap rodovid-method" aria-labelledby="rodovid-method-title">
