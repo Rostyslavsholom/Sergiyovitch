@@ -4,12 +4,14 @@ import { rodovidPlans } from '../../lib/rodovid.mjs';
 interface Props {
   plan: (typeof rodovidPlans)[number];
   checkoutUrl?: string;
+  fallbackHref?: string;
 }
 
-const { plan, checkoutUrl } = Astro.props;
+const { plan, checkoutUrl, fallbackHref } = Astro.props;
+const href = checkoutUrl ?? fallbackHref;
 const label = `Купити за ${plan.price} грн`;
 const classes = 'rodovid-button rodovid-primary';
 ---
-{checkoutUrl
-  ? <a class:list={classes} href={checkoutUrl} rel="noreferrer" data-rodovid-checkout={plan.id}>{label}</a>
+{href
+  ? <a class={classes} href={href} rel={checkoutUrl ? 'noreferrer' : undefined} data-rodovid-checkout={checkoutUrl ? plan.id : undefined}>{label}</a>
   : <button type="button" class:list={classes} disabled>{label}</button>}

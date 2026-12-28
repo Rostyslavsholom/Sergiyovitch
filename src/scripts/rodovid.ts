@@ -29,21 +29,23 @@ if (landing) {
 
   const sticky = landing.querySelector<HTMLElement>('[data-rodovid-sticky]');
   const heroAction = landing.querySelector('[data-rodovid-choose]');
+  const comparisonAction = landing.querySelector('#rodovid-price-comparison .rodovid-button');
   const offer = landing.querySelector('#offer');
   const final = landing.querySelector('.rodovid-final');
   const footer = document.querySelector('.rodovid-footer');
 
-  if (sticky && heroAction && offer && final && footer) {
+  if (sticky && heroAction && comparisonAction && offer && final && footer) {
     const viewport = window.visualViewport;
     const visible = (element: Element) => {
       const { top, bottom } = element.getBoundingClientRect();
       return bottom > 0 && top < (viewport?.height ?? innerHeight);
     };
+    const inlineActions = [comparisonAction, offer, final, footer];
     const update = () => {
-      sticky.hidden = heroAction.getBoundingClientRect().bottom > 0 || visible(offer) || visible(final) || visible(footer);
+      sticky.hidden = heroAction.getBoundingClientRect().bottom > 0 || inlineActions.some(visible);
     };
     const observer = new IntersectionObserver(update);
-    for (const element of [heroAction, offer, final, footer]) observer.observe(element);
+    for (const element of [heroAction, ...inlineActions]) observer.observe(element);
     viewport?.addEventListener('resize', update);
     update();
   }

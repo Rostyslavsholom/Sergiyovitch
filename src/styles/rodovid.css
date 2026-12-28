@@ -138,6 +138,22 @@
   padding-block: clamp(22px, 3.5vw, 40px);
   background: var(--rodovid-offer);
 }
+.rodovid-price-comparison .rodovid-wrap {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px 32px;
+}
+.rodovid-price-comparison-copy {
+  flex: 1 1 470px;
+}
+.rodovid-price-comparison-icons {
+  display: flex;
+  gap: 12px;
+  margin-bottom: 10px;
+  color: var(--rodovid-featured-line);
+}
 .rodovid-price-comparison strong {
   display: block;
   margin-bottom: 4px;
@@ -325,6 +341,7 @@
   .rodovid-steps ol { grid-template-columns: 1fr; gap: 14px; }
   .rodovid-final > .rodovid-wrap { grid-template-columns: 1fr; }
   .rodovid-final .rodovid-author-portrait { grid-row: 1; }
+  .rodovid-price-comparison .rodovid-button { width: 100%; }
   .rodovid-sticky:not([hidden]) {
     position: fixed;
     z-index: 60;
