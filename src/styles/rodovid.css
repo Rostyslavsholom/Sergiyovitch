@@ -129,12 +129,6 @@
   margin-bottom: 8px;
 }
 .rodovid-find h3 { margin-bottom: 8px; }
-.rodovid-find p + p { margin-top: 10px; }
-.rodovid-find .rodovid-place {
-  margin: 0 0 8px;
-  color: var(--rodovid-dark-muted);
-  font-size: .875rem;
-}
 .rodovid-findings-note {
   padding-top: 16px;
   border-top: 1px solid #48525d;
